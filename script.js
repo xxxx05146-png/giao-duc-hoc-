@@ -48,7 +48,7 @@ const questions = [
     "question": "Yếu tố nào dưới đây là đối tượng của Giáo dục học?",
     "options": [
         "Con người",
-        "Hoạt động giáo dục",
+        "Một hoạt động giáo dục riêng lẻ",
         "Quá trình giáo dục tổng thể",
         "Kết quả giáo dục"
     ],
@@ -56,14 +56,14 @@ const questions = [
 },
 {
     "id": 6,
-    "question": "Đây là tính chất nào của giáo dục: Giáo dục tồn tại ở mọi thời đại, mọi chế độ xã hội, gắn với nhu cầu đào tạo sức lao động cho xã hội?",
+    "question": "Phương án nào nêu đầy đủ nhất tính chất của giáo dục thể hiện qua việc giáo dục tồn tại ở mọi thời đại, mọi chế độ xã hội, gắn với nhu cầu đào tạo sức lao động cho xã hội?",
     "options": [
         "Tính phổ biến",
         "Tính lịch sử",
-        "Tính vĩnh hằng",
+        "Tính phổ biến và vĩnh hằng",
         "Tính giai cấp"
     ],
-    "answer": 0
+    "answer": 2
 },
 {
     "id": 7,
@@ -133,51 +133,51 @@ const questions = [
 },
 {
     "id": 13,
-    "question": "Đây là mục tiêu của đào tạo trình độ nào: giúp sinh viên có kiến thức chuyên môn cơ bản và kĩ năng thực hành thành thao để giải quyết những vấn đề thông thường thuộc chuyên ngành được đào tạo.",
+    "question": "Theo sơ đồ hệ thống giáo dục quốc dân trong giáo trình, hai chương trình đều nhận người vừa tốt nghiệp THPT và đều có thể kéo dài ba năm. Riêng chương trình của Hạnh còn có thể hoàn thành trong hai năm theo khoảng thời gian ghi ở sơ đồ. Hạnh theo trình độ nào?",
     "options": [
         "Cao đẳng",
-        "Đại học",
-        "Thạc sĩ",
-        "Tiến sĩ"
+        "Đại học định hướng ứng dụng",
+        "Thạc sĩ định hướng ứng dụng",
+        "Đại học định hướng nghiên cứu"
     ],
     "answer": 0
 },
 {
     "id": 14,
-    "question": "Trong các yếu tố sau đây, yếu tố nào tạo nên nội dung giảng dạy, học tập của thầy và trò?",
+    "question": "Một tổ chuyên môn giữ nguyên yêu cầu cần đạt và cách kiểm tra cuối kỳ, nhưng thay đổi các khái niệm, ví dụ và kỹ năng được đưa vào một chủ đề. Thành tố nào đã thay đổi?",
     "options": [
-        "Mục đích, nhiệm vụ dạy học",
+        "Nhiệm vụ dạy học",
         "Phương pháp dạy học",
         "Kết quả dạy học",
-        "Không có yếu tố nào trong các yếu tố trên."
+        "Nội dung dạy học"
     ],
     "answer": 3
 },
 {
     "id": 15,
-    "question": "Trong các nhiệm vụ dạy học sau đây, nhiệm vụ nào vừa là mục đích, kết quả, vừa là cơ sở tư tưởng, động cơ thúc đẩy việc chiếm lĩnh tri thức, kỹ năng, kỹ xảo của học sinh.",
+    "question": "Trong các nhiệm vụ dạy học sau đây, nhiệm vụ nào vừa là mục đích, kết quả, vừa là cơ sở tư tưởng, động cơ thúc đẩy việc chiếm lĩnh tri thức, kỹ năng, kỹ xảo của học sinh?",
     "options": [
         "Giáo dưỡng",
         "Giáo dục",
         "Phát triển",
         "Bao gồm những nhiệm vụ nói trên"
     ],
-    "answer": 2
+    "answer": 1
 },
 {
     "id": 16,
-    "question": "Trong các mối quan hệ sau đây, mối quan hệ nào giữ vai trò quan trọng nhất đối với quá trình dạy học?",
+    "question": "Mối quan hệ nào phải hiện diện để một hoạt động truyền đạt kiến thức và một hoạt động nhận thức hợp thành quá trình dạy học?",
     "options": [
-        "Nội dung và phương pháp dạy học",
-        "Mục đích và nhiệm vụ dạy học",
-        "Người dạy và người học",
-        "Tất cả những điều nói trên"
+        "Giữa mục đích truyền đạt và nội dung được lựa chọn",
+        "Giữa nội dung tri thức và con đường tiếp cận",
+        "Giữa hoạt động của người dạy và hoạt động của người học",
+        "Giữa trình độ xuất phát và yêu cầu cần đạt"
     ],
-    "answer": 3
+    "answer": 2
 },
 {
     "id": 17,
-    "question": "Trong các mối quan hệ sau đây, mối quan hệ nào phản ánh bản chất của quá trình dạy hoc?",
+    "question": "Trong các mối quan hệ sau đây, mối quan hệ nào phản ánh bản chất của quá trình dạy học?",
     "options": [
         "Mục đích, nhiệm vụ dạy học và Nội dung, phương pháp dạy học",
         "Nội dung dạy học và phương pháp dạy học",
@@ -195,7 +195,7 @@ const questions = [
         "Phát triển",
         "Bao gồm những nhiệm vụ nói trên"
     ],
-    "answer": 1
+    "answer": 2
 },
 {
     "id": 19,
@@ -232,7 +232,7 @@ const questions = [
 },
 {
     "id": 22,
-    "question": "Khâu nào của quá trình dạy học giúp cho giáo viên và học sinh thu được các thông tin ngược để tự hoàn thiện hoạt động của mình.",
+    "question": "Khâu nào của quá trình dạy học giúp cho giáo viên và học sinh thu được các thông tin ngược để tự hoàn thiện hoạt động của mình?",
     "options": [
         "Tổ chức điều khiển người học lĩnh hội tri thức mới.",
         "Tổ chức điều khiển người học củng cố tri thức",
@@ -267,7 +267,7 @@ const questions = [
     "id": 25,
     "question": "Đây là bản chất của nguyên tắc dạy học nào: kết hợp chặt chẽ giữa học với hành, giáo dục với lao động sản xuất?",
     "options": [
-        "Bảo đảm sự thống nhất giữa tính khoa họcvà tính giáo dục trong dạy học",
+        "Bảo đảm sự thống nhất giữa tính khoa học và tính giáo dục trong dạy học",
         "Bảo đảm sự thống nhất giữa lý luận và thực tiễn trong dạy học",
         "Bảo đảm sự thống nhất giữa cái cụ thể và cái trừu tượng trong dạy học",
         "Bảo đảm sự thống nhất giữa tính vừa sức chung và vừa sức riêng trong dạy học"
@@ -278,7 +278,7 @@ const questions = [
     "id": 26,
     "question": "Thành phần nào của nội dung dạy học giúp học sinh có phương thức ứng xử đúng đắn, thích hợp với mọi mối quan hệ?",
     "options": [
-        "Hệ thống trị thức khoa học về tự nhiên xã hội và tư duy",
+        "Hệ thống tri thức khoa học về tự nhiên, xã hội và tư duy",
         "Hệ thống kỹ năng, kỹ xảo hoạt động trí óc và lao động chân tay",
         "Hệ thống kinh nghiệm hoạt động sáng tạo",
         "Hệ thống chuẩn mực, thái độ đối với tự nhiên, xã hội, con người"
@@ -301,7 +301,7 @@ const questions = [
     "question": "Ai là người đầu tiên trong lịch sử nhà trường đã đề xuất hệ thống các nguyên tắc dạy học tương đối hoàn chỉnh?",
     "options": [
         "Arixtôt",
-        "J.A Cômenxki (thế kỉ 17)",
+        "J. A. Cômenxki",
         "Khổng Tử",
         "A.S. Macarencô"
     ],
@@ -320,18 +320,18 @@ const questions = [
 },
 {
     "id": 30,
-    "question": "Văn bản do nhà nước ban hành trong đó qui định các môn học và các hoạt động giáo dục, thời lượng cho từng môn học, từng hoạt động giáo dục qua từng năm học, số tiết dạy cho từng môn trong mỗi năm học, mỗi tuần và cách tổ chức năm học được gọi là gì?",
+    "question": "Trong chương trình giáo dục phổ thông tổng thể, bộ phận nào xác định các môn học, hoạt động giáo dục và thời lượng tương ứng ở từng cấp học?",
     "options": [
-        "Chương trình dạy học",
-        "Sách giáo khoa",
-        "Kế hoạch dạy học",
-        "Bao gồm những điều trên"
+        "Yêu cầu cần đạt về năng lực",
+        "Chương trình của từng môn học",
+        "Kế hoạch giáo dục",
+        "Định hướng phương pháp giáo dục"
     ],
     "answer": 2
 },
 {
     "id": 31,
-    "question": "Yếu tố nào dưới đây có ý nghĩa quan trọng nhất đối với việc phát huy hứng thú học tập, tiềm năng sáng tạo và tính tích cực nhận thức của học sinh?",
+    "question": "Hai lớp học cùng chủ đề, cùng tài liệu và đều chia nhóm. Ở lớp thứ hai, thay vì nghe giáo viên giải đáp, học sinh phải tự lập luận và bảo vệ lời giải. Giáo viên đã thay đổi thành tố nào để phát huy tính tích cực nhận thức?",
     "options": [
         "Mục đích dạy học",
         "Phương pháp dạy học",
@@ -353,12 +353,12 @@ const questions = [
 },
 {
     "id": 33,
-    "question": "Đây là tính chất nào của phương pháp dạy học: Các phương pháp dạy học chịu sự chi phối mạnh mẽ của đặc điểm lứa tuổi học sinh và trình độ, năng lực sư phạm của người giáo viên?",
+    "question": "Cùng dạy một nội dung và cùng hướng tới một mục tiêu, giáo viên chọn hai cách triển khai khác nhau vì trình độ của hai lớp và kinh nghiệm điều hành của người dạy khác nhau. Các dữ kiện sau cùng thuộc cặp căn cứ nào?",
     "options": [
-        "Tính mục đích",
-        "Tính nội dung",
-        "Tính hệ thống",
-        "Tính hiệu quả"
+        "Mục tiêu giáo dục và yêu cầu cần đạt",
+        "Nội dung giáo dục và điều kiện vật chất",
+        "Đặc điểm phương pháp và thời lượng thực hiện",
+        "Đặc điểm người học và năng lực vận dụng của giáo viên"
     ],
     "answer": 3
 },
@@ -375,7 +375,7 @@ const questions = [
 },
 {
     "id": 35,
-    "question": "Đây ưu điểm của của phương pháp dạy học nào: Học sinh dễ hiểu, dễ nhớ tài liệu, phát triển năng lực chú ý, năng lực quan sát, óc tò mò khoa học cho các em?",
+    "question": "Đây là ưu điểm của phương pháp dạy học nào: Học sinh dễ hiểu, dễ nhớ tài liệu, phát triển năng lực chú ý, năng lực quan sát, óc tò mò khoa học cho các em?",
     "options": [
         "Phương pháp thí nghiệm",
         "Phương pháp thuyết trình",
@@ -397,7 +397,7 @@ const questions = [
 },
 {
     "id": 37,
-    "question": "Tổ chức cho học sinh tri giác tài liệu học tập để hình thành biểu tượng thuộc khẩu nào của quá trình dạy học?",
+    "question": "Tổ chức cho học sinh tri giác tài liệu học tập để hình thành biểu tượng thuộc khâu nào của quá trình dạy học?",
     "options": [
         "Kích thích thái độ học tập tích cực của học sinh.",
         "Tổ chức điều khiển học sinh lĩnh hội tri thức mới.",
@@ -408,7 +408,7 @@ const questions = [
 },
 {
     "id": 38,
-    "question": "Đây là hạn chế của của phương pháp dạy học nào: Dễ làm cho học sinh thụ động trong quá trình lĩnh hội tri thức?",
+    "question": "Đây là hạn chế của phương pháp dạy học nào: Dễ làm cho học sinh thụ động trong quá trình lĩnh hội tri thức?",
     "options": [
         "Phương pháp thuyết trình",
         "Phương pháp đàm thoại",
@@ -430,11 +430,11 @@ const questions = [
 },
 {
     "id": 40,
-    "question": "Ai là người đầu tiên trong lịch sử nhà trường đã phát minh hình thức dạy học theo lớp- bài?",
+    "question": "Ai là người đầu tiên trong lịch sử nhà trường đã hệ thống hóa kinh nghiệm nhà trường và xây dựng lý luận về hình thức dạy học lớp – bài?",
     "options": [
         "K.Ð Usinxki",
         "V.A Xukhômlinxki",
-        "I.A Kômenxki",
+        "J. A. Cômenxki",
         "J.J. Rútxô"
     ],
     "answer": 2
@@ -452,12 +452,12 @@ const questions = [
 },
 {
     "id": 42,
-    "question": "Đánh giá có ý nghĩa quan trọng nhất đối với:",
+    "question": "Cùng nhận kết quả của một bài kiểm tra, tổ chuyên môn xem lại độ phủ của đề, giáo viên điều chỉnh bài dạy, còn một người dùng nét sửa ở bài đầu để kiểm tra cách lập luận ở bài kế tiếp. Xét lần sử dụng cuối, đánh giá đang phục vụ trực tiếp cho hoạt động nào?",
     "options": [
-        "Hệ thống giáo dục",
-        "Giáo viên",
-        "Học sinh",
-        "Đơn vị giáo dục"
+        "Điều chỉnh tiến độ dạy chung của tổ",
+        "Lựa chọn nhiệm vụ tiếp theo cho cả lớp",
+        "Tự điều chỉnh cách học của người làm bài",
+        "Hiệu chỉnh tiêu chí chấm của người ra đề"
     ],
     "answer": 2
 },
@@ -485,12 +485,12 @@ const questions = [
 },
 {
     "id": 45,
-    "question": "Ưu điểm cơ bản nhất của trắc nghiệm khách quan là gì?",
+    "question": "Đặc điểm nào giúp giải thích vì sao hai giám khảo chấm độc lập cùng một bài trắc nghiệm khách quan thường cho kết quả giống nhau?",
     "options": [
-        "Kiểm tra được nhiều học sinh trong một lần",
-        "Triển khai thi và chấm thi nhanh",
-        "Cho phép đánh giá khách quan kết quả học tập của học sinh.",
-        "Cung cấp một bản ghi rõ ràng câu trả lời của học sinh dùng làm căn cứ để cho điểm."
+        "Nội dung được trải rộng qua nhiều câu",
+        "Thời gian dành cho mỗi câu tương đương",
+        "Quy tắc cho điểm đã được xác lập cho từng lựa chọn",
+        "Các câu được sắp xếp theo mức độ nhận thức"
     ],
     "answer": 2
 },
@@ -503,7 +503,7 @@ const questions = [
         "Nhà giáo dục và người được giáo dục",
         "Người được giáo dục"
     ],
-    "answer": 1
+    "answer": 2
 },
 {
     "id": 47,
@@ -529,14 +529,14 @@ const questions = [
 },
 {
     "id": 49,
-    "question": "Trong các mối quan hệ sau đây, mối quan hệ nào giữ vai trò quan trọng nhất đối với quá trình dạy học?",
+    "question": "Trong một tiết học, giáo viên điều chỉnh câu hỏi sau khi nghe cách giải của học sinh. Học sinh dựa vào câu hỏi mới để tự sửa lập luận. Mối quan hệ nào bộc lộ trực tiếp qua hai lần điều chỉnh này?",
     "options": [
-        "Mục đích dạy học và nhiệm vụ dạy học",
-        "Nội dung và phương pháp dạy học",
-        "Giáo viên và học sinh",
-        "Tất cả những điều nói trên"
+        "Giữa yêu cầu cần đạt và kết quả học tập",
+        "Giữa nội dung và phương pháp dạy học",
+        "Giữa hoạt động dạy và hoạt động học",
+        "Giữa phương pháp dạy và hình thức tổ chức lớp"
     ],
-    "answer": 3
+    "answer": 2
 },
 {
     "id": 50,
@@ -547,17 +547,17 @@ const questions = [
         "Đào tạo nhân lực",
         "Tất cả những điều nói trên"
     ],
-    "answer": 3
+    "answer": 2
 },
 
 {
     "id": 51,
-    "question": "Yếu tố nào trong các yếu tố sau đây tạo nên sự khác nhau cơ bản nhất giữa nền giáo dục của các nước?",
+    "question": "Hai nước cùng dạy về trách nhiệm cộng đồng nhưng chọn những tập tục, biểu tượng và cách ứng xử khác nhau để truyền lại cho thế hệ sau. Yếu tố nào giải thích sự khác biệt trong lựa chọn ấy?",
     "options": [
-        "Nội dung giáo dục",
+        "Cách phân chia các cấp học",
         "Truyền thống và bản sắc dân tộc",
-        "Phương pháp giáo dục",
-        "Hình thức tổ chức giáo dục"
+        "Cách tổ chức hoạt động trên lớp",
+        "Trình tự đánh giá kết quả học tập"
     ],
     "answer": 1
 },
@@ -574,7 +574,7 @@ const questions = [
 },
 {
     "id": 53,
-    "question": "Ở cấp độ nào mục đích giáo dục được cụ thể hoá thành mục tiêu giáo dục cho một cấp học, ngành học, một loại hình đào tạo?",
+    "question": "Theo cách phân chia mục đích giáo dục thành ba cấp độ xã hội, nhà trường và chuyên biệt, mục tiêu dùng chung cho một ngành hoặc một loại hình đào tạo thuộc cấp độ nào?",
     "options": [
         "Ở cấp độ xã hội",
         "Ở cấp độ nhà trường",
@@ -596,14 +596,14 @@ const questions = [
 },
 {
     "id": 55,
-    "question": "Đây là tính chất nào của giáo dục: Giáo dục chịu sự qui định của các lĩnh vực khác nhau của đời sống xã hội: kinh tế, chính trị, văn hoá, khoa học..?",
+    "question": "Khi sản xuất và đời sống xã hội thay đổi, mục tiêu, nội dung và cách tổ chức giáo dục của cùng một quốc gia cũng thay đổi qua các thời kỳ. Đặc điểm nào giải thích quan hệ đó?",
     "options": [
         "Tính phổ biến",
-        "Tính lịch sử",
+        "Tính xã hội – lịch sử",
         "Tính nhân văn",
         "Tính giai cấp"
     ],
-    "answer": 3
+    "answer": 1
 },
 {
     "id": 56,
@@ -611,19 +611,19 @@ const questions = [
     "options": [
         "Bản chất của quá trình dạy học",
         "Động lực của quá trình dạy học",
-        "Lô gic của quá trình dạy học",
-        "Quy luật của quá trình"
+        "Lôgíc của quá trình dạy học",
+        "Quy luật của quá trình dạy học"
     ],
     "answer": 0
 },
 {
     "id": 57,
-    "question": "Để xác định Giáo dục học là một khoa học, cần căn cứ vào:",
+    "question": "Một nhóm sinh viên lập bảng các tiêu chuẩn để xác định Giáo dục học là một khoa học. Trong các cặp dưới đây, cặp nào gồm hai tiêu chuẩn được giáo trình liệt kê?",
     "options": [
-        "Đối tượng và phương pháp nghiên cứu của nó",
-        "Các khái niệm và phạm trù của nó",
-        "Mối liên hệ của nó với các khoa học khác",
-        "Tất cả các điều nói trên"
+        "Đối tượng nghiên cứu và lịch sử hình thành ngành",
+        "Phạm trù khoa học và quan hệ liên ngành",
+        "Ứng dụng thực tiễn và cơ cấu các phân ngành",
+        "Nhiệm vụ nghiên cứu và hệ thống khái niệm khoa học"
     ],
     "answer": 3
 },
@@ -673,12 +673,12 @@ const questions = [
 },
 {
     "id": 62,
-    "question": "Chiến lược phát triển giáo dục có liên quan trực tiếp đến :",
+    "question": "Một kế hoạch giáo dục dự báo nhu cầu lao động nhưng chọn mức phát triển phẩm chất, năng lực và sức khỏe của từng cá nhân làm đích cuối cùng. Kế hoạch ấy đang cụ thể hóa mục đích giáo dục trên bình diện nào?",
     "options": [
-        "Chiến lược phát triển kinh tế-xã hội.",
-        "Chiến lược phát triển văn hoá",
-        "Chiến lược con người",
-        "Chiến lược phát triển khoa học-công nghệ"
+        "Cơ cấu ngành nghề của nền kinh tế",
+        "Trình độ văn hóa chung của dân cư",
+        "Sự phát triển con người",
+        "Sự phát triển của khoa học và công nghệ"
     ],
     "answer": 2
 },
@@ -706,7 +706,7 @@ const questions = [
 },
 {
     "id": 65,
-    "question": "Trong các yếu tố sau đây, yếu tố nào giữ vai trò định hướng cho sự vận động và phát triển của quá trình dạy học:",
+    "question": "Trong các yếu tố sau đây, yếu tố nào giữ vai trò định hướng cho sự vận động và phát triển của quá trình dạy học?",
     "options": [
         "Kết quả dạy học",
         "Phương pháp dạy học",
@@ -717,12 +717,12 @@ const questions = [
 },
 {
     "id": 66,
-    "question": "Trong các yếu tố sau đây, yếu tố nào tạo nên nội dung giảng dạy, học tập của thầy và trò?",
+    "question": "Giáo viên đã xác định học sinh cần biết so sánh hai cách lý giải một hiện tượng. Quyết định nào tiếp theo trực tiếp xác lập nội dung dạy học của bài?",
     "options": [
-        "Mục đích, nhiệm vụ dạy học",
-        "Phương pháp dạy học",
-        "Kết quả dạy học",
-        "Không có yếu tố nào trong các yếu tố trên"
+        "Tổ chức tranh luận theo cặp hay theo nhóm",
+        "Chọn tiêu chí chấm phần lập luận",
+        "Ấn định thời điểm thu bài của từng nhóm",
+        "Chọn các khái niệm và dữ kiện học sinh phải vận dụng"
     ],
     "answer": 3
 },
@@ -743,7 +743,7 @@ const questions = [
     "options": [
         "Kích thích thái độ học tập tích cực của học sinh.",
         "Tổ chức, điều khiển học sinh nắm tri thức mới.",
-        "Tổ chức, điều khiển học sinh cũng cố tri thức mới.",
+        "Tổ chức, điều khiển học sinh củng cố tri thức mới.",
         "Tổ chức, hướng dẫn học sinh rèn luyện kỹ năng, kỹ xảo"
     ],
     "answer": 0
@@ -764,15 +764,15 @@ const questions = [
     "question": "Loại hình hoạt động nào được coi là con đường quan trọng nhất để giúp học sinh phát triển có hệ thống năng lực hoạt động trí tuệ?",
     "options": [
         "Sinh hoạt tập thể",
-        "Dạy hoc",
+        "Dạy học",
         "Lao động",
         "Tất cả các loại hình hoạt động trên"
     ],
-    "answer": 3
+    "answer": 1
 },
 {
     "id": 71,
-    "question": "Sự khác nhau cơ bản giữa quá trình nhận thức của học sinh và quá trình nhận thức thức chung của xã hội loài người là:",
+    "question": "Sự khác nhau cơ bản giữa quá trình nhận thức của học sinh và quá trình nhận thức chung của xã hội loài người là:",
     "options": [
         "Quá trình nhận thức của học sinh diễn ra theo con đường khám phá lại và trong những điều kiện sư phạm nhất định",
         "Quá trình nhận thức của học sinh diễn ra theo con đường \"từ trực quan sinh động đến tư duy trừu tượng và từ tư duy trừu tượng đến thực tiễn\"",
@@ -783,23 +783,23 @@ const questions = [
 },
 {
     "id": 72,
-    "question": "Lô gíc của quá trình dạy học bao gồm:",
+    "question": "Lôgíc của quá trình dạy học bao gồm:",
     "options": [
-        "Lô gíc môn học",
-        "Lô gíc nhận thức của học sinh",
-        "Lô gíc môn học và lôgíc nhận thức của học sinh",
-        "Lô gíc của các khoa học tương ứng với các môn học"
+        "Lôgíc môn học",
+        "Lôgíc nhận thức của học sinh",
+        "Lôgíc môn học và lôgíc nhận thức của học sinh",
+        "Lôgíc của các khoa học tương ứng với các môn học"
     ],
     "answer": 2
 },
 {
     "id": 73,
-    "question": "Bản chất của quá trình dạy học là:",
+    "question": "Nhận định nào giải thích được cả việc học sinh tự chiếm lĩnh tri thức đã được khoa học xác lập và vai trò của giáo viên trong quá trình đó?",
     "options": [
-        "Quá trình giáo viên tổ chức hoạt động học tập cho học sinh để qua đó các em lĩnh hội tri thức, kỹ năng, kỹ xảo.",
-        "Quá trình nhận thức độc đáo của học sinh dưới sự tổ chức, hướng dẫn của giáo viên.",
-        "Quá trình phản ánh thế giới khách quan vào ý thức của học sinh",
-        "Bao gồm những điều nói trên"
+        "Học sinh tái hiện kết quả giáo viên trình bày theo trình tự của môn học",
+        "Học sinh tiến hành một quá trình nhận thức riêng dưới sự tổ chức và hướng dẫn của giáo viên",
+        "Học sinh lặp lại quá trình nghiên cứu để xác lập tri thức mới cho khoa học",
+        "Học sinh tích lũy kinh nghiệm từ thực tiễn, giáo viên ghi nhận kết quả cuối cùng"
     ],
     "answer": 1
 },
@@ -812,7 +812,7 @@ const questions = [
         "Hệ thống kinh nghiệm hoạt động sáng tạo",
         "Hệ thống chuẩn mực, thái độ đối với tự nhiên, xã hội, con người"
     ],
-    "answer": 3
+    "answer": 0
 },
 {
     "id": 75,
@@ -823,7 +823,7 @@ const questions = [
         "Hệ thống kinh nghiệm hoạt động sáng tạo",
         "Hệ thống chuẩn mực, thái độ đối với tự nhiên, xã hội, con người"
     ],
-    "answer": 1
+    "answer": 2
 },
 {
     "id": 76,
@@ -865,17 +865,17 @@ const questions = [
         "Kích thích thái độ học tập tích cực của học sinh.",
         "Tổ chức điều khiển học sinh lĩnh hội tri thức mới.",
         "Tổ chức điều khiển học sinh củng cố tri thức",
-        "Kiểm tra đánh giá trị thức, kỹ năng, kỹ xảo của học sinh"
+        "Kiểm tra đánh giá tri thức, kỹ năng, kỹ xảo của học sinh"
     ],
     "answer": 2
 },
 {
     "id": 80,
-    "question": "Khéo léo đưa học sinh vào các tình huống có vấn đề thuộc khâu nào của quá trình dạy học?",
+    "question": "Trước khi giao tài liệu mới, giáo viên cho hai nhóm dự đoán kết quả của cùng một thí nghiệm. Hai dự đoán trái nhau được giữ lại đến cuối giờ để đối chiếu. Việc đặt hai dự đoán cạnh nhau ở thời điểm này chủ yếu phục vụ khâu nào?",
     "options": [
         "Kích thích thái độ học tập tích cực của học sinh.",
         "Tổ chức điều khiển học sinh lĩnh hội tri thức mới.",
-        "Tổ chức điều khiển học sinh cũng cố tri thức",
+        "Tổ chức điều khiển học sinh củng cố tri thức",
         "Kiểm tra đánh giá tri thức, kỹ năng, kỹ xảo của học sinh."
     ],
     "answer": 0
@@ -900,7 +900,7 @@ const questions = [
         "Bảo đảm sự thống nhất giữa cái cụ thể và cái trừu tượng trong dạy học",
         "Bảo đảm sự thống nhất giữa tính vừa sức chung và vừa sức riêng trong dạy học"
     ],
-    "answer": 1
+    "answer": 0
 },
 {
     "id": 83,
@@ -922,7 +922,7 @@ const questions = [
         "Bảo đảm sự thống nhất giữa cái cụ thể và cái trừu tượng trong dạy học",
         "Bảo đảm sự thống nhất giữa tính vừa sức chung và vừa sức riêng trong dạy học"
     ],
-    "answer": 3
+    "answer": 2
 },
 {
     "id": 85,
@@ -940,7 +940,7 @@ const questions = [
     "question": "Đây là nguyên tắc nào trong xây dựng nội dung, chương trình dạy học: Nội dung chương trình dạy học phải là tổng thể thống nhất các mặt giáo dục: đức, trí, thể, mỹ và lao động kỹ thuật?",
     "options": [
         "Tính mục tiêu",
-        "Tinh toàn diện, cân đối",
+        "Tính toàn diện, cân đối",
         "Tính thống nhất",
         "Tính khả thi"
     ],
@@ -959,23 +959,23 @@ const questions = [
 },
 {
     "id": 88,
-    "question": "Đây ưu điểm của của phương pháp dạy học nào: làm cho giờ học sinh động, phát huy được tính tích cực, độc lập nhận thức của học sinh?",
+    "question": "Giáo viên lần lượt đưa ra những trường hợp khiến lời giải ban đầu của học sinh bộc lộ mâu thuẫn. Sau mỗi lượt trả lời, giáo viên dựa vào chính lập luận vừa nêu để dẫn lớp đến câu hỏi kế tiếp. Phương pháp nào chi phối cách tổ chức này?",
     "options": [
-        "Phương pháp thuyết trình",
-        "Phương pháp đàm thoại lên",
-        "Phương pháp trình bày trực quan",
-        "Phương pháp luyện tập"
+        "Thuyết trình kết hợp minh họa",
+        "Đàm thoại",
+        "Trình bày trực quan",
+        "Luyện tập"
     ],
-    "answer": 2
+    "answer": 1
 },
 {
     "id": 89,
-    "question": "Yếu tố nào sau đây được xem là động lực thúc đẩy sự tiến bộ xã hội?",
+    "question": "Một địa phương đầu tư đào tạo nghề theo nhu cầu sản xuất. Những người học nghề sau đó cải tiến quy trình và nâng năng suất. Xét mối quan hệ giữa giáo dục và xã hội, nhận định nào giải thích đầy đủ hai bước này?",
     "options": [
-        "Kinh tế",
-        "Chính trị",
-        "Khoa học và giáo dục",
-        "Tất cả các yếu tố trên"
+        "Nhu cầu xã hội quyết định quy mô tuyển sinh của địa phương",
+        "Trình độ sản xuất là kết quả trực tiếp của việc tăng số lớp học",
+        "Giáo dục đáp ứng yêu cầu xã hội và góp phần làm xã hội phát triển",
+        "Tăng trưởng kinh tế tạo điều kiện mở rộng cơ hội học nghề"
     ],
     "answer": 2
 },
@@ -999,7 +999,7 @@ const questions = [
         "Giáo dục trung học cơ sở",
         "Giáo dục trung học phổ thông"
     ],
-    "answer": 0
+    "answer": 1
 },
 {
     "id": 92,
@@ -1010,7 +1010,7 @@ const questions = [
         "Phát triển",
         "Tất cả các nhiệm vụ nói trên"
     ],
-    "answer": 1
+    "answer": 0
 },
 {
     "id": 93,
@@ -1025,12 +1025,12 @@ const questions = [
 },
 {
     "id": 94,
-    "question": "Đây là phương pháp dạy học nào: Là phương pháp trình trình bày một vấn đề hoàn chỉnh có tính phức tạp trừu tượng và khái quát trong một thời gian tương đối dài ?",
+    "question": "Đây là phương pháp dạy học nào: Là phương pháp trình bày một vấn đề hoàn chỉnh có tính phức tạp trừu tượng và khái quát trong một thời gian tương đối dài ?",
     "options": [
         "Giảng giải",
-        "Giảng diễn",
+        "Diễn giảng",
         "Giảng thuật",
-        "Bao gồm các phương pháp trên do"
+        "Bao gồm các phương pháp trên"
     ],
     "answer": 1
 },
@@ -1069,14 +1069,14 @@ const questions = [
 },
 {
     "id": 98,
-    "question": "Văn bản do nhà nước ban hành, trong đó qui định một cách cụ thể mục tiêu môn học, nội dung môn học, số tiết dành cho từng phần, chương, từng bài được gọi là:",
+    "question": "Tài liệu dùng chung cho các trường nêu mục tiêu, yêu cầu cần đạt và nội dung cốt lõi của một môn qua các lớp. Tổ chuyên môn căn cứ vào đó để phân bổ số tiết cho từng chủ đề. Tài liệu mà tổ chuyên môn sử dụng là gì?",
     "options": [
-        "Kế hoạch dạy học",
-        "Nội dung dạy học",
-        "Sách giáo khoa",
-        "Chương trình dạy học"
+        "Kế hoạch dạy học của tổ chuyên môn",
+        "Kế hoạch bài dạy của giáo viên",
+        "Sách giáo khoa của môn học",
+        "Chương trình môn học"
     ],
-    "answer": 0
+    "answer": 3
 },
 {
     "id": 99,
@@ -1094,7 +1094,7 @@ const questions = [
     "question": "Ý nghĩa của việc kiểm tra đánh giá tri thức, kỹ năng, kỹ xảo của học sinh là:",
     "options": [
         "Giúp cho giáo viên và học sinh thu được các thông tin ngược để tự hoàn thiện hoạt động dạy học của mình.",
-        "tạo ra động lực dạy học cho giáo viên và học sinh",
+        "Có thể tạo động lực dạy học cho giáo viên và học sinh",
         "Giúp cho cán bộ quản lý giáo dục các cấp nắm được chất lượng giáo dục của từng trường, từng địa phương",
         "Bao gồm các điều nói trên"
     ],
@@ -1103,7 +1103,7 @@ const questions = [
 
 {
     "id": 101,
-    "question": "Phương pháp đánh giá nào được sử dụng rộng rãi trong hình thức kiểm tra thường xuyên và đánh giá từng phần; cung cấp những thông tin ngược để giáo viên kịp thời điều chỉnh hoạt động dạy của mình?",
+    "question": "Trong giờ học, giáo viên nghe hai học sinh nêu cùng một kết quả rồi yêu cầu mỗi em giải thích một bước khác nhau, tùy theo lập luận vừa nghe. Phương pháp nào cung cấp bằng chứng để giáo viên quyết định hỏi tiếp điều gì?",
     "options": [
         "Quan sát",
         "Vấn đáp",
@@ -1114,18 +1114,18 @@ const questions = [
 },
 {
     "id": 102,
-    "question": "Đây là hạn chế của loại câu hỏi trắc nghiệm khách quan nào: dễ xây dựng nhưng tính khách quan khi chấm điểm bị giảm và do đó cũng khó chấm?",
+    "question": "Giáo viên giữ nguyên một đoạn văn, bỏ một thuật ngữ và chấp nhận cả những từ đồng nghĩa do học sinh tự viết. Khi so đáp án, tổ bộ môn phải thống nhất thêm cách cho điểm. Câu hỏi thuộc dạng nào?",
     "options": [
-        "Câu trắc nghiệm đúng- sai",
-        "Câu trắc nghiệm nhiều lựa chọn",
-        "Câu trắc nghiệm cặp đôi",
-        "Câu trắc nghiệm điền thế"
+        "Đúng – sai theo từng mệnh đề",
+        "Chọn một phương án trong nhiều lựa chọn",
+        "Ghép các phần tử của hai tập hợp",
+        "Điền khuyết bằng câu trả lời tự tạo"
     ],
     "answer": 3
 },
 {
     "id": 103,
-    "question": "Thầy Sơn được phân công dạy Toán lớp 11A1 - lớp chất lượng cao. Để \"thử tài\" học sinh, ngay ở tiết đầu tiên thầy đã ra một bài tập khó trong chương trình toán lớp 12 để học sinh làm. Kết quả là không một học sinh nào giải được bài toán đó. Thầy nói làm như thế để nắm bắt được trình độ của học sinh, từ đó để tìm được các biện pháp dạy học phù hợp.Theo bạn, thầy Sơn đã vi phạm nguyên tắc dạy học nào dưới đây ?",
+    "question": "Thầy Sơn được phân công dạy Toán lớp 11A1 - lớp chất lượng cao. Để \"thử tài\" học sinh, ngay ở tiết đầu tiên thầy đã ra một bài tập khó trong chương trình toán lớp 12 để học sinh làm. Kết quả là không một học sinh nào giải được bài toán đó. Thầy nói làm như thế để nắm bắt được trình độ của học sinh, từ đó để tìm được các biện pháp dạy học phù hợp. Theo bạn, thầy Sơn đã vi phạm nguyên tắc dạy học nào dưới đây ?",
     "options": [
         "Đảm bảo sự thống nhất giữa tính vững chắc của tri thức và tính mềm dẻo của tư duy trong dạy học",
         "Bảo đảm sự thống nhất giữa lý luận và thực tiễn trong dạy học",
@@ -1136,7 +1136,7 @@ const questions = [
 },
 {
     "id": 104,
-    "question": "Đây là phẩm chất nào của trí tuệ: Nhanh chóng di chuyển hoạt động trí tuệ từ đối tượng này sang đối tượng khác?",
+    "question": "Học sinh đã biết hai cách chứng minh. Khi một giả thiết thay đổi làm cách đang dùng mất tác dụng, em chuyển ngay sang cách còn lại và điều chỉnh các bước sau. Phẩm chất trí tuệ nào bộc lộ rõ nhất?",
     "options": [
         "Tính định hướng của trí tuệ",
         "Bề rộng của trí tuệ",
@@ -1147,7 +1147,7 @@ const questions = [
 },
 {
     "id": 105,
-    "question": "Đây là phẩm chất nào của trí tuệ: tự mình phát hiện và giải quyết vấn đề?",
+    "question": "Lớp được cung cấp cùng một bộ số liệu. Khi chưa có câu hỏi gợi ý, một học sinh phát hiện điểm bất thường, tự đặt giả thuyết rồi kiểm tra. Phẩm chất nào thể hiện ở việc em tự xác lập cả vấn đề lẫn hướng giải?",
     "options": [
         "Tính định hướng của trí tuệ",
         "Bề rộng của trí tuệ",
@@ -1158,7 +1158,7 @@ const questions = [
 },
 {
     "id": 106,
-    "question": "Phương pháp đánh giá nào dưới đây dùng những câu hỏi mở, đòi hỏi học sinh tự xây dựng câu trả lời ?",
+    "question": "Cùng một đề mở, mỗi học sinh nộp một bản lập luận riêng. Giáo viên đánh giá mạch suy luận và cách dùng dẫn chứng trên bản nộp, kể cả khi kết luận khác đáp án mẫu. Đây là phương pháp nào?",
     "options": [
         "Tự luận",
         "Trắc nghiệm khách quan",
@@ -1169,7 +1169,7 @@ const questions = [
 },
 {
     "id": 107,
-    "question": "Đây là phương pháp dạy học nào: giáo viên tổ chức cho học sinh mở rộng, đào sâu, hệ thống hoá, khái quát hoá tri thức đã học; củng cố vững chắc các kỹ năng, kỹ xảo đã được hình thành?",
+    "question": "Cuối chương, lớp làm lại hai bài từng giải rồi dùng kết quả để lập sơ đồ quan hệ giữa các khái niệm của cả chương. Nếu xét đích của toàn bộ buổi học, giáo viên đang dùng phương pháp nào?",
     "options": [
         "Luyện tập",
         "Ôn tập",
@@ -1180,7 +1180,7 @@ const questions = [
 },
 {
     "id": 108,
-    "question": "Kết luận sư phạm sau đây được rút ra từ vai trò của yếu tố nào đối với sự hình thành và phát triển nhân cách: Trong công tác giáo dục nhà giáo dục phải quan tâm đúng mức đến việc phát huy những tư chất, năng lực vốn có ở học sinh ?",
+    "question": "Kết luận sư phạm sau đây được rút ra từ vai trò của yếu tố nào đối với sự hình thành và phát triển nhân cách: Trong công tác giáo dục nhà giáo dục phải quan tâm đúng mức đến việc phát huy những tư chất ban đầu ở học sinh ?",
     "options": [
         "Di truyền",
         "Giáo dục",
@@ -1191,7 +1191,7 @@ const questions = [
 },
 {
     "id": 109,
-    "question": "Đây là phương pháp dạy học nào: là phương pháp nhận thức cảm tính tích thu nhập những sự kiện, hình thành những biểu tượng ban đầu về đối tượng của thế giới xung quanh ?",
+    "question": "Đây là phương pháp dạy học nào: là phương pháp nhận thức cảm tính để thu thập những sự kiện, hình thành những biểu tượng ban đầu về đối tượng của thế giới xung quanh ?",
     "options": [
         "Quan sát",
         "Vấn đáp",
@@ -1202,7 +1202,7 @@ const questions = [
 },
 {
     "id": 110,
-    "question": "Kết luận sư phạm sau đây được rút ra từ vai trò của yếu tố nào đối với sự hình thành và phát triển nhân cách: Trong công tác giáo dục nhà giáo dục phải quan tâm đúng mức đến việc phát huy những tư chất, năng lực vốn có ở học sinh ?",
+    "question": "Hai học sinh được tập luyện như nhau nhưng có điểm xuất phát khác nhau về thính giác. Giáo viên dùng khác biệt ban đầu ấy để chọn bài tập, thay vì dùng nó để dự đoán thành tích cuối cùng. Yếu tố nào được xem là tiền đề trong quyết định này?",
     "options": [
         "Di truyền",
         "Giáo dục",
@@ -1235,7 +1235,7 @@ const questions = [
 },
 {
     "id": 113,
-    "question": "Nhà giáo dục và người được giáo dục phải trực tiếp thông qua những yếu tố nào để thực hiện mối quan hệ tác động qua lại lẫn nhau?",
+    "question": "Hai lớp cùng học một chuẩn mực và cùng phải giải thích được chuẩn mực đó. Một lớp tranh biện qua thẻ tình huống, lớp kia phân tích hành vi qua video. Thành tố nào tạo nên khác biệt trực tiếp trong cách hai bên làm việc?",
     "options": [
         "Mục đích, nhiệm vụ giáo dục",
         "Nội dung giáo dục",
@@ -1246,7 +1246,7 @@ const questions = [
 },
 {
     "id": 114,
-    "question": "Trong các yếu tố sau đây, yếu tố nào tạo nên nội dung hoạt động của nhà giáo dục và người được giáo dục?",
+    "question": "Giữ nguyên mục tiêu rèn trách nhiệm và cách thảo luận theo nhóm, giáo viên thay các chuẩn mực về giữ lời bằng các chuẩn mực về thực hiện phần việc chung. Thành tố nào đã đổi?",
     "options": [
         "Mục đích, nhiệm vụ giáo dục",
         "Nội dung giáo dục",
@@ -1268,7 +1268,7 @@ const questions = [
 },
 {
     "id": 116,
-    "question": "Trong các yếu tố sau đây, yếu tố nào gắn bó trực tiếp với hoạt động của chủ thể giáo dục?",
+    "question": "Giáo viên đã thống nhất chuẩn mực cần dạy và biểu hiện cần đạt. Trước buổi học, cô còn phải quyết định giữa tranh biện và đóng vai, giữa dùng phiếu vai và dùng đoạn phim. Hai quyết định ấy thuộc thành tố nào?",
     "options": [
         "Mục đích, nhiệm vụ giáo dục",
         "Nội dung giáo dục",
@@ -1286,18 +1286,18 @@ const questions = [
         "Bản chất của quá trình giáo dục",
         "Phương pháp, phương tiện của quá trình giáo dục."
     ],
-    "answer": 3
+    "answer": 2
 },
 {
     "id": 118,
     "question": "Kết luận sư phạm sau đây được rút ra từ đặc điểm nào của quá trình giáo dục: Cần tổ chức và phối hợp tất cả các tác động theo hướng tích cực?",
     "options": [
-        "Quá trình giáo dục có tính phức tạp",
+        "Quá trình giáo dục có tính phức hợp",
         "Quá trình giáo dục có tính lâu dài",
-        "Quá trình giáo dục có tính cụ thể",
+        "Quá trình giáo dục có tính cá biệt",
         "Quá trình giáo dục gắn bó chặt chẽ với quá trình dạy học"
     ],
-    "answer": 2
+    "answer": 0
 },
 {
     "id": 119,
@@ -1305,30 +1305,30 @@ const questions = [
     "options": [
         "Quá trình giáo dục có tính phức tạp",
         "Quá trình giáo dục có tính lâu dài",
-        "Quá trình giáo dục có tính cụ thể",
+        "Quá trình giáo dục có tính cá biệt",
         "Quá trình giáo dục có tính biện chứng"
     ],
-    "answer": 0
+    "answer": 2
 },
 {
     "id": 120,
     "question": "Đây là đặc điểm nào của quá trình giáo dục: quá trình giáo dục luôn vận động và phát triển không ngừng và luôn có sự xuất hiện và giải quyết các mâu thuẫn?",
     "options": [
-        "Quá trình giáo dục có tính phức tạp",
-        "Quá trình giáo dục có lâu dài",
-        "Quá trình giáo dục có tính cụ thể",
+        "Quá trình giáo dục có tính phức hợp",
+        "Quá trình giáo dục có tính lâu dài",
+        "Quá trình giáo dục có tính cá biệt",
         "Quá trình giáo dục có tính biện chứng"
     ],
     "answer": 3
 },
 {
     "id": 121,
-    "question": "Mâu thuẫn nào là mâu thuẫn cơ bản của quá trình giáo dục?",
+    "question": "Lớp đã hiểu quy tắc phản biện và tài liệu đã cập nhật. Khi tự điều hành, các nhóm vẫn phải nhờ giáo viên can thiệp mới giữ được quy tắc ấy. Mâu thuẫn nào thể hiện trực tiếp qua khoảng cách này?",
     "options": [
-        "Mâu thuẫn giữa, mục đích, nhiệm vụ giáo dục đã được nâng cao với nội dung giáo dục chưa đổi mới.",
-        "Mâu thuẫn giữa yêu cầu giáo dục ngày càng cao với trình độ được giáo dục và khả năng tự giáo dục còn hạn chế của đối tượng giáo dục.",
-        "Mâu thuẫn giữa nội dung giáo dục đã đổi mới với phương pháp giáo dục còn lạc hậu.",
-        "Mâu thuẫn giữa sự tác động của nhà giáo dục và sự tiếp nhận của người được giáo dục"
+        "Giữa mục tiêu mới và nội dung đang dạy",
+        "Giữa yêu cầu giáo dục và khả năng tự điều chỉnh của học sinh",
+        "Giữa nội dung đang dạy và phương tiện tổ chức",
+        "Giữa yêu cầu của gia đình và yêu cầu của nhà trường"
     ],
     "answer": 1
 },
@@ -1345,12 +1345,12 @@ const questions = [
 },
 {
     "id": 123,
-    "question": "Tiêu chí quan trọng nhất để đánh giá nhân cách, để phân biệt nhân cách này với nhân cách khác là:",
+    "question": "Bốn học sinh đều giải thích đúng quy tắc giữ lời. Bằng chứng nào trực tiếp nhất về việc một em đã thực hiện quy tắc ấy trong đời sống của lớp?",
     "options": [
-        "Ý thức đạo đức",
-        "Hành vi đạo đức",
-        "Tình cảm đạo đức",
-        "Tất cả các tiêu chí trên"
+        "Em giải thích được vì sao cần giữ lời",
+        "Em nhiều lần thực hiện phần đã nhận dù thiếu người nhắc",
+        "Em bày tỏ sự áy náy khi nghe chuyện thất hứa",
+        "Em tán thành quy định báo trước khi đổi hẹn"
     ],
     "answer": 1
 },
@@ -1367,12 +1367,12 @@ const questions = [
 },
 {
     "id": 125,
-    "question": "Nhà giáo dục nào đã gặt hái được nhiều thành công trong lĩnh vực giáo dục lại?",
+    "question": "Một học sinh đã nhiều lần gây áp lực buộc bạn làm hộ. Em cùng giáo viên xem lại cách ứng xử cũ và tập cách phân công công bằng qua nhiều lần làm việc nhóm. Nếu xét mục tiêu thay đổi kiểu hành vi đã hình thành, đây là quá trình nào?",
     "options": [
-        "K.Ð Usinxki",
-        "V.A Xukhômlinxki",
-        "A.X Macarencô",
-        "N.K Crúpxkaia"
+        "Hình thành hiểu biết ban đầu về chuẩn mực",
+        "Tự giáo dục do học sinh tự khởi xướng",
+        "Giáo dục lại một cách ứng xử đã thành nếp",
+        "Đánh giá kết quả rèn luyện theo đợt"
     ],
     "answer": 2
 },
@@ -1400,7 +1400,7 @@ const questions = [
 },
 {
     "id": 128,
-    "question": "Nguyên tắc giáo dục nào đòi hỏi mọi tác động, mọi biện pháp giáo dục phải góp phần thực hiện mục tiêu giáo dục?",
+    "question": "Lớp có thể chọn hai hoạt động đều vừa sức, đều cần hợp tác và mất cùng một buổi. Giáo viên chọn hoạt động tạo cơ hội cho học sinh biểu hiện đúng phẩm chất đã xác định từ đầu học kỳ. Quyết định ấy thể hiện nguyên tắc nào trực tiếp nhất?",
     "options": [
         "Đảm bảo tính mục đích của công tác giáo dục.",
         "Thống nhất giữa ý thức và hành động trong giáo dục.",
@@ -1411,23 +1411,23 @@ const questions = [
 },
 {
     "id": 129,
-    "question": "Ai là người đã đề ra nguyên tắc giáo dục trong tập thể và bằng tập thể?",
+    "question": "Giáo viên muốn thực hiện nguyên tắc giáo dục trong tập thể và bằng tập thể khi một nhóm hay nộp muộn. Cách nào sử dụng chính quan hệ giữa các thành viên làm phương tiện giáo dục?",
     "options": [
-        "Usinxki",
-        "Comensky",
-        "Macarencô",
-        "Xukhômlisky"
+        "Giáo viên nhận bản cam kết riêng của từng thành viên",
+        "Tổ trưởng gửi giáo viên danh sách những bạn nộp muộn",
+        "Nhóm thống nhất mốc bàn giao rồi góp ý cho nhau qua từng lần phối hợp",
+        "Giáo viên ấn định cùng một mức nhắc nhở cho mọi thành viên"
     ],
     "answer": 2
 },
 {
     "id": 130,
-    "question": "Cách phân loại phương pháp giáo dục phổ biến hiện nay là phân loại dựa trên CƠ SỞ:",
+    "question": "Giáo viên lần lượt giải thích chuẩn mực, tổ chức cho lớp thực hành ứng xử, rồi khen những tiến bộ quan sát được. Theo cách phân nhóm ở mục Phương pháp giáo dục, trình tự nào đúng?",
     "options": [
-        "Lý thuyết về hoạt động.",
-        "Lô gíc của quá trình giáo dục.",
-        "Quy luật phát triển tâm lý - ý thức - hành vi.",
-        "Lý thuyết về hoạt động và lô gíc của quá trình giáo dục"
+        "Sử dụng ngôn ngữ → khám phá, thực hành, trải nghiệm → kích thích và điều chỉnh hoạt động",
+        "Khám phá, thực hành, trải nghiệm → sử dụng ngôn ngữ → kích thích và điều chỉnh hoạt động",
+        "Sử dụng ngôn ngữ → kích thích và điều chỉnh hoạt động → khám phá, thực hành, trải nghiệm",
+        "Kích thích và điều chỉnh hoạt động → khám phá, thực hành, trải nghiệm → sử dụng ngôn ngữ"
     ],
     "answer": 0
 },
@@ -1444,7 +1444,7 @@ const questions = [
 },
 {
     "id": 132,
-    "question": "Điều quan trọng nhất mà giáo viên phải nắm được khi lựa chọn các phương pháp giáo dục là:",
+    "question": "Hai lớp có cùng mục tiêu, nội dung, thiết bị và thời lượng. Một lớp đã quen phản biện, lớp kia còn né tránh bất đồng. Giáo viên chỉ đổi cách tổ chức ở lớp thứ hai. Căn cứ nào giải thích quyết định này?",
     "options": [
         "Tác dụng, các ưu điểm và hạn chế của từng phương pháp giáo dục.",
         "Quan hệ giữa phương pháp giáo dục với mục tiêu giáo dục.",
@@ -1455,29 +1455,29 @@ const questions = [
 },
 {
     "id": 133,
-    "question": "Phương pháp tập thói quen phù hợp với:",
+    "question": "Cùng nhằm giữ gìn không gian lớp, cách nào tác động trực tiếp nhất đến việc hình thành thói quen của học sinh?",
     "options": [
-        "Giáo dục thể chất.",
-        "Giáo dục thẩm mỹ.",
-        "Giáo dục lao động.",
-        "Giáo dục giới tính."
+        "So sánh hai cách bố trí đồ dùng và giải thích lựa chọn",
+        "Lặp lại việc tự kiểm tra chỗ ngồi sau mỗi buổi, giảm dần lời nhắc",
+        "Phân tích ý nghĩa của việc giữ gìn đồ dùng chung",
+        "Bình chọn tổ có cách bố trí đồ dùng hợp lí nhất"
     ],
     "answer": 1
 },
 {
     "id": 134,
-    "question": "Phương pháp nào dưới đây đòi hỏi phải đưa ra mẫu hành vi cho người được giáo dục thực hiện:",
+    "question": "Giáo viên giới thiệu mẫu xử lí bất đồng. Mỗi cặp lần lượt thử cách xử lí ấy, đối chiếu với mẫu rồi đổi vai làm lại. Phương pháp nào chi phối khâu sau khi mẫu đã được giới thiệu?",
     "options": [
-        "Phương pháp tập thói quen.",
-        "Phương pháp giao việc",
-        "Phương pháp nêu cầu sư phạm.",
-        "Cả ba phương pháp trên."
+        "Thực hành",
+        "Giao nhiệm vụ",
+        "Nêu gương",
+        "Đàm thoại"
     ],
-    "answer": 1
+    "answer": 0
 },
 {
     "id": 135,
-    "question": "Để làm rõ các khái niệm, quan điểm, các hiện tượng đạo đức phức tạp, thì phương pháp giáo dục tốt nhất là:",
+    "question": "Học sinh nêu hai cách hiểu trái nhau về lòng trung thực. Giáo viên tự phân tích từng lập luận và chỉ ra điều kiện khiến một cách hiểu không đứng vững. Xét phần việc giáo viên vừa làm, đây là phương pháp nào?",
     "options": [
         "Đàm thoại",
         "Kể chuyện",
@@ -1491,59 +1491,59 @@ const questions = [
     "question": "Trong các nhóm phương pháp giáo dục sau đây, nhóm nào có tác dụng trực tiếp hình thành hành vi mới cho học sinh?",
     "options": [
         "Nhóm phương pháp hình thành ý thức cá nhân.",
-        "Nhóm phương pháp tổ chức hoạt động.",
+        "Nhóm phương pháp khám phá, thực hành, trải nghiệm",
         "Nhóm phương pháp kích thích và điều chỉnh hành vi",
         "Nhóm phương pháp kiểm tra đánh giá."
     ],
-    "answer": 0
+    "answer": 1
 },
 {
     "id": 137,
-    "question": "Theo kinh nghiệm của Macarencô cái gì dưới đây không thể là đối tượng của trách phạt:",
+    "question": "Một tổ làm hỏng dụng cụ trong giờ trực. Ba em cùng có mặt nhưng chưa rõ mỗi em đã làm gì. Trước khi xác định biện pháp giáo dục, giáo viên cần làm rõ điều nào?",
     "options": [
-        "Cá nhân học sinh.",
-        "Nhóm học sinh.",
-        "Cán bộ lớp.",
-        "Tập thể học sinh."
+        "Phần việc ban đầu được giao cho từng em trong tổ",
+        "Ý kiến của đa số thành viên về người chịu trách nhiệm",
+        "Phần đóng góp của từng em khi tổ khắc phục hậu quả",
+        "Hành vi thực tế và mức độ liên quan của từng em"
     ],
     "answer": 3
 },
 {
     "id": 138,
-    "question": "Theo kinh nghiệm của Macarencô cái gì dưới đây không thể là đối tượng của trách phạt:",
+    "question": "Một nhóm cùng khôi phục góc học tập sau sự cố. Giáo viên đã biết người làm hỏng và người chỉ có mặt. Kết luận nào phù hợp khi nhận xét từng học sinh?",
     "options": [
-        "Cá nhân học sinh.",
-        "Nhóm học sinh.",
-        "Cán bộ lớp.",
-        "Tập thể học sinh."
+        "Cùng khắc phục là bằng chứng đã cùng gây ra sự cố",
+        "Phần việc khắc phục quyết định mức độ lỗi ban đầu",
+        "Người có mặt phải nhận mức trách nhiệm như người trực tiếp gây ra",
+        "Có thể cùng khắc phục dù mức độ trách nhiệm ban đầu khác nhau"
     ],
     "answer": 3
 },
 {
     "id": 139,
-    "question": "Trong các nội dung công tác sau đây của người giáo viên chủ nhiệm lớp, nội dung nào quan trọng hơn cả?",
+    "question": "Hai học sinh liên tục đi muộn, một em phải đưa em nhỏ đến trường, em kia chưa tự sắp xếp được buổi sáng. Nội dung công tác nào cung cấp căn cứ trực tiếp để giáo viên chọn hai cách hỗ trợ khác nhau?",
     "options": [
         "Nghiên cứu, nắm vững đường lối quan điểm, lý luận giáo dục để vận dụng vào công tác chủ nhiệm lớp.",
         "Nắm vững mục tiêu giáo dục, kế hoạch dạy học - giáo dục của năm học",
         "Nắm vững chức năng, nhiệm vụ của các tổ chức nhà trường",
-        "Nắm vững đặc điểm tâm sinh lý của từng học sinh"
+        "Tìm hiểu đặc điểm, hoàn cảnh và nguyên nhân của hành vi ở từng học sinh"
     ],
-    "answer": 0
+    "answer": 3
 },
 {
     "id": 140,
-    "question": "Chức năng quan trọng nhất của tập thể học sinh là gì?",
+    "question": "Sau nhiều lần được bạn góp ý, một học sinh vẫn hoàn thành phần việc chung ngay cả khi tổ trưởng vắng mặt. Xét sự chuyển biến ở chính học sinh đó, chức năng nào của tập thể được thể hiện?",
     "options": [
         "Chức năng tổ chức",
         "Chức năng kích thích",
         "Chức năng giáo dục",
         "Chức năng chia sẻ"
     ],
-    "answer": 0
+    "answer": 2
 },
 {
     "id": 141,
-    "question": "Ở giai đoạn phát triển nào của tập thể học sinh, giáo viên cần phải dựa vào các thành viên tích cực để tác động có hiệu quả đến các thành viên khác trong tập ?",
+    "question": "Ở giai đoạn phát triển nào của tập thể học sinh, giáo viên cần phải dựa vào các thành viên tích cực để tác động có hiệu quả đến các thành viên khác trong tập thể?",
     "options": [
         "Giai đoạn 1",
         "Giai đoạn 2",
@@ -1554,36 +1554,36 @@ const questions = [
 },
 {
     "id": 142,
-    "question": "Yếu tố nào của tập thể học sinh có tác dụng nhất trong việc điều chỉnh hành vi cá nhân?",
+    "question": "Qua nhận xét của cả lớp về cách ứng xử công bằng, một học sinh tự điều chỉnh dù nội quy không thay đổi. Yếu tố nào tác động trực tiếp trong tình huống này?",
     "options": [
         "Mục đích của tập thể.",
         "Dư luận của tập thể",
         "Hoạt động của tập thể.",
         "Kỷ luật của tập thể."
     ],
-    "answer": 3
+    "answer": 1
 },
 {
     "id": 143,
-    "question": "Đang giảng bài trên lớp, có một nhóm học sinh làm mất trật tự, bạn sẽ chọn cách xử sự nào trong các cách sau đây:",
+    "question": "Khi lớp đang so sánh hai lời giải, một nhóm mất tập trung vì chưa hiểu bước nối giữa chúng. Giáo viên muốn đưa nhóm trở lại nhiệm vụ ngay trong trao đổi chung và đồng thời biết các em vướng ở đâu. Cách nào đáp ứng cả hai yêu cầu?",
     "options": [
-        "Gọi đích danh những học sinh làm mất trật tự để phê bình.",
-        "Mời số học sinh đó đứng dậy.",
-        "Đặt câu hỏi và yêu cầu một em trong nhóm đó trả lời.",
-        "Lờ đi như không thấy gì."
+        "Nhắc lại yêu cầu giữ trật tự rồi trình bày tiếp",
+        "Để nhóm nghe hết hai lời giải, cuối giờ nhận phiếu phản hồi",
+        "Mời nhóm nêu điểm khác nhau đầu tiên rồi hỏi tiếp từ câu trả lời ấy",
+        "Chuyển nhóm sang ghi lại đầy đủ cả hai lời giải"
     ],
     "answer": 2
 },
 {
     "id": 144,
-    "question": "Do sơ suất một giáo viên đã dạy sai kiến thức cơ bản. Học sinh phát hiện ra và hỏi lại cô giáo. Lúc đó, cô mới nhận ra sự nhầm lẫn của mình. Nếu rơi vào tình huống như cô giáo trên, bạn sẽ chọn cách giải quyết nào trong các cách sau đây:",
+    "question": "Giáo viên đã kiểm tra và xác nhận mình nêu sai một định luật. Học sinh phát hiện chỗ mâu thuẫn nhưng chưa biết phát biểu đúng, cả lớp đã chép xong. Cách nào hoàn tất việc sửa kiến thức ngay trong giờ?",
     "options": [
-        "Tìm cách chống chế cho sự sai sót của mình",
-        "Xin lỗi học sinh và chính xác hóa kiến thức vừa trình bày",
-        "Tỏ thái độ không hài lòng đối với em học sinh đã phát hiện ra sai sót của mình",
-        "Khen em học sinh đã phát hiện ra sai sót và đề nghị em học sinh đó chính xác hóa kiến thức vừa trình bày."
+        "Cho lớp chép lại sách rồi chuyển sang phần vận dụng",
+        "Ghi nhận phát hiện, tự đính chính và cho lớp sửa phần đã ghi",
+        "Mời học sinh phản biện thêm rồi hẹn đối chiếu ở tiết sau",
+        "Ghi nhận phát hiện và giao em tự sửa phát biểu cho lớp"
     ],
-    "answer": 3
+    "answer": 1
 },
 {
     "id": 145,
@@ -1591,7 +1591,7 @@ const questions = [
     "options": [
         "Đề nghị em học sinh đó viết bản tự kiểm điểm về hành vi của mình.",
         "Yêu cầu học sinh đó nhặt bài kiểm tra của mình lên và phê bình ngay khi đó.",
-        "Báo cáo với viên chủ nhiệm lớp về hành vi của em học sinh đó.",
+        "Báo cáo với giáo viên chủ nhiệm lớp về hành vi của em học sinh đó.",
         "Tìm hiểu xem tại sao khi nhận được bài làm của mình, em học sinh đó lại làm như vậy để có biện pháp giáo dục thích hợp."
     ],
     "answer": 3
@@ -1609,10 +1609,10 @@ const questions = [
 },
 {
     "id": 147,
-    "question": "Chức năng đầu tiên của người giáo viên chủ nhiệm lớp là gì?",
+    "question": "Giáo viên chủ nhiệm theo dõi cả học tập lẫn rèn luyện của một lớp và báo cáo kết quả với hiệu trưởng. Công việc đó trực tiếp thể hiện chức năng nào?",
     "options": [
         "Là cầu nối giữa Hiệu trưởng, các tổ chức trong trường, các giáo viên bộ môn với tập thể học sinh lớp chủ nhiệm.",
-        "Là người thay thế Hiệu trưởng quản lý toàn diện học sinh của một lớp.",
+        "Thay mặt hiệu trưởng quản lí, giáo dục toàn diện học sinh của một lớp.",
         "Là cố vấn cho hoạt động tự quản của tập thể học sinh.",
         "Là người chịu trách nhiệm phối hợp các lực lượng giáo dục"
     ],
@@ -1627,22 +1627,22 @@ const questions = [
         "Giai đoạn 2",
         "Tất cả các giai đoạn."
     ],
-    "answer": 2
+    "answer": 1
 },
 {
     "id": 149,
-    "question": "Cô Hồng dạy GDH đang say sưa giảng bài bỗng cuối lớp có tiếng huýt sáo. Cô dừng lại một chút không nói gì, chỉ cau mày. Bài giảng lại được tiếp tục. Năm phút sau tiếng huýt sáo lại xuất hiện. Nếu là cô Hồng, bạn sẽ chọn cách xử sự nào dưới đây :",
+    "question": "Tiếng huýt sáo ngắn lặp lại khi lớp làm bài. Các nhóm vẫn tiếp tục làm việc, giáo viên chưa xác định được nguồn. Cô cần thu thêm thông tin ngay mà vẫn duy trì công việc đang diễn ra. Bước nào phù hợp?",
     "options": [
-        "Lờ đi như không nghe thấy tiếng huýt sáo",
-        "Yêu cầu lớp tìm ra em học sinh đã huýt sáo để phê bình",
-        "Tiếp tục giảng bài và chú ý quan sát học sinh trong lớp",
-        "Dừng bài giảng để chấn chỉnh hiện tượng vô kỷ luật trong giờ học"
+        "Ghi lại thời điểm và đợi lớp báo cáo cuối buổi",
+        "Hỏi cả lớp xem bạn nào vừa gây tiếng động",
+        "Duy trì nhiệm vụ, di chuyển và quan sát khu vực phát ra tiếng",
+        "Dừng hoạt động để thống nhất lại quy tắc làm việc"
     ],
     "answer": 2
 },
 {
     "id": 150,
-    "question": "Lớp 10B được cô X, dạy môn Anh văn. Một học kỳ trôi qua mà cả lớp hầu như không nắm được văn phạm tiếng Anh. Lo lắng vì Anh văn là môn thi tốt nghiệp THPT, cả lớp đã làm đơn và nhờ cô chủ nhiệm gửi lên trường, đề nghị nhà trường cho đổi giáo viên anh văn khác. Nếu bạn là giáo viên chủ nhiệm của lớp 10 B, bạn sẽ chọn cách xử sự nào dưới đây :",
+    "question": "Lớp 10B được cô X, dạy môn Anh văn. Một học kỳ trôi qua mà cả lớp hầu như không nắm được văn phạm tiếng Anh. Lo lắng vì một số em dự định chọn tiếng Anh khi thi tốt nghiệp THPT, cả lớp đã làm đơn và nhờ cô chủ nhiệm gửi lên trường, đề nghị nhà trường cho đổi giáo viên anh văn khác. Nếu bạn là giáo viên chủ nhiệm của lớp 10 B, bạn sẽ chọn cách xử sự nào dưới đây :",
     "options": [
         "Gửi đơn đề nghị của lớp lên nhà trường",
         "Gặp cô X trao đổi về những băn khoăn, lo lắng của học sinh",
@@ -1675,7 +1675,7 @@ const questions = [
 },
 {
     "id": 153,
-    "question": "Trong quá trình học tập tại trường, Hoa được tham gia nhiều hoạt động trải nghiệm như thi đua gói bánh ít, làm bánh chưng, thi múa dân gian,.. Qua các hoạt động, Hoa cảm thấy quý trọng hơn các giá trị truyền thống của đất nước. Điều này thể hiện chức năng gì của giáo dục? (Trang 36)",
+    "question": "Trong quá trình học tập tại trường, Hoa được tham gia nhiều hoạt động trải nghiệm như thi đua gói bánh ít, làm bánh chưng, thi múa dân gian. Qua các hoạt động, Hoa cảm thấy quý trọng hơn các giá trị truyền thống của đất nước. Điều này thể hiện chức năng gì của giáo dục? (Trang 36)",
     "options": [
         "Kinh tế - sản xuất",
         "Văn hóa – xã hội",
@@ -1730,7 +1730,7 @@ const questions = [
 },
 {
     "id": 158,
-    "question": "Thời kỳ Bắc thuộc, chế độ bóc lột phương Bắc ép dân ta phải học chữ Hán, nội dung chương trình học và các sách báo dạy chữ Hán được đưa vào trong đời sống người Việt. Điều này thể hiện tính chất gì của giáo dục? (Trang 32)",
+    "question": "Trong tình huống thời Bắc thuộc, chính quyền đô hộ buộc người học tiếp nhận hệ tư tưởng có lợi cho việc duy trì quyền cai trị. Nếu xét vì sao chính quyền ấy lựa chọn nội dung học, tình huống minh họa tính chất nào của giáo dục?",
     "options": [
         "Tính giai cấp",
         "Tính phổ biến và vĩnh hằng",
@@ -1741,7 +1741,7 @@ const questions = [
 },
 {
     "id": 159,
-    "question": "Cấp học nào có tỷ trọng mạch nội dung “Hoạt động hướng nghiệp” trong chương trình hoạt động trải nghiệm, hướng nghiệp (2018) cao nhất?",
+    "question": "Theo phần so sánh mạch nội dung giữa các cấp học của giáo trình, ở cấp nào việc tự đánh giá sở trường, hứng thú để lựa chọn ngành nghề trở thành trọng tâm rõ nhất?",
     "options": [
         "Tiểu học",
         "Trung học phổ thông",
@@ -1763,18 +1763,18 @@ const questions = [
 },
 {
     "id": 161,
-    "question": "Trong một tập thể học sinh, thỉnh thoảng sẽ có các học sinh không tuân theo kỷ luật của lớp học. Ta gọi đây là nhóm học sinh như thế nào?",
+    "question": "Trong nhiều tuần, một số thành viên chỉ làm khi được giao, vẫn chấp hành quy định và ít khi tự tham gia vào việc chung. Theo ba nhóm ở giai đoạn tập thể phát triển, biểu hiện này gần nhóm nào nhất?",
     "options": [
-        "Cá biệt",
-        "Thụ động",
-        "Tích cực",
-        "Mâu thuẫn"
+        "Nhóm chậm tiến, cá biệt",
+        "Nhóm thành viên thụ động",
+        "Nhóm hạt nhân tích cực",
+        "Chưa có sự phân hóa thành nhóm"
     ],
-    "answer": 0
+    "answer": 1
 },
 {
     "id": 162,
-    "question": "Điều vào chỗ trống trong câu sau: “Nền giáo dục xã hội chủ nghĩa của Việt Nam là nền dân chủ mang tính _______, tính _______ sâu sắc.” (Trang 33)",
+    "question": "Điền hai từ còn thiếu trong nhận định của giáo trình: “Nền giáo dục xã hội chủ nghĩa của Việt Nam là nền giáo dục mang tính _______, tính _______ sâu sắc”.",
     "options": [
         "dân tộc – dân chủ",
         "nhân dân – nhân đạo",
@@ -1829,7 +1829,7 @@ const questions = [
 },
 {
     "id": 167,
-    "question": "“Tổ chức trò chơi” là một hình thức có thể tổ chức trong hoạt động nào sau đây thuộc Chương trình hoạt động trải nghiệm, hướng nghiệp (2018)?",
+    "question": "Một trò chơi cho thấy các nhóm đang dùng hai cách xử lí xung đột khác nhau. Giáo viên giữ lại cả hai cách, dùng sự khác biệt để lớp đặt vấn đề sẽ nghiên cứu tiếp. Nếu xét mục đích của bước vừa thực hiện, đây là hoạt động nào?",
     "options": [
         "Hoạt động thực hành",
         "Hoạt động kết nối kinh nghiệm",
@@ -1862,7 +1862,7 @@ const questions = [
 },
 {
     "id": 170,
-    "question": "Mục tiêu đổi mới được Nghị quyết số 88/2013/QH13 ngày 28 tháng 11 năm 2014 quy định có đoạn: “… góp phần chuyển nền giáo dục nặng về _______ sang nền giáo dục phát triển toàn diện…”. Hãy điền vào chỗ trống trong đoạn trích trên. (Trang 64)",
+    "question": "Mục tiêu đổi mới được Nghị quyết số 88/2014/QH13 ngày 28 tháng 11 năm 2014 quy định có đoạn: “… góp phần chuyển nền giáo dục nặng về _______ sang nền giáo dục phát triển toàn diện…”. Hãy điền vào chỗ trống trong đoạn trích trên. (Trang 64)",
     "options": [
         "Lý thuyết giáo điều",
         "Xây dựng bài học",
@@ -1884,7 +1884,7 @@ const questions = [
 },
 {
     "id": 172,
-    "question": "Hãy hoàn thành nhận định sau của Hồ Chí Minh: “Người thầy giáo tốt là những ____”.",
+    "question": "Theo đoạn giáo trình dẫn lời Hồ Chí Minh, cụm nào hoàn tất phần trích “… những người thầy giáo tốt là những ____”?",
     "options": [
         "anh hùng áo vải",
         "người lính vẻ vang",
@@ -1972,12 +1972,12 @@ const questions = [
 },
 {
     "id": 180,
-    "question": "Theo điều 20, Thông tư 27/2020/TT-BGDĐT về đánh giá học sinh THCS và THPT, giáo viên chủ nhiệm cần thực hiện công việc nào sau đây đối với học sinh?",
+    "question": "Theo khoản 3 Điều 20 của Quy định ban hành kèm Thông tư 22/2021/TT-BGDĐT, công việc nào thuộc trách nhiệm của giáo viên chủ nhiệm khi đánh giá học sinh THCS và THPT?",
     "options": [
-        "Đánh giá kết quả rèn luyện theo quyết định của tổ bộ môn",
-        "Đánh giá kết quả rèn luyện mỗi ngày",
-        "Đánh giá kết quả rèn luyện trên giấy",
-        "Đánh giá kết quả rèn luyện từng học kỳ và cả năm học"
+        "Đánh giá định kỳ kết quả học tập của mọi môn trong lớp",
+        "Phê duyệt việc sửa điểm của tất cả các lớp trong trường",
+        "Quyết định lên lớp cho học sinh trong danh sách đã tổng hợp",
+        "Đánh giá kết quả rèn luyện của học sinh từng học kì và cả năm học"
     ],
     "answer": 3
 },
@@ -1990,16 +1990,16 @@ const questions = [
         "Giáo viên chủ nhiệm là cầu nối giữa tập thể học sinh với các lực lượng giáo dục trong nhà trường.",
         "Giáo viên chủ nhiệm là người quản lý – giáo dục toàn diện học sinh một lớp học."
     ],
-    "answer": 3
+    "answer": 1
 },
 {
     "id": 182,
-    "question": "Lớp 10/5 có một số học sinh chưa hòa nhập với lớp học đầu năm học, mục tiêu nào sau đây KHÔNG góp phần khắc phục, hạn chế bớt thách thức trên?",
+    "question": "Sau một tháng hỗ trợ học sinh mới, giáo viên cần biết các em đã có quan hệ làm việc hai chiều với bạn cùng lớp chưa. Nếu chỉ được giữ một dữ kiện, dữ kiện nào cung cấp ít bằng chứng trực tiếp nhất cho câu hỏi đó?",
     "options": [
-        "Đảm bảo 100% học sinh tham gia hoạt động sinh hoạt tập thể tại lớp học trong tháng 12.",
-        "Đảm bảo 100% học sinh phát biểu ít nhất 1 lần trong tiết học.",
-        "Đảm bảo 100% học sinh có tinh thần tham gia làm việc nhóm trong các hoạt động giáo dục do giáo viên tổ chức.",
-        "Đảm bảo 100% học sinh tích cực giao tiếp, trao đổi trong tiết sinh hoạt lớp."
+        "Số lần em và bạn đổi vai khi cùng hoàn thành một nhiệm vụ",
+        "Số lần em trả lời đúng câu hỏi cá nhân của giáo viên",
+        "Số lần em vừa đề nghị vừa nhận được sự hỗ trợ từ bạn",
+        "Số lần các bạn tiếp nối đóng góp của em trong thảo luận"
     ],
     "answer": 1
 },
@@ -2027,23 +2027,23 @@ const questions = [
 },
 {
     "id": 185,
-    "question": "Ý nào sau đây là mục tiêu ngắn hạn để tập thể học sinh có thể phát triển?",
+    "question": "Đầu tháng 9, lớp cần chọn một mục tiêu ngắn hạn của tập thể. Đề xuất nào đáp ứng đồng thời phạm vi tập thể và thời gian thực hiện được mô tả trong giáo trình?",
     "options": [
-        "Tổ chức thực địa môn học",
-        "Tổ chức cắm trại cho lớp học vào cuối năm",
-        "Hoàn thành bài tập về nhà môn Vật Lý",
-        "Thi tốt nghiệp THPT quốc gia"
+        "Trong tuần, từng em tự chọn một bài đọc cho kế hoạch riêng",
+        "Cuối năm, cả lớp hoàn thành hồ sơ dự án của các tổ",
+        "Trong tháng, các tổ phối hợp tổ chức một buổi đón học sinh mới của lớp",
+        "Trong tháng, mỗi em hoàn thành một mục tiêu cá nhân tự giữ kín"
     ],
     "answer": 2
 },
 {
     "id": 186,
-    "question": "Cô B là Giáo viên chủ nhiệm của lớp 11A5. Khi nhà trường thông báo về vấn đề đóng học phí cho học kỳ sắp tới, cô chủ động thông báo cho học sinh ngay lập tức. Điều này thể hiện rằng người giáo viên đã:",
+    "question": "Sau khi nhà trường ấn định lịch thu học phí, cô chủ nhiệm giải thích cho lớp cách áp dụng lịch ấy. Hôm sau, cô mới tổng hợp các vướng mắc gửi ban giám hiệu. Nếu chỉ xét việc làm ngày đầu, cô đang thực hiện phần việc nào?",
     "options": [
-        "bác bỏ chủ trương của nhà trường",
-        "đề xuất các nguyện vọng của học sinh về học phí đến Ban giám hiệu.",
-        "lắng nghe học sinh",
-        "truyền đạt chủ trương của nhà trường cho học sinh"
+        "Phản ánh đề xuất của lớp đến ban giám hiệu",
+        "Phối hợp với cha mẹ để điều chỉnh kế hoạch",
+        "Tham gia quyết định thời hạn thực hiện",
+        "Chuyển yêu cầu của nhà trường tới học sinh"
     ],
     "answer": 3
 },
@@ -2071,12 +2071,12 @@ const questions = [
 },
 {
     "id": 189,
-    "question": "Hành vi nào sau đây KHÔNG PHẢI là hành vi kiến tạo môi trường giáo dục an toàn?",
+    "question": "Lớp mở hộp thư để học sinh có thể phản ánh kín về việc bị trêu chọc. Cách xử lí nào dễ làm mất cảm giác an toàn của người gửi dù giáo viên muốn cả lớp cùng góp ý?",
     "options": [
-        "Trang trí lớp học được chú trọng mỗi tháng.",
-        "Thường xuyên kiểm tra chất lượng bàn ghế",
-        "Xây dựng bầu không khí vui tươi",
-        "Bắt học sinh uống nước giẻ lau bảng"
+        "Hẹn trao đổi riêng với em để xác định tình huống",
+        "Dùng tình huống đã bỏ các chi tiết nhận diện để thảo luận quy tắc chung",
+        "Trao đổi với người trực tiếp hỗ trợ trong phạm vi cần thiết",
+        "Đọc thư đã che tên nhưng giữ các chi tiết khiến lớp nhận ra em"
     ],
     "answer": 3
 },
@@ -2115,7 +2115,7 @@ const questions = [
 },
 {
     "id": 193,
-    "question": "Công cụ đánh giá kết quả hoạt động trải nghiệm, hướng nghiệp nào sau đây KHÔNG thuộc phương pháp đánh giá sản phẩm của học sinh?",
+    "question": "Trong các công cụ dưới đây, công cụ nào không được giáo trình liệt kê ở đoạn giới thiệu cách đánh giá sản phẩm học tập của học sinh?",
     "options": [
         "Bảng khảo sát",
         "Thang đánh giá",
@@ -2126,12 +2126,12 @@ const questions = [
 },
 {
     "id": 194,
-    "question": "Năng lực nghề nghiệp của giáo viên phổ thông là gì?",
+    "question": "Nhà trường muốn thu bằng chứng phù hợp nhất với định nghĩa năng lực nghề nghiệp của giáo viên phổ thông trong giáo trình. Hồ sơ nào cho thấy đủ cả phạm vi công việc và cơ sở để thực hiện công việc đó?",
     "options": [
-        "khả năng hoàn thành công việc, nhiệm vụ dạy học, giáo dục được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kỹ năng sư phạm cần thiết.",
-        "khả năng thực hiện công việc, nhiệm vụ dạy học, giáo dục được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kỹ năng đời sống cần thiết.",
-        "khả năng thực hiện công việc, nhiệm vụ giáo dục được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kỹ năng sư phạm cần thiết.",
-        "khả năng thực hiện công việc, nhiệm vụ dạy học, giáo dục được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kỹ năng sư phạm cần thiết."
+        "Kế hoạch dạy học và giáo dục, kèm bảng tiến độ và khối lượng công việc đã hoàn thành",
+        "Bài dạy và bài kiểm tra môn học, kèm lý giải sư phạm cho thiết kế của cả hai",
+        "Kế hoạch chủ nhiệm và sinh hoạt lớp, kèm lý giải sư phạm cho hai cách can thiệp",
+        "Bài dạy và hoạt động giáo dục, kèm phân tích cách vận dụng kiến thức và kĩ năng sư phạm"
     ],
     "answer": 3
 },
@@ -2148,29 +2148,29 @@ const questions = [
 },
 {
     "id": 196,
-    "question": "Theo số liệu thống kê, chất lượng việc làm của Việt Nam hiện nay như thế nào?",
+    "question": "Đoạn giáo trình bàn về lao động đã qua đào tạo nhận xét chất lượng việc làm ở Việt Nam như thế nào?",
     "options": [
         "Thấp",
         "Có bước tiến triển",
         "Tương đối ổn định",
         "Chất lượng cao"
     ],
-    "answer": 2
+    "answer": 0
 },
 {
     "id": 197,
-    "question": "Công cụ đánh giá kết quả hoạt động trải nghiệm, hướng nghiệp nào sau đây thuộc phương pháp trao đổi ý kiến của các bên liên quan?",
+    "question": "Ba người cùng theo dõi việc một học sinh chuẩn bị dụng cụ. Mỗi người ghi riêng em cần được nhắc sau từng thao tác, chỉ khi bắt đầu hay có thể tự làm. Giáo viên muốn so sánh mức tự chủ mà ba người ghi nhận ở cùng hành vi. Công cụ nào diễn đạt chính xác nhất cách ghi này?",
     "options": [
-        "Bảng khảo sát",
-        "Thang đo",
-        "Hồ sơ học tập",
-        "Phiếu đánh giá theo tiêu chí"
+        "Bảng kiểm hành vi",
+        "Thang đo mức độ",
+        "Nhật kí quan sát",
+        "Phiếu đánh giá theo nhiều tiêu chí"
     ],
     "answer": 1
 },
 {
     "id": 198,
-    "question": "Cấp học nào trong giáo dục phổ thông giúp học sinh “có những hiểu biết ban đầu vể kỹ thuật và hướng nghiệp.”",
+    "question": "Ở cấp học nào, mục tiêu được giáo trình mô tả bằng cụm “những hiểu biết ban đầu về kĩ thuật và hướng nghiệp”?",
     "options": [
         "Đại học",
         "Trung học phổ thông",
@@ -2181,7 +2181,7 @@ const questions = [
 },
 {
     "id": 199,
-    "question": "Điền từ thích hợp vào câu sau: “_________ thực hiện và chịu trách nhiệm trước hiệu trưởng về nhiệm vụ được hiệu trưởng được phân công, cùng với hiệu trưởng chịu trách nhiệm trước cấp trên về phần việc được giao.”",
+    "question": "Theo Điều lệ trường phổ thông hiện hành, chức danh nào điều hành công việc do hiệu trưởng phân công hoặc ủy quyền và chịu trách nhiệm trước hiệu trưởng, cấp có thẩm quyền và pháp luật về nhiệm vụ quản lý được giao?",
     "options": [
         "Phó Hiệu trưởng",
         "Tổ trưởng tổ chuyên môn",
@@ -2192,7 +2192,7 @@ const questions = [
 },
 {
     "id": 200,
-    "question": "Để hình thành và phát triển toàn diện của nhân cách của học sinh, họ cần được rèn luyện thông qua con đường chủ đạo, trọng yếu nào sau đây?",
+    "question": "Trong sự phối hợp giữa các lực lượng nhằm phát triển toàn diện nhân cách học sinh, con đường giáo dục nào giữ vai trò chủ đạo?",
     "options": [
         "Giáo dục theo phương thức nhà trường.",
         "Giáo dục đạo đức",
@@ -2210,11 +2210,11 @@ const questions = [
         "Dẫn dât tập thể học sinh một cách bất định.",
         "Lựa chọn phương pháp quản lí – giáo dục tương thích với mỗi tập thể học sinh."
     ],
-    "answer": 1
+    "answer": 3
 },
 {
     "id": 202,
-    "question": "Đâu là nhiệm vụ chung của giáo viên theo Luật Giáo dục 2019?",
+    "question": "Theo bản ban đầu của Luật Giáo dục 2019, nhiệm vụ nào được nêu trực tiếp trong danh mục nhiệm vụ chung của nhà giáo?",
     "options": [
         "Tổ chức các hoạt động dạy học, giáo dục theo kế hoạch.",
         "Gương mẫu thực hiện nghĩa vụ công dân, các quy định của pháp luật và điều lệ nhà trường.",
@@ -2229,16 +2229,16 @@ const questions = [
     "options": [
         "Giáo dục, giảng dạy theo mục tiêu, nguyên lí giáo dục.",
         "Giữ gìn phẩm chất, uy tín, danh dự của nhà giáo.",
-        "Tham gia tập huấn, bồi dưỡng chuyên môn, nghiệp vụ.",
+        "Chủ trì sinh hoạt chuyên môn và phân công nhiệm vụ cho giáo viên trong tổ.",
         "Không ngừng học tập, rèn luyện để nâng cao trình độ."
     ],
     "answer": 2
 },
 {
     "id": 204,
-    "question": "Giáo viên THCS, THPT có nhiệm vụ đặc biệt nào so với giáo viên khác?",
+    "question": "Nhiệm vụ nào dưới đây gắn với vị trí giáo viên kiêm nhiệm công tác Đoàn ở trường có cấp THPT?",
     "options": [
-        "Tổ chức các hoạt động dạy học, giáo dục theo kế hoạch giáo dục của nhà trường và kế hoạch giáo dục của tổ chuyên môn.",
+        "Phụ trách công tác Đoàn của nhà trường theo phân công.",
         "Gương mẫu thực hiện nghĩa vụ công dân, các quy định của pháp luật và điều lệ nhà trường.",
         "Giữ gìn phẩm chất, uy tín, danh dự của nhà giáo.",
         "Không ngừng học tập, rèn luyện để nâng cao trình độ."
@@ -2247,14 +2247,14 @@ const questions = [
 },
 {
     "id": 205,
-    "question": "Đâu là một trong những nhiệm vụ của giáo viên THCS, THPT?",
+    "question": "Nhiệm vụ nào của giáo viên THCS, THPT trực tiếp liên quan đến việc thực hiện chương trình giáo dục?",
     "options": [
         "Tham gia công tác phổ cập giáo dục THCS, THPT ở địa phương.",
         "Giáo dục, giảng dạy theo mục tiêu, nguyên lí giáo dục.",
         "Giữ gìn phẩm chất, uy tín, danh dự của nhà giáo.",
         "Không ngừng học tập, rèn luyện để nâng cao trình độ."
     ],
-    "answer": 0
+    "answer": 1
 },
 {
     "id": 206,
@@ -2278,11 +2278,11 @@ const questions = [
 },
 {
     "id": 208,
-    "question": "Giáo viên có nhiệm vụ phối hợp với tổ chức nào để tổ chức hoạt động giáo dục?",
+    "question": "Khi phối hợp với các tổ chức của thanh thiếu niên để giáo dục học sinh, giáo viên có thể liên hệ những tổ chức nào?",
     "options": [
-        "Đội Thiếu niên Tiền phong Hồ Chí Minh, Đoàn Thanh niên Cộng sản Hồ Chí Minh, Hội Liên hiệp Thanh niên Việt Nam.",
-        "Hội Phụ huynh học sinh.",
-        "Ủy ban nhân dân địa phương.",
+        "Đội Thiếu niên Tiền phong, Đoàn Thanh niên và Hội Liên hiệp Thanh niên Việt Nam.",
+        "Ban đại diện cha mẹ học sinh, hội khuyến học và các hội nghề nghiệp ở địa phương.",
+        "Ủy ban nhân dân, cơ quan văn hóa và cơ quan quản lí giáo dục ở địa phương.",
         "Tất cả các đáp án trên."
     ],
     "answer": 0
@@ -2298,7 +2298,7 @@ const questions = [
 },
 {
     "id": 210,
-    "question": "Giáo viên có trách nhiệm gì đối với sức khỏe của bản thân?",
+    "question": "Theo phần trích Điều lệ trường trung học năm 2020 trong giáo trình, giáo viên có trách nhiệm gì đối với sức khỏe của bản thân?",
     "options": [
         "Học tập rèn luyện để nâng cao sức khỏe.",
         "Chỉ cần đảm bảo không bị bệnh nghiêm trọng.",
@@ -2309,7 +2309,7 @@ const questions = [
 },
 {
     "id": 211,
-    "question": "Ngoài các nhiệm vụ đã nêu, giáo viên còn có nhiệm vụ nào khác không?",
+    "question": "Ngoài các nhiệm vụ giảng dạy và giáo dục, nhiệm vụ khác của giáo viên được xác định như thế nào?",
     "options": [
         "Không có nhiệm vụ nào khác.",
         "Các nhiệm vụ khác theo quy định của pháp luật.",
@@ -2320,7 +2320,7 @@ const questions = [
 },
 {
     "id": 212,
-    "question": "Đâu là quyền hạn chung của giáo viên theo Luật Giáo dục 2019?",
+    "question": "Trong bản ban đầu của Luật Giáo dục 2019, quyền nào của nhà giáo trực tiếp phục vụ việc phát triển trình độ nghề nghiệp?",
     "options": [
         "Được tự chủ thực hiện nhiệm vụ chuyên môn.",
         "Được đào tạo nâng cao trình độ, bồi dưỡng chuyên môn, nghiệp vụ.",
@@ -2335,14 +2335,14 @@ const questions = [
     "options": [
         "Được giảng dạy theo chuyên ngành đào tạo.",
         "Được bảo vệ nhân phẩm, danh dự.",
-        "Được hưởng lương, chế độ phụ cấp, chính sách ưu đãi (nếu có) theo quy định.",
+        "Quyết định mức phụ cấp nghề nghiệp cho giáo viên trong tổ chuyên môn.",
         "Được nghỉ hè, nghỉ Tết âm lịch, nghỉ học kì theo quy định."
     ],
     "answer": 2
 },
 {
     "id": 214,
-    "question": "Giáo viên THCS, THPT có quyền hạn đặc biệt nào so với giáo viên khác?",
+    "question": "Quyền nào cho phép giáo viên THCS, THPT quyết định cách triển khai bài dạy trong phạm vi chương trình được giao?",
     "options": [
         "Được tự chủ thực hiện nhiệm vụ chuyên môn.",
         "Được giảng dạy theo chuyên ngành đào tạo.",
@@ -2353,7 +2353,7 @@ const questions = [
 },
 {
     "id": 215,
-    "question": "Đâu là một trong những quyền hạn của giáo viên THCS, THPT?",
+    "question": "Khi được phân công môn dạy ở THCS, THPT, giáo viên có quyền nào liên quan trực tiếp đến trình độ đào tạo?",
     "options": [
         "Được thay đổi chức danh nghề nghiệp.",
         "Được nghỉ hè, nghỉ Tết âm lịch, nghỉ học kì theo quy định.",
@@ -2366,8 +2366,8 @@ const questions = [
     "id": 216,
     "question": "Giáo viên có được phép hợp đồng thỉnh giảng và nghiên cứu khoa học không?",
     "options": [
-        "Không",
-        "Có, với điều kiện đảm bảo thực hiện đầy đủ nhiệm vụ nơi mình công tác."
+        "Chỉ được nghiên cứu khoa học ngoài giờ; quyền thỉnh giảng phát sinh sau khi chuyển công tác sang cơ sở mời.",
+        "Có. Khi thỉnh giảng phải hoàn thành nhiệm vụ chính; nếu dùng giờ làm việc, cần văn bản đồng ý của người đứng đầu đơn vị."
     ],
     "answer": 1
 },
@@ -2402,14 +2402,14 @@ const questions = [
     "id": 220,
     "question": "Giáo viên THCS, THPT có được học tập, bồi dưỡng nâng cao trình độ chính trị, chuyên môn, nghiệp vụ không?",
     "options": [
-        "Không",
-        "Có, và được hưởng nguyên lương."
+        "Có; cả trường hợp tự đăng kí và được cử đi đều hưởng nguyên lương trong thời gian học.",
+        "Có; chế độ lương và phụ cấp trong thời gian học áp dụng khi giáo viên được cử đi."
     ],
     "answer": 1
 },
 {
     "id": 221,
-    "question": "Ngoài các quyền đã nêu, giáo viên còn có quyền nào khác không?",
+    "question": "Ngoài quyền giảng dạy và bồi dưỡng chuyên môn, giáo viên còn có thể hưởng những quyền nào?",
     "options": [
         "Không có quyền nào khác.",
         "Các quyền khác theo quy định của pháp luật.",
@@ -2420,7 +2420,7 @@ const questions = [
 },
 {
     "id": 222,
-    "question": "Cô Lan, giáo viên môn Toán, luôn tìm tòi các phương pháp giảng dạy mới, sử dụng hình ảnh trực quan sinh động để giúp học sinh dễ hiểu bài hơn. Điều này thể hiện rõ nét tính nào trong hoạt động sư phạm của cô?",
+    "question": "Cô Lan thấy cách minh họa có sẵn chưa giúp học sinh hiểu bài Toán. Cô tự thiết kế một cách biểu diễn khác. Việc tạo ra cách biểu diễn ấy thể hiện rõ nét tính nào trong hoạt động sư phạm?",
     "options": [
         "Tính khoa học",
         "Tính nghệ thuật",
@@ -2431,7 +2431,7 @@ const questions = [
 },
 {
     "id": 223,
-    "question": "Trong một buổi học, thầy Nam nhận thấy một học sinh có biểu hiện buồn bã, không tập trung. Thầy đã nhẹ nhàng hỏi han, tìm hiểu nguyên nhân và có biện pháp hỗ trợ kịp thời. Hành động này của thầy thể hiện điều gì?",
+    "question": "Thấy một học sinh buồn, thầy Nam đợi đến cuối buổi mới trò chuyện riêng và lựa lời để em dễ chia sẻ. Cách chọn thời điểm và lời nói của thầy thể hiện rõ nhất điều gì?",
     "options": [
         "Tính khoa học",
         "Tính nghệ thuật",
@@ -2453,11 +2453,11 @@ const questions = [
 },
 {
     "id": 225,
-    "question": "Thầy Bình, giáo viên môn Ngữ Văn, thường xuyên tổ chức các hoạt động thảo luận nhóm, đóng vai để học sinh được tự do thể hiện ý kiến, phát triển tư duy sáng tạo. Đây là biểu hiện của tính nào trong hoạt động sư phạm?",
+    "question": "Thầy Bình, giáo viên môn Ngữ văn, thường xuyên tổ chức thảo luận nhóm, đóng vai để học sinh tự do thể hiện ý kiến và phát triển tư duy sáng tạo. Trong quan hệ giữa người dạy và người học, cách tổ chức này thể hiện rõ nhất đặc điểm nào?",
     "options": [
         "Tính khoa học",
         "Tính nghệ thuật",
-        "Tính sáng tạo",
+        "Tính tương tác",
         "Cả ba đáp án trên"
     ],
     "answer": 2
@@ -2467,7 +2467,7 @@ const questions = [
     "question": "Trong quá trình giảng dạy, cô Mai nhận thấy một số học sinh gặp khó khăn trong việc tiếp thu kiến thức. Cô đã kiên nhẫn tìm hiểu, đưa ra các phương pháp hỗ trợ phù hợp với từng đối tượng. Điều này thể hiện điều gì?",
     "options": [
         "Tính khoa học",
-        "Tính nghệ thuật",
+        "Tính cá biệt của giáo dục",
         "Tính sáng tạo",
         "Cả ba đáp án trên"
     ],
@@ -2479,7 +2479,7 @@ const questions = [
     "options": [
         "Tính khoa học",
         "Tính nghệ thuật",
-        "Tính sáng tạo",
+        "Sự gắn kết giữa học tập và thực tiễn",
         "Cả ba đáp án trên"
     ],
     "answer": 2
@@ -2489,7 +2489,7 @@ const questions = [
     "question": "Cô Hà, giáo viên mầm non, luôn tạo ra không khí học tập vui vẻ, thân thiện, khuyến khích trẻ tự do khám phá, tìm hiểu thế giới xung quanh. Điều này thể hiện rõ nét tính nào trong hoạt động sư phạm của cô?",
     "options": [
         "Tính khoa học",
-        "Tính nghệ thuật",
+        "Tôn trọng tính chủ động của trẻ",
         "Tính sáng tạo",
         "Cả ba đáp án trên"
     ],
@@ -2501,7 +2501,7 @@ const questions = [
     "options": [
         "Tính khoa học",
         "Tính nghệ thuật",
-        "Tính sáng tạo",
+        "Khơi gợi hứng thú học tập",
         "Cả ba đáp án trên"
     ],
     "answer": 2
@@ -2510,7 +2510,7 @@ const questions = [
     "id": 230,
     "question": "Để đánh giá năng lực học sinh một cách toàn diện, cô Phương đã kết hợp nhiều hình thức kiểm tra, đánh giá khác nhau, như kiểm tra trắc nghiệm, tự luận, thuyết trình, làm dự án. Điều này thể hiện điều gì?",
     "options": [
-        "Tính khoa học",
+        "Đa dạng hóa cách đánh giá",
         "Tính nghệ thuật",
         "Tính sáng tạo",
         "Cả ba đáp án trên"
@@ -2574,7 +2574,7 @@ const questions = [
 },
 {
     "id": 236,
-    "question": "Vì sao giáo viên cần lập kế hoạch cụ thể để tìm hiểu học sinh?",
+    "question": "Lập kế hoạch trước khi thu thập và đối chiếu thông tin về học sinh phục vụ trực tiếp mục đích nào?",
     "options": [
         "Để tránh gây ra cảm giác khó chịu cho học sinh.",
         "Để đảm bảo việc tìm hiểu học sinh diễn ra một cách hiệu quả.",
@@ -2596,7 +2596,7 @@ const questions = [
 },
 {
     "id": 238,
-    "question": "Trong nhóm năng lực tổ chức dạy học và giáo dục, yếu tố nào sau đây là quan trọng nhất?",
+    "question": "Nhóm năng lực tổ chức dạy học và giáo dục học sinh bao gồm những thành phần nào?",
     "options": [
         "Thiết kế kế hoạch dạy học và giáo dục học sinh.",
         "Tổ chức hoạt động dạy học và giáo dục học sinh theo kế hoạch.",
@@ -2607,12 +2607,12 @@ const questions = [
 },
 {
     "id": 239,
-    "question": "Mục tiêu của việc thiết kế kế hoạch dạy học và giáo dục là gì?",
+    "question": "Phương án nào nêu đầy đủ nhất mục đích trực tiếp của việc thiết kế kế hoạch dạy học và giáo dục?",
     "options": [
         "Xác định được nội dung cho buổi học.",
         "Đảm bảo tiến độ học tập và kiểm tra.",
         "Tạo ra một môi trường học tập tốt hơn.",
-        "Tất cả các đáp án trên."
+        "Dự kiến mục tiêu, công việc và điều kiện thực hiện."
     ],
     "answer": 3
 },
@@ -2623,7 +2623,7 @@ const questions = [
         "Giúp học sinh làm chủ kiến thức phổ thông.",
         "Giúp học sinh hình thành nền móng cho sự phát triển toàn diện về nhân cách.",
         "Giúp học sinh tự điều chỉnh hành vi và hoàn thiện phẩm chất, năng lực.",
-        "Tất cả các đáp án trên."
+        "Xác định mục tiêu, nội dung và biện pháp khả thi, phù hợp với đặc điểm người học."
     ],
     "answer": 3
 },
@@ -2640,23 +2640,23 @@ const questions = [
 },
 {
     "id": 242,
-    "question": "Mục đích của việc đánh giá kết quả dạy học và giáo dục là gì?",
+    "question": "Phương án nào nêu đầy đủ nhất mục đích đánh giá kết quả dạy học và giáo dục?",
     "options": [
         "Xác định mức độ hoàn thành nhiệm vụ rèn luyện của học sinh.",
         "Cung cấp thông tin chính xác, kịp thời cho phụ huynh và các bên liên quan.",
         "Giúp các tổ chức xã hội nắm bắt thông tin chính xác về tình hình giáo dục.",
-        "Tất cả các đáp án trên."
+        "Cung cấp thông tin về mức đáp ứng yêu cầu và tiến bộ của học sinh để điều chỉnh việc dạy và học."
     ],
     "answer": 3
 },
 {
     "id": 243,
-    "question": "Hình thức đánh giá nào sau đây được sử dụng phổ biến trong giáo dục?",
+    "question": "Nếu phân theo cách biểu đạt kết quả học tập, có những hình thức đánh giá nào?",
     "options": [
         "Đánh giá bằng nhận xét.",
         "Đánh giá bằng điểm số.",
         "Đánh giá bằng các bài kiểm tra, bài thi.",
-        "Tất cả các đáp án trên."
+        "Đánh giá bằng nhận xét và đánh giá bằng điểm số."
     ],
     "answer": 3
 },
@@ -2673,7 +2673,7 @@ const questions = [
 },
 {
     "id": 245,
-    "question": "Đâu là một trong những bước thực hiện nghiên cứu khoa học sư phạm ứng dụng?",
+    "question": "Những công việc nào dưới đây có thể thuộc quá trình thực hiện nghiên cứu khoa học sư phạm ứng dụng?",
     "options": [
         "Xác định hiện trạng và nguyên nhân gây ra hạn chế trong dạy học.",
         "Đề xuất giải pháp thay thế.",
@@ -2709,7 +2709,7 @@ const questions = [
     "question": "Giáo viên có vai trò gì trong việc tư vấn, tham vấn cho học sinh?",
     "options": [
         "Định hướng nghề nghiệp cho học sinh.",
-        "Giải quyết các vấn đề tâm lý của học sinh.",
+        "Hỗ trợ học sinh nhận diện khó khăn tâm lí và tìm sự giúp đỡ phù hợp.",
         "Hỗ trợ học sinh trong học tập và cuộc sống.",
         "Tất cả các đáp án trên."
     ],
@@ -2732,7 +2732,7 @@ const questions = [
     "options": [
         "Tham gia các lớp tập huấn, bồi dưỡng chuyên môn.",
         "Trao đổi kinh nghiệm với đồng nghiệp.",
-        "Ứng dụng công nghệ thông tin vào giảng dạy.",
+        "Khai thác học liệu số để tự bồi dưỡng chuyên môn.",
         "Tất cả các đáp án trên."
     ],
     "answer": 3
@@ -2767,7 +2767,7 @@ const questions = [
         "Chỉ có con người mới có khả năng lao động.",
         "Chỉ có con người mới có khả năng ngôn ngữ.",
         "Chỉ có con người mới có khả năng tư duy.",
-        "Cả a, b, c, d."
+        "Con người truyền lại và lĩnh hội kinh nghiệm lịch sử – xã hội giữa các thế hệ."
     ],
     "answer": 4
 },
@@ -2784,14 +2784,14 @@ const questions = [
 },
 {
     "id": 255,
-    "question": "Giáo dục là một hiện tượng chỉ có trong xã hội loài người vì:",
+    "question": "Cơ chế nào giải thích giáo dục là hiện tượng đặc trưng của xã hội loài người?",
     "options": [
         "Con người là một sinh vật có tính xã hội.",
         "Xã hội loài người có nhu cầu truyền thụ và tiếp thu kinh nghiệm xã hội.",
         "Giáo dục là phương thức để duy trì và phát triển xã hội loài người.",
         "Cả a, b, c."
     ],
-    "answer": 3
+    "answer": 1
 },
 {
     "id": 256,
@@ -2828,7 +2828,7 @@ const questions = [
 },
 {
     "id": 259,
-    "question": "Ở đâu có con người, ở đó có giáo dục vì:",
+    "question": "Xét nhu cầu duy trì đời sống xã hội, vì sao ở đâu có cộng đồng người thì ở đó có giáo dục?",
     "options": [
         "Giáo dục là một hoạt động có mục đích của con người.",
         "Giáo dục là một hoạt động có ý thức của con người.",
@@ -2836,7 +2836,7 @@ const questions = [
         "Giáo dục là yêu cầu cần thiết của xã hội.",
         "Cả a, b, c."
     ],
-    "answer": 4
+    "answer": 3
 },
 {
     "id": 260,
@@ -2844,7 +2844,7 @@ const questions = [
     "options": [
         "GD là phương thức để tái sản xuất sức lao động xã hội.",
         "GD là phương thức để tái sản xuất những nhân cách phù hợp với yêu cầu xã hội.",
-        "GD là chức năng đặc trưng của xã hội loài người.",
+        "Mọi cộng đồng đều cần truyền lại kinh nghiệm sống cho thế hệ kế tiếp.",
         "GD là phương thức để tái sản xuất những hoạt động sống của xã hội."
     ],
     "answer": 2
@@ -2901,7 +2901,7 @@ const questions = [
 },
 {
     "id": 266,
-    "question": "Mọi hiện tượng giáo dục đều là đối tượng nghiên cứu của Giáo dục học:",
+    "question": "Có thể xác định đối tượng nghiên cứu cụ thể của Giáo dục học chỉ bằng cách liệt kê mọi hiện tượng liên quan đến giáo dục. Nhận định này đúng hay sai?",
     "options": [
         "Đúng.",
         "Sai."
@@ -2932,10 +2932,10 @@ const questions = [
 },
 {
     "id": 269,
-    "question": "Chức năng trội của quá trình dạy học là:",
+    "question": "Phương án nào nêu đầy đủ nhất chức năng trội của quá trình dạy học?",
     "options": [
         "Võ trang cho người học những tri thức về tự nhiên, xã hội và tư duy.",
-        "Trau dồi học vấn.",
+        "Tổ chức lĩnh hội tri thức khoa học, rèn kĩ năng, kĩ xảo và phát triển năng lực môn học.",
         "Hình thành những kỹ năng, kỹ xảo nhận thức hoạt động."
     ],
     "answer": 1
@@ -2976,8 +2976,8 @@ const questions = [
     "question": "Nhiệm vụ nghiên cứu của Giáo dục học là:",
     "options": [
         "Nghiên cứu bản chất, cấu trúc và những tính quy luật của quá trình GD.",
-        "Nghiên cứu những đặc điểm của quá trình GD diễn ra với mọi khách thể GD khác nhau.",
-        "Nghiên cứu những đặc điểm của quá trình GD ở trong những thể chế khác nhau.",
+        "Nghiên cứu mối quan hệ giữa giáo dục với các bộ phận khác của xã hội.",
+        "Nghiên cứu những vấn đề đặt ra khi đổi mới hệ thống giáo dục quốc dân.",
         "Xác định nhiệm vụ, nội dung, phương pháp, phương tiện và hình thức tổ chức GD để quá trình đó vận hành tối ưu.",
         "Cả a, b, c, d."
     ],
@@ -2985,7 +2985,7 @@ const questions = [
 },
 {
     "id": 274,
-    "question": "Các quá trình hoạt động nhằm tạo ra cơ sở khoa học của thế giới quan, lý tưởng đạo đức, thái độ thẩm mỹ, đối với hiện thực của con người, kể cả việc phát triển nâng cao thể lực là:",
+    "question": "Tên gọi chung của quá trình giáo dục thế giới quan, lí tưởng đạo đức, thái độ thẩm mĩ và thể chất cho người học là gì?",
     "options": [
         "Quá trình giáo dục thể chất.",
         "Quá trình giáo dục đạo đức.",
@@ -3014,7 +3014,7 @@ const questions = [
         "Tổ chức việc truyền thụ tri thức, kỹ năng, kỹ xảo đến người học một cách hợp lý, khoa học.",
         "Cả a và b."
     ],
-    "answer": 1
+    "answer": 2
 },
 {
     "id": 277,
@@ -3040,7 +3040,7 @@ const questions = [
 },
 {
     "id": 279,
-    "question": "Phân ngành của GDH nghiên cứu về bản chất và những quy luật của quá trình sư phạm toàn vẹn, về mục đích và nội dung của quá trình đó, để từ đó tạo ra các ngành GDH khác đi sâu vào những vấn đề cụ thể, là:",
+    "question": "Phân ngành nào của Giáo dục học nghiên cứu bản chất, quy luật của quá trình sư phạm toàn vẹn, cũng như mục đích và nội dung của quá trình đó?",
     "options": [
         "Lý luận dạy học.",
         "GDH đại cương.",
@@ -3130,7 +3130,7 @@ const questions = [
     "id": 287,
     "question": "Những đặc điểm nào của cha mẹ được di truyền cho thế hệ sau?",
     "options": [
-        "Những đặc điểm về giải phẫu sinh lý và đặc điểm hoạt động của hệ thần kinh.",
+        "Cấu tạo cơ thể và tiền đề sinh học.",
         "Những phẩm chất của trí tuệ.",
         "Những phẩm chất của nhân cách.",
         "Cả a, b, c."
@@ -3139,7 +3139,7 @@ const questions = [
 },
 {
     "id": 288,
-    "question": "Trong điều kiện nào dưới đây thì con người sẽ trở thành tài năng trong một lĩnh vực nào đó?",
+    "question": "Những điều kiện nào dưới đây có thể tạo thuận lợi để cá nhân phát triển tài năng trong một lĩnh vực?",
     "options": [
         "Có những tư chất bẩm sinh di truyền thuận lợi.",
         "Có điều kiện xã hội thuận lợi.",
@@ -3150,7 +3150,7 @@ const questions = [
 },
 {
     "id": 289,
-    "question": "Trong những điều kiện dưới đây, điều kiện nào là điều kiện cần thiết để cá nhân trở thành tài năng trong một lĩnh vực nào đó?",
+    "question": "Điều kiện nào sau đây thuộc về tiền đề bẩm sinh để cá nhân phát triển tài năng trong một lĩnh vực?",
     "options": [
         "Có điều kiện học tập thuận lợi.",
         "Có sự quan tâm đầu tư của gia đình.",
@@ -3161,7 +3161,7 @@ const questions = [
 },
 {
     "id": 290,
-    "question": "Môi trường xã hội bao gồm:",
+    "question": "Những yếu tố nào sau đây thuộc môi trường xã hội của cá nhân?",
     "options": [
         "Các quan hệ xã hội trong một xã hội nhất định.",
         "Nền văn hoá vật chất và tinh thần của xã hội.",
@@ -3193,7 +3193,7 @@ const questions = [
 },
 {
     "id": 293,
-    "question": "GD có khả năng hạn chế những ảnh hưởng không thuận lợi của bẩm sinh di truyền nhằm đảm bảo cho sự phát triển con người ngày càng hoàn hảo hơn. Điều đó thể hiện ở chỗ:",
+    "question": "Giáo dục có thể hỗ trợ người học khắc phục khó khăn do khuyết tật trong những trường hợp nào sau đây?",
     "options": [
         "Dạy học cho những trẻ em bị mù.",
         "Dạy học cho những trẻ em bị câm.",
@@ -3274,10 +3274,10 @@ const questions = [
 },
 {
     "id": 300,
-    "question": "Các nước phát triển trên thế giới đều khẳng định tác dụng to lớn của giáo dục đối với xã hội vì:",
+    "question": "Nhận định nào khái quát tác dụng của giáo dục đối với xã hội theo ba chức năng được giáo trình trình bày?",
     "options": [
         "GD là phương thức tái sản xuất các hoạt động sống của xã hội.",
-        "GD có các chức năng cơ bản, đó là: kinh tế - sản xuất, chính trị - xã hội, tư tưởng – văn hoá.",
+        "Giáo dục thực hiện chức năng kinh tế – sản xuất, chính trị – tư tưởng và văn hóa – xã hội.",
         "GD làm cho sức lao động mới khéo léo hơn.",
         "GD là phương thức tái sản xuất sức lao động xã hội."
     ],
@@ -3307,12 +3307,12 @@ const questions = [
 },
 {
     "id": 303,
-    "question": "Những điều kiện mới để phát triển GD là:",
+    "question": "Những biện pháp nào sau đây góp phần tạo điều kiện phát triển giáo dục?",
     "options": [
         "Tăng cường đầu tư GD.",
         "Từng bước xã hội hoá GD.",
         "Từng bước dân chủ hoá GD.",
-        "Cả a, b, c, d."
+        "Cả a, b và c."
     ],
     "answer": 3
 },
@@ -3355,7 +3355,7 @@ const questions = [
         "Nhân cách được phát triển đầy đủ về các mặt cấu trúc xã hội, phong phú trong quan hệ và trong hoạt động xã hội.",
         "Hình thành các nhu cầu, năng lực phong phú, cần thiết để sống trong xã hội.",
         "Phát triển hài hoà giữa thể chất và tâm hồn.",
-        "Phát triển hết mọi khả năng, cá tính con người trong xã hội mới.",
+        "Những khả năng và nét riêng của cá nhân được tạo điều kiện phát triển.",
         "Cả a, b, c, d."
     ],
     "answer": 4
@@ -3369,11 +3369,11 @@ const questions = [
         "Thế hệ này sang thế hệ khác.",
         "Lâu dài và phát triển dần theo sự phát triển của xã hội."
     ],
-    "answer": 3
+    "answer": 0
 },
 {
     "id": 309,
-    "question": "Tính giai cấp của GD thể hiện tập trung nhất ở:",
+    "question": "Khi một giai cấp xác định hình mẫu người mà nhà trường cần đào tạo, tính giai cấp của giáo dục được biểu hiện trực tiếp qua thành tố nào?",
     "options": [
         "Mục đích GD.",
         "Nội dung GD.",
@@ -3406,7 +3406,7 @@ const questions = [
 },
 {
     "id": 312,
-    "question": "Mục tiêu GD là:",
+    "question": "Xét theo cơ cấu của hệ thống giáo dục quốc dân, mục tiêu giáo dục là gì?",
     "options": [
         "Sự cụ thể hoá mục đích GD vào trong các hoạt động GD.",
         "Sự cụ thể hoá mục đích GD vào các cấp học, ngành học.",
@@ -3417,10 +3417,10 @@ const questions = [
 },
 {
     "id": 313,
-    "question": "Phân chia giai đoạn phát triển của con người là để:",
+    "question": "Khi lựa chọn cách giáo dục học sinh, giáo viên phân biệt các giai đoạn phát triển của người học để làm gì?",
     "options": [
         "Đoán trước xu thế phát triển tâm lý con người.",
-        "Xác định mục đích, nội dụng GD phù hợp với từng độ tuổi.",
+        "Xác định mục tiêu, nội dung giáo dục phù hợp với từng độ tuổi.",
         "Quy định tuổi đi học cho học sinh.",
         "Cả a, b, c."
     ],
@@ -3455,7 +3455,7 @@ const questions = [
         "Lứa tuổi ấu thơ đang chứa đựng những mầm mống của tính cách con người tương lai.",
         "Lứa tuổi ấu thơ đang chứa đựng những năng khiếu của con người tương lai.",
         "Lứa tuổi ấu thơ đang chứa đựng những tiềm lực phát triển về trí tuệ và tình cảm của con người tương lai.",
-        "Đây là lứa tuổi đặt nền móng cho sự phát triển nhân cách sau này."
+        "Sự hình thành nhân cách diễn ra liên tục và cần được chăm sóc, giáo dục phù hợp ở từng giai đoạn."
     ],
     "answer": 3
 },
@@ -3464,8 +3464,8 @@ const questions = [
     "question": "Con đường GD là:",
     "options": [
         "Những hình thức tổ chức GD.",
-        "Tổ chức các hoạt động GD cho trẻ.",
-        "Cách thức tổ chức hoạt động GD dựa trên những hoạt động cụ thể."
+        "Việc phân công người phụ trách từng hoạt động giáo dục.",
+        "Cách tổ chức hoạt động, giao tiếp để giáo dục người học."
     ],
     "answer": 2
 },
@@ -3475,21 +3475,21 @@ const questions = [
     "options": [
         "Phải quan tâm đến những học sinh có năng khiếu đặc biệt.",
         "Phải quan tâm đến những học sinh có khuyết tật hay trí tuệ chậm phát triển.",
-        "Phải làm sao cho tất cả thế hệ trẻ được học đầy đủ đến bậc phổ thông trung học và được chuẩn bị tốt để đi vào nghề nghiệp.",
+        "Tạo điều kiện để người học tiếp tục học tập hoặc chuẩn bị nghề phù hợp với khả năng và nguyện vọng.",
         "Cả a, b, c."
     ],
     "answer": 3
 },
 {
     "id": 319,
-    "question": "Phải thực hiện phổ cập GD, nâng cao dân trí vì:",
+    "question": "Xét yêu cầu phát triển kinh tế – xã hội của đất nước, vì sao phải thực hiện phổ cập giáo dục và nâng cao dân trí?",
     "options": [
         "Nhu cầu phát triển của nhân dân cao.",
         "Nhân dân ta vốn có truyền thống hiếu học.",
         "Do yêu cầu của công cuộc xây dựng đất nước.",
         "Cả a, b, c."
     ],
-    "answer": 3
+    "answer": 2
 },
 {
     "id": 320,
@@ -3508,9 +3508,9 @@ const questions = [
     "id": 321,
     "question": "Dạy học là hoạt động đặc trưng của nhà trường, là con đường cơ bản nhất để thực hiện các nhiệm vụ và nội dung GD trong nhà trường vì:",
     "options": [
-        "Dạy học là con đường thuận lợi nhất giúp người học trong khoảng thời gian ngắn nhất có thể nắm vững một khối lượng tri thức và hệ thống kỹ năng, kỹ xảo cần thiết.",
-        "Dạy học là con đường quan trọng bậc nhất giúp người học phát triển có hệ thống năng lực hoạt động trí tuệ nói chung, đặc biệt là năng lực tư duy sáng tạo.",
-        "Dạy học là con đường chủ yếu để góp phần hình thành thế giới quan khoa học, nhân sinh quan cách mạng và những phẩm chất đạo đức con người.",
+        "Dạy học tổ chức cho người học lĩnh hội có hệ thống tri thức, kĩ năng và kĩ xảo.",
+        "Dạy học góp phần phát triển năng lực tư duy qua hoạt động học tập có tổ chức.",
+        "Dạy học góp phần hình thành thế giới quan và phẩm chất của người học.",
         "Cả a, b, c."
     ],
     "answer": 3
@@ -3520,8 +3520,8 @@ const questions = [
     "question": "Trong nhà trường, hoạt động GD có vai trò quan trọng trong việc hình thành và phát triển nhân cách người học vì:",
     "options": [
         "Hoạt động GD là hoạt động có tổ chức, có kế hoạch, có chương trình, có nội dung, phương tiện, phương pháp.",
-        "Hoạt động GD là hoạt động giao lưu đặc biệt.",
-        "Hoạt động GD được thể hiện trên khắp mọi lĩnh vực hoạt động của nhà trường.",
+        "Người học lĩnh hội các giá trị xã hội qua giao tiếp với người khác.",
+        "Người học rèn luyện và điều chỉnh hành vi khi tham gia các hoạt động của nhà trường.",
         "Cả a, b, c."
     ],
     "answer": 3
@@ -3557,7 +3557,7 @@ const questions = [
         "Nhờ tự GD mà người học trở thành chủ thể tích cực, tự giác của quá trình GD.",
         "Cả a, b, c."
     ],
-    "answer": 0
+    "answer": 3
 },
 {
     "id": 326,
@@ -3572,11 +3572,11 @@ const questions = [
 },
 {
     "id": 327,
-    "question": "Cơ cấu hệ thống GD quốc dân Việt Nam hiện nay bao gồm những ngành học nào?",
+    "question": "Các cấp học, trình độ đào tạo của hệ thống giáo dục quốc dân Việt Nam được tổ chức trong những lĩnh vực giáo dục nào?",
     "options": [
         "Ngành GD mầm non.",
         "Ngành GD phổ thông.",
-        "Ngành GD chuyên nghiệp.",
+        "Giáo dục nghề nghiệp.",
         "Ngành GD đại học.",
         "Cả a, b, c, d."
     ],
@@ -3584,10 +3584,10 @@ const questions = [
 },
 {
     "id": 328,
-    "question": "Mục tiêu GD đại học trong giai đoạn hiện nay là gì?",
+    "question": "Những mục tiêu nào dưới đây thuộc mục tiêu của giáo dục đại học?",
     "options": [
-        "Đào tạo nhân lực giỏi, cho các thành phần kinh tế, đáp ứng những đòi hỏi mới về chất lượng cho nền kinh tế thị trường.",
-        "Bồi dưỡng tri thức tinh hoa, nhân tài cho đất nước.",
+        "Đào tạo nhân lực trình độ cao.",
+        "Bồi dưỡng nhân tài.",
         "Nâng cao dân trí.",
         "Cả a, b, c."
     ],
@@ -3607,14 +3607,14 @@ const questions = [
 },
 {
     "id": 330,
-    "question": "Khi đánh giá kết quả dạy học cần dựa trên cơ sở nào?",
+    "question": "Khi đánh giá kết quả dạy học, căn cứ nào xác định mức người học cần đạt?",
     "options": [
         "Cần dựa vào mục tiêu đào tạo.",
         "Cần dựa vào sự đánh giá định lượng và định tính kết quả đào tạo.",
         "Cần dựa vào sự đánh giá đúng đắn và diễn biến của quá trình giảng dạy, đào tạo để điều chỉnh kịp thời.",
         "Cả a, b, c."
     ],
-    "answer": 3
+    "answer": 0
 },
 {
     "id": 331,
@@ -3739,7 +3739,7 @@ const questions = [
 },
 {
     "id": 342,
-    "question": "Hiệu quả giáo dục phụ thuộc vào:",
+    "question": "Xét nguyên tắc gắn giáo dục với thực tiễn đời sống, hiệu quả giáo dục thể hiện trực tiếp ở yếu tố nào?",
     "options": [
         "Môi trường học tập hiện đại",
         "Cách tổ chức lớp học của giáo viên",
@@ -4052,7 +4052,7 @@ const questions = [
         "Chỉ liên lạc khi học sinh gặp vấn đề kỷ luật.",
         "Hội nghị cha mẹ học sinh định kỳ, phiếu liên lạc, trao đổi thông tin qua công nghệ.",
         "Yêu cầu cha mẹ học sinh ký cam kết về kết quả học tập của con em mình.",
-        "Thông qua các cuộc họp bất thường do nhà trường tổ chức."
+        "Họp tổ chuyên môn để thống nhất cách đánh giá kết quả học tập."
     ],
     "answer": 1
 },
@@ -4131,7 +4131,7 @@ const questions = [
         "Một nhóm: chỉ có thành phần tích cực",
         "Không có sự phân hóa rõ rệt"
     ],
-    "answer": 3
+    "answer": 1
 },
 {
     "id": 378,
@@ -4157,7 +4157,7 @@ const questions = [
 },
 {
     "id": 380,
-    "question": "Giáo viên chủ nhiệm có thể định hướng suy nghĩ và cách đánh giá của học sinh thông qua?",
+    "question": "Trong một phong trào thi đua, giáo viên chủ nhiệm có thể dùng căn cứ nào để định hướng cách học sinh nhận xét đóng góp của các bạn?",
     "options": [
         "Các tiêu chí thi đua, khen thưởng, trách phạt.",
         "Qua các hoạt động tập thể",
@@ -4248,7 +4248,7 @@ const questions = [
     "question": "Theo nội dung, việc theo dõi và kiểm tra việc thực hiện nội quy học tập của học sinh cần phải được thực hiện như thế nào?",
     "options": [
         "Chỉ kiểm tra một lần vào đầu năm học.",
-        "Thực hiện kiểm tra thường xuyên, chặt chẽ, có khen thưởng và kỷ luật kịp thời.",
+        "Theo dõi thường xuyên, chặt chẽ, nhận xét và phản hồi kịp thời.",
         "Chỉ theo dõi vào các kỳ thi.",
         "Không cần kiểm tra nếu học sinh đã hiểu nội quy."
     ],
@@ -4377,10 +4377,10 @@ const questions = [
 },
 {
     "id": 400,
-    "question": "Theo quy định của Điều lệ trường tiểu học và trung học (2020), lớp học được xem là gì?",
+    "question": "Theo phần phân tích môi trường giáo dục lớp học ở mục 4.2.5 của giáo trình, lớp học được xem là gì?",
     "options": [
         "Một không gian học tập độc lập và không cần quản lý.",
-        "Đơn vị cơ sở của nhà trường phổ thông, nơi diễn ra các hoạt động giáo dục chính.",
+        "Một tập thể có tổ chức, có chức năng quản lí và giáo dục học sinh.",
         "Nơi chỉ dành riêng cho việc truyền thụ kiến thức.",
         "Tập thể tự quản hoàn toàn không có sự can thiệp của giáo viên."
     ],
@@ -4432,7 +4432,7 @@ const questions = [
 },
 {
     "id": 405,
-    "question": "Yếu tố nào quyết định chất lượng và hiệu quả của việc đổi mới phương pháp dạy học ở trường phổ thông?",
+    "question": "Yếu tố nào thuộc về người trực tiếp lựa chọn và thực hiện phương pháp dạy học, qua đó ảnh hưởng đến hiệu quả đổi mới?",
     "options": [
         "Cơ sở vật chất của nhà trường",
         "Năng lực và sự tâm huyết của người giáo viên",
@@ -4487,7 +4487,7 @@ const questions = [
 },
 {
     "id": 410,
-    "question": "Chức năng quan trọng nhất của Giáo viên chủ nhiệm lớp ở trường phổ thông là gì?",
+    "question": "Phương án nào khái quát chức năng của giáo viên chủ nhiệm lớp ở trường phổ thông?",
     "options": [
         "Lập danh sách học sinh thu nộp các khoản quỹ",
         "Cố vấn, quản lý và tổ chức giáo dục toàn diện học sinh lớp chủ nhiệm",
@@ -4509,10 +4509,10 @@ const questions = [
 },
 {
     "id": 412,
-    "question": "Tính giai cấp của giáo dục được thể hiện rõ nhất ở yếu tố nào?",
+    "question": "Yếu tố nào dưới đây cho thấy trực tiếp lợi ích của giai cấp cầm quyền được phản ánh trong giáo dục?",
     "options": [
-        "Hình thức tổ chức lớp học",
-        "Mục đích giáo dục và chính sách giáo dục của giai cấp cầm quyền",
+        "Hình thức tổ chức hoạt động trên lớp",
+        "Mục đích và chính sách giáo dục",
         "Tâm lý lứa tuổi của người học",
         "Quy luật sinh lý của con người"
     ],
@@ -4544,8 +4544,8 @@ const questions = [
     "id": 415,
     "question": "Yếu tố nào đóng vai trò là động lực bên trong của quá trình dạy học?",
     "options": [
-        "Sự kiểm tra của ban giám hiệu",
-        "Việc giải quyết các mâu thuẫn giữa nhiệm vụ học tập và trình độ nhận thức hiện có của học sinh",
+        "Việc nhà trường kiểm tra định kỳ tiến độ thực hiện nhiệm vụ học tập",
+        "Giải quyết mâu thuẫn giữa nhiệm vụ học tập và trình độ hiện có",
         "Sự thi đua khen thưởng cuối năm",
         "Áp lực điểm số từ phía gia đình"
     ],
@@ -4589,7 +4589,7 @@ const questions = [
     "question": "Khái niệm \"Ứng xử sư phạm\" được hiểu là gì?",
     "options": [
         "Sự áp đặt quy định nhà trường lên học sinh",
-        "Khả năng giải quyết các tình huống giáo dục một cách khéo léo, hợp lý và có tính giáo dục cao",
+        "Cách giáo viên lựa chọn lời nói và hành động phù hợp trong tình huống giáo dục.",
         "Việc tuân thủ cứng nhắc các bước trong giáo án",
         "Cách giáo viên trao đổi với đồng nghiệp trong giờ nghỉ"
     ],
@@ -4742,7 +4742,7 @@ const questions = [
     "id": 433,
     "question": "Quyền tự chủ chuyên môn của giáo viên phổ thông được thể hiện ở điểm nào?",
     "options": [
-        "Được chủ động lựa chọn, điều chỉnh nội dung, phương pháp dạy học phù hợp với đối tượng học sinh",
+        "Chủ động phân phối thời lượng, sắp xếp nội dung theo chương trình và lựa chọn học liệu phù hợp.",
         "Được tự ý bỏ tiết học không cần lý do",
         "Được thay đổi hoàn toàn mục tiêu chương trình quốc gia",
         "Được tự ra đề kiểm tra không theo khung chuẩn kiến thức"
@@ -4819,7 +4819,7 @@ const questions = [
     "id": 440,
     "question": "Biện pháp nào sau đây giúp phát huy hiệu quả của việc kiểm tra miệng đầu giờ?",
     "options": [
-        "Đặt câu hỏi gợi mở suy luận thay vì chỉ yêu cầu học thuộc lòng lòng câu chữ",
+        "Đặt câu hỏi gợi mở suy luận thay vì chỉ yêu cầu học thuộc lòng câu chữ.",
         "Gọi học sinh yếu lên bảng để hạ điểm",
         "Dành nửa thời gian tiết học cho kiểm tra miệng",
         "Chỉ kiểm tra những học sinh không ghi chép bài"
@@ -4874,7 +4874,7 @@ const questions = [
     "id": 445,
     "question": "Vai trò của sách giáo khoa trong dạy học hiện nay theo Chương trình 2018 là gì?",
     "options": [
-        "Học liệu quan trọng để tổ chức hoạt động dạy học, không phải là pháp lệnh duy nhất",
+        "Học liệu cụ thể hóa yêu cầu của chương trình, định hướng hoạt động dạy học và đánh giá.",
         "Pháp lệnh duy nhất bắt buộc phải dạy đúng từng chữ",
         "Tài liệu duy nhất được phép sử dụng trong lớp",
         "Cuốn sách chỉ dành riêng cho giáo viên đọc"
@@ -4883,10 +4883,10 @@ const questions = [
 },
 {
     "id": 446,
-    "question": "Để phòng chống bạo lực học đường, biện pháp giáo dục nào đóng vai trò nòng cốt?",
+    "question": "Biện pháp nào phòng ngừa bạo lực học đường bằng cách rèn cho học sinh cách ứng xử khi có xung đột?",
     "options": [
-        "Xây dựng trường học hạnh phúc, giáo dục lòng nhân ái, kỹ năng kiểm soát cảm xúc và giải quyết mâu thuẫn",
-        "Lắp đặt hệ thống camera ở mọi nơi",
+        "Rèn kĩ năng kiểm soát cảm xúc và giải quyết bất đồng",
+        "Tăng cường giám sát tại các khu vực học sinh thường xảy ra xung đột",
         "Tăng cường các hình phạt đuổi học",
         "Cấm học sinh giao lưu tiếp xúc với nhau"
     ],
@@ -4993,10 +4993,10 @@ const questions = [
 },
 {
     "id": 456,
-    "question": "Theo Luật Giáo dục 2019, trình độ chuẩn được đào tạo của giáo viên dạy cấp tiểu học, THCS, THPT là gì?",
+    "question": "Theo điểm b khoản 1 Điều 72 Luật Giáo dục 2019 ở bản ban đầu, chuẩn trình độ đào tạo của giáo viên tiểu học, THCS, THPT được quy định thế nào?",
     "options": [
-        "Có bằng tốt nghiệp cao đẳng sư phạm trở lên",
-        "Có bằng cử nhân thuộc ngành đào tạo giáo viên trở lên",
+        "Cao đẳng sư phạm trở lên. Nếu môn học chưa đủ giáo viên có bằng này, có thể dùng bằng cao đẳng chuyên ngành phù hợp kèm chứng chỉ bồi dưỡng nghiệp vụ sư phạm.",
+        "Cử nhân ngành đào tạo giáo viên trở lên. Nếu môn học chưa đủ giáo viên có bằng này, có thể dùng bằng cử nhân chuyên ngành phù hợp kèm chứng chỉ bồi dưỡng nghiệp vụ sư phạm.",
         "Có bằng tốt nghiệp trung cấp sư phạm trở lên",
         "Có bằng thạc sĩ chuyên ngành giáo dục"
     ],
@@ -5018,7 +5018,7 @@ const questions = [
     "question": "Hệ thống tri thức trong chương trình GDPT 2018 được xây dựng theo nguyên tắc nào giữa các cấp học?",
     "options": [
         "Tuyến tính tuyệt đối không lặp lại",
-        "Đồng tâm mở rộng và phát triển đồng bộ",
+        "Kế thừa và liên thông giữa các cấp học",
         "Cắt lát ngẫu nhiên theo từng năm học",
         "Phân mảnh độc lập giữa các cấp"
     ],
@@ -5037,7 +5037,7 @@ const questions = [
 },
 {
     "id": 460,
-    "question": "Thành tố nào sau đây quyết định việc lựa chọn phương pháp và hình thức tổ chức dạy học?",
+    "question": "Khi chọn phương pháp và hình thức tổ chức dạy học, cặp thành tố nào xác định đích cần đạt và điều học sinh sẽ lĩnh hội?",
     "options": [
         "Mục đích và nội dung dạy học",
         "Cơ sở vật chất nhà trường",
@@ -5081,9 +5081,9 @@ const questions = [
 },
 {
     "id": 464,
-    "question": "Chức năng tư tưởng - văn hóa của giáo dục thể hiện ở nội dung nào?",
+    "question": "Chức năng văn hóa – xã hội của giáo dục thể hiện ở nội dung nào?",
     "options": [
-        "Truyền thụ và nâng cao trình độ văn hóa, xây dựng hệ tư tưởng và lối sống lành mạnh cho xã hội",
+        "Lưu truyền kinh nghiệm văn hóa và nâng cao trình độ văn hóa chung của xã hội.",
         "Đào tạo trực tiếp lực lượng lao động kỹ thuật",
         "Thúc đẩy tăng trưởng kinh tế ngắn hạn",
         "Duy trì trật tự an ninh quốc phòng"
@@ -5103,10 +5103,10 @@ const questions = [
 },
 {
     "id": 466,
-    "question": "Khái niệm \"Tự giáo dục\" của học sinh được kích hoạt mạnh mẽ nhất khi nào?",
+    "question": "Yếu tố nào sau đây thuộc về nhận thức của chính học sinh và có thể thúc đẩy tự giáo dục?",
     "options": [
-        "Học sinh nhận thức được khoảng cách giữa yêu cầu xã hội và trình độ hiện có của bản thân",
-        "Khi bị giáo viên phê bình trước lớp",
+        "Khi tự nhận ra khoảng cách giữa yêu cầu và khả năng của mình",
+        "Khi nhận lời phê bình của giáo viên sau một lần vi phạm",
         "Khi cha mẹ hứa thưởng quà đắt tiền",
         "Khi sắp đến kỳ thi học kỳ"
     ],
@@ -5127,10 +5127,10 @@ const questions = [
     "id": 468,
     "question": "Trong các phương pháp dạy học trực quan, việc sử dụng vật thật (mẫu vật) có ưu điểm lớn nhất là gì?",
     "options": [
-        "Cung cấp hình ảnh chân thực, chính xác nhất về đối tượng nghiên cứu",
-        "Dễ cất giữ và bảo quản",
-        "Chi phí sản xuất luôn rẻ nhất",
-        "Không tốn thời gian chuẩn bị"
+        "Quan sát và thao tác trực tiếp trên chính đối tượng",
+        "Thay đổi tỉ lệ để làm rõ cấu tạo của đối tượng",
+        "Tách rời các chi tiết vốn liền nhau để trình bày",
+        "Xem lại các giai đoạn của một hiện tượng đã diễn ra"
     ],
     "answer": 0
 },
@@ -5138,9 +5138,9 @@ const questions = [
     "id": 469,
     "question": "Nhiệm vụ phát triển trí tuệ trong dạy học bao gồm những nội dung cơ bản nào?",
     "options": [
-        "Rèn luyện các thao tác tư duy và phát triển các phẩm chất trí tuệ (linh hoạt, độc lập, sáng tạo)",
+        "Hiểu quy luật và vận dụng tri thức linh hoạt vào tình huống mới",
         "Tăng số lượng bài tập về nhà",
-        "Yêu cầu học sinh học thuộc các định lý",
+        "Ghi nhớ định lý và tái hiện lời giải theo mẫu đã học",
         "Tăng số tiết học lý thuyết"
     ],
     "answer": 0
@@ -5237,10 +5237,10 @@ const questions = [
     "id": 478,
     "question": "Động lực thúc đẩy sự phát triển nhân cách con người xuất phát từ đâu?",
     "options": [
-        "Việc phát hiện và giải quyết các mâu thuẫn bên trong và bên ngoài của cá nhân",
+        "Giải quyết mâu thuẫn giữa yêu cầu mới và năng lực hiện có",
         "Các yếu tố di truyền từ cha mẹ",
         "Sự may mắn trong cuộc sống",
-        "Áp lực cưỡng chế thuần túy từ xã hội"
+        "Sức ép buộc cá nhân tuân theo các yêu cầu từ bên ngoài"
     ],
     "answer": 0
 },
@@ -5259,7 +5259,7 @@ const questions = [
     "id": 480,
     "question": "Tính giai cấp của giáo dục tồn tại trong các hình thái xã hội nào?",
     "options": [
-        "Các xã hội có giai cấp và đối kháng giai cấp",
+        "Các xã hội có sự phân chia giai cấp.",
         "Tất cả các thời kỳ lịch sử từ công xã nguyên thủy đến nay",
         "Chỉ trong xã hội phong kiến",
         "Chỉ trong xã hội tư bản chủ nghĩa"
@@ -5270,8 +5270,8 @@ const questions = [
     "id": 481,
     "question": "Mục tiêu cốt lõi của môn học Giáo dục kinh tế và Pháp luật ở cấp THPT là gì?",
     "options": [
-        "Hình thành ý thức pháp luật, bản lĩnh kinh tế và trách nhiệm công dân cho học sinh",
-        "Đào tạo học sinh trở thành luật sư chuyên nghiệp",
+        "Vận dụng kiến thức kinh tế, pháp luật trong đời sống công dân",
+        "Rèn kĩ thuật tranh tụng để hành nghề bảo vệ quyền lợi cho khách hàng",
         "Dạy học sinh cách kinh doanh chứng khoán",
         "Học thuộc lòng toàn bộ Bộ luật Dân sự"
     ],
@@ -5301,7 +5301,7 @@ const questions = [
 },
 {
     "id": 484,
-    "question": "Phong cách quản lý lớp học nào của giáo viên thường đem lại hiệu quả giáo dục tích cực và bền vững nhất?",
+    "question": "Giáo viên để học sinh thảo luận và cùng thống nhất nội quy, đồng thời vẫn chịu trách nhiệm định hướng. Đây là phong cách quản lí lớp nào?",
     "options": [
         "Phong cách dân chủ",
         "Phong cách độc đoán",
@@ -5345,14 +5345,14 @@ const questions = [
 },
 {
     "id": 488,
-    "question": "Hình thức kỷ luật \"Tạm dừng học tập có thời hạn\" đối với học sinh phổ thông được áp dụng trong trường hợp nào?",
+    "question": "Một học sinh THCS có hành vi được xác định ở mức độ 3 theo quy định về kỷ luật học sinh. Biện pháp kỷ luật tương ứng là gì?",
     "options": [
-        "Học sinh vi phạm khuyết điểm rất nghiêm trọng, đã được giáo dục nhiều lần nhưng không tiến bộ",
-        "Học sinh quên mang sách bài tập 1 lần",
-        "Học sinh đi học muộn 5 phút",
-        "Học sinh phát biểu ý kiến trái chiều trong giờ học"
+        "Nhắc nhở và theo dõi việc khắc phục",
+        "Phê bình hành vi vi phạm của học sinh",
+        "Yêu cầu học sinh viết bản tự kiểm điểm",
+        "Yêu cầu học sinh xin lỗi người bị ảnh hưởng"
     ],
-    "answer": 0
+    "answer": 2
 },
 {
     "id": 489,
@@ -5369,8 +5369,8 @@ const questions = [
     "id": 490,
     "question": "Trong quá trình dạy học, khâu \"Củng cố và hoàn thiện tri thức\" có tác dụng gì?",
     "options": [
-        "Khắc sâu, hệ thống hóa tri thức và ngăn ngừa sự quên",
-        "Giúp giáo viên kết thúc tiết học sớm",
+        "Khắc sâu những kiến thức học sinh đã lĩnh hội",
+        "Giúp học sinh phát hiện nội dung kiến thức mới",
         "Thay thế cho bài kiểm tra định kỳ",
         "Giảm bớt khối lượng bài tập về nhà"
     ],
@@ -5389,14 +5389,14 @@ const questions = [
 },
 {
     "id": 492,
-    "question": "Vai trò của Hội đồng trường trong trường phổ thông công lập là gì?",
+    "question": "Khi hội đồng trường của một trường phổ thông công lập kết thúc hoạt động theo luật sửa đổi, ai nhận toàn bộ hồ sơ, tài liệu liên quan?",
     "options": [
-        "Tổ chức quản trị nhà trường, quyết định về phương hướng hoạt động, huy động và giám sát nguồn lực",
-        "Trực tiếp giảng dạy các môn văn hóa",
-        "Chấm bài thi học kỳ của học sinh",
-        "Quản lý trực tiếp hoạt động chuyên môn của từng tổ môn"
+        "Chủ tịch hội đồng trường trước khi kết thúc hoạt động",
+        "Hiệu trưởng nhà trường",
+        "Đại diện cơ quan quản lý trực tiếp của trường",
+        "Người phụ trách tổ văn phòng của trường"
     ],
-    "answer": 0
+    "answer": 1
 },
 {
     "id": 493,
@@ -5435,9 +5435,9 @@ const questions = [
     "id": 496,
     "question": "Mối quan hệ giữa dạy học và phát triển trí tuệ là mối quan hệ như thế nào?",
     "options": [
-        "Dạy học dẫn dắt và thúc đẩy sự phát triển trí tuệ, phát triển trí tuệ tạo điều kiện cho dạy học ở trình độ cao hơn",
+        "Dạy học thúc đẩy trí tuệ phát triển và phải tính đến trình độ hiện có của học sinh",
         "Dạy học và phát triển trí tuệ là hai quá trình diễn ra hoàn toàn độc lập",
-        "Phát triển trí tuệ có trước rồi mới dạy học được",
+        "Phải đợi trí tuệ phát triển đến mức cần thiết rồi dạy học mới có thể tác động",
         "Dạy học không ảnh hưởng gì đến phát triển trí tuệ"
     ],
     "answer": 0
@@ -5587,26 +5587,26 @@ const questions = [
   },
   {
     "id": 510,
-    "question": "Theo Luật Giáo dục 2019, quy định nào sau đây thuộc về nhiệm vụ chung của nhà giáo?",
+    "question": "Theo Điều 69 của Luật Giáo dục 2019 ở bản ban đầu, quy định nào sau đây thuộc nhiệm vụ chung của nhà giáo?",
     "options": [
-      "Được hợp đồng thỉnh giảng tại các cơ sở nghiên cứu khoa học",
-      "Giữ gìn phẩm chất, uy tín, danh dự của nhà giáo, tôn trọng nhân cách của người học",
-      "Được hưởng tiền lương và chế độ phụ cấp ưu đãi",
-      "Được nghỉ hè, nghỉ Tết âm lịch theo quy định"
+        "Được hợp đồng thỉnh giảng tại các cơ sở nghiên cứu khoa học",
+        "Giữ gìn phẩm chất, uy tín, danh dự của nhà giáo, tôn trọng nhân cách của người học",
+        "Được hưởng tiền lương và chế độ phụ cấp ưu đãi",
+        "Được nghỉ hè, nghỉ Tết âm lịch theo quy định"
     ],
     "answer": 1
-  },
+},
   {
     "id": 511,
-    "question": "Quyền hạn nào sau đây của nhà giáo được quy định trong Luật Giáo dục 2019?",
+    "question": "Quyền nào sau đây của nhà giáo được nêu ở Điều 70 của Luật Giáo dục 2019 trong bản ban đầu?",
     "options": [
-      "Thực hiện đầy đủ và có chất lượng chương trình giáo dục",
-      "Được giảng dạy theo chuyên ngành đào tạo",
-      "Gương mẫu thực hiện nghĩa vụ công dân",
-      "Không ngừng học tập, rèn luyện nâng cao trình độ"
+        "Thực hiện đầy đủ và có chất lượng chương trình giáo dục",
+        "Được giảng dạy theo chuyên ngành đào tạo",
+        "Gương mẫu thực hiện nghĩa vụ công dân",
+        "Không ngừng học tập, rèn luyện nâng cao trình độ"
     ],
     "answer": 1
-  },
+},
   {
     "id": 512,
     "question": "Cố Thủ tướng Phạm Văn Đồng đã đánh giá như thế nào về tính sáng tạo của nghề dạy học?",
@@ -5697,15 +5697,15 @@ const questions = [
   },
   {
     "id": 520,
-    "question": "Theo chương trình giáo dục hiện nay, nhóm năng lực nghề nghiệp của người giáo viên phổ thông gồm bao nhiêu nhóm năng lực chính?",
+    "question": "Theo cách phân loại ở mục 1.2.1 của giáo trình, năng lực nghề nghiệp của giáo viên phổ thông được chia thành bao nhiêu nhóm?",
     "options": [
-      "3 nhóm",
-      "5 nhóm",
-      "7 nhóm",
-      "10 nhóm"
+        "3 nhóm",
+        "5 nhóm",
+        "7 nhóm",
+        "10 nhóm"
     ],
     "answer": 1
-  },
+},
   {
     "id": 521,
     "question": "Nhóm năng lực nào sau đây KHÔNG thuộc 5 nhóm năng lực nghề nghiệp của người giáo viên phổ thông?",
@@ -5765,13 +5765,13 @@ const questions = [
     "id": 526,
     "question": "Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông được quy định tại văn bản pháp quy nào của Bộ GD&ĐT?",
     "options": [
-      "Thông tư số 27/2020/TT-BGDĐT",
-      "Thông tư số 20/2018/TT-BGDĐT",
-      "Thông tư số 22/2021/TT-BGDĐT",
-      "Thông tư số 32/2018/TT-BGDĐT"
+        "Thông tư số 27/2020/TT-BGDĐT",
+        "Thông tư số 30/2026/TT-BGDĐT",
+        "Thông tư số 22/2021/TT-BGDĐT",
+        "Thông tư số 32/2018/TT-BGDĐT"
     ],
     "answer": 1
-  },
+},
   {
     "id": 527,
     "question": "Khung Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông (Thông tư 20/2018/TT-BGDĐT) bao gồm bao nhiêu tiêu chuẩn và tiêu chí?",
@@ -5796,70 +5796,70 @@ const questions = [
   },
   {
     "id": 529,
-    "question": "Tiêu chuẩn 1 \"Phẩm chất nhà giáo\" gồm những tiêu chí cụ thể nào?",
+    "question": "Theo khung ban hành kèm Thông tư 20/2018/TT-BGDĐT, tiêu chuẩn 1 \"Phẩm chất nhà giáo\" gồm những tiêu chí cụ thể nào?",
     "options": [
-      "Tiêu chí Đạo đức nhà giáo và Tiêu chí Phong cách nhà giáo",
-      "Tiêu chí Tư vấn và Tiêu chí Hỗ trợ học sinh",
-      "Tiêu chí Văn hóa nhà trường và Tiêu chí An toàn trường học",
-      "Tiêu chí Sử dụng ngoại ngữ và Tiêu chí CNTT"
+        "Tiêu chí Đạo đức nhà giáo và Tiêu chí Phong cách nhà giáo",
+        "Tiêu chí Tư vấn và Tiêu chí Hỗ trợ học sinh",
+        "Tiêu chí Văn hóa nhà trường và Tiêu chí An toàn trường học",
+        "Tiêu chí Sử dụng ngoại ngữ và Tiêu chí CNTT"
     ],
     "answer": 0
-  },
+},
   {
     "id": 530,
-    "question": "Các tiêu chí \"Xây dựng kế hoạch dạy học và giáo dục\", \"Sử dụng PPDH&GD\", \"Kiểm tra đánh giá\" thuộc Tiêu chuẩn nào trong Chuẩn nghề nghiệp giáo viên?",
+    "question": "Theo khung ban hành kèm Thông tư 20/2018/TT-BGDĐT, các tiêu chí \"Xây dựng kế hoạch dạy học và giáo dục\", \"Sử dụng PPDH&GD\", \"Kiểm tra đánh giá\" thuộc Tiêu chuẩn nào trong Chuẩn nghề nghiệp giáo viên?",
     "options": [
-      "Tiêu chuẩn 1: Phẩm chất nhà giáo",
-      "Tiêu chuẩn 2: Phát triển chuyên môn, nghiệp vụ",
-      "Tiêu chuẩn 3: Xây dựng môi trường giáo dục",
-      "Tiêu chuẩn 4: Phát triển mối quan hệ xã hội"
+        "Tiêu chuẩn 1: Phẩm chất nhà giáo",
+        "Tiêu chuẩn 2: Phát triển chuyên môn, nghiệp vụ",
+        "Tiêu chuẩn 3: Xây dựng môi trường giáo dục",
+        "Tiêu chuẩn 4: Phát triển mối quan hệ xã hội"
     ],
     "answer": 1
-  },
+},
   {
     "id": 531,
-    "question": "Tiêu chuẩn 3 trong Chuẩn nghề nghiệp giáo viên có tên gọi là gì?",
+    "question": "Theo khung ban hành kèm Thông tư 20/2018/TT-BGDĐT, tiêu chuẩn 3 trong Chuẩn nghề nghiệp giáo viên có tên gọi là gì?",
     "options": [
-      "Phát triển chuyên môn, nghiệp vụ",
-      "Xây dựng môi trường giáo dục",
-      "Phẩm chất nhà giáo",
-      "Sử dụng công nghệ thông tin"
+        "Phát triển chuyên môn, nghiệp vụ",
+        "Xây dựng môi trường giáo dục",
+        "Phẩm chất nhà giáo",
+        "Sử dụng công nghệ thông tin"
     ],
     "answer": 1
-  },
+},
   {
     "id": 532,
-    "question": "Tiêu chuẩn 3 \"Xây dựng môi trường giáo dục\" bao gồm các tiêu chí nào sau đây?",
+    "question": "Theo khung ban hành kèm Thông tư 20/2018/TT-BGDĐT, tiêu chuẩn 3 \"Xây dựng môi trường giáo dục\" bao gồm các tiêu chí nào sau đây?",
     "options": [
-      "Tiêu chí Đạo đức nhà giáo, Tiêu chí Phong cách nhà giáo",
-      "Tiêu chí Văn hóa nhà trường, Tiêu chí Quyền dân chủ, Tiêu chí Trường học an toàn phòng chống bạo lực học đường",
-      "Tiêu chí Tạo dựng mối quan hệ hợp tác với cha mẹ học sinh",
-      "Tiêu chí Ứng dụng công nghệ thông tin"
+        "Tiêu chí Đạo đức nhà giáo, Tiêu chí Phong cách nhà giáo",
+        "Tiêu chí Văn hóa nhà trường, Tiêu chí Quyền dân chủ, Tiêu chí Trường học an toàn phòng chống bạo lực học đường",
+        "Tiêu chí Tạo dựng mối quan hệ hợp tác với cha mẹ học sinh",
+        "Tiêu chí Ứng dụng công nghệ thông tin"
     ],
     "answer": 1
-  },
+},
   {
     "id": 533,
-    "question": "Tiêu chuẩn 4 \"Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội\" gồm bao nhiêu tiêu chí?",
+    "question": "Theo khung ban hành kèm Thông tư 20/2018/TT-BGDĐT, tiêu chuẩn 4 \"Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội\" gồm bao nhiêu tiêu chí?",
     "options": [
-      "2 tiêu chí",
-      "3 tiêu chí (TC11, TC12, TC13)",
-      "4 tiêu chí",
-      "5 tiêu chí"
+        "2 tiêu chí",
+        "3 tiêu chí (TC11, TC12, TC13)",
+        "4 tiêu chí",
+        "5 tiêu chí"
     ],
     "answer": 1
-  },
+},
   {
     "id": 534,
-    "question": "Tiêu chuẩn 5 trong Chuẩn nghề nghiệp giáo viên quy định về nội dung gì?",
+    "question": "Theo khung ban hành kèm Thông tư 20/2018/TT-BGDĐT, tiêu chuẩn 5 trong Chuẩn nghề nghiệp giáo viên quy định về nội dung gì?",
     "options": [
-      "Phát triển chuyên môn bản thân",
-      "Sử dụng ngoại ngữ hoặc tiếng dân tộc, ứng dụng công nghệ thông tin, khai thác và sử dụng thiết bị công nghệ",
-      "Xây dựng môi trường giáo dục an toàn",
-      "Đạo đức và phong cách nhà giáo"
+        "Phát triển chuyên môn bản thân",
+        "Ngoại ngữ hoặc tiếng dân tộc và ứng dụng công nghệ trong giáo dục",
+        "Xây dựng văn hóa nhà trường và bảo đảm an toàn cho học sinh",
+        "Đạo đức và phong cách nhà giáo"
     ],
     "answer": 1
-  },
+},
   {
     "id": 535,
     "question": "Khái niệm \"Phát triển nghề nghiệp giáo viên\" được hiểu như thế nào?",
@@ -5919,13 +5919,13 @@ const questions = [
     "id": 540,
     "question": "Ứng dụng công nghệ thông tin trong bồi dưỡng, tập huấn qua mạng mang lại ưu điểm nổi bật nào cho giáo viên?",
     "options": [
-      "Bỏ qua các yêu cầu chuyên môn",
-      "Linh hoạt về thời gian, không gian, khai thác nguồn học liệu số phong phú và tăng cường kết nối",
-      "Không cần đánh giá kết quả",
-      "Giảm yêu cầu về phẩm chất đạo đức"
+        "Bỏ qua các yêu cầu chuyên môn",
+        "Tiếp cận nhiều nguồn học liệu số và trao đổi chuyên môn qua mạng",
+        "Không cần đánh giá kết quả",
+        "Giảm yêu cầu về phẩm chất đạo đức"
     ],
     "answer": 1
-  },
+},
   {
     "id": 541,
     "question": "Học liệu số phục vụ phát triển nghề nghiệp giáo viên bao gồm những dạng nào?",
@@ -5939,15 +5939,15 @@ const questions = [
   },
   {
     "id": 542,
-    "question": "Nhà sư phạm A.F. Đixtecvec đánh giá mức độ cao nhất của người giáo viên giỏi ở điểm nào?",
+    "question": "Theo A. F. Đixtecvec, điều gì phân biệt người giáo viên giỏi với người giáo viên bình thường?",
     "options": [
-      "Truyền thụ toàn bộ kiến thức trong sách",
-      "Biết dạy cho trò đi tìm chân lý",
-      "Yêu cầu học sinh học thuộc lòng bài giảng",
-      "Duy trì kỷ luật nghiêm khắc"
+        "Truyền thụ toàn bộ kiến thức trong sách",
+        "Biết dạy cho trò đi tìm chân lý",
+        "Yêu cầu học sinh học thuộc lòng bài giảng",
+        "Duy trì kỷ luật nghiêm khắc"
     ],
     "answer": 1
-  },
+},
   {
     "id": 543,
     "question": "Đặc điểm \"Mục đích của hoạt động sư phạm\" chịu sự quy định và vận động theo yếu tố nào?",
@@ -6005,15 +6005,15 @@ const questions = [
   },
   {
     "id": 548,
-    "question": "Trong 15 tiêu chí của Chuẩn nghề nghiệp giáo viên, tiêu chí nào quy định về việc \"Tư vấn và hỗ trợ học sinh\"?",
+    "question": "Theo hệ thống 15 tiêu chí của Thông tư 20/2018/TT-BGDĐT, nội dung “Tư vấn và hỗ trợ học sinh” thuộc tiêu chí nào?",
     "options": [
-      "Tiêu chí 1",
-      "Tiêu chí 7",
-      "Tiêu chí 10",
-      "Tiêu chí 15"
+        "Tiêu chí 1",
+        "Tiêu chí 7",
+        "Tiêu chí 10",
+        "Tiêu chí 15"
     ],
     "answer": 1
-  },
+},
   {
     "id": 549,
     "question": "Định hướng \"kết nối, hợp tác, chia sẻ và hỗ trợ đồng nghiệp\" trong phát triển nghề nghiệp bao gồm mô hình nào đang phổ biến hiện nay?",
@@ -6027,15 +6027,15 @@ const questions = [
   },
   {
     "id": 550,
-    "question": "Ý nghĩa lớn nhất của việc phát triển nghề nghiệp liên tục đối với người giáo viên phổ thông là gì?",
+    "question": "Việc phát triển nghề nghiệp liên tục có ý nghĩa gì đối với người giáo viên phổ thông?",
     "options": [
-      "Tăng thu nhập từ dạy thêm",
-      "Gia tăng khả năng thích ứng của bản thân với những thay đổi trong lao động nghề nghiệp, giữ vững vai trò chủ đạo và góp phần thực hiện mục tiêu giáo dục",
-      "Được giảm bớt trách nhiệm giảng dạy",
-      "Đạt vị trí quản lý hành chính"
+        "Tăng thu nhập từ dạy thêm",
+        "Thích ứng với yêu cầu nghề và góp phần thực hiện mục tiêu giáo dục",
+        "Giảm trách nhiệm hướng dẫn, theo dõi tiến bộ của học sinh",
+        "Đạt vị trí quản lý hành chính"
     ],
     "answer": 1
-  },  
+},  
   {
     "id": 551,
     "question": "Đặc trưng cơ bản nhất thể hiện bản chất của giáo dục với tư cách là một hiện tượng xã hội đặc biệt là gì?",
@@ -6093,15 +6093,15 @@ const questions = [
   },
   {
     "id": 556,
-    "question": "Trong xã hội có giai cấp đối kháng, tính giai cấp của giáo dục thể hiện tập trung nhất ở yếu tố nào?",
+    "question": "Trong xã hội có giai cấp đối kháng, yếu tố nào thể hiện trực tiếp việc giai cấp cầm quyền muốn giáo dục đào tạo con người theo hình mẫu nào?",
     "options": [
-      "Phương tiện dạy học",
-      "Mục đích giáo dục",
-      "Môi trường tự nhiên",
-      "Tâm lý lứa tuổi học sinh"
+        "Phương tiện dạy học",
+        "Mục đích giáo dục",
+        "Môi trường tự nhiên",
+        "Tâm lý lứa tuổi học sinh"
     ],
     "answer": 1
-  },
+},
   {
     "id": 557,
     "question": "Nền giáo dục xã hội chủ nghĩa ở Việt Nam mang tính chất cốt lõi nào dưới đây?",
@@ -6115,15 +6115,15 @@ const questions = [
   },
   {
     "id": 558,
-    "question": "Điểm khác biệt căn bản giữa hiện tượng giáo dục ở con người và sự truyền chăn/bắt chước ở động vật là gì?",
+    "question": "Đặc điểm nào xác định giáo dục ở con người khi phân biệt với việc con non bắt chước đồng loại?",
     "options": [
-      "Con người học tập qua phản xạ không điều kiện",
-      "Động vật có ngôn ngữ tư duy phát triển hơn",
-      "Động vật truyền thụ kinh nghiệm bằng hoạt động có mục đích",
-      "Giáo dục ở con người là hoạt động có ý thức, có mục đích và mang tính xã hội"
+        "Con người học tập qua phản xạ không điều kiện",
+        "Động vật có ngôn ngữ tư duy phát triển hơn",
+        "Động vật truyền thụ kinh nghiệm bằng hoạt động có mục đích",
+        "Giáo dục ở con người là hoạt động có ý thức, có mục đích và mang tính xã hội"
     ],
     "answer": 3
-  },
+},
   {
     "id": 559,
     "question": "Khi xã hội chuyển từ hình thái kinh tế – xã hội này sang hình thái kinh tế – xã hội khác thì nền giáo dục tương ứng sẽ:",
@@ -6139,13 +6139,13 @@ const questions = [
     "id": 560,
     "question": "Hiện tượng \"mèo dạy con bắt chuột\" KHÔNG PHẢI là hiện tượng giáo dục vì:",
     "options": [
-      "Mèo không có khả năng di chuyển linh hoạt",
-      "Đây là hành vi mang tính bản năng sinh học, không có ý thức và mục đích xã hội",
-      "Mèo không sống trong môi trường nhà trường",
-      "Mèo không có hệ thần kinh"
+        "Mèo không có khả năng di chuyển linh hoạt",
+        "Thiếu sự chuyển giao kinh nghiệm lịch sử – xã hội giữa người với người",
+        "Việc học diễn ra bên ngoài một cơ sở giáo dục có tổ chức",
+        "Mèo không có hệ thần kinh"
     ],
     "answer": 1
-  },
+},
   {
     "id": 561,
     "question": "Chức năng nào của giáo dục thể hiện sự tái sản xuất sức lao động xã hội và đào tạo lực lượng lao động?",
@@ -6172,13 +6172,13 @@ const questions = [
     "id": 563,
     "question": "Theo lý thuyết kinh tế hiện đại, trong các nguồn vốn (tài nguyên, sản xuất, khoa học – công nghệ, nhân lực), nguồn vốn nào được coi là quan trọng nhất?",
     "options": [
-      "Vốn nhân lực (vì giữ vai trò chủ thể quyết định hiệu quả các nguồn vốn khác)",
-      "Vốn tài nguyên thiên nhiên",
-      "Vốn sản xuất vật chất thuần túy",
-      "Vốn vay từ các tổ chức tài chính quốc tế"
+        "Vốn nhân lực",
+        "Vốn tài nguyên thiên nhiên",
+        "Vốn sản xuất vật chất thuần túy",
+        "Vốn khoa học – công nghệ"
     ],
     "answer": 0
-  },
+},
   {
     "id": 564,
     "question": "Chức năng chính trị – tư tưởng của giáo dục thể hiện ở nội dung nào sau đây?",
@@ -6247,15 +6247,15 @@ const questions = [
   },
   {
     "id": 570,
-    "question": "Trong nền kinh tế tri thức hiện đại, yếu tố nào đóng vai trò quyết định tốc độ tăng trưởng kinh tế?",
+    "question": "Trong các yếu tố sau, yếu tố nào chi phối khả năng khai thác và sử dụng các nguồn lực khác của nền kinh tế?",
     "options": [
-      "Số lượng tài nguyên khoáng sản thô",
-      "Số lượng lao động phổ thông chưa qua đào tạo",
-      "Mức độ ô nhiễm môi trường",
-      "Chất lượng nguồn nhân lực (trình độ thể lực, trí lực và tâm lực)"
+        "Số lượng tài nguyên khoáng sản thô",
+        "Số lượng lao động phổ thông chưa qua đào tạo",
+        "Mức độ ô nhiễm môi trường",
+        "Chất lượng nguồn nhân lực (trình độ thể lực, trí lực và tâm lực)"
     ],
     "answer": 3
-  },
+},
   {
     "id": 571,
     "question": "Theo quan điểm duy vật biện chứng, sự hình thành và phát triển nhân cách chịu tác động của mấy nhóm yếu tố chính?",
@@ -6302,15 +6302,15 @@ const questions = [
   },
   {
     "id": 575,
-    "question": "Yếu tố nào giữ vai trò quyết định trực tiếp đối với sự phát triển nhân cách cá nhân?",
+    "question": "Yếu tố nào thể hiện vai trò của chính cá nhân trong việc chuyển tác động giáo dục thành phẩm chất và năng lực của mình?",
     "options": [
-      "Hoạt động và giao lưu cá nhân (tính tích cực cá nhân)",
-      "Yếu tố di truyền từ cha mẹ",
-      "Điều kiện thời tiết khí hậu",
-      "Sự hoàn toàn thụ động tiếp nhận"
+        "Hoạt động và giao lưu cá nhân (tính tích cực cá nhân)",
+        "Yếu tố di truyền từ cha mẹ",
+        "Điều kiện thời tiết khí hậu",
+        "Sự hoàn toàn thụ động tiếp nhận"
     ],
     "answer": 0
-  },
+},
   {
     "id": 576,
     "question": "Vai trò chủ đạo của giáo dục đối với sự phát triển nhân cách thể hiện ở điểm nào sau đây?",
@@ -6379,15 +6379,15 @@ const questions = [
   },
   {
     "id": 582,
-    "question": "Nhà giáo dục vĩ đại nào được coi là người đặt nền móng cho Giáo dục học trở thành một khoa học độc lập với tác phẩm \"Phép giảng dạy vĩ đại\" (1632)?",
+    "question": "Nhà giáo dục nào được giáo trình gắn với việc Giáo dục học tách khỏi Triết học và với tác phẩm “Phép giảng dạy vĩ đại”?",
     "options": [
-      "J.J. Rousseau",
-      "K.D. Usinxki",
-      "A.S. Macarencô",
-      "J.A. Cômenxki (Comenius)"
+        "J.J. Rousseau",
+        "K.D. Usinxki",
+        "A.S. Macarencô",
+        "J.A. Cômenxki (Comenius)"
     ],
     "answer": 3
-  },
+},
   {
     "id": 583,
     "question": "Khoa học nào được xem là cơ sở phương pháp luận Mác-xít của Giáo dục học?",
@@ -6403,13 +6403,13 @@ const questions = [
     "id": 584,
     "question": "Đối tượng nghiên cứu tổng quát của Giáo dục học là gì?",
     "options": [
-      "Quy luật vận động của hệ mặt trời",
-      "Hiện tượng giáo dục – hoạt động giáo dục tổng thể nhằm hình thành và phát triển nhân cách",
-      "Cơ chế co bóp của cơ tim",
-      "Quá trình biến đổi của thị trường chứng khoán"
+        "Quy luật vận động của hệ mặt trời",
+        "Hiện tượng giáo dục trong xã hội loài người",
+        "Cơ chế co bóp của cơ tim",
+        "Quá trình biến đổi của thị trường chứng khoán"
     ],
     "answer": 1
-  },
+},
   {
     "id": 585,
     "question": "Mối quan hệ giữa nhà giáo dục và người được giáo dục trong hoạt động giáo dục có bản chất là:",
@@ -6445,26 +6445,26 @@ const questions = [
   },
   {
     "id": 588,
-    "question": "Hoạt động giáo dục tổng thể trong nhà trường phổ thông bao gồm hai hệ thống vi mô bộ phận nào thống nhất với nhau?",
+    "question": "Theo cách chia thành hai hệ thống bộ phận ở mục 2.2.2 của giáo trình, hoạt động giáo dục tổng thể gồm những hoạt động nào?",
     "options": [
-      "Hoạt động kinh doanh và hoạt động quản lý",
-      "Hoạt động dạy học và các hoạt động giáo dục / trải nghiệm",
-      "Hoạt động xây dựng cơ sở vật chất và hoạt động bảo vệ",
-      "Hoạt động thể thao đơn thuần và hoạt động nghỉ ngơi"
+        "Hoạt động kinh doanh và hoạt động quản lý",
+        "Hoạt động dạy học và các hoạt động giáo dục khác",
+        "Hoạt động xây dựng cơ sở vật chất và hoạt động bảo vệ",
+        "Hoạt động thể thao đơn thuần và hoạt động nghỉ ngơi"
     ],
     "answer": 1
-  },
+},
   {
     "id": 589,
     "question": "Theo Luật Giáo dục 2019, mục đích giáo dục Việt Nam trên bình diện xã hội bao gồm 3 mục tiêu cốt lõi là:",
     "options": [
-      "Tăng trưởng kinh tế, mở rộng lãnh thổ, phát triển công nghiệp",
-      "Phổ cập đại học, xuất khẩu lao động, giảm tỷ lệ sinh",
-      "Nâng cao dân trí, đào tạo nhân lực, bồi dưỡng nhân tài",
-      "Hiện đại hóa quân đội, số hóa dữ liệu, phát triển du lịch"
+        "Tăng trưởng kinh tế, mở rộng lãnh thổ, phát triển công nghiệp",
+        "Phổ cập đại học, xuất khẩu lao động, giảm tỷ lệ sinh",
+        "Nâng cao dân trí, phát triển nguồn nhân lực, bồi dưỡng nhân tài",
+        "Hiện đại hóa quân đội, số hóa dữ liệu, phát triển du lịch"
     ],
     "answer": 2
-  },
+},
   {
     "id": 590,
     "question": "Mặt bằng \"dân trí\" của một quốc gia thường được đo lường cụ thể bằng chỉ số nào?",
@@ -6478,15 +6478,15 @@ const questions = [
   },
   {
     "id": 591,
-    "question": "\"Nhân tài\" có cấu trúc phát triển gồm 4 tầng từ thấp đến cao là:",
+    "question": "Theo giáo trình, tài có cấu trúc gồm bốn tầng. Thứ tự từ thấp đến cao là gì?",
     "options": [
-      "Khiếu (năng khiếu) → Năng lực → Tài năng → Thiên tài",
-      "Học vấn → Bằng cấp → Địa vị → Quyền lực",
-      "Tri thức → Kỹ năng → Kỹ xảo → Thói quen",
-      "Cảm xúc → Lý trí → Ý chí → Hành vi"
+        "Khiếu (năng khiếu) → Năng lực → Tài năng → Thiên tài",
+        "Học vấn → Bằng cấp → Địa vị → Quyền lực",
+        "Tri thức → Kỹ năng → Kỹ xảo → Thói quen",
+        "Cảm xúc → Lý trí → Ý chí → Hành vi"
     ],
     "answer": 0
-  },
+},
   {
     "id": 592,
     "question": "Theo Chương trình GDPT 2018, hệ thống 5 phẩm chất chủ yếu cần hình thành cho học sinh phổ thông gồm:",
@@ -6522,15 +6522,15 @@ const questions = [
   },
   {
     "id": 595,
-    "question": "Sự phân luồng trong giáo dục phổ thông theo Luật Giáo dục 2019 chia làm 2 giai đoạn chính là:",
+    "question": "Theo khoản 3 Điều 28 Luật Giáo dục 2019, giáo dục phổ thông được chia thành hai giai đoạn nào?",
     "options": [
-      "Giai đoạn giáo dục cơ bản (Lớp 1-9) và Giai đoạn giáo dục định hướng nghề nghiệp (Lớp 10-12)",
-      "Giai đoạn mầm non và Giai đoạn tiểu học",
-      "Giai đoạn học lý thuyết và Giai đoạn thực hành",
-      "Giai đoạn trong nhà trường và Giai đoạn ngoài nhà trường"
+        "Giai đoạn giáo dục cơ bản (Lớp 1-9) và Giai đoạn giáo dục định hướng nghề nghiệp (Lớp 10-12)",
+        "Giai đoạn mầm non và Giai đoạn tiểu học",
+        "Giai đoạn học lý thuyết và Giai đoạn thực hành",
+        "Giai đoạn trong nhà trường và Giai đoạn ngoài nhà trường"
     ],
     "answer": 0
-  },
+},
   {
     "id": 596,
     "question": "Nguyên lý giáo dục của Việt Nam được quy định tại Điều 3 Luật Giáo dục 2019 gồm những mệnh đề nào?",
