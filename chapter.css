@@ -1,187 +1,84 @@
-:root {
-  color-scheme: light dark;
-  --paper: #fff;
-  --bg: #f5f5f7;
-  --ink: #1d2433;
-  --line: #c4cbd5;
-  --accent: #304fa1;
-  --wash: #eef2ff;
-  --bad: #973e27;
-  --good: #246145;
+[hidden] { display: none !important; }
+html { scroll-behavior: auto; }
+.quiz-main { width: 100%; }
+#chapter-title {
+  margin-top: 0;
+  border-bottom: 1px solid var(--divider);
+  padding-bottom: 14px;
+  font-size: 20px;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #20252f;
-    --bg: #151922;
-    --ink: #eaeef7;
-    --line: #69758b;
-    --accent: #b6caff;
-    --wash: #2c374e;
-    --bad: #ffb5a3;
-    --good: #a3e5c3;
-  }
-}
-* {
-  box-sizing: border-box;
-}
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--ink);
-  font:
-    1rem/1.6 system-ui,
-    sans-serif;
-}
-main {
-  max-width: 52rem;
-  margin: auto;
-  padding: 1rem clamp(0.8rem, 3vw, 2rem) 4rem;
-}
-a {
-  color: var(--accent);
-}
-h1 {
-  font-size: clamp(1.55rem, 4vw, 2.25rem);
-  line-height: 1.22;
-}
-article {
-  background: var(--paper);
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  margin: 1rem 0;
-  padding: clamp(0.9rem, 3vw, 1.5rem);
-  overflow-wrap: anywhere;
-}
-h2 {
-  font-size: 1rem;
-  color: var(--accent);
-  margin: 0;
-}
-fieldset {
-  min-width: 0;
-  border: 0;
-  padding: 0;
-  margin: 0.8rem 0;
-}
-legend {
-  font-weight: 600;
-}
-button,
-label.choice {
-  font: inherit;
-  color: inherit;
-  background: var(--paper);
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  padding: 0.45rem 0.7rem;
-  min-height: 44px;
-  cursor: pointer;
-}
-button:focus-visible,
-a:focus-visible,
-input:focus-visible {
-  outline: 3px solid var(--accent);
-  outline-offset: 2px;
-}
-button[aria-pressed="true"],
-.slot.active,
-.row.selected {
-  background: var(--wash);
-  border-color: var(--accent);
-}
-.slot {
-  color: var(--accent);
-  border-style: dashed;
-  margin: 0.15rem;
-  max-width: 100%;
-}
-.row {
-  display: flex;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  margin: 0.35rem 0;
-}
-.row button {
-  border: 0;
-  background: transparent;
-}
-.row .word {
-  flex: 1;
-  text-align: left;
-  cursor: grab;
-}
-.row .letter {
-  font-weight: bold;
-  border-right: 1px solid var(--line);
-  border-radius: 8px 0 0 8px;
-}
-.choice {
+.question-block { overflow-wrap: anywhere; }
+.question-text { margin: 0 0 12px; }
+.stem { white-space: pre-wrap; }
+fieldset { min-inline-size: 0; margin: 0; padding: 0; border: 0; }
+legend { max-width: 100%; padding: 0; }
+.blank-group { margin-top: 14px; }
+.blank-group legend, .multi-hint {
   display: block;
-  margin: 0.4rem 0;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
 }
-.choice input {
-  margin-right: 0.65rem;
-}
-.tools,
-nav {
-  display: flex;
-  gap: 0.5rem;
-  flex-wrap: wrap;
-}
-button:disabled {
-  opacity: 0.5;
-  cursor: default;
-}
-.right {
-  color: var(--good);
-}
-.wrong {
-  color: var(--bad);
-}
-blockquote {
-  margin: 0.6rem 0;
-  border-left: 3px solid var(--line);
-  padding-left: 0.9rem;
-  white-space: pre-wrap;
-}
-.stem {
-  white-space: pre-wrap;
-}
-summary {
+.slot, .row button, .tool { font: inherit; }
+.slot {
+  min-height: 36px;
+  max-width: 100%;
+  margin: 2px;
+  padding: 4px 10px;
+  border: 1px dashed var(--accent);
+  border-radius: 8px;
+  color: var(--accent);
+  background: var(--surface-2);
   cursor: pointer;
 }
-
-/* Keep the bank compact enough to see the passage while picking up a word. */
-fieldset:has(.row) {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
-  gap: 0.45rem;
-  align-items: stretch;
+.slot.active, .slot.drop-ready, .row:has(.word[aria-pressed="true"]) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
 }
-fieldset:has(.row) > button {
-  grid-column: 1/-1;
-  justify-self: start;
-}
+.row.option { display: flex; align-items: stretch; padding: 0; }
 .row {
-  margin: 0;
-  align-items: center;
-  background: var(--paper);
-  border-radius: 12px;
   -webkit-touch-callout: none;
   -webkit-user-select: none;
   user-select: none;
 }
-.row .word {
-  min-width: 0;
-  overflow-wrap: anywhere;
-  padding-left: 0.25rem;
-}
+.row button { border: 0; background: transparent; color: inherit; min-height: 46px; }
 .row .letter {
-  border: 0;
-  border-radius: 10px;
+  flex: 0 0 48px;
+  border-inline-end: 1px solid var(--divider);
   color: var(--accent);
-  min-width: 44px;
+  font-weight: 600;
+  cursor: pointer;
 }
+.row .word {
+  flex: 1;
+  min-width: 0;
+  text-align: start;
+  padding: 9px 12px;
+  overflow-wrap: anywhere;
+  cursor: grab;
+}
+.option:has(input:checked) { background: var(--accent-soft); border-color: var(--accent); }
+.tools { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.tool {
+  min-height: 36px;
+  padding: 5px 12px;
+  color: var(--text-secondary);
+  background: transparent;
+  border: 1px solid var(--divider);
+  border-radius: 999px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.tool:disabled { opacity: .5; cursor: default; }
+.right { color: var(--success); }
+.wrong { color: var(--danger); }
+summary { cursor: pointer; color: var(--accent); }
+blockquote { margin: 10px 0; border-left: 3px solid var(--divider); padding-left: 12px; white-space: pre-wrap; }
+#back-link { color: var(--accent); }
+.btn-exit-sidebar { display: block; text-decoration: none; text-align: center; }
+.mobile-layout .question-block { scroll-margin-top: 58px; }
+.mobile-layout .container { padding-bottom: 70px; }
 .row.lifted {
   opacity: 0.45;
   border-style: dashed;
@@ -189,12 +86,12 @@ fieldset:has(.row) > button {
 .slot.drop-ready {
   outline: 2px dashed var(--accent);
   outline-offset: 2px;
-  background: var(--wash);
+  background: var(--accent-soft);
 }
 .slot.drop-over {
   outline-style: solid;
   background: var(--accent);
-  color: var(--paper);
+  color: var(--surface);
 }
 .drag-preview {
   position: fixed;
@@ -209,8 +106,8 @@ fieldset:has(.row) > button {
   padding: 0.47rem 0.85rem 0.47rem 0.55rem;
   border: 1px solid var(--accent);
   border-radius: 12px;
-  color: var(--ink);
-  background: var(--paper);
+  color: var(--text-primary);
+  background: var(--surface);
   box-shadow: 0 8px 24px rgb(16 25 51 / 24%);
   font-weight: 600;
   line-height: 1.35;
@@ -219,7 +116,7 @@ fieldset:has(.row) > button {
 }
 .drag-badge {
   border-radius: 6px;
-  background: var(--wash);
+  background: var(--accent-soft);
   color: var(--accent);
   padding: 0.17rem 0.45rem;
 }

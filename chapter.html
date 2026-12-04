@@ -1,21 +1,50 @@
 <!doctype html>
 <html lang="vi">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Ôn chương · Giáo dục học</title>
-    <link rel="stylesheet" href="chapter.css?v=2" />
-    <script src="chapter.js?v=2" defer></script>
-  </head>
-  <body>
-    <main>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ôn theo chương · Giáo dục học</title>
+  <link rel="stylesheet" href="exam.css?v=1">
+  <link rel="stylesheet" href="chapter.css?v=3">
+  <script src="chapter.js?v=3" defer></script>
+</head>
+<body>
+  <main class="main-wrapper">
+    <div class="container">
       <header>
-        <a href="index.html">← Danh sách đề</a>
-        <h1>Ôn chương</h1>
-        <p id="status" role="status">Đang tải bộ ôn tập…</p>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Đổi giao diện sáng/tối" title="Đổi giao diện sáng/tối">◐</button>
+        <h1>Ôn tập Giáo dục học</h1>
+        <p class="subtitle" id="description">Ôn tập theo chương</p>
+        <p class="subtitle" id="status" role="status">Đang tải bộ ôn tập…</p>
       </header>
-      <section id="paper" aria-label="Bài ôn"></section>
-      <nav id="actions" aria-label="Thao tác với bài"></nav>
-    </main>
-  </body>
+      <div class="quiz-wrapper">
+        <section class="quiz-main" aria-labelledby="chapter-title">
+          <h2 id="chapter-title">Ôn tập theo chương</h2>
+          <div id="paper"></div>
+          <div id="actions"></div>
+          <a id="back-link" href="index.html">← Danh sách đề</a>
+        </section>
+        <aside id="sidebar" class="quiz-sidebar" aria-label="Tiến độ ôn tập" hidden>
+          <div class="timer-box" role="timer" aria-label="Thời gian ôn" title="Thời gian ôn"><span aria-hidden="true">⏱</span> <span id="clock">00:00</span></div>
+          <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+          <div class="progress-label" id="progress-label"></div>
+          <div class="sidebar-label">Bảng câu hỏi</div>
+          <nav class="palette-grid" id="palette" aria-label="Đến câu hỏi"></nav>
+          <button class="btn-submit-sidebar" id="side-action" type="button">Nộp bài</button>
+          <a class="btn-exit-sidebar" href="index.html">Danh sách đề</a>
+        </aside>
+      </div>
+      <button id="open-sheet" class="mobile-palette-toggle" type="button" aria-controls="question-sheet" aria-haspopup="dialog" hidden><span aria-hidden="true">☷</span> Mục lục</button>
+      <dialog class="mobile-sheet" id="question-sheet" aria-labelledby="sheet-title">
+        <div class="mobile-sheet-content">
+          <div class="mobile-sheet-heading">
+            <h2 id="sheet-title">Mục lục câu hỏi</h2>
+            <button id="close-sheet" class="mobile-icon-button" type="button" aria-label="Đóng mục lục" autofocus>×</button>
+          </div>
+          <div id="sheet-palette"></div>
+        </div>
+      </dialog>
+    </div>
+  </main>
+</body>
 </html>

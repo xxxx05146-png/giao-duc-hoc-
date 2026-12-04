@@ -21,6 +21,7 @@ function button(text, fn, cls) {
   return b;
 }
 function save() {
+  accountTime();
   try {
     localStorage.setItem(storageKey, JSON.stringify(progress));
   } catch {
@@ -29,10 +30,12 @@ function save() {
   }
 }
 function fresh() {
+  visibleSince = null;
   progress = {
     chapter_id: chapter.chapter_id,
     revision: chapter.revision,
     answers: {},
+    elapsedMs: 0,
     submitted: false,
   };
   undo.clear();
@@ -82,7 +85,7 @@ function refresh() {
   for (const r of paper.querySelectorAll(".row")) {
     const { q, b, id } = r.dataset;
     const selected = progress.answers[q]?.[b] === id;
-    r.classList.toggle("selected", selected);
+    r.classList.toggle("picked", selected);
     r.firstChild.setAttribute("aria-pressed", String(selected));
     r.lastChild.setAttribute(
       "aria-pressed",
@@ -91,6 +94,7 @@ function refresh() {
   }
   for (const btn of paper.querySelectorAll("[data-undo]"))
     btn.disabled = !undo.get(btn.dataset.undo)?.length;
+  updateProgress();
 }
 // Delay the lift so a swipe that begins on an answer still scrolls the page.
 function installAnswerDrag(container) {
@@ -312,7 +316,7 @@ function installAnswerDrag(container) {
 installAnswerDrag(paper);
 
 function cloze(box, q) {
-  const stem = el("p", null, "stem");
+  const stem = el("p", "Câu " + q.number + ". ", "stem question-text");
   for (const part of q.stem.split(/({{b\d+}})/)) {
     if (!part.startsWith("{{")) {
       stem.append(part);
@@ -335,11 +339,12 @@ function cloze(box, q) {
     stem.append(slot);
   }
   box.append(stem);
+  const controls = el("div", null, "tools");
   for (const b of q.blanks) {
-    const group = el("fieldset");
+    const group = el("fieldset", null, "blank-group");
     group.append(el("legend", "Ô " + b.id.slice(1)));
     b.options.forEach((o, i) => {
-      const row = el("div", null, "row");
+      const row = el("div", null, "row option");
       Object.assign(row.dataset, { q: q.id, b: b.id, id: o.id });
       const letter = button("ABCD"[i], () => mark(q, b, o.id), "letter");
       letter.setAttribute(
@@ -363,7 +368,7 @@ function cloze(box, q) {
       row.append(letter, word);
       group.append(row);
     });
-    group.append(button("Xóa ô " + b.id.slice(1), () => mark(q, b, null)));
+    controls.append(button("Xóa ô " + b.id.slice(1), () => mark(q, b, null), "tool"));
     box.append(group);
   }
   const back = button("Hoàn tác", () => {
@@ -376,14 +381,16 @@ function cloze(box, q) {
     }
   });
   back.dataset.undo = q.id;
-  box.append(back);
+  back.className = "tool";
+  controls.append(back);
+  box.append(controls);
 }
 function choices(box, q) {
   const group = el("fieldset");
-  group.append(el("legend", q.stem));
-  if (q.type === "multi") group.append(el("small", "Chọn tất cả đáp án đúng."));
+  group.append(el("legend", "Câu " + q.number + ". " + q.stem, "question-text"));
+  if (q.type === "multi") group.append(el("small", "Chọn tất cả đáp án đúng.", "multi-hint"));
   q.options.forEach((o, i) => {
-    const label = el("label", null, "choice"),
+    const label = el("label", null, "option"),
       input = el("input");
     input.type = q.type === "multi" ? "checkbox" : "radio";
     input.name = q.id;
@@ -401,6 +408,7 @@ function choices(box, q) {
         (x) => x.value,
       );
       save();
+      updateProgress();
     };
     label.append(input, "ABCD"[i] + ". " + o.text);
     group.append(label);
@@ -470,41 +478,156 @@ function review(box, q) {
     box.append(d);
   }
 }
+const sidebar = document.querySelector("#sidebar");
+const palette = document.querySelector("#palette");
+const sheet = document.querySelector("#question-sheet");
+const sheetButton = document.querySelector("#open-sheet");
+const sideAction = document.querySelector("#side-action");
+const narrow = matchMedia("(max-width: 860px), (max-width: 960px) and (max-height: 540px) and (pointer: coarse)");
+let currentCard = -1;
+let visibleSince = null;
+
+function accountTime() {
+  if (visibleSince === null) return;
+  const now = Date.now();
+  progress.elapsedMs = (progress.elapsedMs || 0) + Math.max(0, now - visibleSince);
+  visibleSince = now;
+}
+function showTime() {
+  if (!progress) return;
+  const ms = (progress.elapsedMs || 0) + (visibleSince === null ? 0 : Math.max(0, Date.now() - visibleSince));
+  const seconds = Math.floor(ms / 1000);
+  document.querySelector("#clock").textContent = progress.submitted && progress.elapsedMs == null
+    ? "—" : [Math.floor(seconds / 60), seconds % 60].map(n => String(n).padStart(2, "0")).join(":");
+}
+function resumeClock() {
+  if (progress && !progress.submitted && !document.hidden && visibleSince === null) visibleSince = Date.now();
+}
+function pauseClock() {
+  if (visibleSince === null) return;
+  save();
+  visibleSince = null;
+}
+document.addEventListener("visibilitychange", () => document.hidden ? pauseClock() : resumeClock());
+window.addEventListener("pagehide", pauseClock);
+window.addEventListener("pageshow", resumeClock);
+setInterval(showTime, 1000);
+
+function syncLayout() {
+  document.body.classList.toggle("mobile-layout", narrow.matches);
+  if (narrow.matches) document.querySelector("#sheet-palette").append(palette);
+  else {
+    if (sheet.open) sheet.close();
+    sidebar.insertBefore(palette, sideAction);
+  }
+}
+sheetButton.onclick = () => sheet.showModal();
+document.querySelector("#close-sheet").onclick = () => sheet.close();
+sheet.onclick = e => { if (e.target === sheet) sheet.close(); };
+narrow.addEventListener("change", syncLayout);
+syncLayout();
+
+const themeKey = "gdh.v2.theme";
+const root = document.documentElement;
+try {
+  const theme = JSON.parse(localStorage.getItem(themeKey));
+  if (theme === "dark" || theme === "light") root.dataset.theme = theme;
+} catch {}
+document.querySelector("#theme-toggle").onclick = () => {
+  const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  root.dataset.theme = dark ? "light" : "dark";
+  try { localStorage.setItem(themeKey, JSON.stringify(root.dataset.theme)); } catch {}
+};
+
+function updateProgress() {
+  let count = 0;
+  chapter.questions.forEach((q, i) => {
+    const a = progress.answers[q.id];
+    const done = q.type === "cloze" ? q.blanks.every(b => a?.[b.id]) : Boolean(a?.length);
+    if (done) count++;
+    const nav = palette.children[i];
+    nav.classList.toggle("active", done);
+    nav.setAttribute("aria-label", "Câu " + q.number + (done ? ", đã làm" : ", chưa làm xong"));
+  });
+  document.querySelector("#progress-fill").style.width = (100 * count / chapter.questions.length) + "%";
+  document.querySelector("#progress-label").textContent = "Đã làm " + count + "/" + chapter.questions.length + " câu";
+}
+function highlight(i) {
+  if (i === currentCard) return;
+  if (currentCard >= 0) {
+    paper.children[currentCard].classList.remove("focused");
+    const previous = palette.children[currentCard];
+    previous.classList.remove("current-view");
+    previous.removeAttribute("aria-current");
+  }
+  currentCard = i;
+  paper.children[i].classList.add("focused");
+  palette.children[i].classList.add("current-view");
+  palette.children[i].setAttribute("aria-current", "true");
+}
+function trackScroll() {
+  const cards = paper.children;
+  if (!cards.length) return;
+  const threshold = Math.max(80, innerHeight * 0.25);
+  let lo = 0, hi = cards.length - 1;
+  while (lo < hi) {
+    const mid = Math.ceil((lo + hi) / 2);
+    if (cards[mid].getBoundingClientRect().top <= threshold) lo = mid;
+    else hi = mid - 1;
+  }
+  highlight(lo);
+}
+window.addEventListener("scroll", trackScroll, {passive: true});
+function submitOrRestart() {
+  if (progress.submitted) {
+    if (!confirm("Bắt đầu lại chương này?")) return;
+    fresh();
+  } else {
+    if (!confirm("Nộp bài và xem lời giải?")) return;
+    pauseClock();
+    progress.submitted = true;
+    save();
+    draw();
+  }
+  window.scrollTo(0, 0);
+}
 function draw() {
   paper.replaceChildren();
   actions.replaceChildren();
+  palette.replaceChildren();
+  currentCard = -1;
+  sidebar.hidden = sheetButton.hidden = false;
+  document.querySelector("#back-link").hidden = true;
+  const total = chapter.questions.length;
+  document.querySelector("#description").textContent = "Ôn tập theo chương · " + total + " câu";
   statusLine.textContent = progress.submitted
-    ? "Kết quả · " + chapter.questions.filter(matches).length + "/50 điểm"
-    : "Nhấn giữ đáp án, kéo tới ô trống rồi thả. Bạn cũng có thể bấm A/B/C/D để điền ngay hoặc chạm từ rồi chạm ô.";
-  for (const q of chapter.questions) {
-    const box = el("article");
-    box.append(el("h2", "Câu " + q.number));
-    if (progress.submitted) review(box, q);
-    else if (q.type === "cloze") cloze(box, q);
+    ? "Kết quả · " + chapter.questions.filter(matches).length + "/" + total + " điểm"
+    : "Nhấn giữ và kéo từ vào ô trống, chạm từ rồi chạm ô, hoặc bấm chữ cái để điền ngay.";
+  for (const [i, q] of chapter.questions.entries()) {
+    const box = el("article", null, "question-block");
+    box.tabIndex = -1;
+    box.setAttribute("aria-label", "Câu " + q.number);
+    if (progress.submitted) {
+      box.append(el("h3", "Câu " + q.number, "question-text"));
+      review(box, q);
+    } else if (q.type === "cloze") cloze(box, q);
     else choices(box, q);
     paper.append(box);
+    palette.append(button(q.number, () => {
+      if (sheet.open) sheet.close();
+      box.focus({preventScroll: true});
+      box.scrollIntoView({block: "start"});
+      highlight(i);
+    }, "palette-item"));
   }
-  if (progress.submitted)
-    actions.append(
-      button("Làm lại chương", () => {
-        if (confirm("Bắt đầu lại chương này?")) {
-          fresh();
-          window.scrollTo(0, 0);
-        }
-      }),
-    );
-  else {
-    refresh();
-    actions.append(
-      button("Nộp bài", () => {
-        if (!confirm("Nộp bài và xem lời giải?")) return;
-        progress.submitted = true;
-        draw();
-        save();
-        window.scrollTo(0, 0);
-      }),
-    );
-  }
+  const label = progress.submitted ? "Làm lại chương" : "Nộp bài";
+  sideAction.textContent = label;
+  sideAction.onclick = submitOrRestart;
+  actions.append(button(label, submitOrRestart, "btn-submit-sidebar"));
+  refresh();
+  trackScroll();
+  resumeClock();
+  showTime();
 }
 async function json(url) {
   const r = await fetch(url, { cache: "no-cache" });
@@ -520,7 +643,7 @@ async function openChapter() {
     statusLine.textContent = "Không tìm thấy chương.";
     return;
   }
-  document.querySelector("h1").textContent =
+  document.querySelector("#chapter-title").textContent =
     "Chương " + id + " · " + entry.chapter_title;
   if (!entry.file) {
     statusLine.textContent = "Chưa có bộ ôn tập";
@@ -550,7 +673,7 @@ async function openChapter() {
       ". Bộ hiện tại là phiên bản " +
       chapter.revision +
       ". Bắt đầu lại để dùng bộ mới.";
-    actions.append(button("Bắt đầu phiên bản mới", fresh));
+    actions.append(button("Bắt đầu phiên bản mới", fresh, "btn-submit-sidebar"));
     return;
   }
   if (saved?.answers && typeof saved.answers === "object") {
