@@ -106,65 +106,6 @@ legend { max-width: 100%; padding: 0; }
 summary { cursor: pointer; color: var(--accent); }
 blockquote { margin: 10px 0; border-left: 3px solid var(--divider); padding-left: 12px; white-space: pre-wrap; }
 #back-link { display: inline-block; margin-bottom: 10px; color: var(--accent); font-size: 13px; }
-/* Keep the timer and question list independent of the scrolling paper. */
-#chapter-timer, #palette-toggle, #question-panel {
-  position: fixed;
-  z-index: 5;
-  border: 1px solid var(--divider);
-  box-shadow: 0 6px 22px rgb(0 0 0 / 18%);
-}
-#chapter-timer {
-  top: calc(12px + env(safe-area-inset-top));
-  left: calc(14px + env(safe-area-inset-left));
-  margin: 0;
-  padding: 8px 12px;
-  border-radius: 12px;
-  font-size: 16px;
-  pointer-events: none;
-}
-.has-timer .question-block { scroll-margin-top: calc(60px + env(safe-area-inset-top)); }
-
-#palette-toggle, #question-panel {
-  right: calc(14px + env(safe-area-inset-right));
-}
-#palette-toggle {
-  bottom: calc(14px + env(safe-area-inset-bottom));
-  display: grid;
-  place-items: center;
-  width: 48px;
-  height: 48px;
-  padding: 0;
-  border-radius: 50%;
-  color: var(--bg);
-  background: var(--text-primary);
-  font: 24px/1 system-ui, sans-serif;
-  cursor: pointer;
-}
-#question-panel {
-  bottom: calc(72px + env(safe-area-inset-bottom));
-  width: min(306px, calc(100% - 28px - env(safe-area-inset-right)));
-  max-height: min(450px, calc(100dvh - 136px - env(safe-area-inset-top) - env(safe-area-inset-bottom)));
-  overflow: auto;
-  overscroll-behavior: contain;
-  padding: 14px;
-  border-radius: 16px;
-  background: var(--surface-2);
-}
-#panel-title { margin: 0 0 10px; font-size: 16px; }
-#question-panel .palette-grid {
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  margin-bottom: 0;
-}
-#question-panel .palette-item { min-height: 44px; padding: 0; }
-#question-panel .palette-item.active {
-  border-color: var(--accent);
-  color: var(--text-primary);
-  background: var(--accent-soft);
-}
-
-@media (max-width: 860px) {
-  .has-timer .main-wrapper { padding-top: calc(60px + env(safe-area-inset-top)); }
-}
 .row.lifted {
   opacity: 0.45;
   border-style: dashed;

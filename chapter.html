@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ôn theo chương · Giáo dục học</title>
-  <link rel="stylesheet" href="exam.css?v=1">
-  <link rel="stylesheet" href="chapter.css?v=5">
-  <script src="chapter.js?v=5" defer></script>
+  <link rel="stylesheet" href="exam.css?v=2">
+  <link rel="stylesheet" href="quiz-tools.css?v=1">
+  <link rel="stylesheet" href="chapter.css?v=6">
+  <script src="quiz-tools.js?v=1" defer></script>
+  <script src="chapter.js?v=6" defer></script>
 </head>
 <body>
   <main class="main-wrapper">
@@ -23,14 +25,14 @@
         <div id="paper"></div>
         <div id="actions"></div>
       </section>
-      <div id="chapter-timer" class="timer-box" role="timer" aria-label="Thời gian còn lại" hidden>
+      <div id="chapter-timer" class="timer-box quiz-floating-timer" role="timer" aria-label="Thời gian còn lại" hidden>
         <span aria-hidden="true">⏳</span> <span id="clock">60:00</span>
       </div>
-      <button id="palette-toggle" type="button" aria-label="Bảng câu hỏi" title="Bảng câu hỏi" aria-controls="question-panel" aria-expanded="false" hidden>
+      <button id="palette-toggle" class="quiz-palette-toggle" type="button" aria-label="Bảng câu hỏi" title="Bảng câu hỏi" aria-controls="question-panel" aria-expanded="false" hidden>
         <span aria-hidden="true">☷</span>
       </button>
-      <section id="question-panel" aria-labelledby="panel-title" hidden>
-        <h2 id="panel-title">Bảng câu hỏi</h2>
+      <section id="question-panel" class="quiz-question-panel" aria-labelledby="panel-title" hidden>
+        <h2 id="panel-title" class="quiz-panel-title">Bảng câu hỏi</h2>
         <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
         <div class="progress-label" id="progress-label"></div>
         <nav class="palette-grid" id="palette" aria-labelledby="panel-title"></nav>

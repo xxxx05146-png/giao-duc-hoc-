@@ -486,7 +486,7 @@ function review(box, q) {
   }
 }
 const palette = document.querySelector("#palette");
-const panel = document.querySelector("#question-panel");
+const quizTools = setupQuizTools(document);
 const paletteToggle = document.querySelector("#palette-toggle");
 const timer = document.querySelector("#chapter-timer");
 const clock = document.querySelector("#clock");
@@ -527,28 +527,6 @@ document.addEventListener("visibilitychange", () => document.hidden ? pauseClock
 window.addEventListener("pagehide", pauseClock);
 window.addEventListener("pageshow", resumeClock);
 setInterval(showTime, 250);
-
-function setPanelOpen(open) {
-  panel.hidden = !open;
-  paletteToggle.setAttribute("aria-expanded", String(open));
-  paletteToggle.firstElementChild.textContent = open ? "×" : "☷";
-  if (open) {
-    const current = palette.children[currentCard] ?? palette.firstElementChild;
-    current.focus();
-  }
-}
-paletteToggle.onclick = () => setPanelOpen(panel.hidden);
-document.addEventListener("pointerdown", (event) => {
-  if (!panel.hidden && !panel.contains(event.target) && !paletteToggle.contains(event.target)) {
-    setPanelOpen(false);
-  }
-});
-document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && !panel.hidden) {
-    setPanelOpen(false);
-    paletteToggle.focus();
-  }
-});
 
 const themeKey = "gdh.v2.theme";
 const root = document.documentElement;
@@ -621,7 +599,7 @@ function draw() {
   palette.replaceChildren();
   currentCard = -1;
   jumpPosition = null;
-  setPanelOpen(false);
+  quizTools.close();
   paletteToggle.hidden = false;
   timer.hidden = progress.submitted;
   document.body.classList.toggle("has-timer", !progress.submitted);
@@ -641,7 +619,7 @@ function draw() {
     else choices(box, q);
     paper.append(box);
     palette.append(button(q.number, () => {
-      setPanelOpen(false);
+      quizTools.close();
       box.focus({preventScroll: true});
       box.scrollIntoView({block: "start"});
       jumpPosition = window.scrollY;

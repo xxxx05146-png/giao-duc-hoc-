@@ -348,6 +348,7 @@ th { background: var(--surface-2); font-weight: 600; color: var(--text-secondary
     * { transition: none !important; animation: none !important; }
 }
 </style>
+<link rel="stylesheet" href="quiz-tools.css?v=1">
 </head>
 <body>
 
@@ -400,28 +401,27 @@ th { background: var(--surface-2); font-weight: 600; color: var(--text-secondary
     </div>
 
     <!-- MÀN HÌNH LÀM BÀI -->
-    <div id="quiz-screen" class="hidden">
-        <div class="quiz-wrapper">
-            <div class="quiz-main">
-                <h2 id="exam-title" style="margin-top:0; border-bottom:1px solid var(--divider); padding-bottom:14px; font-size:20px; font-weight:700;">Đề thi</h2>
-                <div id="question-container"></div>
-            </div>
-
-            <div class="quiz-sidebar">
-                <div class="timer-box" id="timer-box">⏳ <span id="time-display">60:00</span></div>
-
-                <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
-                <div class="progress-label" id="progress-label">Đã làm 0/50 câu</div>
-
-                <div class="sidebar-label">Bảng câu hỏi</div>
-                <div id="question-palette" class="palette-grid"></div>
-
-                <div class="hint-box">⬅️ ➡️ chuyển câu · ⬆️ ⬇️ chọn đáp án<br>Bài đang làm được lưu tự động.</div>
-
-                <button class="btn-submit-sidebar" onclick="submitQuiz()">Nộp bài</button>
-                <button class="btn-exit-sidebar" onclick="exitQuiz()">Thoát và lưu lại</button>
+    <div id="quiz-screen" class="hidden has-timer">
+        <div class="quiz-main">
+            <h2 id="exam-title" style="margin-top:0; border-bottom:1px solid var(--divider); padding-bottom:14px; font-size:20px; font-weight:700;">Đề thi</h2>
+            <div id="question-container"></div>
+            <div class="quiz-end-actions">
+                <button type="button" class="btn-submit-sidebar" onclick="submitQuiz()">Nộp bài</button>
+                <button type="button" class="btn-exit-sidebar" onclick="exitQuiz()">Thoát và lưu lại</button>
             </div>
         </div>
+        <div class="timer-box quiz-floating-timer" id="timer-box" role="timer" aria-label="Thời gian còn lại">
+            <span aria-hidden="true">⏳</span> <span id="time-display">60:00</span>
+        </div>
+        <button type="button" class="quiz-palette-toggle" aria-label="Bảng câu hỏi" title="Bảng câu hỏi" aria-controls="question-panel" aria-expanded="false">
+            <span aria-hidden="true">☷</span>
+        </button>
+        <section id="question-panel" class="quiz-question-panel" aria-labelledby="panel-title" hidden>
+            <h2 id="panel-title" class="quiz-panel-title">Bảng câu hỏi</h2>
+            <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+            <div class="progress-label" id="progress-label"></div>
+            <nav id="question-palette" class="palette-grid" aria-labelledby="panel-title"></nav>
+        </section>
     </div>
 
     <!-- MÀN HÌNH KẾT QUẢ -->
@@ -466,6 +466,7 @@ th { background: var(--surface-2); font-weight: 600; color: var(--text-secondary
 
 <!-- NẠP DỮ LIỆU TỪ SCRIPT.JS HOẶC MẢNG INLINE -->
 <script src="script.js"></script>
+<script src="quiz-tools.js?v=1"></script>
 
 <script>
 "use strict";
@@ -752,6 +753,8 @@ function gradeOf(points) {
 /* ============================================================
    4. TRẠNG THÁI BÀI ĐANG LÀM
    ============================================================ */
+const quizTools = setupQuizTools(document.getElementById("quiz-screen"));
+
 const state = {
     title: "",
     questions: [],
@@ -1049,8 +1052,8 @@ function beginExam(title, rawQuestions) {
     state.index = 0;
     state.endAt = Date.now() + minutes * 60 * 1000;
 
-    renderQuiz();
     persistSession();
+    renderQuiz();
 }
 
 function resumeSession() {
@@ -1142,24 +1145,35 @@ function setCurrent(index) {
 }
 
 function scrollToQuestion(index) {
-    state.index = index;
     const block = document.getElementById("q-block-" + index);
-    if (block) block.scrollIntoView({ behavior: "smooth", block: "center" });
-    highlightCurrent(index);
+    if (!block) return;
+    if (quizTools.close()) {
+        block.tabIndex = -1;
+        block.focus({ preventScroll: true });
+    }
+    const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    block.scrollIntoView({ behavior: reduceMotion ? "instant" : "smooth", block: "start" });
+    setCurrent(index);
 }
 
 function highlightCurrent(index) {
     document.querySelectorAll(".question-block").forEach(function (el) { el.classList.remove("focused"); });
-    document.querySelectorAll(".palette-item").forEach(function (el) { el.classList.remove("current-view"); });
+    document.querySelectorAll(".palette-item.current-view").forEach(function (el) {
+        el.classList.remove("current-view");
+        el.removeAttribute("aria-current");
+    });
     const block = document.getElementById("q-block-" + index);
     if (block) block.classList.add("focused");
     const btn = document.getElementById("palette-btn-" + index);
-    if (btn) btn.classList.add("current-view");
+    if (btn) {
+        btn.classList.add("current-view");
+        btn.setAttribute("aria-current", "true");
+    }
 }
 
 function handleKeyboardInput(e) {
     const quiz = document.getElementById("quiz-screen");
-    if (!quiz || quiz.classList.contains("hidden")) return;
+    if (!quiz || quiz.classList.contains("hidden") || quizTools.isOpen) return;
 
     if (["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].indexOf(e.code) > -1) e.preventDefault();
 
@@ -1195,14 +1209,14 @@ function startTimer() {
     const display = document.getElementById("time-display");
 
     function tick() {
-        const left = Math.max(0, Math.round((state.endAt - Date.now()) / 1000));
+        const left = Math.max(0, Math.ceil((state.endAt - Date.now()) / 1000));
         const m = Math.floor(left / 60), s = left % 60;
         display.textContent = (m < 10 ? "0" + m : m) + ":" + (s < 10 ? "0" + s : s);
         box.classList.toggle("urgent", left <= 300);
         if (left <= 0) { clearInterval(state.timer); submitQuiz(true); }
     }
-    tick();
     state.timer = setInterval(tick, 1000);
+    tick();
 }
 
 /* ============================================================
@@ -1392,6 +1406,7 @@ function importData(input) {
    12. ĐIỀU HƯỚNG & GIAO DIỆN SÁNG/TỐI
    ============================================================ */
 function toggleScreen(id) {
+    quizTools.close();
     ["menu-screen", "quiz-screen", "result-screen", "history-screen"].forEach(function (s) {
         document.getElementById(s).classList.add("hidden");
     });
