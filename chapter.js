@@ -6,7 +6,6 @@ let chapter,
   progress,
   storageKey,
   pending,
-  dragged,
   active,
   undo = new Map();
 function el(tag, text, cls) {
@@ -37,7 +36,7 @@ function fresh() {
     submitted: false,
   };
   undo.clear();
-  pending = dragged = active = null;
+  pending = active = null;
   draw();
   save();
 }
@@ -93,6 +92,225 @@ function refresh() {
   for (const btn of paper.querySelectorAll("[data-undo]"))
     btn.disabled = !undo.get(btn.dataset.undo)?.length;
 }
+// Delay the lift so a swipe that begins on an answer still scrolls the page.
+function installAnswerDrag(container) {
+  const holdMs = 320;
+  let gesture = null;
+  const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+
+  function dropZone(g) {
+    const hit = document.elementFromPoint(g.x, g.y);
+    if (!hit) return null;
+    if (g.slot.contains(hit)) return g.slot;
+    // With one blank the whole passage is an unambiguous destination.
+    if (g.question.blanks.length === 1 && g.stem.contains(hit)) return g.slot;
+    return null;
+  }
+
+  function frame(g) {
+    if (gesture !== g || !g.ghost) return;
+    const edge = Math.min(68, innerHeight / 7);
+    const distance =
+      g.y < edge ? g.y - edge : Math.max(0, g.y - innerHeight + edge);
+    if (distance)
+      window.scrollBy(
+        0,
+        Math.sign(distance) * Math.min(12, Math.ceil(Math.abs(distance) / 5)),
+      );
+    const left = Math.max(
+      6,
+      Math.min(innerWidth - g.width - 6, g.x - g.anchor),
+    );
+    const top = g.y >= g.height + 20 ? g.y - g.height - 12 : g.y + 12;
+    g.ghost.style.transform = `translate3d(${left}px,${top}px,0)`;
+    g.slot.classList.toggle("drop-over", Boolean(dropZone(g)));
+    g.frame = requestAnimationFrame(() => frame(g));
+  }
+
+  function lift(g) {
+    if (gesture !== g) return;
+    const ghost = el("div", null, "drag-preview");
+    ghost.setAttribute("aria-hidden", "true");
+    ghost.append(
+      el("span", g.row.querySelector(".letter").textContent, "drag-badge"),
+      el("span", g.row.querySelector(".word").textContent),
+    );
+    document.body.append(ghost);
+    g.ghost = ghost;
+    const rect = ghost.getBoundingClientRect();
+    g.width = rect.width;
+    g.height = rect.height;
+    g.anchor = rect.width / 2;
+    g.row.classList.add("lifted");
+    g.slot.classList.add("drop-ready");
+    if (!reducedMotion.matches) {
+      if (g.input === "touch") navigator.vibrate?.(18);
+      ghost.lastChild.animate?.(
+        [
+          { transform: "translateX(-2px)" },
+          { transform: "translateX(2px)" },
+          { transform: "translateX(0)" },
+        ],
+        { duration: 120 },
+      );
+    }
+    frame(g);
+  }
+
+  function finish(accept = false) {
+    const g = gesture;
+    if (!g) return;
+    gesture = null;
+    clearTimeout(g.timer);
+    cancelAnimationFrame(g.frame);
+
+    if (!g.ghost) return;
+    const zone = accept && dropZone(g);
+    if (zone) mark(g.question, g.blank, g.row.dataset.id);
+    g.row.classList.remove("lifted");
+    g.slot.classList.remove("drop-ready", "drop-over");
+    const rect = (zone || g.row).getBoundingClientRect();
+    const ghost = g.ghost;
+    if (!reducedMotion.matches && ghost.animate) {
+      const settle = ghost.animate(
+        [
+          { transform: ghost.style.transform, opacity: 1 },
+          {
+            transform: `translate3d(${rect.left + (rect.width - g.width) / 2}px,${rect.top + (rect.height - g.height) / 2}px,0) scale(.9)`,
+            opacity: 0,
+          },
+        ],
+        { duration: 160, easing: "ease-out", fill: "forwards" },
+      );
+      settle.onfinish = settle.oncancel = () => ghost.remove();
+    } else ghost.remove();
+  }
+
+  function begin(row, input, finger, x, y) {
+    const question = chapter.questions.find((q) => q.id === row.dataset.q);
+    const blank = question.blanks.find((b) => b.id === row.dataset.b);
+    const stem = row.closest("article").querySelector(".stem");
+    const slot = [...stem.querySelectorAll(".slot")].find(
+      (s) => s.dataset.b === blank.id,
+    );
+    const g = {
+      row,
+      question,
+      blank,
+      stem,
+      slot,
+      input,
+      finger,
+      x: x,
+      y: y,
+      startX: x,
+      startY: y,
+    };
+    gesture = g;
+
+    g.timer = setTimeout(() => lift(g), holdMs);
+  }
+  let suppressClick = false;
+  container.addEventListener(
+    "click",
+    (e) => {
+      if (suppressClick && e.detail) {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+      }
+    },
+    true,
+  );
+  container.addEventListener("pointerdown", (e) => {
+    suppressClick = false;
+    if (e.pointerType !== "mouse" || e.button !== 0) return;
+    const row = e.target.closest(".row");
+    if (!row || progress.submitted) return;
+    finish();
+    begin(row, "mouse", e.pointerId, e.clientX, e.clientY);
+  });
+  window.addEventListener("pointermove", (e) => {
+    const g = gesture;
+    if (g?.input !== "mouse" || e.pointerId !== g.finger) return;
+    g.x = e.clientX;
+    g.y = e.clientY;
+    if (!g.ghost && Math.hypot(g.x - g.startX, g.y - g.startY) > 5) {
+      clearTimeout(g.timer);
+      lift(g);
+    }
+  });
+  window.addEventListener("pointerup", (e) => {
+    const g = gesture;
+    if (g?.input !== "mouse" || g.finger !== e.pointerId) return;
+    g.x = e.clientX;
+    g.y = e.clientY;
+    suppressClick = Boolean(g.ghost);
+    finish(true);
+  });
+  window.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && gesture) {
+      suppressClick = true;
+      finish();
+    }
+  });
+  container.addEventListener(
+    "touchstart",
+    (e) => {
+      finish();
+      const row = e.target.closest(".row");
+      if (!row || e.touches.length !== 1 || progress.submitted) return;
+      const t = e.changedTouches[0];
+      begin(row, "touch", t.identifier, t.clientX, t.clientY);
+    },
+    { passive: true },
+  );
+  container.addEventListener(
+    "touchmove",
+    (e) => {
+      const g = gesture;
+      if (!g) return;
+      const t = [...e.touches].find((t) => t.identifier === g.finger);
+      if (!t || e.touches.length !== 1) {
+        finish();
+        return;
+      }
+      g.x = t.clientX;
+      g.y = t.clientY;
+      if (!g.ghost) {
+        if (Math.hypot(g.x - g.startX, g.y - g.startY) > 8) finish();
+        return;
+      }
+      if (!e.cancelable) {
+        finish();
+        return;
+      }
+      e.preventDefault();
+    },
+    { passive: false },
+  );
+  container.addEventListener(
+    "touchend",
+    (e) => {
+      const g = gesture;
+      if (!g) return;
+      const t = [...e.changedTouches].find((t) => t.identifier === g.finger);
+      if (!t) return;
+      if (g.ghost && e.cancelable) e.preventDefault(); // Suppress the tap synthesized after a drop.
+      g.x = t.clientX;
+      g.y = t.clientY;
+      finish(true);
+    },
+    { passive: false },
+  );
+  container.addEventListener("contextmenu", (e) => {
+    if (gesture && gesture.row.contains(e.target)) e.preventDefault();
+  });
+  container.addEventListener("touchcancel", () => finish());
+  window.addEventListener("blur", () => finish());
+  window.addEventListener("pagehide", () => finish());
+}
+installAnswerDrag(paper);
+
 function cloze(box, q) {
   const stem = el("p", null, "stem");
   for (const part of q.stem.split(/({{b\d+}})/)) {
@@ -114,14 +332,6 @@ function cloze(box, q) {
       "slot",
     );
     Object.assign(slot.dataset, { q: q.id, b: b.id });
-    slot.ondragover = (e) => {
-      if (target(dragged, q, b)) e.preventDefault();
-    };
-    slot.ondrop = (e) => {
-      e.preventDefault();
-      if (target(dragged, q, b)) mark(q, b, dragged.id);
-      dragged = null;
-    };
     stem.append(slot);
   }
   box.append(stem);
@@ -150,15 +360,6 @@ function cloze(box, q) {
         },
         "word",
       );
-      word.draggable = true;
-      word.ondragstart = (e) => {
-        dragged = { q: q.id, b: b.id, id: o.id };
-        e.dataTransfer.setData("text/plain", o.id);
-        e.dataTransfer.effectAllowed = "copy";
-      };
-      word.ondragend = () => {
-        dragged = null;
-      };
       row.append(letter, word);
       group.append(row);
     });
@@ -274,7 +475,7 @@ function draw() {
   actions.replaceChildren();
   statusLine.textContent = progress.submitted
     ? "Kết quả · " + chapter.questions.filter(matches).length + "/50 điểm"
-    : "50 câu · Bấm chữ A/B/C/D để điền ngay, hoặc chọn từ rồi chạm ô. Bạn cũng có thể kéo từ vào ô tương ứng.";
+    : "Nhấn giữ đáp án, kéo tới ô trống rồi thả. Bạn cũng có thể bấm A/B/C/D để điền ngay hoặc chạm từ rồi chạm ô.";
   for (const q of chapter.questions) {
     const box = el("article");
     box.append(el("h2", "Câu " + q.number));
