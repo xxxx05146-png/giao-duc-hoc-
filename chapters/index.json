@@ -1,0 +1,32 @@
+[
+  {
+    "chapter_id": 1,
+    "chapter_title": "Nhập môn nghề giáo",
+    "revision": null,
+    "file": null
+  },
+  {
+    "chapter_id": 2,
+    "chapter_title": "Những vấn đề chung của Giáo dục học",
+    "revision": null,
+    "file": null
+  },
+  {
+    "chapter_id": 3,
+    "chapter_title": "Hoạt động giáo dục ở nhà trường phổ thông",
+    "revision": 1,
+    "file": "03.json"
+  },
+  {
+    "chapter_id": 4,
+    "chapter_title": "Công tác chủ nhiệm lớp ở nhà trường phổ thông",
+    "revision": null,
+    "file": null
+  },
+  {
+    "chapter_id": 5,
+    "chapter_title": "Tổ chức hoạt động trải nghiệm ở nhà trường phổ thông",
+    "revision": null,
+    "file": null
+  }
+]

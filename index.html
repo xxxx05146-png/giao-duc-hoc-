@@ -495,7 +495,7 @@ th { background: var(--surface-2); font-weight: 600; color: var(--text-secondary
     <header>
         <button class="theme-toggle" id="theme-toggle" title="Đổi giao diện sáng/tối" onclick="toggleTheme()">◐</button>
         <h1>Ôn tập Giáo dục học</h1>
-        <p class="subtitle">50 câu trắc nghiệm · thang điểm 10 · 60 phút mỗi bài</p>
+        <p class="subtitle">Đề thi tổng hợp · 50 câu · thang điểm 10 · 60 phút</p>
         <p class="subtitle">Bài làm được lưu ngay trong trình duyệt của bạn, an toàn và bảo mật.</p>
     </header>
 
@@ -510,7 +510,7 @@ th { background: var(--surface-2); font-weight: 600; color: var(--text-secondary
         <div id="exam-list" class="grid-container"></div>
 
         <!-- PHẦN II: ÔN TẬP THEO TỪNG CHƯƠNG -->
-        <div class="section-title chapter-title" style="margin-top: 32px;">📖 Phần II: Ôn tập theo từng chương (Từ câu 501 trở đi)</div>
+        <div class="section-title chapter-title" style="margin-top: 32px;">📖 Phần II: Ôn tập theo từng chương</div>
         <div id="chapter-list" class="grid-container"></div>
 
         <div class="footer-actions">
@@ -611,7 +611,6 @@ th { background: var(--surface-2); font-weight: 600; color: var(--text-secondary
    ============================================================ */
 const CONFIG = {
     questionsPerExam: 50,       // Đề 1 - Đề 10: 50 câu/đề (500 câu đầu)
-    questionsPerChapter: 50,    // Từ câu 501 trở đi: mỗi chương gồm 50 câu ôn tập
     fixedExamCount: 10,
     durationMinutes: 60,
     maxPoints: 10,
@@ -1007,87 +1006,22 @@ function buildMenu() {
     renderChapterSection();
 }
 
-// LOGIC CHIA CHƯƠNG TỪ CÂU 501 TRỞ ĐI (MỖI CHƯƠNG 50 CÂU)
-function getChapterGroups() {
-    // Lấy câu hỏi từ câu 501 trở đi (index 500 trong mảng)
-    const chapterQuestions = questions.slice(500);
-    if (chapterQuestions.length === 0) return [];
-
-    const defaultChapterTitles = [
-        "Chương 1: Giáo dục học là một khoa học",
-        "Chương 2: Giáo dục và sự phát triển nhân cách",
-        "Chương 3: Mục đích và nhiệm vụ giáo dục",
-        "Chương 4: Người giáo viên và hoạt động sư phạm",
-        "Chương 5: Lý luận dạy học",
-        "Chương 6: Lý luận giáo dục",
-        "Chương 7: Quản lý nhà trường & công tác GVCN",
-        "Chương 8: Hoạt động trải nghiệm & hướng nghiệp",
-        "Chương 9: Đổi mới giáo dục phổ thông",
-        "Chương 10: Tổng ôn tập chuyên sâu"
-    ];
-
-    const result = [];
-    const perChap = CONFIG.questionsPerChapter;
-    const totalChapters = Math.ceil(chapterQuestions.length / perChap);
-
-    for (let i = 0; i < totalChapters; i++) {
-        const startIdx = i * perChap;
-        const endIdx = Math.min(startIdx + perChap, chapterQuestions.length);
-        const chunk = chapterQuestions.slice(startIdx, endIdx);
-
-        if (chunk.length === 0) continue;
-
-        let chapName = "";
-        const explicitProp = chunk.find(q => q.chapter || q.chuong || q.topic || q.category);
-        if (explicitProp) {
-            chapName = explicitProp.chapter || explicitProp.chuong || explicitProp.topic || explicitProp.category;
-        } else if (typeof window.chapters !== 'undefined' && Array.isArray(window.chapters) && window.chapters[i]) {
-            chapName = typeof window.chapters[i] === 'string' ? window.chapters[i] : (window.chapters[i].name || `Chương ${i + 1}`);
-        } else if (i < defaultChapterTitles.length) {
-            chapName = defaultChapterTitles[i];
-        } else {
-            chapName = `Chương ${i + 1}: Chuyên đề ôn tập ${i + 1}`;
-        }
-
-        const startQNum = 501 + startIdx;
-        const endQNum = 500 + endIdx;
-
-        result.push({
-            name: chapName,
-            chapterIndex: i,
-            startQ: startQNum,
-            endQ: endQNum,
-            questions: chunk
-        });
-    }
-
-    return result;
-}
-
-function renderChapterSection() {
+async function renderChapterSection() {
     const list = document.getElementById("chapter-list");
-    if (!list) return;
-    list.innerHTML = "";
-    const chapters = getChapterGroups();
-    const done = doneExamTitles();
-
-    if (chapters.length === 0) {
-        list.innerHTML = '<div class="empty-state" style="grid-column:1/-1; padding:20px;">Đang cập nhật câu hỏi ôn tập theo chương (từ câu 501 trở đi)...</div>';
-        return;
+    try {
+        const response = await fetch("chapters/index.json", {cache: "no-cache"});
+        if (!response.ok) throw Error();
+        const catalog = await response.json();
+        list.replaceChildren(...catalog.map(chapter => {
+            const card = examCard("Chương " + chapter.chapter_id + " · " + chapter.chapter_title,
+                chapter.file ? "50 câu · Ôn chương" : "Chưa có bộ ôn tập", "exam-card chapter-card",
+                () => { location.href = "chapter.html?id=" + chapter.chapter_id; });
+            card.disabled = !chapter.file;
+            return card;
+        }));
+    } catch {
+        list.textContent = "Chưa tải được danh sách chương. Hãy tải lại trang.";
     }
-
-    const frag = document.createDocumentFragment();
-    chapters.forEach(function (chap) {
-        const isDone = done[chap.name];
-        const card = examCard(
-            chap.name,
-            "Câu " + chap.startQ + " – " + chap.endQ + " (" + chap.questions.length + " câu)",
-            isDone ? "exam-card chapter-card done" : "exam-card chapter-card",
-            function () { startChapterExam(chap.name, chap.questions); }
-        );
-        frag.appendChild(card);
-    });
-    list.appendChild(frag);
 }
 
 function examCard(titleText, subText, className, onClick) {
@@ -1181,10 +1115,6 @@ function startFixedExam(examIndex) {
     const end = Math.min(start + per, 500, questions.length);
     const picked = questions.slice(start, end);
     beginExam("Đề số " + examIndex, picked);
-}
-
-function startChapterExam(chapterTitle, chapterQuestions) {
-    beginExam(chapterTitle, chapterQuestions);
 }
 
 function startRandomExam() {
