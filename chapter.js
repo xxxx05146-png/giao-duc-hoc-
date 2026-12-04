@@ -75,11 +75,12 @@ function target(item, q, b) {
 function refresh() {
   for (const s of paper.querySelectorAll(".slot")) {
     const { q, b } = s.dataset;
-    const blank = chapter.questions
-      .find((x) => x.id === q)
-      .blanks.find((x) => x.id === b);
+    const question = chapter.questions.find((x) => x.id === q);
+    const blank = question.blanks.find((x) => x.id === b);
     const o = blank.options.find((x) => x.id === progress.answers[q]?.[b]);
-    s.textContent = "Ô " + b.slice(1) + " · " + (o?.text || "…");
+    const label = "Ô " + b.slice(1);
+    s.textContent = o?.text ?? (question.blanks.length > 1 ? label : "…");
+    s.setAttribute("aria-label", label + ", " + (o?.text ?? "chưa điền"));
     s.classList.toggle("active", active?.q === q && active.b === b);
   }
   for (const r of paper.querySelectorAll(".row")) {
@@ -342,7 +343,8 @@ function cloze(box, q) {
   const controls = el("div", null, "tools");
   for (const b of q.blanks) {
     const group = el("fieldset", null, "blank-group");
-    group.append(el("legend", "Ô " + b.id.slice(1)));
+    if (q.blanks.length > 1) group.append(el("legend", "Ô " + b.id.slice(1)));
+    else group.setAttribute("aria-label", "Các từ để điền");
     b.options.forEach((o, i) => {
       const row = el("div", null, "row option");
       Object.assign(row.dataset, { q: q.id, b: b.id, id: o.id });
@@ -368,7 +370,8 @@ function cloze(box, q) {
       row.append(letter, word);
       group.append(row);
     });
-    controls.append(button("Xóa ô " + b.id.slice(1), () => mark(q, b, null), "tool"));
+    const clearLabel = q.blanks.length === 1 ? "Xóa từ" : "Xóa ô " + b.id.slice(1);
+    controls.append(button(clearLabel, () => mark(q, b, null), "tool"));
     box.append(group);
   }
   const back = button("Hoàn tác", () => {
@@ -478,30 +481,38 @@ function review(box, q) {
     box.append(d);
   }
 }
-const sidebar = document.querySelector("#sidebar");
 const palette = document.querySelector("#palette");
-const sheet = document.querySelector("#question-sheet");
-const sheetButton = document.querySelector("#open-sheet");
-const sideAction = document.querySelector("#side-action");
-const narrow = matchMedia("(max-width: 860px), (max-width: 960px) and (max-height: 540px) and (pointer: coarse)");
+const panel = document.querySelector("#question-panel");
+const paletteToggle = document.querySelector("#palette-toggle");
+const timer = document.querySelector("#chapter-timer");
+const clock = document.querySelector("#clock");
+const durationMs = 60 * 60 * 1000;
 let currentCard = -1;
+let jumpPosition = null;
 let visibleSince = null;
 
 function accountTime() {
   if (visibleSince === null) return;
   const now = Date.now();
-  progress.elapsedMs = (progress.elapsedMs || 0) + Math.max(0, now - visibleSince);
+  progress.elapsedMs = Math.min(durationMs, (progress.elapsedMs || 0) + Math.max(0, now - visibleSince));
   visibleSince = now;
 }
 function showTime() {
-  if (!progress) return;
-  const ms = (progress.elapsedMs || 0) + (visibleSince === null ? 0 : Math.max(0, Date.now() - visibleSince));
-  const seconds = Math.floor(ms / 1000);
-  document.querySelector("#clock").textContent = progress.submitted && progress.elapsedMs == null
-    ? "—" : [Math.floor(seconds / 60), seconds % 60].map(n => String(n).padStart(2, "0")).join(":");
+  if (!progress || progress.submitted) return;
+  const elapsed = (progress.elapsedMs || 0) + (visibleSince === null ? 0 : Math.max(0, Date.now() - visibleSince));
+  const remaining = Math.max(0, Math.ceil((durationMs - elapsed) / 1000));
+  const display = [Math.floor(remaining / 60), remaining % 60]
+    .map((value) => String(value).padStart(2, "0")).join(":");
+  if (clock.textContent !== display) clock.textContent = display;
+  timer.classList.toggle("urgent", remaining <= 60);
+  if (remaining === 0) pauseClock();
 }
 function resumeClock() {
-  if (progress && !progress.submitted && !document.hidden && visibleSince === null) visibleSince = Date.now();
+  if (progress && !progress.submitted && !document.hidden && visibleSince === null &&
+      (progress.elapsedMs || 0) < durationMs) {
+    visibleSince = Date.now();
+  }
+  showTime();
 }
 function pauseClock() {
   if (visibleSince === null) return;
@@ -511,21 +522,29 @@ function pauseClock() {
 document.addEventListener("visibilitychange", () => document.hidden ? pauseClock() : resumeClock());
 window.addEventListener("pagehide", pauseClock);
 window.addEventListener("pageshow", resumeClock);
-setInterval(showTime, 1000);
+setInterval(showTime, 250);
 
-function syncLayout() {
-  document.body.classList.toggle("mobile-layout", narrow.matches);
-  if (narrow.matches) document.querySelector("#sheet-palette").append(palette);
-  else {
-    if (sheet.open) sheet.close();
-    sidebar.insertBefore(palette, sideAction);
+function setPanelOpen(open) {
+  panel.hidden = !open;
+  paletteToggle.setAttribute("aria-expanded", String(open));
+  paletteToggle.firstElementChild.textContent = open ? "×" : "☷";
+  if (open) {
+    const current = palette.children[currentCard] ?? palette.firstElementChild;
+    current.focus();
   }
 }
-sheetButton.onclick = () => sheet.showModal();
-document.querySelector("#close-sheet").onclick = () => sheet.close();
-sheet.onclick = e => { if (e.target === sheet) sheet.close(); };
-narrow.addEventListener("change", syncLayout);
-syncLayout();
+paletteToggle.onclick = () => setPanelOpen(panel.hidden);
+document.addEventListener("pointerdown", (event) => {
+  if (!panel.hidden && !panel.contains(event.target) && !paletteToggle.contains(event.target)) {
+    setPanelOpen(false);
+  }
+});
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && !panel.hidden) {
+    setPanelOpen(false);
+    paletteToggle.focus();
+  }
+});
 
 const themeKey = "gdh.v2.theme";
 const root = document.documentElement;
@@ -567,7 +586,8 @@ function highlight(i) {
 }
 function trackScroll() {
   const cards = paper.children;
-  if (!cards.length) return;
+  if (!cards.length || window.scrollY === jumpPosition) return;
+  jumpPosition = null;
   const threshold = Math.max(80, innerHeight * 0.25);
   let lo = 0, hi = cards.length - 1;
   while (lo < hi) {
@@ -596,8 +616,11 @@ function draw() {
   actions.replaceChildren();
   palette.replaceChildren();
   currentCard = -1;
-  sidebar.hidden = sheetButton.hidden = false;
-  document.querySelector("#back-link").hidden = true;
+  jumpPosition = null;
+  setPanelOpen(false);
+  paletteToggle.hidden = false;
+  timer.hidden = progress.submitted;
+  document.body.classList.toggle("has-timer", !progress.submitted);
   const total = chapter.questions.length;
   document.querySelector("#description").textContent = "Ôn tập theo chương · " + total + " câu";
   statusLine.textContent = progress.submitted
@@ -614,20 +637,18 @@ function draw() {
     else choices(box, q);
     paper.append(box);
     palette.append(button(q.number, () => {
-      if (sheet.open) sheet.close();
+      setPanelOpen(false);
       box.focus({preventScroll: true});
       box.scrollIntoView({block: "start"});
+      jumpPosition = window.scrollY;
       highlight(i);
     }, "palette-item"));
   }
   const label = progress.submitted ? "Làm lại chương" : "Nộp bài";
-  sideAction.textContent = label;
-  sideAction.onclick = submitOrRestart;
   actions.append(button(label, submitOrRestart, "btn-submit-sidebar"));
   refresh();
   trackScroll();
   resumeClock();
-  showTime();
 }
 async function json(url) {
   const r = await fetch(url, { cache: "no-cache" });
