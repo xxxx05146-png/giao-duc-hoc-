@@ -21,6 +21,29 @@ legend { max-width: 100%; padding: 0; }
   font-weight: 600;
   color: var(--text-secondary);
 }
+.blank-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+.blank-columns .blank-group {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 8px;
+  border: 1px solid var(--divider);
+  border-radius: var(--radius-sm);
+}
+.blank-columns .blank-group legend {
+  margin: 0;
+  padding-inline: 4px;
+}
+.blank-columns .blank-group:focus-within { border-color: var(--accent); }
+.blank-columns .tool {
+  align-self: flex-start;
+  margin-top: auto;
+}
 .slot, .row button, .tool { font: inherit; }
 .slot {
   min-height: 36px;
@@ -58,6 +81,12 @@ legend { max-width: 100%; padding: 0; }
   padding: 9px 12px;
   overflow-wrap: anywhere;
   cursor: grab;
+}
+@media (max-width: 480px) {
+  .blank-columns { gap: 8px; }
+  .blank-columns .blank-group { padding: 5px; }
+  .blank-columns .letter { flex-basis: 36px; }
+  .blank-columns .word { padding-inline: 6px; }
 }
 .option:has(input:checked) { background: var(--accent-soft); border-color: var(--accent); }
 .tools { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }

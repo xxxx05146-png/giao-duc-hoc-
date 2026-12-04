@@ -340,10 +340,12 @@ function cloze(box, q) {
     stem.append(slot);
   }
   box.append(stem);
+  const multipleBlanks = q.blanks.length > 1;
+  const groups = el("div", null, multipleBlanks ? "blank-columns" : "");
   const controls = el("div", null, "tools");
   for (const b of q.blanks) {
     const group = el("fieldset", null, "blank-group");
-    if (q.blanks.length > 1) group.append(el("legend", "Ô " + b.id.slice(1)));
+    if (multipleBlanks) group.append(el("legend", "Ô " + b.id.slice(1)));
     else group.setAttribute("aria-label", "Các từ để điền");
     b.options.forEach((o, i) => {
       const row = el("div", null, "row option");
@@ -370,10 +372,12 @@ function cloze(box, q) {
       row.append(letter, word);
       group.append(row);
     });
-    const clearLabel = q.blanks.length === 1 ? "Xóa từ" : "Xóa ô " + b.id.slice(1);
-    controls.append(button(clearLabel, () => mark(q, b, null), "tool"));
-    box.append(group);
+    const clearLabel = multipleBlanks ? "Xóa ô " + b.id.slice(1) : "Xóa từ";
+    const clear = button(clearLabel, () => mark(q, b, null), "tool");
+    (multipleBlanks ? group : controls).append(clear);
+    groups.append(group);
   }
+  box.append(groups);
   const back = button("Hoàn tác", () => {
     const prev = undo.get(q.id)?.pop();
     if (prev) {
