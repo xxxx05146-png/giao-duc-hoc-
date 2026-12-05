@@ -3,41 +3,67 @@
   "chapter_id": 3,
   "chapter_title": "Hoạt động giáo dục ở nhà trường phổ thông",
   "mode": "A",
-  "revision": 1,
+  "revision": 2,
   "book_sha256": "5b810803012dc85acce320091e79d2089631d4c837ac801f253f0329ae449f5d",
   "coverage": [
     {
-      "section": "3.1.3. Chương trình, kế hoạch giáo dục phổ thông",
-      "objective": "Phân biệt và vận dụng chương trình, kế hoạch giáo dục phổ thông",
+      "section": "3.1.1. Hệ thống giáo dục quốc dân Việt Nam",
+      "objective": "Phân biệt cơ cấu theo nghĩa rộng và nghĩa hẹp, nhận diện yếu tố bên trong hệ thống.",
       "question_ids": [
-        "gdh-c03-q01",
-        "gdh-c03-q23"
+        "gdh-c03-q21",
+        "gdh-c03-q22",
+        "gdh-c03-q43"
       ]
     },
     {
-      "section": "3.2.1. Khái niệm, bản chất của hoạt động giáo dục",
-      "objective": "Phân biệt và vận dụng khái niệm, bản chất của hoạt động giáo dục",
+      "section": "3.1.2. Vai trò, mục tiêu của giáo dục phổ thông",
+      "objective": "Ghi nhớ vai trò nền tảng của giáo dục phổ thông và mục tiêu phát triển nhân cách.",
       "question_ids": [
-        "gdh-c03-q02",
-        "gdh-c03-q03",
+        "gdh-c03-q11"
+      ]
+    },
+    {
+      "section": "3.1.3. Chương trình, kế hoạch giáo dục phổ thông",
+      "objective": "Phân biệt chương trình tổng thể, chương trình môn học, hai giai đoạn và mục tiêu theo cấp.",
+      "question_ids": [
+        "gdh-c03-q01",
+        "gdh-c03-q12",
+        "gdh-c03-q23",
         "gdh-c03-q25"
       ]
     },
     {
+      "section": "3.1.4. Cơ cấu tổ chức nhà trường phổ thông",
+      "objective": "Phân biệt vai trò quản lí trường với cách tổ chức học sinh theo lớp.",
+      "question_ids": [
+        "gdh-c03-q14",
+        "gdh-c03-q24"
+      ]
+    },
+    {
+      "section": "3.2.1. Khái niệm, bản chất của hoạt động giáo dục",
+      "objective": "Giải thích hoạt động hai mặt và sự chuyển hóa kinh nghiệm xã hội.",
+      "question_ids": [
+        "gdh-c03-q02",
+        "gdh-c03-q03"
+      ]
+    },
+    {
       "section": "3.2.2. Đặc điểm của hoạt động giáo dục",
-      "objective": "Phân biệt và vận dụng đặc điểm của hoạt động giáo dục",
+      "objective": "Nhận diện bốn đặc điểm và chức năng trội của dạy học, trải nghiệm và tự giáo dục.",
       "question_ids": [
         "gdh-c03-q04",
         "gdh-c03-q05",
         "gdh-c03-q26",
         "gdh-c03-q27",
         "gdh-c03-q28",
-        "gdh-c03-q47"
+        "gdh-c03-q47",
+        "gdh-c03-q49"
       ]
     },
     {
       "section": "3.2.3. Nguyên tắc của hoạt động giáo dục",
-      "objective": "Phân biệt và vận dụng nguyên tắc của hoạt động giáo dục",
+      "objective": "Nhận biết và phân biệt sáu nguyên tắc qua thuật ngữ và cách tổ chức.",
       "question_ids": [
         "gdh-c03-q06",
         "gdh-c03-q07",
@@ -45,60 +71,59 @@
         "gdh-c03-q29",
         "gdh-c03-q30",
         "gdh-c03-q31",
-        "gdh-c03-q32"
+        "gdh-c03-q32",
+        "gdh-c03-q49"
       ]
     },
     {
       "section": "3.3.1. Mục tiêu hoạt động giáo dục",
-      "objective": "Phân biệt và vận dụng mục tiêu hoạt động giáo dục",
+      "objective": "Phân biệt mục tiêu học tập, năm phẩm chất, năng lực chung và năng lực đặc thù.",
       "question_ids": [
         "gdh-c03-q09",
-        "gdh-c03-q33"
-      ]
-    },
-    {
-      "section": "3.3.2. Nội dung hoạt động giáo dục",
-      "objective": "Phân biệt và vận dụng nội dung hoạt động giáo dục",
-      "question_ids": [
-        "gdh-c03-q10",
-        "gdh-c03-q34"
-      ]
-    },
-    {
-      "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
-      "objective": "Phân biệt và vận dụng hình thức, phương pháp tổ chức hoạt động giáo dục",
-      "question_ids": [
-        "gdh-c03-q11",
-        "gdh-c03-q12",
-        "gdh-c03-q13",
-        "gdh-c03-q14",
-        "gdh-c03-q15",
-        "gdh-c03-q16",
-        "gdh-c03-q17",
-        "gdh-c03-q35",
-        "gdh-c03-q36",
-        "gdh-c03-q37",
-        "gdh-c03-q38",
-        "gdh-c03-q39",
-        "gdh-c03-q40",
-        "gdh-c03-q41",
-        "gdh-c03-q42",
-        "gdh-c03-q43",
+        "gdh-c03-q33",
         "gdh-c03-q48",
         "gdh-c03-q49"
       ]
     },
     {
+      "section": "3.3.2. Nội dung hoạt động giáo dục",
+      "objective": "Gắn nội dung với mục tiêu, phân biệt tích hợp và phân hoá, đọc bảng kế hoạch của ba cấp.",
+      "question_ids": [
+        "gdh-c03-q10",
+        "gdh-c03-q15",
+        "gdh-c03-q34",
+        "gdh-c03-q38",
+        "gdh-c03-q39",
+        "gdh-c03-q40",
+        "gdh-c03-q49"
+      ]
+    },
+    {
+      "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
+      "objective": "Phân biệt hình thức, phương pháp, các nhóm phương pháp và các bước trọng tâm.",
+      "question_ids": [
+        "gdh-c03-q13",
+        "gdh-c03-q16",
+        "gdh-c03-q17",
+        "gdh-c03-q35",
+        "gdh-c03-q36",
+        "gdh-c03-q37",
+        "gdh-c03-q41",
+        "gdh-c03-q42"
+      ]
+    },
+    {
       "section": "3.3.4. Đánh giá kết quả hoạt động giáo dục",
-      "objective": "Phân biệt và vận dụng đánh giá kết quả hoạt động giáo dục",
+      "objective": "Phân biệt mục tiêu, căn cứ và đối tượng đánh giá; dùng bằng chứng đối chiếu yêu cầu cần đạt.",
       "question_ids": [
         "gdh-c03-q18",
-        "gdh-c03-q44"
+        "gdh-c03-q44",
+        "gdh-c03-q49"
       ]
     },
     {
       "section": "3.3.5. Điều kiện tổ chức hoạt động giáo dục",
-      "objective": "Phân biệt và vận dụng điều kiện tổ chức hoạt động giáo dục",
+      "objective": "Nhớ bốn nhóm điều kiện tổ chức, vai trò của đội ngũ và các lực lượng tham gia.",
       "question_ids": [
         "gdh-c03-q19",
         "gdh-c03-q45"
@@ -106,26 +131,11 @@
     },
     {
       "section": "3.3.6. Xử lí tình huống giáo dục",
-      "objective": "Phân biệt và vận dụng xử lí tình huống giáo dục",
+      "objective": "Nhớ đúng năm bước xử lí tình huống và công việc của từng bước.",
       "question_ids": [
         "gdh-c03-q20",
         "gdh-c03-q46",
         "gdh-c03-q50"
-      ]
-    },
-    {
-      "section": "3.1.1. Hệ thống giáo dục quốc dân Việt Nam",
-      "objective": "Phân biệt và vận dụng hệ thống giáo dục quốc dân việt nam",
-      "question_ids": [
-        "gdh-c03-q21",
-        "gdh-c03-q22"
-      ]
-    },
-    {
-      "section": "3.1.4. Cơ cấu tổ chức nhà trường phổ thông",
-      "objective": "Phân biệt và vận dụng cơ cấu tổ chức nhà trường phổ thông",
-      "question_ids": [
-        "gdh-c03-q24"
       ]
     }
   ],
@@ -256,54 +266,80 @@
       }
     },
     {
-      "id": "gdh-c03-q03",
       "number": 3,
+      "id": "gdh-c03-q03",
       "type": "cloze",
-      "stem": "Nhân cách được hình thành qua việc nhà giáo dục tổ chức {{b1}}, tổ chức cuộc sống cho học sinh.",
+      "sources": [
+        {
+          "section": "3.2.1. Khái niệm, bản chất của hoạt động giáo dục",
+          "start_line": 371,
+          "end_line": 371,
+          "quote": "Bản chất chung của giáo dục là quá trình hình thành bản chất người, quá trình xã hội hóa con người – quá trình tổ chức để mỗi cá nhân chiếm lĩnh được các kinh nghiệm xã hội, chuyển hóa những yêu cầu khách quan của xã hội thành yêu cầu chủ quan của cá nhân."
+        }
+      ],
+      "learning_objective": "Ghi nhớ hai phía của sự chuyển hóa trong quá trình xã hội hóa",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Ghi nhớ hai phía của sự chuyển hóa trong quá trình xã hội hóa. Cần đối chiếu cả hai vị trí hoặc phân biệt các bước và phạm vi gần nhau."
+      },
+      "explanation": {
+        "correct": "Cá nhân chiếm lĩnh kinh nghiệm xã hội. Điều ban đầu là yêu cầu của xã hội trở thành yêu cầu ở chính cá nhân.",
+        "distractors": {
+          "b1-d08cc601": "Đây là điểm đến của sự chuyển hóa.",
+          "b1-40e25d69": "Gia đình chỉ là một môi trường.",
+          "b1-efb8faae": "Yêu cầu trước mắt của lớp có phạm vi hẹp hơn.",
+          "b2-c414d45b": "Đây là phía xuất phát.",
+          "b2-80181e0f": "Cụm này vẫn nói đến yêu cầu bên ngoài cá nhân.",
+          "b2-9b30201d": "Đây là yêu cầu ở cấp tổ chức."
+        }
+      },
+      "stem": "Bản chất chung của giáo dục là quá trình hình thành bản chất người, quá trình xã hội hóa con người – quá trình tổ chức để mỗi cá nhân chiếm lĩnh được các kinh nghiệm xã hội, chuyển hóa những yêu cầu {{b1}} thành yêu cầu {{b2}}.",
       "blanks": [
         {
           "id": "b1",
           "options": [
             {
-              "id": "b1-607e8ffe",
-              "text": "các phương tiện và học liệu"
+              "id": "b1-d08cc601",
+              "text": "chủ quan của cá nhân"
             },
             {
-              "id": "b1-980082ff",
-              "text": "các hoạt động và giao tiếp"
+              "id": "b1-efb8faae",
+              "text": "trước mắt của lớp học"
             },
             {
-              "id": "b1-15c4533f",
-              "text": "các mục tiêu và tiêu chí"
+              "id": "b1-40e25d69",
+              "text": "riêng của gia đình"
             },
             {
-              "id": "b1-5e65d5bd",
-              "text": "các quy tắc và chuẩn mực"
+              "id": "b1-71280525",
+              "text": "khách quan của xã hội"
             }
           ],
-          "correct_option_id": "b1-980082ff"
-        }
-      ],
-      "sources": [
+          "correct_option_id": "b1-71280525"
+        },
         {
-          "section": "3.2.1. Khái niệm, bản chất của hoạt động giáo dục",
-          "start_line": 372,
-          "end_line": 372,
-          "quote": "Nhân cách được hình thành qua việc nhà giáo dục tổ chức các hoạt động và giao tiếp, tổ chức cuộc sống cho học sinh."
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-a4f52ee7",
+              "text": "chủ quan của cá nhân"
+            },
+            {
+              "id": "b2-9b30201d",
+              "text": "thống nhất của nhà trường"
+            },
+            {
+              "id": "b2-c414d45b",
+              "text": "khách quan của xã hội"
+            },
+            {
+              "id": "b2-80181e0f",
+              "text": "chung của tập thể"
+            }
+          ],
+          "correct_option_id": "b2-a4f52ee7"
         }
-      ],
-      "difficulty": {
-        "level": "de",
-        "rationale": "Khôi phục thuật ngữ theo ngữ cảnh."
-      },
-      "explanation": {
-        "correct": "Sách chỉ ra con đường hình thành nhân cách qua việc học sinh sống và hoạt động cùng người khác.",
-        "distractors": {
-          "b1-607e8ffe": "“các phương tiện và học liệu” thay đổi ý của đoạn. Sách chỉ ra con đường hình thành nhân cách qua việc học sinh sống và hoạt động cùng người khác.",
-          "b1-15c4533f": "“các mục tiêu và tiêu chí” thay đổi ý của đoạn. Sách chỉ ra con đường hình thành nhân cách qua việc học sinh sống và hoạt động cùng người khác.",
-          "b1-5e65d5bd": "“các quy tắc và chuẩn mực” thay đổi ý của đoạn. Sách chỉ ra con đường hình thành nhân cách qua việc học sinh sống và hoạt động cùng người khác."
-        }
-      }
+      ]
     },
     {
       "id": "gdh-c03-q04",
@@ -356,84 +392,60 @@
       }
     },
     {
-      "id": "gdh-c03-q05",
       "number": 5,
+      "id": "gdh-c03-q05",
       "type": "cloze",
-      "stem": "Những hoạt động bộ phận này thống nhất với nhau, có mối quan hệ mật thiết, hỗ trợ nhau và có thể thâm nhập vào nhau, nhưng chúng không phải đồng nhất mà có {{b1}}.",
-      "blanks": [
-        {
-          "id": "b1",
-          "options": [
-            {
-              "id": "b1-8afac0ab",
-              "text": "tính tách biệt về mục tiêu"
-            },
-            {
-              "id": "b1-beafff91",
-              "text": "tính thống nhất tuyệt đối"
-            },
-            {
-              "id": "b1-75b5d63b",
-              "text": "tính kế tiếp bắt buộc"
-            },
-            {
-              "id": "b1-ac7f95d2",
-              "text": "tính độc lập tương đối"
-            }
-          ],
-          "correct_option_id": "b1-ac7f95d2"
-        }
-      ],
       "sources": [
         {
           "section": "3.2.2. Đặc điểm của hoạt động giáo dục",
           "start_line": 389,
           "end_line": 389,
-          "quote": "Những hoạt động bộ phận này thống nhất với nhau, có mối quan hệ mật thiết, hỗ trợ nhau và có thể thâm nhập vào nhau, nhưng chúng không phải đồng nhất mà có tính độc lập tương đối."
+          "quote": "Hoạt động giáo dục tổng thể là một hệ thống lớn (vĩ mô) bao gồm những hệ thống nhỏ (vi mô) là những hoạt động giáo dục bộ phận: hoạt động dạy học, hoạt động giáo dục, trải nghiệm trong nhà trường và hoạt động tự giáo dục của học sinh."
         }
       ],
+      "learning_objective": "Nhớ cấu trúc hoạt động giáo dục tổng thể theo cách trình bày của Chương 3",
       "difficulty": {
         "level": "de",
-        "rationale": "Khôi phục thuật ngữ theo ngữ cảnh."
+        "rationale": "Nhớ cấu trúc hoạt động giáo dục tổng thể theo cách trình bày của Chương 3. Cần nhớ thuật ngữ được nêu trong đoạn trích."
       },
       "explanation": {
-        "correct": "Dạy học và các hoạt động giáo dục khác hỗ trợ nhau nhưng mỗi hoạt động có chức năng trội riêng.",
+        "correct": "Chương 3 kể tên hoạt động dạy học, hoạt động giáo dục, trải nghiệm trong nhà trường và hoạt động tự giáo dục của học sinh.",
         "distractors": {
-          "b1-8afac0ab": "“tính tách biệt về mục tiêu” thay đổi ý của đoạn. Dạy học và các hoạt động giáo dục khác hỗ trợ nhau nhưng mỗi hoạt động có chức năng trội riêng.",
-          "b1-beafff91": "“tính thống nhất tuyệt đối” thay đổi ý của đoạn. Dạy học và các hoạt động giáo dục khác hỗ trợ nhau nhưng mỗi hoạt động có chức năng trội riêng.",
-          "b1-75b5d63b": "“tính kế tiếp bắt buộc” thay đổi ý của đoạn. Dạy học và các hoạt động giáo dục khác hỗ trợ nhau nhưng mỗi hoạt động có chức năng trội riêng."
+          "b1-9751056b": "Quản lí nói về điều hành hoạt động.",
+          "b1-39b06c8d": "Hướng dẫn nhấn vai trò của nhà giáo dục.",
+          "b1-5531ba1b": "Kiểm tra là một khâu trong nhiều hoạt động."
         }
-      }
-    },
-    {
-      "id": "gdh-c03-q06",
-      "number": 6,
-      "type": "cloze",
-      "stem": "Mục đích, mục tiêu giáo dục là yếu tố {{b1}} cho toàn bộ hoạt động giáo dục đồng thời là cơ sở kiểm tra, đánh giá kết quả hoạt động giáo dục.",
+      },
+      "stem": "Hoạt động giáo dục tổng thể là một hệ thống lớn (vĩ mô) bao gồm những hệ thống nhỏ (vi mô) là những hoạt động giáo dục bộ phận: hoạt động dạy học, hoạt động giáo dục, trải nghiệm trong nhà trường và {{b1}} của học sinh.",
       "blanks": [
         {
           "id": "b1",
           "options": [
             {
-              "id": "b1-1e724ff0",
-              "text": "định hướng"
+              "id": "b1-9751056b",
+              "text": "hoạt động quản lí"
             },
             {
-              "id": "b1-1bee4659",
-              "text": "kết quả trung gian"
+              "id": "b1-39b06c8d",
+              "text": "hoạt động hướng dẫn"
             },
             {
-              "id": "b1-d08f00f0",
-              "text": "phương tiện"
+              "id": "b1-d362a6d7",
+              "text": "hoạt động tự giáo dục"
             },
             {
-              "id": "b1-c4757aec",
-              "text": "điều kiện vật chất"
+              "id": "b1-5531ba1b",
+              "text": "hoạt động kiểm tra"
             }
           ],
-          "correct_option_id": "b1-1e724ff0"
+          "correct_option_id": "b1-d362a6d7"
         }
-      ],
+      ]
+    },
+    {
+      "number": 6,
+      "id": "gdh-c03-q06",
+      "type": "cloze",
       "sources": [
         {
           "section": "3.2.3. Nguyên tắc của hoạt động giáo dục",
@@ -442,18 +454,44 @@
           "quote": "Mục đích, mục tiêu giáo dục là yếu tố định hướng cho toàn bộ hoạt động giáo dục đồng thời là cơ sở kiểm tra, đánh giá kết quả hoạt động giáo dục."
         }
       ],
+      "learning_objective": "Nhớ chức năng định hướng của mục đích và mục tiêu",
       "difficulty": {
         "level": "de",
-        "rationale": "Khôi phục thuật ngữ theo ngữ cảnh."
+        "rationale": "Nhớ chức năng định hướng của mục đích và mục tiêu. Cần nhớ thuật ngữ được nêu trong đoạn trích."
       },
       "explanation": {
-        "correct": "Mục tiêu vừa chỉ hướng hành động vừa làm chuẩn so sánh kết quả.",
+        "correct": "Mục tiêu cho biết hoạt động phải đi về đâu. Nó còn là căn cứ đối chiếu khi đánh giá kết quả.",
         "distractors": {
-          "b1-1bee4659": "“kết quả trung gian” thay đổi ý của đoạn. Mục tiêu vừa chỉ hướng hành động vừa làm chuẩn so sánh kết quả.",
-          "b1-d08f00f0": "“phương tiện” thay đổi ý của đoạn. Mục tiêu vừa chỉ hướng hành động vừa làm chuẩn so sánh kết quả.",
-          "b1-c4757aec": "“điều kiện vật chất” thay đổi ý của đoạn. Mục tiêu vừa chỉ hướng hành động vừa làm chuẩn so sánh kết quả."
+          "b1-95102278": "Cung cấp học liệu là hỗ trợ tài liệu cho hoạt động.",
+          "b1-3565b6a8": "Nguồn lực là điều kiện để thực hiện mục tiêu.",
+          "b1-cec7a1bf": "Phân bổ thời gian là một khâu lập kế hoạch."
         }
-      }
+      },
+      "stem": "Mục đích, mục tiêu giáo dục là yếu tố {{b1}} cho toàn bộ hoạt động giáo dục đồng thời là cơ sở kiểm tra, đánh giá kết quả hoạt động giáo dục.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-8bbd86bf",
+              "text": "định hướng"
+            },
+            {
+              "id": "b1-95102278",
+              "text": "cung cấp học liệu"
+            },
+            {
+              "id": "b1-3565b6a8",
+              "text": "bổ sung nguồn lực"
+            },
+            {
+              "id": "b1-cec7a1bf",
+              "text": "phân bổ thời gian"
+            }
+          ],
+          "correct_option_id": "b1-8bbd86bf"
+        }
+      ]
     },
     {
       "id": "gdh-c03-q07",
@@ -556,54 +594,55 @@
       }
     },
     {
-      "id": "gdh-c03-q09",
       "number": 9,
+      "id": "gdh-c03-q09",
       "type": "cloze",
-      "stem": "Các mục tiêu học tập được xác định rõ ràng cũng là {{b1}} để kiểm tra, đánh giá kết quả học tập và rèn luyện của học sinh.",
-      "blanks": [
-        {
-          "id": "b1",
-          "options": [
-            {
-              "id": "b1-d08f00f0",
-              "text": "phương tiện"
-            },
-            {
-              "id": "b1-a749b10c",
-              "text": "đối tượng"
-            },
-            {
-              "id": "b1-cde23913",
-              "text": "tiêu chuẩn"
-            },
-            {
-              "id": "b1-4e46ed68",
-              "text": "sản phẩm"
-            }
-          ],
-          "correct_option_id": "b1-cde23913"
-        }
-      ],
       "sources": [
         {
           "section": "3.3.1. Mục tiêu hoạt động giáo dục",
           "start_line": 451,
           "end_line": 451,
-          "quote": "Các mục tiêu học tập được xác định rõ ràng cũng là tiêu chuẩn để kiểm tra, đánh giá kết quả học tập và rèn luyện của học sinh."
+          "quote": "Mục tiêu giáo dục bài học, chủ đề giáo dục (hay mục tiêu học tập) là kết quả dự kiến học sinh đạt được sau khi kết thúc môn học/hoạt động giáo dục, bài học/chủ đề giáo dục thể hiện ở các yêu cầu cần đạt về phẩm chất và năng lực biết, hiểu, vận dụng tri thức, kĩ năng, thái độ của học sinh như thế nào."
         }
       ],
+      "learning_objective": "Nhớ định nghĩa mục tiêu học tập của một bài hay chủ đề",
       "difficulty": {
         "level": "de",
-        "rationale": "Khôi phục thuật ngữ theo ngữ cảnh."
+        "rationale": "Nhớ định nghĩa mục tiêu học tập của một bài hay chủ đề. Cần nhớ thuật ngữ được nêu trong đoạn trích."
       },
       "explanation": {
-        "correct": "Kết quả thực tế được đối chiếu với đích học tập đã xác định.",
+        "correct": "Mục tiêu diễn tả kết quả dự kiến ở học sinh sau khi kết thúc bài hoặc chủ đề. Các yêu cầu cần đạt giúp cụ thể hóa kết quả ấy.",
         "distractors": {
-          "b1-d08f00f0": "“phương tiện” thay đổi ý của đoạn. Kết quả thực tế được đối chiếu với đích học tập đã xác định.",
-          "b1-a749b10c": "“đối tượng” thay đổi ý của đoạn. Kết quả thực tế được đối chiếu với đích học tập đã xác định.",
-          "b1-4e46ed68": "“sản phẩm” thay đổi ý của đoạn. Kết quả thực tế được đối chiếu với đích học tập đã xác định."
+          "b1-6108e53e": "Đây là nội dung dạy.",
+          "b1-5e86de3e": "Đây là điều kiện thời gian.",
+          "b1-9bbefc54": "Đây là cách tổ chức."
         }
-      }
+      },
+      "stem": "Mục tiêu giáo dục bài học, chủ đề giáo dục (hay mục tiêu học tập) là {{b1}} sau khi kết thúc môn học/hoạt động giáo dục, bài học/chủ đề giáo dục thể hiện ở các yêu cầu cần đạt về phẩm chất và năng lực biết, hiểu, vận dụng tri thức, kĩ năng, thái độ của học sinh như thế nào.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-9bbefc54",
+              "text": "hình thức dự kiến giáo viên lựa chọn"
+            },
+            {
+              "id": "b1-9e3dae4e",
+              "text": "kết quả dự kiến học sinh đạt được"
+            },
+            {
+              "id": "b1-5e86de3e",
+              "text": "thời lượng dự kiến giáo viên sử dụng"
+            },
+            {
+              "id": "b1-6108e53e",
+              "text": "nội dung dự kiến giáo viên trình bày"
+            }
+          ],
+          "correct_option_id": "b1-9e3dae4e"
+        }
+      ]
     },
     {
       "id": "gdh-c03-q10",
@@ -656,104 +695,156 @@
       }
     },
     {
-      "id": "gdh-c03-q11",
       "number": 11,
+      "id": "gdh-c03-q11",
       "type": "cloze",
-      "stem": "Nội dung của đàm thoại càng gần với {{b1}} của học sinh thì càng có hiệu quả.",
+      "sources": [
+        {
+          "section": "3.1.2. Vai trò, mục tiêu của giáo dục phổ thông",
+          "start_line": 320,
+          "end_line": 320,
+          "quote": "Giáo dục phổ thông là nền tảng văn hóa của đất nước, là đơn vị cơ sở của hệ thống giáo dục quốc dân Việt Nam, đặt nền móng ban đầu rất quan trọng cho sự phát triển toàn diện nhân cách thế hệ trẻ, góp phần thực hiện mục tiêu nâng cao dân trí, đào tạo nhân lực và bồi dưỡng nhân tài cho đất nước."
+        }
+      ],
+      "learning_objective": "Ghi nhớ vai trò của giáo dục phổ thông đối với đất nước",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Ghi nhớ vai trò của giáo dục phổ thông đối với đất nước. Cần đối chiếu cả hai vị trí hoặc phân biệt các bước và phạm vi gần nhau."
+      },
+      "explanation": {
+        "correct": "Giáo trình đặt giáo dục phổ thông ở vị trí nền tảng văn hóa của đất nước và đơn vị cơ sở của hệ thống giáo dục quốc dân.",
+        "distractors": {
+          "b1-852b3403": "Trình độ mô tả mức đạt được.",
+          "b1-998c33ac": "Di sản là những giá trị được lưu truyền.",
+          "b1-05525c77": "Môi trường nói về hoàn cảnh sống và học tập.",
+          "b2-d49403cd": "Năng khiếu chỉ là một mặt.",
+          "b2-5de4b4cd": "Đây là mục tiêu hẹp hơn giáo dục phổ thông.",
+          "b2-a48621aa": "Tay nghề chưa bao quát nhân cách."
+        }
+      },
+      "stem": "Giáo dục phổ thông là {{b1}} của đất nước, là đơn vị cơ sở của hệ thống giáo dục quốc dân Việt Nam, đặt nền móng ban đầu rất quan trọng cho sự {{b2}} thế hệ trẻ, góp phần thực hiện mục tiêu nâng cao dân trí, đào tạo nhân lực và bồi dưỡng nhân tài cho đất nước.",
       "blanks": [
         {
           "id": "b1",
           "options": [
             {
-              "id": "b1-1b6737b1",
-              "text": "học liệu viết"
+              "id": "b1-998c33ac",
+              "text": "di sản văn hóa"
             },
             {
-              "id": "b1-13e41ad9",
-              "text": "yêu cầu thi đua"
+              "id": "b1-05525c77",
+              "text": "môi trường văn hóa"
             },
             {
-              "id": "b1-9e1faf63",
-              "text": "kế hoạch cá nhân"
+              "id": "b1-852b3403",
+              "text": "trình độ văn hóa"
             },
             {
-              "id": "b1-62f263ea",
-              "text": "kinh nghiệm sống"
+              "id": "b1-cb3883b7",
+              "text": "nền tảng văn hóa"
             }
           ],
-          "correct_option_id": "b1-62f263ea"
-        }
-      ],
-      "sources": [
+          "correct_option_id": "b1-cb3883b7"
+        },
         {
-          "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
-          "start_line": 619,
-          "end_line": 619,
-          "quote": "Nội dung của đàm thoại càng gần với kinh nghiệm sống của học sinh thì càng có hiệu quả."
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-5de4b4cd",
+              "text": "đào tạo chuyên sâu nghề nghiệp cho"
+            },
+            {
+              "id": "b2-f0fe4093",
+              "text": "phát triển toàn diện nhân cách"
+            },
+            {
+              "id": "b2-d49403cd",
+              "text": "phát triển riêng năng khiếu"
+            },
+            {
+              "id": "b2-a48621aa",
+              "text": "chuẩn hóa trình độ tay nghề của"
+            }
+          ],
+          "correct_option_id": "b2-f0fe4093"
         }
-      ],
-      "difficulty": {
-        "level": "de",
-        "rationale": "Khôi phục thuật ngữ theo ngữ cảnh."
-      },
-      "explanation": {
-        "correct": "Vốn sống giúp học sinh có chất liệu để trao đổi và suy nghĩ.",
-        "distractors": {
-          "b1-1b6737b1": "“học liệu viết” thay đổi ý của đoạn. Vốn sống giúp học sinh có chất liệu để trao đổi và suy nghĩ.",
-          "b1-13e41ad9": "“yêu cầu thi đua” thay đổi ý của đoạn. Vốn sống giúp học sinh có chất liệu để trao đổi và suy nghĩ.",
-          "b1-9e1faf63": "“kế hoạch cá nhân” thay đổi ý của đoạn. Vốn sống giúp học sinh có chất liệu để trao đổi và suy nghĩ."
-        }
-      }
+      ]
     },
     {
-      "id": "gdh-c03-q12",
       "number": 12,
+      "id": "gdh-c03-q12",
       "type": "cloze",
-      "stem": "Trong quá trình đàm thoại, nhà giáo dục là {{b1}} định hướng cho học sinh suy nghĩ, phân tích, đánh giá tình huống.",
+      "sources": [
+        {
+          "section": "3.1.3. Chương trình, kế hoạch giáo dục phổ thông",
+          "start_line": 330,
+          "end_line": 330,
+          "quote": "Kế hoạch giáo dục phổ thông quy định trong Chương trình giáo dục phổ thông 2018 được chia thành hai giai đoạn: giai đoạn giáo dục cơ bản (từ lớp 1 đến lớp 9) và giai đoạn giáo dục định hướng nghề nghiệp (từ lớp 10 đến lớp 12)."
+        }
+      ],
+      "learning_objective": "Nhớ tên và giới hạn hai giai đoạn của kế hoạch giáo dục phổ thông",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nhớ tên và giới hạn hai giai đoạn của kế hoạch giáo dục phổ thông. Cần đối chiếu cả hai vị trí hoặc phân biệt các bước và phạm vi gần nhau."
+      },
+      "explanation": {
+        "correct": "Giai đoạn giáo dục cơ bản bao quát lớp 1–9. Lớp 10–12 thuộc giai đoạn giáo dục định hướng nghề nghiệp.",
+        "distractors": {
+          "b1-1b368991": "Tiểu học chỉ bao gồm một phần của lớp 1–9.",
+          "b1-4ede88df": "Tự chọn là tính chất của môn học.",
+          "b1-827ec4c5": "Đây không phải tên giai đoạn đầu.",
+          "b2-0d6a3dc0": "Chương nói đến định hướng nghề trong phổ thông.",
+          "b2-912084da": "Đây không phải tên giai đoạn lớp 10–12.",
+          "b2-10ee20dc": "Đây là một hình thức giáo dục, không phải tên giai đoạn."
+        }
+      },
+      "stem": "Kế hoạch giáo dục phổ thông quy định trong Chương trình giáo dục phổ thông 2018 được chia thành hai giai đoạn: giai đoạn {{b1}} (từ lớp 1 đến lớp 9) và giai đoạn {{b2}} (từ lớp 10 đến lớp 12).",
       "blanks": [
         {
           "id": "b1",
           "options": [
             {
-              "id": "b1-5da7621d",
-              "text": "người báo cáo, thư kí"
+              "id": "b1-4ede88df",
+              "text": "giáo dục tự chọn"
             },
             {
-              "id": "b1-fe677f86",
-              "text": "cố vấn, trọng tài khoa học"
+              "id": "b1-1b368991",
+              "text": "giáo dục tiểu học"
             },
             {
-              "id": "b1-c83c1895",
-              "text": "người đại diện, phát ngôn viên"
+              "id": "b1-99ee1146",
+              "text": "giáo dục cơ bản"
             },
             {
-              "id": "b1-e79bdbba",
-              "text": "quan sát viên, người ghi biên bản"
+              "id": "b1-827ec4c5",
+              "text": "giáo dục cơ sở nghề nghiệp"
             }
           ],
-          "correct_option_id": "b1-fe677f86"
-        }
-      ],
-      "sources": [
+          "correct_option_id": "b1-99ee1146"
+        },
         {
-          "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
-          "start_line": 623,
-          "end_line": 623,
-          "quote": "Trong quá trình đàm thoại, nhà giáo dục là cố vấn, trọng tài khoa học định hướng cho học sinh suy nghĩ, phân tích, đánh giá tình huống."
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-2d941442",
+              "text": "giáo dục định hướng nghề nghiệp"
+            },
+            {
+              "id": "b2-0d6a3dc0",
+              "text": "giáo dục nghề nghiệp"
+            },
+            {
+              "id": "b2-10ee20dc",
+              "text": "giáo dục thường xuyên"
+            },
+            {
+              "id": "b2-912084da",
+              "text": "giáo dục đại cương"
+            }
+          ],
+          "correct_option_id": "b2-2d941442"
         }
-      ],
-      "difficulty": {
-        "level": "de",
-        "rationale": "Khôi phục thuật ngữ theo ngữ cảnh."
-      },
-      "explanation": {
-        "correct": "Giáo viên định hướng lập luận và giúp lớp đi tới kết luận.",
-        "distractors": {
-          "b1-5da7621d": "“người báo cáo, thư kí” thay đổi ý của đoạn. Giáo viên định hướng lập luận và giúp lớp đi tới kết luận.",
-          "b1-c83c1895": "“người đại diện, phát ngôn viên” thay đổi ý của đoạn. Giáo viên định hướng lập luận và giúp lớp đi tới kết luận.",
-          "b1-e79bdbba": "“quan sát viên, người ghi biên bản” thay đổi ý của đoạn. Giáo viên định hướng lập luận và giúp lớp đi tới kết luận."
-        }
-      }
+      ]
     },
     {
       "id": "gdh-c03-q13",
@@ -831,104 +922,131 @@
       }
     },
     {
-      "id": "gdh-c03-q14",
       "number": 14,
+      "id": "gdh-c03-q14",
       "type": "cloze",
-      "stem": "Nhiệm vụ của dự án chứa đựng những vấn đề phù hợp với {{b1}} của học sinh.",
+      "sources": [
+        {
+          "section": "3.1.4. Cơ cấu tổ chức nhà trường phổ thông",
+          "start_line": 360,
+          "end_line": 360,
+          "quote": "Lớp học là tổ chức học tập cơ sở ở trường phổ thông – đó là nơi chủ yếu diễn ra những hoạt động học tập và rèn luyện nhân cách của học sinh."
+        }
+      ],
+      "learning_objective": "Xác định vị trí của lớp học trong nhà trường phổ thông",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Xác định vị trí của lớp học trong nhà trường phổ thông. Cần nhớ thuật ngữ được nêu trong đoạn trích."
+      },
+      "explanation": {
+        "correct": "Lớp học là đơn vị học tập cơ sở, nơi chủ yếu diễn ra việc học tập và rèn luyện nhân cách của học sinh.",
+        "distractors": {
+          "b1-33db4487": "Tổ chuyên môn tập hợp người làm chuyên môn.",
+          "b1-384b0473": "Hội đồng tư vấn được lập theo công việc.",
+          "b1-2ef6e44f": "Chức năng quản lí chuyên môn không xác định vị trí của lớp."
+        }
+      },
+      "stem": "Lớp học là {{b1}} ở trường phổ thông – đó là nơi chủ yếu diễn ra những hoạt động học tập và rèn luyện nhân cách của học sinh.",
       "blanks": [
         {
           "id": "b1",
           "options": [
             {
-              "id": "b1-ed0d30ab",
-              "text": "trình độ và khả năng nhận thức"
+              "id": "b1-384b0473",
+              "text": "hội đồng tư vấn cơ sở"
             },
             {
-              "id": "b1-2f1b5735",
-              "text": "độ tuổi và số lượng"
+              "id": "b1-33db4487",
+              "text": "tổ chức chuyên môn cơ sở"
             },
             {
-              "id": "b1-9461194c",
-              "text": "sở thích và quỹ thời gian"
+              "id": "b1-2ef6e44f",
+              "text": "đơn vị quản lí chuyên môn"
             },
             {
-              "id": "b1-fe20b143",
-              "text": "kết quả và thứ hạng"
+              "id": "b1-03e57a55",
+              "text": "tổ chức học tập cơ sở"
             }
           ],
-          "correct_option_id": "b1-ed0d30ab"
+          "correct_option_id": "b1-03e57a55"
         }
-      ],
-      "sources": [
-        {
-          "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
-          "start_line": 676,
-          "end_line": 676,
-          "quote": "Nhiệm vụ của dự án chứa đựng những vấn đề phù hợp với trình độ và khả năng nhận thức của học sinh."
-        }
-      ],
-      "difficulty": {
-        "level": "de",
-        "rationale": "Khôi phục thuật ngữ theo ngữ cảnh."
-      },
-      "explanation": {
-        "correct": "Tính thực tiễn của đề tài vẫn phải đi cùng nhiệm vụ vừa sức.",
-        "distractors": {
-          "b1-2f1b5735": "“độ tuổi và số lượng” thay đổi ý của đoạn. Tính thực tiễn của đề tài vẫn phải đi cùng nhiệm vụ vừa sức.",
-          "b1-9461194c": "“sở thích và quỹ thời gian” thay đổi ý của đoạn. Tính thực tiễn của đề tài vẫn phải đi cùng nhiệm vụ vừa sức.",
-          "b1-fe20b143": "“kết quả và thứ hạng” thay đổi ý của đoạn. Tính thực tiễn của đề tài vẫn phải đi cùng nhiệm vụ vừa sức."
-        }
-      }
+      ]
     },
     {
-      "id": "gdh-c03-q15",
       "number": 15,
+      "id": "gdh-c03-q15",
       "type": "cloze",
-      "stem": "Lập kế hoạch: Nhà giáo dục hướng dẫn các nhóm học sinh lập kế hoạch thực hiện dự án, trong đó, học sinh cần xác định chính xác chủ đề, mục tiêu, những công việc cần làm, kinh phí, thời gian và phương pháp thực hiện. Ở giai đoạn này, đòi hỏi ở học sinh tính tự lực và tính cộng tác để xây dựng kế hoạch của nhóm. Sản phẩm tạo ra ở giai đoạn này là {{b1}}.",
+      "sources": [
+        {
+          "section": "3.3.2. Nội dung hoạt động giáo dục",
+          "start_line": 454,
+          "end_line": 454,
+          "quote": "Nội dung chương trình giáo dục phổ thông cấp trung học phổ thông ở giai đoạn giáo dục định hướng nghề nghiệp (từ lớp 10 đến lớp 12) thực hiện nội dung giáo dục phân hoá, bảo đảm phát triển năng lực học sinh theo sở trường, nguyện vọng, học sinh được tiếp cận nghề nghiệp, chuẩn bị cho giai đoạn học sau phổ thông có chất lượng hoặc tham gia cuộc sống lao động."
+        }
+      ],
+      "learning_objective": "Ghi nhớ hướng tổ chức nội dung ở cấp trung học phổ thông",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Ghi nhớ hướng tổ chức nội dung ở cấp trung học phổ thông. Cần đối chiếu cả hai vị trí hoặc phân biệt các bước và phạm vi gần nhau."
+      },
+      "explanation": {
+        "correct": "Phân hoá nội dung gắn với sở trường, nguyện vọng, việc tiếp cận nghề nghiệp và chuẩn bị cho hướng đi sau phổ thông.",
+        "distractors": {
+          "b1-3bdd13d8": "Chương dùng “toàn diện và tích hợp” khi mô tả giai đoạn cơ bản.",
+          "b1-475dcf72": "Từ này không thể hiện khác biệt về sở trường.",
+          "b1-e93913b8": "Đại cương chưa nói đến nguyên tắc thiết kế nội dung ở đây.",
+          "b2-6ca554f6": "Địa bàn không phải nguyện vọng cá nhân.",
+          "b2-e22a7869": "Đây là điều kiện tổ chức.",
+          "b2-c88cb1ee": "Đây là đặc điểm lớp và trường."
+        }
+      },
+      "stem": "Nội dung chương trình giáo dục phổ thông cấp trung học phổ thông ở giai đoạn giáo dục định hướng nghề nghiệp (từ lớp 10 đến lớp 12) thực hiện nội dung giáo dục {{b1}}, bảo đảm phát triển năng lực học sinh theo {{b2}}, học sinh được tiếp cận nghề nghiệp, chuẩn bị cho giai đoạn học sau phổ thông có chất lượng hoặc tham gia cuộc sống lao động.",
       "blanks": [
         {
           "id": "b1",
           "options": [
             {
-              "id": "b1-e4b28b42",
-              "text": "phiếu tự đánh giá"
+              "id": "b1-b0444f75",
+              "text": "phân hoá"
             },
             {
-              "id": "b1-60d668fa",
-              "text": "sản phẩm thực nghiệm"
+              "id": "b1-475dcf72",
+              "text": "đồng loạt"
             },
             {
-              "id": "b1-9a41610e",
-              "text": "báo cáo nghiệm thu"
+              "id": "b1-e93913b8",
+              "text": "đại cương"
             },
             {
-              "id": "b1-69b20af9",
-              "text": "bản kế hoạch dự án"
+              "id": "b1-3bdd13d8",
+              "text": "tích hợp"
             }
           ],
-          "correct_option_id": "b1-69b20af9"
-        }
-      ],
-      "sources": [
+          "correct_option_id": "b1-b0444f75"
+        },
         {
-          "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
-          "start_line": 689,
-          "end_line": 689,
-          "quote": "Lập kế hoạch: Nhà giáo dục hướng dẫn các nhóm học sinh lập kế hoạch thực hiện dự án, trong đó, học sinh cần xác định chính xác chủ đề, mục tiêu, những công việc cần làm, kinh phí, thời gian và phương pháp thực hiện. Ở giai đoạn này, đòi hỏi ở học sinh tính tự lực và tính cộng tác để xây dựng kế hoạch của nhóm. Sản phẩm tạo ra ở giai đoạn này là bản kế hoạch dự án."
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-c88cb1ee",
+              "text": "sĩ số, quy mô"
+            },
+            {
+              "id": "b2-ea07f41d",
+              "text": "sở trường, nguyện vọng"
+            },
+            {
+              "id": "b2-6ca554f6",
+              "text": "lứa tuổi, địa bàn"
+            },
+            {
+              "id": "b2-e22a7869",
+              "text": "thời lượng, học liệu"
+            }
+          ],
+          "correct_option_id": "b2-ea07f41d"
         }
-      ],
-      "difficulty": {
-        "level": "de",
-        "rationale": "Khôi phục thuật ngữ theo ngữ cảnh."
-      },
-      "explanation": {
-        "correct": "Ở bước lập kế hoạch, nhóm xác định việc, nguồn lực và tiến độ trước khi thực hiện.",
-        "distractors": {
-          "b1-e4b28b42": "“phiếu tự đánh giá” thay đổi ý của đoạn. Ở bước lập kế hoạch, nhóm xác định việc, nguồn lực và tiến độ trước khi thực hiện.",
-          "b1-60d668fa": "“sản phẩm thực nghiệm” thay đổi ý của đoạn. Ở bước lập kế hoạch, nhóm xác định việc, nguồn lực và tiến độ trước khi thực hiện.",
-          "b1-9a41610e": "“báo cáo nghiệm thu” thay đổi ý của đoạn. Ở bước lập kế hoạch, nhóm xác định việc, nguồn lực và tiến độ trước khi thực hiện."
-        }
-      }
+      ]
     },
     {
       "id": "gdh-c03-q16",
@@ -981,34 +1099,9 @@
       }
     },
     {
-      "id": "gdh-c03-q17",
       "number": 17,
+      "id": "gdh-c03-q17",
       "type": "cloze",
-      "stem": "Trách phạt phải mang tính giáo dục, đảm bảo nguyên tắc {{b1}} học sinh.",
-      "blanks": [
-        {
-          "id": "b1",
-          "options": [
-            {
-              "id": "b1-65d3353d",
-              "text": "thống nhất hình thức"
-            },
-            {
-              "id": "b1-e7573192",
-              "text": "công khai khuyết điểm"
-            },
-            {
-              "id": "b1-fec30f21",
-              "text": "tôn trọng nhân cách"
-            },
-            {
-              "id": "b1-db51e784",
-              "text": "ưu tiên tập thể"
-            }
-          ],
-          "correct_option_id": "b1-fec30f21"
-        }
-      ],
       "sources": [
         {
           "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
@@ -1017,18 +1110,44 @@
           "quote": "Trách phạt phải mang tính giáo dục, đảm bảo nguyên tắc tôn trọng nhân cách học sinh."
         }
       ],
+      "learning_objective": "Nhớ nguyên tắc chi phối cách trách phạt trong giáo trình",
       "difficulty": {
         "level": "de",
-        "rationale": "Khôi phục thuật ngữ theo ngữ cảnh."
+        "rationale": "Nhớ nguyên tắc chi phối cách trách phạt trong giáo trình. Cần nhớ thuật ngữ được nêu trong đoạn trích."
       },
       "explanation": {
-        "correct": "Biện pháp tác động đến hành vi sai vẫn phải bảo vệ phẩm giá người học.",
+        "correct": "Khi phản đối hành vi sai trái, nhà giáo dục vẫn phải tôn trọng nhân cách người học.",
         "distractors": {
-          "b1-65d3353d": "“thống nhất hình thức” thay đổi ý của đoạn. Biện pháp tác động đến hành vi sai vẫn phải bảo vệ phẩm giá người học.",
-          "b1-e7573192": "“công khai khuyết điểm” thay đổi ý của đoạn. Biện pháp tác động đến hành vi sai vẫn phải bảo vệ phẩm giá người học.",
-          "b1-db51e784": "“ưu tiên tập thể” thay đổi ý của đoạn. Biện pháp tác động đến hành vi sai vẫn phải bảo vệ phẩm giá người học."
+          "b1-d182b4d9": "Biểu dương thành tích thuộc khen thưởng.",
+          "b1-4fe9bca5": "Thi đua nhằm khuyến khích cùng phấn đấu.",
+          "b1-fde9975d": "So sánh kết quả không phải nguyên tắc trách phạt được nêu."
         }
-      }
+      },
+      "stem": "Trách phạt phải mang tính giáo dục, đảm bảo nguyên tắc {{b1}} học sinh.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-4fe9bca5",
+              "text": "phát động thi đua giữa các"
+            },
+            {
+              "id": "b1-89d567ef",
+              "text": "tôn trọng nhân cách"
+            },
+            {
+              "id": "b1-d182b4d9",
+              "text": "biểu dương thành tích của"
+            },
+            {
+              "id": "b1-fde9975d",
+              "text": "so sánh kết quả giữa các"
+            }
+          ],
+          "correct_option_id": "b1-89d567ef"
+        }
+      ]
     },
     {
       "id": "gdh-c03-q18",
@@ -1181,51 +1300,52 @@
       }
     },
     {
-      "id": "gdh-c03-q21",
       "number": 21,
+      "id": "gdh-c03-q21",
       "type": "single",
-      "stem": "Một bản mô tả hệ thống chỉ sắp các bậc, cấp và ngành học từ thấp lên cao. Muốn mở rộng sang cơ cấu theo nghĩa rộng, cần bổ sung thông tin nào?",
-      "options": [
-        {
-          "id": "opt-5eb487c4",
-          "text": "Phân bố địa lí của mạng lưới trường"
-        },
-        {
-          "id": "opt-bc888865",
-          "text": "Tên cấp học đứng sau tiểu học"
-        },
-        {
-          "id": "opt-622915ba",
-          "text": "Thứ tự các bậc đào tạo"
-        },
-        {
-          "id": "opt-af8dd0f7",
-          "text": "Vị trí của THCS trong dãy cấp học"
-        }
-      ],
-      "correct_option_ids": [
-        "opt-5eb487c4"
-      ],
       "sources": [
         {
           "section": "3.1.1. Hệ thống giáo dục quốc dân Việt Nam",
           "start_line": 281,
           "end_line": 281,
-          "quote": "Hệ thống giáo dục quốc dân là “tổng thể các cơ sở giáo dục và đào tạo phục vụ nhu cầu học tập của nhân dân trong nước... đặt dưới sự quản lí của Nhà nước về giáo dục” (Bùi Hiền, 2001). “Hệ thống giáo dục quốc dân của một nước là toàn bộ các cơ quan chuyên trách việc giáo dục và đào tạo thanh thiếu niên và công dân của nước đó. Những cơ quan này liên kết chặt chẽ với nhau cả về chiều dọc cũng như về chiều ngang, hợp thành một hệ thống hoàn chỉnh và cân đối nằm trong hệ thống xã hội, được xây dựng theo những nguyên tắc nhất định về tổ chức việc giáo dục và đào tạo nhằm đảm bảo thực hiện chính sách của quốc gia trong lĩnh vực giáo dục quốc dân” (Nguyễn Xuân Thanh, 2012). Cơ cấu hệ thống giáo dục quốc dân được hiểu theo hai nghĩa: Theo nghĩa rộng, cơ cấu hệ thống giáo dục quốc dân bao gồm các vấn đề về cơ cấu bậc học, cấp học, ngành học, cơ cấu loại hình cơ sở giáo dục và đào tạo, cơ cấu quản lí và sự phân bố địa lí mạng lưới các cơ sở giáo dục đào tạo; Theo nghĩa hẹp, cơ cấu hệ thống giáo dục quốc dân là sự sắp xếp theo tính thứ bậc, liên kết hữu cơ, có hệ thống và đồng bộ các bậc học, cấp học, ngành học từ thấp đến cao (Nguyễn Xuân Thanh, 2012). Như vậy, có thể hiểu hệ thống giáo dục quốc dân là tổng thể các cơ sở giáo dục và đào tạo của một quốc gia được phân chia thành các bậc học, cấp học, ngành học theo quy hoạch, kế hoạch của Nhà nước nhằm thực hiện mục đích giáo dục."
+          "quote": "Cơ cấu hệ thống giáo dục quốc dân được hiểu theo hai nghĩa: Theo nghĩa rộng, cơ cấu hệ thống giáo dục quốc dân bao gồm các vấn đề về cơ cấu bậc học, cấp học, ngành học, cơ cấu loại hình cơ sở giáo dục và đào tạo, cơ cấu quản lí và sự phân bố địa lí mạng lưới các cơ sở giáo dục đào tạo; Theo nghĩa hẹp, cơ cấu hệ thống giáo dục quốc dân là sự sắp xếp theo tính thứ bậc, liên kết hữu cơ, có hệ thống và đồng bộ các bậc học, cấp học, ngành học từ thấp đến cao (Nguyễn Xuân Thanh, 2012)."
         }
       ],
+      "learning_objective": "Phân biệt hai nghĩa của cơ cấu hệ thống giáo dục quốc dân",
       "difficulty": {
         "level": "vua",
-        "rationale": "Ba thông tin về thứ bậc vẫn thuộc nghĩa hẹp. Phân bố mạng lưới theo địa lí là một chiều của nghĩa rộng."
+        "rationale": "Phân biệt hai nghĩa của cơ cấu hệ thống giáo dục quốc dân. Cần đối chiếu cả hai vị trí hoặc phân biệt các bước và phạm vi gần nhau."
       },
       "explanation": {
-        "correct": "Ba thông tin về thứ bậc vẫn thuộc nghĩa hẹp. Phân bố mạng lưới theo địa lí là một chiều của nghĩa rộng.",
+        "correct": "Nghĩa hẹp xét thứ bậc và liên kết giữa các bậc, cấp, ngành. Nghĩa rộng còn xét loại hình cơ sở, cơ cấu quản lí và phân bố địa lí.",
         "distractors": {
-          "opt-bc888865": "Ba thông tin về thứ bậc vẫn thuộc nghĩa hẹp. Phân bố mạng lưới theo địa lí là một chiều của nghĩa rộng.",
-          "opt-622915ba": "Ba thông tin về thứ bậc vẫn thuộc nghĩa hẹp. Phân bố mạng lưới theo địa lí là một chiều của nghĩa rộng.",
-          "opt-af8dd0f7": "Ba thông tin về thứ bậc vẫn thuộc nghĩa hẹp. Phân bố mạng lưới theo địa lí là một chiều của nghĩa rộng."
+          "opt-f8512a09": "Thứ bậc nằm trong nghĩa hẹp.",
+          "opt-34c79c20": "Nghĩa hẹp cũng bao gồm sự liên kết giữa các bậc.",
+          "opt-aade4f93": "Đây vẫn là thứ bậc."
         }
-      }
+      },
+      "stem": "Chi tiết nào thuộc cách hiểu rộng về cơ cấu hệ thống giáo dục quốc dân, vượt ra ngoài việc sắp xếp bậc, cấp và ngành học thành thứ bậc?",
+      "options": [
+        {
+          "id": "opt-e266bac0",
+          "text": "Sự phân bố địa lí của mạng lưới cơ sở giáo dục và đào tạo."
+        },
+        {
+          "id": "opt-34c79c20",
+          "text": "Sự liên kết giữa các bậc học kế tiếp nhau trong hệ thống."
+        },
+        {
+          "id": "opt-aade4f93",
+          "text": "Vị trí của từng cấp học trong trật tự các cấp đào tạo."
+        },
+        {
+          "id": "opt-f8512a09",
+          "text": "Sự sắp xếp các cấp học theo thứ tự từ thấp đến cao."
+        }
+      ],
+      "correct_option_ids": [
+        "opt-e266bac0"
+      ]
     },
     {
       "id": "gdh-c03-q22",
@@ -1350,6 +1470,12 @@
       "sources": [
         {
           "section": "3.1.4. Cơ cấu tổ chức nhà trường phổ thông",
+          "start_line": 332,
+          "end_line": 332,
+          "quote": "Theo Điều lệ trường tiểu học và trung học (2020), cơ cấu tổ chức của nhà trường phổ thông thường có các tổ chức như sau:"
+        },
+        {
+          "section": "3.1.4. Cơ cấu tổ chức nhà trường phổ thông",
           "start_line": 336,
           "end_line": 336,
           "quote": "Hiệu trưởng trường tiểu học, trường trung học là người chịu trách nhiệm cao nhất tổ chức, quản lí các hoạt động và chất lượng giáo dục của nhà trường theo Điều lệ trường tiểu học, trung học. Phó hiệu trưởng thực hiện và chịu trách nhiệm trước hiệu trưởng về nhiệm vụ được hiệu trưởng phân công, cùng với hiệu trưởng chịu trách nhiệm trước cấp trên về phần việc được giao."
@@ -1360,7 +1486,7 @@
         "rationale": "Chức năng điều hành chung thuộc hiệu trưởng. Phó hiệu trưởng chịu trách nhiệm phần việc được phân công."
       },
       "explanation": {
-        "correct": "Chức năng điều hành chung thuộc hiệu trưởng. Phó hiệu trưởng chịu trách nhiệm phần việc được phân công.",
+        "correct": "Trong mô tả của giáo trình, hiệu trưởng chịu trách nhiệm cao nhất về hoạt động và chất lượng giáo dục của trường. Phó hiệu trưởng chịu trách nhiệm về phần việc được phân công. Câu này hỏi theo Điều lệ năm 2020 được sách dẫn.",
         "distractors": {
           "opt-e87fe735": "Chức năng điều hành chung thuộc hiệu trưởng. Phó hiệu trưởng chịu trách nhiệm phần việc được phân công.",
           "opt-4e0cc964": "Chức năng điều hành chung thuộc hiệu trưởng. Phó hiệu trưởng chịu trách nhiệm phần việc được phân công.",
@@ -1368,137 +1494,150 @@
         }
       },
       "legal_context": {
-        "scope": "historical",
-        "documents": [
-          "Điều lệ trường tiểu học ban hành kèm Thông tư 28/2020/TT-BGDĐT, Điều 11",
-          "Điều lệ trường trung học ban hành kèm Thông tư 32/2020/TT-BGDĐT, Điều 11"
+        "scope": "Mốc 2020 của giáo trình",
+        "checked_on": "2026-12-05",
+        "references": [
+          "Điều 11 quy định về hiệu trưởng, phó hiệu trưởng trong hai điều lệ ban hành theo Thông tư 28/2020/TT-BGDĐT và 32/2020/TT-BGDĐT.",
+          "Hai điều lệ năm 2020 đã được thay thế theo Thông tư 15/2026/TT-BGDĐT có hiệu lực 10/05/2026."
         ],
-        "reference_year": 2020,
-        "checked_date": "2026-12-04",
-        "note": "Câu hỏi giới hạn ở mô tả của giáo trình về văn bản năm 2020, dòng 336."
+        "official_urls": [
+          "https://vanban.chinhphu.vn/?docid=201102&pageid=27160",
+          "https://vanban.chinhphu.vn/?docid=201098&pageid=27160",
+          "https://vanban.chinhphu.vn/?classid=1&docid=217678&pageid=27160"
+        ]
       }
     },
     {
-      "id": "gdh-c03-q25",
       "number": 25,
+      "id": "gdh-c03-q25",
       "type": "single",
-      "stem": "Việc nào thể hiện rõ vai trò chủ thể của học sinh trong quá trình giáo dục?",
-      "options": [
-        {
-          "id": "opt-0b486336",
-          "text": "Tự nhận ra điểm yếu và điều chỉnh cách học"
-        },
-        {
-          "id": "opt-0b08912b",
-          "text": "Được giáo viên thông báo kết quả"
-        },
-        {
-          "id": "opt-f0374033",
-          "text": "Được phân vào nhóm theo trình độ"
-        },
-        {
-          "id": "opt-b99a7974",
-          "text": "Nhận phiếu nhiệm vụ giáo viên giao"
-        }
-      ],
-      "correct_option_ids": [
-        "opt-0b486336"
-      ],
       "sources": [
         {
-          "section": "3.2.1. Khái niệm, bản chất của hoạt động giáo dục",
-          "start_line": 367,
-          "end_line": 367,
-          "quote": "Hoạt động giáo dục ở đây được hiểu là hoạt động giáo dục tổng thể, là sự thống nhất biện chứng giữa hoạt động chủ đạo của nhà giáo dục (giáo viên) và hoạt động tự giác, tích cực tự giáo dục của học sinh. Hoạt động chủ đạo của nhà giáo dục thể hiện ở hoạt động định hướng, tổ chức, hướng dẫn, đánh giá và điều chỉnh quá trình học tập, rèn luyện nhân cách của học sinh; học sinh vừa là đối tượng tác động sư phạm của nhà giáo dục vừa là chủ thể học tập, tự giáo dục. Thông qua các hoạt động học tập, tự giáo dục, trải nghiệm và rèn luyện tích cực dưới vai trò chủ đạo của giáo viên, mỗi học sinh sẽ tiếp thu hệ thống kinh nghiệm xã hội, hình thành và phát triển phẩm chất, năng lực của nhân cách, đáp ứng các yêu cầu giáo dục của nhà trường và xã hội."
+          "section": "3.1.3. Chương trình, kế hoạch giáo dục phổ thông",
+          "start_line": 329,
+          "end_line": 329,
+          "quote": "“Chương trình giáo dục tiểu học giúp học sinh hình thành và phát triển những yếu tố căn bản đặt nền móng cho sự phát triển hài hoà về thể chất và tinh thần, phẩm chất và năng lực; định hướng chính vào giáo dục về giá trị bản thân, gia đình, cộng đồng và những thói quen, nền nếp cần thiết trong học tập và sinh hoạt”; “Chương trình giáo dục trung học cơ sở giúp học sinh phát triển các phẩm chất, năng lực đã được hình thành và phát triển ở cấp tiểu học, tự điều chỉnh bản thân theo các chuẩn mực chung của xã hội, biết vận dụng các phương pháp học tập tích cực để hoàn chỉnh tri thức và kĩ năng nền tảng, có những hiểu biết ban đầu về các ngành nghề và có ý thức hướng nghiệp để tiếp tục học lên trung học phổ thông, học nghề hoặc tham gia vào cuộc sống lao động”; “Chương trình giáo dục trung học phổ thông giúp học sinh tiếp tục phát triển những phẩm chất, năng lực cần thiết đối với người lao động, ý thức và nhân cách công dân, khả năng tự học và ý thức học tập suốt đời, khả năng lựa chọn nghề nghiệp phù hợp với năng lực và sở thích, điều kiện và hoàn cảnh của bản thân để tiếp tục học lên, học nghề hoặc tham gia vào cuộc sống lao động, khả năng thích ứng với những đổi thay trong bối cảnh toàn cầu hoá và cách mạng công nghiệp mới”."
         }
       ],
+      "learning_objective": "Phân biệt điểm nhấn của chương trình ở ba cấp phổ thông",
       "difficulty": {
         "level": "vua",
-        "rationale": "Tự điều chỉnh là hành động của người học đối với bản thân. Ở ba việc kia học sinh chủ yếu tiếp nhận tác động."
+        "rationale": "Phân biệt điểm nhấn của chương trình ở ba cấp phổ thông. Cần đối chiếu cả hai vị trí hoặc phân biệt các bước và phạm vi gần nhau."
       },
       "explanation": {
-        "correct": "Tự điều chỉnh là hành động của người học đối với bản thân. Ở ba việc kia học sinh chủ yếu tiếp nhận tác động.",
+        "correct": "Tiểu học đặt nền nếp ban đầu. Trung học cơ sở giúp học sinh tự điều chỉnh theo chuẩn mực và bắt đầu hướng nghiệp. Trung học phổ thông giúp học sinh lựa chọn hướng phát triển sau phổ thông.",
         "distractors": {
-          "opt-0b08912b": "Tự điều chỉnh là hành động của người học đối với bản thân. Ở ba việc kia học sinh chủ yếu tiếp nhận tác động.",
-          "opt-f0374033": "Tự điều chỉnh là hành động của người học đối với bản thân. Ở ba việc kia học sinh chủ yếu tiếp nhận tác động.",
-          "opt-b99a7974": "Tự điều chỉnh là hành động của người học đối với bản thân. Ở ba việc kia học sinh chủ yếu tiếp nhận tác động."
+          "opt-93ff6319": "Hai điểm nhấn sau bị đảo vị trí.",
+          "opt-875dc09b": "Nền nếp học tập được nhấn mạnh ngay ở tiểu học.",
+          "opt-2ceee952": "Chọn hướng nghề nghiệp không phải điểm nhấn của tiểu học."
         }
-      }
-    },
-    {
-      "id": "gdh-c03-q26",
-      "number": 26,
-      "type": "single",
-      "stem": "Một em thuộc quy tắc ứng xử nhưng hay ngắt lời khi bất đồng. Cần thêm bằng chứng nào để đánh giá kết quả giáo dục?",
+      },
+      "stem": "Hình thành nền nếp học tập và sinh hoạt, tự điều chỉnh bản thân theo chuẩn mực chung, và lựa chọn nghề nghiệp phù hợp lần lượt là những điểm nhấn ở cấp học nào trong phần mô tả chương trình?",
       "options": [
         {
-          "id": "opt-83c64487",
-          "text": "Số ví dụ đúng em nhận ra trong bài đọc"
+          "id": "opt-c9425cab",
+          "text": "Tiểu học → trung học cơ sở → trung học phổ thông."
         },
         {
-          "id": "opt-a9ff551a",
-          "text": "Điểm của em khi viết lại nội quy"
+          "id": "opt-875dc09b",
+          "text": "Trung học cơ sở → tiểu học → trung học phổ thông."
         },
         {
-          "id": "opt-4e59110e",
-          "text": "Số quy tắc khác em có thể kể tên"
+          "id": "opt-93ff6319",
+          "text": "Tiểu học → trung học phổ thông → trung học cơ sở."
         },
         {
-          "id": "opt-29d9a81b",
-          "text": "Cách em ứng xử trong các lần bất đồng tiếp theo"
+          "id": "opt-2ceee952",
+          "text": "Trung học phổ thông → trung học cơ sở → tiểu học."
         }
       ],
       "correct_option_ids": [
-        "opt-29d9a81b"
-      ],
+        "opt-c9425cab"
+      ]
+    },
+    {
+      "number": 26,
+      "id": "gdh-c03-q26",
+      "type": "single",
       "sources": [
+        {
+          "section": "3.2.2. Đặc điểm của hoạt động giáo dục",
+          "start_line": 377,
+          "end_line": 377,
+          "quote": "Hoạt động giáo dục học sinh có tính mục đích"
+        },
+        {
+          "section": "3.2.2. Đặc điểm của hoạt động giáo dục",
+          "start_line": 380,
+          "end_line": 380,
+          "quote": "Hoạt động giáo dục học sinh có tính phức hợp, lâu dài và liên tục"
+        },
+        {
+          "section": "3.2.2. Đặc điểm của hoạt động giáo dục",
+          "start_line": 384,
+          "end_line": 384,
+          "quote": "Hoạt động giáo dục học sinh có tính cá biệt"
+        },
+        {
+          "section": "3.2.2. Đặc điểm của hoạt động giáo dục",
+          "start_line": 388,
+          "end_line": 388,
+          "quote": "Hoạt động giáo dục tổng thể là sự thống nhất của hoạt động dạy học và hoạt động giáo dục, trải nghiệm, hoạt động tự giáo dục của học sinh"
+        },
         {
           "section": "3.2.2. Đặc điểm của hoạt động giáo dục",
           "start_line": 382,
           "end_line": 382,
-          "quote": "Sự hình thành và phát triển nhân cách là một quá trình lâu dài, kể từ khi con người chào đời cho đến cuối cuộc đời. Kết quả của giáo dục không chỉ được đánh giá ở việc học sinh nhận thức đến mức độ nào hệ thống các yêu cầu của các chuẩn mực xã hội mà còn thể hiện ở tình cảm, niềm tin, những kĩ năng, hành vi, năng lực thực hiện tương ứng. Hoạt động giáo dục là quá trình hình thành và phát triển biện chứng nhân cách của học sinh. Trong quá trình đó, phải giải quyết các mâu thuẫn giữa cái mới và cái cũ, cái tiến bộ và lạc hậu,... Vì vậy, nếu không tiếp cận đúng đắn sự lâu dài và liên tục của hoạt động giáo dục, của quá trình phát triển nhân cách học sinh thì kết quả sẽ khó đạt được. Nếu trong một lúc hay một giai đoạn nào đó không có sự quan tâm chỉ bảo của nhà giáo dục, học sinh thiếu ý chí, nghị lực thì kết quả của hoạt động giáo dục thu được sẽ có thể mất đi, thậm chí học sinh có thể tiêm nhiễm các thói hư, tật xấu, dẫn đến tình trạng “khó giáo dục”. Trong quá trình giáo dục có thể có một số phẩm chất, năng lực hay một số học sinh cần được giáo dục lại. Quá trình giáo dục lại là một quá trình khó khăn, vừa xoá bỏ cái cũ, lại vừa hình thành cái mới phù hợp hơn, phải lựa chọn những phương pháp giáo dục đặc thù, thích hợp."
+          "quote": "Kết quả của giáo dục không chỉ được đánh giá ở việc học sinh nhận thức đến mức độ nào hệ thống các yêu cầu của các chuẩn mực xã hội mà còn thể hiện ở tình cảm, niềm tin, những kĩ năng, hành vi, năng lực thực hiện tương ứng."
         }
       ],
+      "learning_objective": "Nhớ bốn đặc điểm được trình bày ở mục 3.2.2",
       "difficulty": {
         "level": "vua",
-        "rationale": "Biết chuẩn mực mới là mặt nhận thức. Hành vi thực tế cung cấp bằng chứng về việc thực hiện."
+        "rationale": "Nhớ bốn đặc điểm được trình bày ở mục 3.2.2. Cần đối chiếu cả hai vị trí hoặc phân biệt các bước và phạm vi gần nhau."
       },
       "explanation": {
-        "correct": "Biết chuẩn mực mới là mặt nhận thức. Hành vi thực tế cung cấp bằng chứng về việc thực hiện.",
+        "correct": "Bốn đề mục lần lượt là tính mục đích, tính phức hợp – lâu dài – liên tục, tính cá biệt và sự thống nhất của các hoạt động bộ phận.",
         "distractors": {
-          "opt-83c64487": "Biết chuẩn mực mới là mặt nhận thức. Hành vi thực tế cung cấp bằng chứng về việc thực hiện.",
-          "opt-a9ff551a": "Biết chuẩn mực mới là mặt nhận thức. Hành vi thực tế cung cấp bằng chứng về việc thực hiện.",
-          "opt-4e59110e": "Biết chuẩn mực mới là mặt nhận thức. Hành vi thực tế cung cấp bằng chứng về việc thực hiện."
+          "opt-a4b83f8d": "Giáo trình nhấn mạnh tính cá biệt.",
+          "opt-be9e51f6": "Các tác động từ nhiều phía đan xen, không tồn tại tách biệt.",
+          "opt-47b7e886": "Cả hai ý đều bỏ qua quá trình lâu dài và sự khác nhau giữa học sinh."
         }
-      }
-    },
-    {
-      "id": "gdh-c03-q27",
-      "number": 27,
-      "type": "single",
-      "stem": "Hai học sinh cùng bỏ buổi sinh hoạt, một em chăm người thân, một em ngại gặp nhóm. Dữ kiện nào cần chi phối cách hỗ trợ từng em?",
+      },
+      "stem": "Bên cạnh tính mục đích và sự thống nhất giữa các hoạt động bộ phận, mục 3.2.2 trình bày hai đặc điểm nào của hoạt động giáo dục?",
       "options": [
         {
-          "id": "opt-52ba61f8",
-          "text": "Số buổi sinh hoạt trong kế hoạch chung"
+          "id": "opt-b44b0b24",
+          "text": "Tính phức hợp, lâu dài và liên tục; tính cá biệt."
         },
         {
-          "id": "opt-087e27bd",
-          "text": "Hoàn cảnh và mâu thuẫn cụ thể dẫn đến việc nghỉ"
+          "id": "opt-47b7e886",
+          "text": "Tính thời điểm của tác động; tính đồng đều của kết quả."
         },
         {
-          "id": "opt-91d000b7",
-          "text": "Tên hoạt động hai em cùng bỏ lỡ"
+          "id": "opt-a4b83f8d",
+          "text": "Tính phức hợp, lâu dài và liên tục; tính đồng loạt."
         },
         {
-          "id": "opt-de6bdefa",
-          "text": "Thời lượng của buổi sinh hoạt đó"
+          "id": "opt-be9e51f6",
+          "text": "Tính độc lập của mỗi tác động; tính cá biệt."
         }
       ],
       "correct_option_ids": [
-        "opt-087e27bd"
-      ],
+        "opt-b44b0b24"
+      ]
+    },
+    {
+      "number": 27,
+      "id": "gdh-c03-q27",
+      "type": "single",
       "sources": [
+        {
+          "section": "3.2.2. Đặc điểm của hoạt động giáo dục",
+          "start_line": 385,
+          "end_line": 385,
+          "quote": "Ngoài đặc điểm chung của lứa tuổi, mỗi học sinh đều có những đặc điểm tâm – sinh lí riêng, hoàn cảnh và điều kiện cụ thể, có trình độ nhận thức, vốn sống, vốn kinh nghiệm nhất định, có những niềm tin và thói quen riêng. Vì vậy, trong hoạt động giáo dục, học sinh sẽ phản ánh rất riêng với những tác động từ bên ngoài: có học sinh thờ ơ, dửng dưng, có học sinh phản ứng mạnh mẽ, quyết liệt, có học sinh tiếp thu sâu sắc, có em lại tiếp thu nông cạn, hời hợt,... Do đó, bên cạnh những tác động phù hợp với nhiều học sinh, nhà giáo dục cần có những tác động riêng phù hợp với từng đối tượng trong từng tình huống cụ thể, tuyệt đối tránh cách dạy học, giáo dục rập khuôn, máy móc, hình thức. Nhà giáo dục là chủ thể tác động, tổ chức và điều khiển các tác động có định hướng đến học sinh; học sinh vừa là đối tượng tác động của giáo viên, lại vừa là chủ thể tự giáo dục. Vì vậy, hoạt động giáo dục của giáo viên chỉ có thể đạt được hiệu quả cao nếu như hoạt động này kích thích và thống nhất với hoạt động tự giáo dục của học sinh. Vai trò chủ thể và hoạt động tự giáo dục của học sinh đạt hiệu quả cao khi có sự định hướng của giáo viên."
+        },
         {
           "section": "3.2.2. Đặc điểm của hoạt động giáo dục",
           "start_line": 386,
@@ -1506,18 +1645,41 @@
           "quote": "Hoạt động giáo dục bao giờ cũng diễn ra trong những tình huống nhất định, những mâu thuẫn cụ thể và giải quyết những xung đột cụ thể giữa yêu cầu khách quan và phẩm chất, năng lực chủ quan, giữa lí trí, tình cảm và hành vi của học sinh. Vì vậy, ngoài việc chú ý đến từng cá nhân, giáo viên nên chú ý đến những tình huống, hoàn cảnh, môi trường dạy học, giáo dục cụ thể."
         }
       ],
+      "learning_objective": "Giải thích tính cá biệt của hoạt động giáo dục",
       "difficulty": {
         "level": "vua",
-        "rationale": "Cùng biểu hiện bên ngoài có thể xuất phát từ những hoàn cảnh khác nhau. Các dữ kiện chung chưa phân biệt được hai trường hợp."
+        "rationale": "Giải thích tính cá biệt của hoạt động giáo dục. Cần đối chiếu cả hai vị trí hoặc phân biệt các bước và phạm vi gần nhau."
       },
       "explanation": {
-        "correct": "Cùng biểu hiện bên ngoài có thể xuất phát từ những hoàn cảnh khác nhau. Các dữ kiện chung chưa phân biệt được hai trường hợp.",
+        "correct": "Cùng một biểu hiện ở hai học sinh có thể có nguyên nhân khác nhau. Nhà giáo dục phải xét đối tượng và tình huống cụ thể khi chọn cách tác động.",
         "distractors": {
-          "opt-52ba61f8": "Cùng biểu hiện bên ngoài có thể xuất phát từ những hoàn cảnh khác nhau. Các dữ kiện chung chưa phân biệt được hai trường hợp.",
-          "opt-91d000b7": "Cùng biểu hiện bên ngoài có thể xuất phát từ những hoàn cảnh khác nhau. Các dữ kiện chung chưa phân biệt được hai trường hợp.",
-          "opt-de6bdefa": "Cùng biểu hiện bên ngoài có thể xuất phát từ những hoàn cảnh khác nhau. Các dữ kiện chung chưa phân biệt được hai trường hợp."
+          "opt-7b6a1629": "Ý này giải thích tính phức hợp.",
+          "opt-b08a8c17": "Ý này giải thích tính lâu dài, liên tục.",
+          "opt-10d5ab66": "Ý này giải thích tính mục đích."
         }
-      }
+      },
+      "stem": "Dấu hiệu nào giải thích trực tiếp vì sao hoạt động giáo dục có tính cá biệt?",
+      "options": [
+        {
+          "id": "opt-10d5ab66",
+          "text": "Các tác động được lựa chọn để đạt một mô hình nhân cách dự kiến."
+        },
+        {
+          "id": "opt-7b6a1629",
+          "text": "Một học sinh chịu nhiều tác động từ nhà trường, gia đình và xã hội."
+        },
+        {
+          "id": "opt-9466a1e4",
+          "text": "Mỗi học sinh có đặc điểm riêng, mỗi tình huống có hoàn cảnh và mâu thuẫn cụ thể."
+        },
+        {
+          "id": "opt-b08a8c17",
+          "text": "Sự hình thành một phẩm chất đòi hỏi tác động lặp lại trong thời gian dài."
+        }
+      ],
+      "correct_option_ids": [
+        "opt-9466a1e4"
+      ]
     },
     {
       "id": "gdh-c03-q28",
@@ -1595,6 +1757,12 @@
       "sources": [
         {
           "section": "3.2.3. Nguyên tắc của hoạt động giáo dục",
+          "start_line": 399,
+          "end_line": 399,
+          "quote": "Đảm bảo hoạt động giáo dục gắn với thực tiễn đời sống, phối hợp giáo dục nhà trường với gia đình và xã hội"
+        },
+        {
+          "section": "3.2.3. Nguyên tắc của hoạt động giáo dục",
           "start_line": 401,
           "end_line": 401,
           "quote": "Khi tổ chức hoạt động giáo dục, nhà giáo dục cần lựa chọn được nội dung giáo dục vừa đảm bảo tính khoa học vừa đảm bảo tính gần gũi, thiết thực với cuộc sống của học sinh, làm cho học sinh biết quan tâm đến các sự kiện của đời sống, chính trị, kinh tế, văn hoá, xã hội của con người, đặc biệt là ở đất nước và địa phương mình. Đa dạng hóa các hình thức, phương pháp dạy học và giáo dục theo hướng tổ chức cho học sinh tích cực tham gia và thực hiện có hiệu quả các nhiệm vụ, hoạt động giáo dục trong thực tiễn. Nhà giáo dục chú trọng tổ chức cho học sinh tìm hiểu về cuộc sống và hoạt động lao động, sáng tạo của người lao động; đặt ra yêu cầu giáo dục cụ thể, rõ ràng; xác định việc tổ chức cho các em tham gia các hoạt động chính trị – xã hội là một thành phần hữu cơ của hoạt động giáo dục, không nên chủ quan, tuỳ tiện. Đặc biệt, trong dạy học và giáo dục cần tổ chức cho học sinh tự giác, tích cực tham gia trải nghiệm vào các hoạt động, phải tạo ra các điều kiện để phát huy cao nhất tính tích cực, chủ động của học sinh."
@@ -1614,32 +1782,22 @@
       }
     },
     {
-      "id": "gdh-c03-q30",
       "number": 30,
+      "id": "gdh-c03-q30",
       "type": "single",
-      "stem": "Lớp chọn hoạt động chung trùng giờ một bạn phải điều trị. Cách nào thực hiện nguyên tắc giáo dục bằng tập thể?",
-      "options": [
-        {
-          "id": "opt-f826df0f",
-          "text": "Thỏa thuận một nhiệm vụ để bạn đóng góp vào giờ phù hợp"
-        },
-        {
-          "id": "opt-453be762",
-          "text": "Hoãn mọi phần việc đến khi bạn tham gia đủ"
-        },
-        {
-          "id": "opt-c166a076",
-          "text": "Tính bạn vắng như các bạn nghỉ vì việc riêng"
-        },
-        {
-          "id": "opt-b4226f87",
-          "text": "Cho bạn miễn mọi trách nhiệm trong kế hoạch chung"
-        }
-      ],
-      "correct_option_ids": [
-        "opt-f826df0f"
-      ],
       "sources": [
+        {
+          "section": "3.2.3. Nguyên tắc của hoạt động giáo dục",
+          "start_line": 405,
+          "end_line": 405,
+          "quote": "Đảm bảo giáo dục trong tập thể và bằng tập thể"
+        },
+        {
+          "section": "3.2.3. Nguyên tắc của hoạt động giáo dục",
+          "start_line": 408,
+          "end_line": 408,
+          "quote": "Xây dựng, phát huy được sức mạnh giáo dục của tập thể (nhóm, tổ, lớp, Đội, câu lạc bộ học sinh...), đảm bảo tập thể vừa là môi trường, vừa là phương tiện giáo dục hiệu quả nhất."
+        },
         {
           "section": "3.2.3. Nguyên tắc của hoạt động giáo dục",
           "start_line": 409,
@@ -1647,18 +1805,41 @@
           "quote": "Xây dựng tập thể lớp học, tổ, nhóm đoàn kết, nhân ái, dân chủ, thân thiện, bầu không khí tâm lí tích cực nhằm tạo ra sức mạnh của tập thể lớp. Coi trọng đúng mức lợi ích của các thành viên trong sự thống nhất với lợi ích chung, kết hợp hài hoà lợi ích cá nhân và lợi ích tập thể. Tuyệt đối tránh các tình trạng: cực đoan hoá lợi ích cá nhân hoặc lợi ích chung của tập thể, đối lập lợi ích cá nhân và lợi ích tập thể, không được chèn ép nguyện vọng chính đáng của cá nhân. Lôi cuốn mọi học sinh vào hoạt động tập thể, giáo dục, tổ chức cho các em tự giác tham gia vào các công việc của tập thể, xây dựng các mối quan hệ và giao lưu đúng đắn, lành mạnh trong tập thể như quan hệ trách nhiệm – học tập; quan hệ nhân ái và các quan hệ riêng tư. Xây dựng truyền thống tốt, dư luận tập thể lành mạnh, khuyến khích nhận thức, thái độ và hành vi đúng đắn, đồng thời ngăn chặn, lên án những hành vi sai trái làm ảnh hưởng xấu đến lợi ích chung, đi ngược lại những chuẩn mực đã được thừa nhận."
         }
       ],
+      "learning_objective": "Phân biệt hai vai trò của tập thể trong giáo dục",
       "difficulty": {
         "level": "vua",
-        "rationale": "Phân công linh hoạt giữ được quyền lợi chính đáng và trách nhiệm chung. Loại hẳn bạn hoặc buộc cả lớp chờ đều bỏ mất một phía."
+        "rationale": "Phân biệt hai vai trò của tập thể trong giáo dục. Cần đối chiếu cả hai vị trí hoặc phân biệt các bước và phạm vi gần nhau."
       },
       "explanation": {
-        "correct": "Phân công linh hoạt giữ được quyền lợi chính đáng và trách nhiệm chung. Loại hẳn bạn hoặc buộc cả lớp chờ đều bỏ mất một phía.",
+        "correct": "Cá nhân sống và hoạt động trong tập thể. Nhà giáo dục còn phát huy quan hệ và sức mạnh của tập thể để giáo dục từng thành viên.",
         "distractors": {
-          "opt-453be762": "Phân công linh hoạt giữ được quyền lợi chính đáng và trách nhiệm chung. Loại hẳn bạn hoặc buộc cả lớp chờ đều bỏ mất một phía.",
-          "opt-c166a076": "Phân công linh hoạt giữ được quyền lợi chính đáng và trách nhiệm chung. Loại hẳn bạn hoặc buộc cả lớp chờ đều bỏ mất một phía.",
-          "opt-b4226f87": "Phân công linh hoạt giữ được quyền lợi chính đáng và trách nhiệm chung. Loại hẳn bạn hoặc buộc cả lớp chờ đều bỏ mất một phía."
+          "opt-44039ee7": "Mục tiêu nói đến kết quả cần đạt ở người học.",
+          "opt-b21b434f": "Tập thể là nơi diễn ra các mối quan hệ, không phải hệ thống nội dung.",
+          "opt-41cdc98a": "Hai thành tố này đều nói tới điều cần đạt hoặc đã đạt."
         }
-      }
+      },
+      "stem": "Trong nguyên tắc “giáo dục trong tập thể và bằng tập thể”, giáo trình xác định tập thể đồng thời giữ hai vai trò nào?",
+      "options": [
+        {
+          "id": "opt-44039ee7",
+          "text": "Môi trường giáo dục và mục tiêu giáo dục."
+        },
+        {
+          "id": "opt-b21b434f",
+          "text": "Nội dung giáo dục và phương tiện giáo dục."
+        },
+        {
+          "id": "opt-41cdc98a",
+          "text": "Mục tiêu giáo dục và kết quả giáo dục."
+        },
+        {
+          "id": "opt-b5d63421",
+          "text": "Môi trường giáo dục và phương tiện giáo dục."
+        }
+      ],
+      "correct_option_ids": [
+        "opt-b5d63421"
+      ]
     },
     {
       "id": "gdh-c03-q31",
@@ -1687,6 +1868,12 @@
         "opt-6358a9f0"
       ],
       "sources": [
+        {
+          "section": "3.2.3. Nguyên tắc của hoạt động giáo dục",
+          "start_line": 411,
+          "end_line": 411,
+          "quote": "Đảm bảo tôn trọng nhân cách kết hợp yêu cầu hợp lí đối với học sinh"
+        },
         {
           "section": "3.2.3. Nguyên tắc của hoạt động giáo dục",
           "start_line": 415,
@@ -1736,6 +1923,12 @@
       "sources": [
         {
           "section": "3.2.3. Nguyên tắc của hoạt động giáo dục",
+          "start_line": 417,
+          "end_line": 417,
+          "quote": "Đảm bảo hoạt động giáo dục phù hợp đặc điểm lứa tuổi và đặc điểm cá nhân học sinh"
+        },
+        {
+          "section": "3.2.3. Nguyên tắc của hoạt động giáo dục",
           "start_line": 419,
           "end_line": 419,
           "quote": "Để thực hiện nguyên tắc này, nhà giáo dục cần nghiên cứu, tìm hiểu và nắm vững các đặc điểm tâm sinh lí lứa tuổi và đặc điểm cá biệt của học sinh, từ đó lựa chọn nội dung, hình thức, biện pháp tổ chức giáo dục cho phù hợp; đảm bảo phối hợp mật thiết giữa tính vừa sức chung và tính vừa sức riêng, giữa tính đại trà và tính cá biệt. Đối với bất kì lệch lạc, sai phạm nào nếu có ở học sinh, điều quan trọng hơn hết là phân tích cụ thể, tìm ra nguyên nhân xuất hiện của chúng và tìm biện pháp uốn nắn phù hợp. Trong hoạt động giáo dục, cần tránh suy nghĩ và hành động cảm tính, thiên vị, đại khái, tuỳ tiện, bởi vì bất cứ hoạt động giáo dục nào cũng đều có tính mục đích, có cấu trúc và diễn biến riêng của nó, vì thế, nhất định cần tổ chức, điều khiển chúng một cách hợp lí, hợp quy luật."
@@ -1755,192 +1948,274 @@
       }
     },
     {
-      "id": "gdh-c03-q33",
       "number": 33,
+      "id": "gdh-c03-q33",
       "type": "single",
-      "stem": "Trong một giờ Sinh học, nhóm phân công người đọc số liệu, người kiểm tra và cùng giải quyết bất đồng. Năng lực nào thể hiện trực tiếp qua cách nhóm xử lí công việc?",
-      "options": [
-        {
-          "id": "opt-42de159c",
-          "text": "Công nghệ"
-        },
-        {
-          "id": "opt-b615d4a2",
-          "text": "Tính toán"
-        },
-        {
-          "id": "opt-da02a48f",
-          "text": "Tự chủ và tự học"
-        },
-        {
-          "id": "opt-46a8d767",
-          "text": "Giao tiếp và hợp tác"
-        }
-      ],
-      "correct_option_ids": [
-        "opt-46a8d767"
-      ],
       "sources": [
+        {
+          "section": "3.3.1. Mục tiêu hoạt động giáo dục",
+          "start_line": 433,
+          "end_line": 433,
+          "quote": "Phẩm chất:"
+        },
+        {
+          "section": "3.3.1. Mục tiêu hoạt động giáo dục",
+          "start_line": 435,
+          "end_line": 435,
+          "quote": "Yêu nước"
+        },
+        {
+          "section": "3.3.1. Mục tiêu hoạt động giáo dục",
+          "start_line": 437,
+          "end_line": 437,
+          "quote": "Nhân ái"
+        },
+        {
+          "section": "3.3.1. Mục tiêu hoạt động giáo dục",
+          "start_line": 439,
+          "end_line": 439,
+          "quote": "Chăm chỉ"
+        },
+        {
+          "section": "3.3.1. Mục tiêu hoạt động giáo dục",
+          "start_line": 441,
+          "end_line": 441,
+          "quote": "Trung thực"
+        },
+        {
+          "section": "3.3.1. Mục tiêu hoạt động giáo dục",
+          "start_line": 443,
+          "end_line": 443,
+          "quote": "Trách nhiệm"
+        },
         {
           "section": "3.3.1. Mục tiêu hoạt động giáo dục",
           "start_line": 447,
           "end_line": 447,
           "quote": "Năng lực chung (được hình thành, phát triển thông qua tất cả các môn học và hoạt động giáo dục) gồm: năng lực tự chủ và tự học, năng lực giao tiếp và hợp tác, năng lực giải quyết vấn đề và sáng tạo."
+        },
+        {
+          "section": "3.3.1. Mục tiêu hoạt động giáo dục",
+          "start_line": 449,
+          "end_line": 449,
+          "quote": "Năng lực đặc thù (được hình thành, phát triển chủ yếu thông qua một số môn học và hoạt động giáo dục nhất định) gồm: năng lực ngôn ngữ, năng lực tính toán, năng lực khoa học, năng lực công nghệ, năng lực tin học, năng lực thẩm mĩ, năng lực thể chất."
         }
       ],
+      "learning_objective": "Nhớ đúng năm phẩm chất chủ yếu trong Bảng 3.1",
       "difficulty": {
         "level": "vua",
-        "rationale": "Dữ kiện mô tả phối hợp giữa thành viên. Môn học và số liệu là bối cảnh, chưa xác định thao tác khoa học hay tính toán của từng em."
+        "rationale": "Nhớ đúng năm phẩm chất chủ yếu trong Bảng 3.1. Cần đối chiếu cả hai vị trí hoặc phân biệt các bước và phạm vi gần nhau."
       },
       "explanation": {
-        "correct": "Dữ kiện mô tả phối hợp giữa thành viên. Môn học và số liệu là bối cảnh, chưa xác định thao tác khoa học hay tính toán của từng em.",
+        "correct": "Đọc theo thứ tự trong Bảng 3.1: yêu nước, nhân ái, chăm chỉ, trung thực, trách nhiệm.",
         "distractors": {
-          "opt-42de159c": "Dữ kiện mô tả phối hợp giữa thành viên. Môn học và số liệu là bối cảnh, chưa xác định thao tác khoa học hay tính toán của từng em.",
-          "opt-b615d4a2": "Dữ kiện mô tả phối hợp giữa thành viên. Môn học và số liệu là bối cảnh, chưa xác định thao tác khoa học hay tính toán của từng em.",
-          "opt-da02a48f": "Dữ kiện mô tả phối hợp giữa thành viên. Môn học và số liệu là bối cảnh, chưa xác định thao tác khoa học hay tính toán của từng em."
+          "opt-b5efec30": "Tự chủ thuộc tên một năng lực chung. Vị trí này thiếu chăm chỉ.",
+          "opt-1ada0432": "Hợp tác thuộc năng lực giao tiếp và hợp tác. Nhóm này thiếu nhân ái.",
+          "opt-21ab76e2": "Sáng tạo thuộc tên một năng lực chung. Nhóm này thiếu trung thực."
         }
-      }
-    },
-    {
-      "id": "gdh-c03-q34",
-      "number": 34,
-      "type": "single",
-      "stem": "Một tư liệu chuyên ngành đúng nhưng vượt xa khả năng hiểu của lớp. Giáo viên cần làm gì khi đưa vào nội dung học?",
+      },
+      "stem": "Bảng 3.1 xếp nhóm nào trọn vẹn vào năm phẩm chất chủ yếu cần giáo dục cho học sinh phổ thông?",
       "options": [
         {
-          "id": "opt-78907b69",
-          "text": "Chuyển sang tự đọc rồi đánh giá theo bản gốc"
+          "id": "opt-c9903848",
+          "text": "Yêu nước, nhân ái, chăm chỉ, trung thực, trách nhiệm."
         },
         {
-          "id": "opt-1c22120f",
-          "text": "Giữ nguyên độ sâu để bảo toàn giá trị khoa học"
+          "id": "opt-21ab76e2",
+          "text": "Yêu nước, nhân ái, chăm chỉ, sáng tạo, trách nhiệm."
         },
         {
-          "id": "opt-be9717c1",
-          "text": "Chọn lọc và gia công theo mục tiêu và đặc điểm học sinh"
+          "id": "opt-b5efec30",
+          "text": "Yêu nước, nhân ái, tự chủ, trung thực, trách nhiệm."
         },
         {
-          "id": "opt-76dd7c9f",
-          "text": "Đổi mục tiêu của lớp cho khớp toàn bộ tư liệu"
+          "id": "opt-1ada0432",
+          "text": "Yêu nước, hợp tác, chăm chỉ, trung thực, trách nhiệm."
         }
       ],
       "correct_option_ids": [
-        "opt-be9717c1"
-      ],
+        "opt-c9903848"
+      ]
+    },
+    {
+      "number": 34,
+      "id": "gdh-c03-q34",
+      "type": "single",
       "sources": [
         {
           "section": "3.3.2. Nội dung hoạt động giáo dục",
-          "start_line": 453,
-          "end_line": 453,
-          "quote": "Trong hoạt động giáo dục ở trường phổ thông, nội dung giáo dục là hệ thống những kinh nghiệm xã hội, giá trị xã hội, hệ thống tri thức, kĩ năng khoa học mà loài người đã tích lũy, được các nhà giáo dục chọn lọc, gia công sư phạm cho phù hợp với mục tiêu giáo dục cũng như đặc điểm tâm lí của học sinh. Qua đó, giúp học sinh có thể nhận thức được các hiện tượng, quy luật về tự nhiên, xã hội để phát triển bản thân. Trong cấu trúc của hoạt động giáo dục, nội dung là yếu tố chịu sự quy định trực tiếp của mục tiêu giáo dục, nhưng đồng thời nó có ảnh hưởng trở lại đối với việc thực hiện mục tiêu giáo dục. Có thể nói, nếu không có nội dung giáo dục thì cũng sẽ không có hoạt động giáo dục, chất lượng nội dung giáo dục quy định chất lượng hoạt động giáo dục. (Phạm Viết Vượng, 2005)"
+          "start_line": 454,
+          "end_line": 454,
+          "quote": "Với mục tiêu giáo dục, nội dung giáo dục phổ thông đã quy định trong Luật Giáo dục 2019, định hướng nội dung chương trình giáo dục phổ thông cấp tiểu học và trung học cơ sở ở giai đoạn giáo dục cơ bản (từ lớp 1 đến lớp 9) thực hiện nội dung giáo dục toàn diện và tích hợp, bảo đảm trang bị cho học sinh tri thức, kĩ năng phổ thông nền tảng; hình thành, phát triển các phẩm chất chủ yếu và năng lực cốt lõi; chuẩn bị tâm thế cho việc thích ứng với những thay đổi nhanh chóng và nhiều mặt của xã hội tương lai; đáp ứng yêu cầu phân luồng sau trung học cơ sở. Nội dung chương trình giáo dục phổ thông cấp trung học phổ thông ở giai đoạn giáo dục định hướng nghề nghiệp (từ lớp 10 đến lớp 12) thực hiện nội dung giáo dục phân hoá, bảo đảm phát triển năng lực học sinh theo sở trường, nguyện vọng, học sinh được tiếp cận nghề nghiệp, chuẩn bị cho giai đoạn học sau phổ thông có chất lượng hoặc tham gia cuộc sống lao động."
         }
       ],
+      "learning_objective": "Phân biệt định hướng nội dung của hai giai đoạn phổ thông",
       "difficulty": {
         "level": "vua",
-        "rationale": "Tính khoa học là một điều kiện. Tư liệu phải được xử lí sư phạm phù hợp mục tiêu và đối tượng."
+        "rationale": "Phân biệt định hướng nội dung của hai giai đoạn phổ thông. Cần đối chiếu cả hai vị trí hoặc phân biệt các bước và phạm vi gần nhau."
       },
       "explanation": {
-        "correct": "Tính khoa học là một điều kiện. Tư liệu phải được xử lí sư phạm phù hợp mục tiêu và đối tượng.",
+        "correct": "Lớp 1–9 trang bị tri thức, kĩ năng phổ thông nền tảng. Sang lớp 10–12, nội dung phân hoá để phát triển năng lực theo sở trường, nguyện vọng.",
         "distractors": {
-          "opt-78907b69": "Tính khoa học là một điều kiện. Tư liệu phải được xử lí sư phạm phù hợp mục tiêu và đối tượng.",
-          "opt-1c22120f": "Tính khoa học là một điều kiện. Tư liệu phải được xử lí sư phạm phù hợp mục tiêu và đối tượng.",
-          "opt-76dd7c9f": "Tính khoa học là một điều kiện. Tư liệu phải được xử lí sư phạm phù hợp mục tiêu và đối tượng."
+          "opt-aabe871b": "Hai định hướng bị đảo.",
+          "opt-02cff6f0": "Vế đầu gán nhầm yêu cầu của trung học phổ thông.",
+          "opt-c3c99cf0": "Cả vai trò của nguyện vọng nghề và tính phân hoá đều bị đặt sai."
         }
-      }
-    },
-    {
-      "id": "gdh-c03-q35",
-      "number": 35,
-      "type": "single",
-      "stem": "Khi quyết định học tại lớp hay tham quan hiện trường, giáo viên đang chọn thành tố nào?",
+      },
+      "stem": "Khi so sánh nội dung giáo dục ở hai giai đoạn phổ thông, cặp nào đúng theo mục 3.3.2?",
       "options": [
         {
-          "id": "opt-c57d162d",
-          "text": "Mục tiêu giáo dục"
+          "id": "opt-c3c99cf0",
+          "text": "Giai đoạn cơ bản tích hợp theo nguyện vọng nghề; giai đoạn sau dùng một nội dung đồng loạt."
         },
         {
-          "id": "opt-dfc0db89",
-          "text": "Tiêu chí đánh giá"
+          "id": "opt-6c117cee",
+          "text": "Giai đoạn cơ bản chú trọng nội dung toàn diện và tích hợp; giai đoạn định hướng nghề nghiệp thực hiện nội dung phân hoá."
         },
         {
-          "id": "opt-0a373299",
-          "text": "Nội dung giáo dục"
+          "id": "opt-02cff6f0",
+          "text": "Giai đoạn cơ bản phân hoá theo sở trường; giai đoạn sau phân hoá theo địa bàn nhà trường."
         },
         {
-          "id": "opt-06a833cd",
-          "text": "Hình thức tổ chức"
+          "id": "opt-aabe871b",
+          "text": "Giai đoạn cơ bản thực hiện nội dung phân hoá; giai đoạn định hướng nghề nghiệp chú trọng toàn diện và tích hợp."
         }
       ],
       "correct_option_ids": [
-        "opt-06a833cd"
-      ],
+        "opt-6c117cee"
+      ]
+    },
+    {
+      "number": 35,
+      "id": "gdh-c03-q35",
+      "type": "single",
       "sources": [
         {
           "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
           "start_line": 600,
           "end_line": 600,
           "quote": "Hình thức tổ chức giáo dục được hiểu là cách tổ chức, sắp xếp hoạt động giáo dục theo một trật tự và chế độ nhất định nhằm thực hiện tốt các nhiệm vụ giáo dục. Ở trường phổ thông, hoạt động giáo dục được tổ chức dưới nhiều hình thức khác nhau tùy thuộc vào những mối quan hệ, phương thức tổ chức, điều khiển của nhà giáo dục và người được giáo dục, địa điểm, thời gian, không gian, quy mô tổ chức, vị trí địa lí..."
+        },
+        {
+          "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
+          "start_line": 602,
+          "end_line": 602,
+          "quote": "Phương pháp giáo dục là cách thức hoạt động phối hợp thống nhất của nhà giáo dục và người được giáo dục, được tiến hành dưới vai trò chủ đạo của nhà giáo dục nhằm thực hiện tốt các nhiệm vụ giáo dục, phù hợp với mục tiêu giáo dục."
         }
       ],
+      "learning_objective": "Phân biệt hình thức với phương pháp tổ chức giáo dục",
       "difficulty": {
         "level": "vua",
-        "rationale": "Quyết định liên quan cách bố trí hoạt động trong không gian. Những thành tố kia trả lời học để làm gì, học gì và đánh giá theo gì."
+        "rationale": "Phân biệt hình thức với phương pháp tổ chức giáo dục. Cần đối chiếu cả hai vị trí hoặc phân biệt các bước và phạm vi gần nhau."
       },
       "explanation": {
-        "correct": "Quyết định liên quan cách bố trí hoạt động trong không gian. Những thành tố kia trả lời học để làm gì, học gì và đánh giá theo gì.",
+        "correct": "Hình thức trả lời hoạt động được tổ chức, sắp xếp ra sao. Phương pháp trả lời nhà giáo dục và người học cùng hoạt động bằng cách nào để thực hiện nhiệm vụ.",
         "distractors": {
-          "opt-c57d162d": "Quyết định liên quan cách bố trí hoạt động trong không gian. Những thành tố kia trả lời học để làm gì, học gì và đánh giá theo gì.",
-          "opt-dfc0db89": "Quyết định liên quan cách bố trí hoạt động trong không gian. Những thành tố kia trả lời học để làm gì, học gì và đánh giá theo gì.",
-          "opt-0a373299": "Quyết định liên quan cách bố trí hoạt động trong không gian. Những thành tố kia trả lời học để làm gì, học gì và đánh giá theo gì."
+          "opt-d2dd2ff8": "Hai định nghĩa bị đảo.",
+          "opt-90d6f7b6": "Nội dung và hình thức bị đánh đồng.",
+          "opt-fc1ae926": "Kết quả dự kiến thuộc mục tiêu, còn phương tiện khác với phương pháp."
         }
-      }
-    },
-    {
-      "id": "gdh-c03-q36",
-      "number": 36,
-      "type": "single",
-      "stem": "Chuẩn bị đàm thoại riêng với học sinh thường né tránh trao đổi, việc nào cần ưu tiên?",
+      },
+      "stem": "Mô tả nào dùng đúng hai thuật ngữ “hình thức tổ chức giáo dục” và “phương pháp giáo dục”?",
       "options": [
         {
-          "id": "opt-cd17acde",
-          "text": "Chuẩn bị một bài giảng giải thay cho trao đổi"
+          "id": "opt-90d6f7b6",
+          "text": "Hình thức là nội dung cần truyền đạt; phương pháp là cách sắp xếp địa điểm, thời gian."
         },
         {
-          "id": "opt-0d4b2429",
-          "text": "Bố trí bạn cùng lớp phản biện từng ý"
+          "id": "opt-d2dd2ff8",
+          "text": "Hình thức là cách phối hợp hoạt động; phương pháp là trật tự sắp xếp hoạt động."
         },
         {
-          "id": "opt-17c43c39",
-          "text": "Tìm hiểu học sinh và chọn cách tiếp cận phù hợp"
+          "id": "opt-fc1ae926",
+          "text": "Hình thức là kết quả dự kiến; phương pháp là phương tiện vật chất được sử dụng."
         },
         {
-          "id": "opt-130afdd3",
-          "text": "Chuẩn hóa câu hỏi chung cho toàn khối"
+          "id": "opt-9c8cecd1",
+          "text": "Hình thức là cách sắp xếp hoạt động; phương pháp là cách nhà giáo dục và người học phối hợp hoạt động."
         }
       ],
       "correct_option_ids": [
-        "opt-17c43c39"
-      ],
+        "opt-9c8cecd1"
+      ]
+    },
+    {
+      "number": 36,
+      "id": "gdh-c03-q36",
+      "type": "single",
       "sources": [
         {
           "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
-          "start_line": 622,
-          "end_line": 622,
-          "quote": "Đối với đàm thoại riêng cho từng học sinh (học sinh đặc biệt, học sinh có vấn đề...), nhà giáo dục phải biết cách giao tiếp khéo léo, tế nhị, thận trọng, tìm hiểu học sinh cặn kẽ, đánh giá có lí, có tình. Đặc biệt, phải thật sự thương yêu học sinh, tin tưởng, tôn trọng nhân cách học sinh, tuyệt đối tránh sự xúc phạm, thô bạo, cứng nhắc."
+          "start_line": 605,
+          "end_line": 605,
+          "quote": "(1) Nhóm phương pháp sử dụng ngôn ngữ"
+        },
+        {
+          "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
+          "start_line": 606,
+          "end_line": 606,
+          "quote": "Mục đích cơ bản của nhóm phương pháp này là tác động trực tiếp đến nhận thức và tình cảm học sinh thông qua việc phân tích, so sánh, dẫn chứng, kết luận... một vấn đề khoa học hay chuẩn mực giáo dục."
+        },
+        {
+          "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
+          "start_line": 615,
+          "end_line": 615,
+          "quote": "a) Thuyết trình – giảng giải"
+        },
+        {
+          "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
+          "start_line": 618,
+          "end_line": 618,
+          "quote": "b) Đàm thoại"
+        },
+        {
+          "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
+          "start_line": 625,
+          "end_line": 625,
+          "quote": "(2) Nhóm phương pháp khám phá, thực hành, trải nghiệm"
+        },
+        {
+          "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
+          "start_line": 697,
+          "end_line": 697,
+          "quote": "(3) Nhóm phương pháp kích thích và điều chỉnh hoạt động của học sinh"
         }
       ],
+      "learning_objective": "Nhớ nhóm phương pháp sử dụng ngôn ngữ và mục đích trực tiếp",
       "difficulty": {
         "level": "vua",
-        "rationale": "Đàm thoại riêng cần hiểu người đối thoại. Câu hỏi đại trà, phản biện công khai và giảng một chiều phục vụ nhiệm vụ khác."
+        "rationale": "Nhớ nhóm phương pháp sử dụng ngôn ngữ và mục đích trực tiếp. Cần đối chiếu cả hai vị trí hoặc phân biệt các bước và phạm vi gần nhau."
       },
       "explanation": {
-        "correct": "Đàm thoại riêng cần hiểu người đối thoại. Câu hỏi đại trà, phản biện công khai và giảng một chiều phục vụ nhiệm vụ khác.",
+        "correct": "Thuyết trình – giảng giải dùng lời để trình bày, giải thích, chứng minh. Đàm thoại dùng trao đổi để học sinh suy nghĩ, phân tích và hình thành thái độ.",
         "distractors": {
-          "opt-cd17acde": "Đàm thoại riêng cần hiểu người đối thoại. Câu hỏi đại trà, phản biện công khai và giảng một chiều phục vụ nhiệm vụ khác.",
-          "opt-0d4b2429": "Đàm thoại riêng cần hiểu người đối thoại. Câu hỏi đại trà, phản biện công khai và giảng một chiều phục vụ nhiệm vụ khác.",
-          "opt-130afdd3": "Đàm thoại riêng cần hiểu người đối thoại. Câu hỏi đại trà, phản biện công khai và giảng một chiều phục vụ nhiệm vụ khác."
+          "opt-5175a728": "Thực hành thuộc nhóm khám phá, thực hành, trải nghiệm.",
+          "opt-f2de12ce": "Thi đua thuộc nhóm kích thích và điều chỉnh hoạt động.",
+          "opt-53a11cf3": "Hợp tác trong nhóm thuộc nhóm khám phá, thực hành, trải nghiệm."
         }
-      }
+      },
+      "stem": "Hai phương pháp nào cùng thuộc nhóm tác động trực tiếp đến nhận thức và tình cảm học sinh bằng ngôn ngữ?",
+      "options": [
+        {
+          "id": "opt-53a11cf3",
+          "text": "Hợp tác trong nhóm và đàm thoại."
+        },
+        {
+          "id": "opt-5175a728",
+          "text": "Đàm thoại và thực hành."
+        },
+        {
+          "id": "opt-eee11129",
+          "text": "Thuyết trình – giảng giải và đàm thoại."
+        },
+        {
+          "id": "opt-f2de12ce",
+          "text": "Thuyết trình – giảng giải và thi đua."
+        }
+      ],
+      "correct_option_ids": [
+        "opt-eee11129"
+      ]
     },
     {
       "id": "gdh-c03-q37",
@@ -1996,192 +2271,328 @@
       }
     },
     {
-      "id": "gdh-c03-q38",
       "number": 38,
+      "id": "gdh-c03-q38",
       "type": "single",
-      "stem": "Lớp sơ cứu thành thạo trên một mẫu cố định. Muốn kĩ năng dùng được trong hoàn cảnh khác, nên tổ chức thế nào?",
+      "sources": [
+        {
+          "section": "3.3.2. Nội dung hoạt động giáo dục",
+          "start_line": 458,
+          "end_line": 458,
+          "quote": "Bảng 3.2. Bảng tổng hợp kế hoạch giáo dục cấp tiểu học"
+        },
+        {
+          "section": "3.3.2. Nội dung hoạt động giáo dục",
+          "start_line": 460,
+          "end_line": 460,
+          "quote": "Môn học bắt buộc (Số tiết/năm học tương ứng từ Lớp 1 đến Lớp 5):"
+        },
+        {
+          "section": "3.3.2. Nội dung hoạt động giáo dục",
+          "start_line": 466,
+          "end_line": 466,
+          "quote": "Ngoại ngữ 1: Lớp 3 (140), Lớp 4 (140), Lớp 5 (140)"
+        },
+        {
+          "section": "3.3.2. Nội dung hoạt động giáo dục",
+          "start_line": 486,
+          "end_line": 486,
+          "quote": "Môn học tự chọn:"
+        },
+        {
+          "section": "3.3.2. Nội dung hoạt động giáo dục",
+          "start_line": 490,
+          "end_line": 490,
+          "quote": "Ngoại ngữ 1: Lớp 1 (70), Lớp 2 (70)"
+        },
+        {
+          "section": "3.3.2. Nội dung hoạt động giáo dục",
+          "start_line": 496,
+          "end_line": 496,
+          "quote": "Các môn học tự chọn (dạy ở những nơi có đủ điều kiện dạy học và phụ huynh học sinh có nguyện vọng) gồm Tiếng dân tộc thiểu số (dạy từ lớp 1 đến lớp 5) và Ngoại ngữ 1 (dạy ở lớp 1, 2)."
+        }
+      ],
+      "learning_objective": "Phân biệt vị trí của Ngoại ngữ 1 theo lớp ở tiểu học",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân biệt vị trí của Ngoại ngữ 1 theo lớp ở tiểu học. Cần đối chiếu cả hai vị trí hoặc phân biệt các bước và phạm vi gần nhau."
+      },
+      "explanation": {
+        "correct": "Bảng ghi Ngoại ngữ 1 ở mục tự chọn cho lớp 1 và 2. Ở mục bắt buộc, môn này có 140 tiết mỗi năm từ lớp 3 đến lớp 5.",
+        "distractors": {
+          "opt-8661924f": "Lớp 2 vẫn nằm trong nhóm tự chọn.",
+          "opt-e438385c": "Lớp 3 đã thuộc nhóm bắt buộc.",
+          "opt-d30d5114": "Hai nhóm bị đảo."
+        }
+      },
+      "stem": "Theo Bảng 3.2 trong giáo trình, Ngoại ngữ 1 nằm ở nhóm tự chọn và nhóm bắt buộc tại những lớp nào?",
       "options": [
         {
-          "id": "opt-0426882b",
-          "text": "Cho quan sát thêm một lượt thao tác mẫu"
+          "id": "opt-e438385c",
+          "text": "Tự chọn ở lớp 1–3, bắt buộc ở lớp 4–5."
         },
         {
-          "id": "opt-ff3c7489",
-          "text": "Luyện trong các tình huống khác nhau phù hợp lứa tuổi"
+          "id": "opt-90e5ac21",
+          "text": "Tự chọn ở lớp 1–2, bắt buộc ở lớp 3–5."
         },
         {
-          "id": "opt-362f53c9",
-          "text": "Lặp đúng một kịch bản với nhịp nhanh dần"
+          "id": "opt-d30d5114",
+          "text": "Bắt buộc ở lớp 1–2, tự chọn ở lớp 3–5."
         },
         {
-          "id": "opt-5088b3a4",
-          "text": "Yêu cầu viết lại quy tắc chi tiết hơn"
+          "id": "opt-8661924f",
+          "text": "Tự chọn ở lớp 1, bắt buộc ở lớp 2–5."
         }
       ],
       "correct_option_ids": [
-        "opt-ff3c7489"
-      ],
-      "sources": [
-        {
-          "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
-          "start_line": 662,
-          "end_line": 662,
-          "quote": "Tổ chức luyện tập, thực hành trong nhiều tình huống khác nhau, phù hợp với lứa tuổi và điều kiện giáo dục, cần đưa học sinh vào cuộc sống, thực tiễn đa dạng để thực hành."
-        }
-      ],
-      "difficulty": {
-        "level": "vua",
-        "rationale": "Thay đổi hoàn cảnh đòi hỏi vận dụng kĩ năng. Tăng tốc hoặc nhắc quy tắc chưa tạo cơ hội chuyển sang tình huống mới."
-      },
-      "explanation": {
-        "correct": "Thay đổi hoàn cảnh đòi hỏi vận dụng kĩ năng. Tăng tốc hoặc nhắc quy tắc chưa tạo cơ hội chuyển sang tình huống mới.",
-        "distractors": {
-          "opt-0426882b": "Thay đổi hoàn cảnh đòi hỏi vận dụng kĩ năng. Tăng tốc hoặc nhắc quy tắc chưa tạo cơ hội chuyển sang tình huống mới.",
-          "opt-362f53c9": "Thay đổi hoàn cảnh đòi hỏi vận dụng kĩ năng. Tăng tốc hoặc nhắc quy tắc chưa tạo cơ hội chuyển sang tình huống mới.",
-          "opt-5088b3a4": "Thay đổi hoàn cảnh đòi hỏi vận dụng kĩ năng. Tăng tốc hoặc nhắc quy tắc chưa tạo cơ hội chuyển sang tình huống mới."
-        }
-      }
+        "opt-90e5ac21"
+      ]
     },
     {
-      "id": "gdh-c03-q39",
       "number": 39,
+      "id": "gdh-c03-q39",
       "type": "single",
-      "stem": "Trong học hợp tác, việc nào thuộc giai đoạn nhóm tự thực hiện nhiệm vụ?",
+      "sources": [
+        {
+          "section": "3.3.2. Nội dung hoạt động giáo dục",
+          "start_line": 482,
+          "end_line": 482,
+          "quote": "Hoạt động giáo dục bắt buộc:"
+        },
+        {
+          "section": "3.3.2. Nội dung hoạt động giáo dục",
+          "start_line": 484,
+          "end_line": 484,
+          "quote": "Hoạt động trải nghiệm: Lớp 1 (105), Lớp 2 (105), Lớp 3 (105), Lớp 4 (105), Lớp 5 (105)"
+        },
+        {
+          "section": "3.3.2. Nội dung hoạt động giáo dục",
+          "start_line": 523,
+          "end_line": 523,
+          "quote": "Hoạt động giáo dục bắt buộc:"
+        },
+        {
+          "section": "3.3.2. Nội dung hoạt động giáo dục",
+          "start_line": 525,
+          "end_line": 525,
+          "quote": "Hoạt động trải nghiệm, hướng nghiệp: Lớp 6 (105), Lớp 7 (105), Lớp 8 (105), Lớp 9 (105)"
+        },
+        {
+          "section": "3.3.2. Nội dung hoạt động giáo dục",
+          "start_line": 527,
+          "end_line": 527,
+          "quote": "Nội dung giáo dục của địa phương: Lớp 6 (35), Lớp 7 (35), Lớp 8 (35), Lớp 9 (35)"
+        },
+        {
+          "section": "3.3.2. Nội dung hoạt động giáo dục",
+          "start_line": 577,
+          "end_line": 577,
+          "quote": "Hoạt động giáo dục bắt buộc:"
+        },
+        {
+          "section": "3.3.2. Nội dung hoạt động giáo dục",
+          "start_line": 579,
+          "end_line": 579,
+          "quote": "Hoạt động trải nghiệm, hướng nghiệp: 105"
+        },
+        {
+          "section": "3.3.2. Nội dung hoạt động giáo dục",
+          "start_line": 580,
+          "end_line": 580,
+          "quote": "Nội dung giáo dục của địa phương: 35"
+        }
+      ],
+      "learning_objective": "Phân biệt hoạt động trải nghiệm ở các cấp học",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân biệt hoạt động trải nghiệm ở các cấp học. Cần đối chiếu cả hai vị trí hoặc phân biệt các bước và phạm vi gần nhau."
+      },
+      "explanation": {
+        "correct": "Cả ba bảng ghi 105 tiết mỗi năm học cho hoạt động này. Điểm phân biệt ở câu hỏi là tên hoạt động từ cấp trung học cơ sở trở lên.",
+        "distractors": {
+          "opt-fe3ec9dd": "Bảng trung học cơ sở đã có chữ “hướng nghiệp”.",
+          "opt-d89c9551": "Hai tên bị đảo vị trí.",
+          "opt-2e26f90b": "Tên hoạt động ở bảng tiểu học không có cụm “hướng nghiệp”."
+        }
+      },
+      "stem": "Đối chiếu Bảng 3.2, 3.3 và 3.4 trong giáo trình, tên hoạt động giáo dục bắt buộc nào được dùng ở tiểu học và ở hai cấp trung học?",
       "options": [
         {
-          "id": "opt-4b9435b9",
-          "text": "Nhận xét báo cáo của các nhóm trước lớp"
+          "id": "opt-69302d9e",
+          "text": "Tiểu học: Hoạt động trải nghiệm. Hai cấp trung học: Hoạt động trải nghiệm, hướng nghiệp."
         },
         {
-          "id": "opt-2272fe69",
-          "text": "Chọn tiêu chí thành lập các nhóm"
+          "id": "opt-d89c9551",
+          "text": "Tiểu học: Hoạt động trải nghiệm, hướng nghiệp. Hai cấp trung học: Hoạt động trải nghiệm."
         },
         {
-          "id": "opt-467969e0",
-          "text": "Thỏa thuận quy tắc và kế hoạch làm việc"
+          "id": "opt-2e26f90b",
+          "text": "Cả ba cấp: Hoạt động trải nghiệm, hướng nghiệp."
         },
         {
-          "id": "opt-e05ee269",
-          "text": "Thiết kế phiếu giao nhiệm vụ cho nhóm"
+          "id": "opt-fe3ec9dd",
+          "text": "Tiểu học và trung học cơ sở: Hoạt động trải nghiệm. Trung học phổ thông: Hoạt động trải nghiệm, hướng nghiệp."
         }
       ],
       "correct_option_ids": [
-        "opt-467969e0"
-      ],
-      "sources": [
-        {
-          "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
-          "start_line": 669,
-          "end_line": 669,
-          "quote": "Tổ chức hoạt động hợp tác trong nhóm: Giáo viên – nhà giáo dục tổ chức, hướng dẫn các nhóm tự lực thực hiện nhiệm vụ được giao, trong đó có các hoạt động chính là chuẩn bị chỗ làm việc nhóm, thỏa thuận về quy tắc làm việc và kế hoạch làm việc của nhóm; tiến hành giải quyết nhiệm vụ của nhóm; chuẩn bị trình bày, báo cáo kết quả trước lớp; xác định nội dung, cách trình bày kết quả."
-        }
-      ],
-      "difficulty": {
-        "level": "vua",
-        "rationale": "Thỏa thuận nội bộ diễn ra khi nhóm bắt tay làm. Chia nhóm, thiết kế phiếu thuộc khâu chuẩn bị, nhận xét báo cáo thuộc khâu sau."
-      },
-      "explanation": {
-        "correct": "Thỏa thuận nội bộ diễn ra khi nhóm bắt tay làm. Chia nhóm, thiết kế phiếu thuộc khâu chuẩn bị, nhận xét báo cáo thuộc khâu sau.",
-        "distractors": {
-          "opt-4b9435b9": "Thỏa thuận nội bộ diễn ra khi nhóm bắt tay làm. Chia nhóm, thiết kế phiếu thuộc khâu chuẩn bị, nhận xét báo cáo thuộc khâu sau.",
-          "opt-2272fe69": "Thỏa thuận nội bộ diễn ra khi nhóm bắt tay làm. Chia nhóm, thiết kế phiếu thuộc khâu chuẩn bị, nhận xét báo cáo thuộc khâu sau.",
-          "opt-e05ee269": "Thỏa thuận nội bộ diễn ra khi nhóm bắt tay làm. Chia nhóm, thiết kế phiếu thuộc khâu chuẩn bị, nhận xét báo cáo thuộc khâu sau."
-        }
-      }
+        "opt-69302d9e"
+      ]
     },
     {
-      "id": "gdh-c03-q40",
       "number": 40,
+      "id": "gdh-c03-q40",
       "type": "single",
-      "stem": "Giáo viên đề xuất ba chủ đề dự án, học sinh muốn chọn một chủ đề thứ tư. Tiêu chí nào quyết định việc chấp nhận?",
+      "sources": [
+        {
+          "section": "3.3.2. Nội dung hoạt động giáo dục",
+          "start_line": 544,
+          "end_line": 546,
+          "quote": "Môn học bắt buộc:\n\nNgữ văn: 105"
+        },
+        {
+          "section": "3.3.2. Nội dung hoạt động giáo dục",
+          "start_line": 557,
+          "end_line": 557,
+          "quote": "Môn học lựa chọn:"
+        },
+        {
+          "section": "3.3.2. Nội dung hoạt động giáo dục",
+          "start_line": 590,
+          "end_line": 590,
+          "quote": "Các môn học lựa chọn: Địa lí; Giáo dục kinh tế và pháp luật; Vật lí; Hoá học; Sinh học; Công nghệ; Tin học; Âm nhạc, Mĩ thuật. Học sinh chọn 4 môn học từ các môn học lựa chọn."
+        },
+        {
+          "section": "3.3.2. Nội dung hoạt động giáo dục",
+          "start_line": 591,
+          "end_line": 591,
+          "quote": "Các chuyên đề học tập: Mỗi môn học Ngữ văn, Toán, Lịch sử, Địa lí, Giáo dục kinh tế và pháp luật, Vật lí, Hoá học, Sinh học, Công nghệ, Tin học, Âm nhạc, Mĩ thuật có một số chuyên đề học tập tạo thành cụm chuyên đề học tập của môn học nhằm thực hiện yêu cầu phân hoá sâu, giúp học sinh tăng cường kiến thức và kĩ năng thực hành, vận dụng kiến thức, kĩ năng đã học giải quyết những vấn đề của thực tiễn, đáp ứng yêu cầu định hướng nghề nghiệp. Thời lượng dành cho mỗi chuyên đề học tập là 10 tiết hoặc 15 tiết; tổng thời lượng dành cho cụm chuyên đề học tập của một môn học là 35 tiết/năm học. Ở mỗi lớp 10, 11, 12, học sinh chọn 3 cụm chuyên đề học tập của 3 môn học phù hợp với nguyện vọng của bản thân và khả năng tổ chức của nhà trường."
+        },
+        {
+          "section": "3.3.2. Nội dung hoạt động giáo dục",
+          "start_line": 593,
+          "end_line": 593,
+          "quote": "Các môn học tự chọn: Tiếng dân tộc thiểu số, Ngoại ngữ 2."
+        }
+      ],
+      "learning_objective": "Phân biệt môn học lựa chọn, cụm chuyên đề học tập và môn học tự chọn ở trung học phổ thông",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân biệt môn học lựa chọn, cụm chuyên đề học tập và môn học tự chọn ở trung học phổ thông. Cần đối chiếu cả hai vị trí hoặc phân biệt các bước và phạm vi gần nhau."
+      },
+      "explanation": {
+        "correct": "Bảng tách riêng môn lựa chọn, chuyên đề học tập lựa chọn và môn tự chọn. Địa lí ở danh sách môn lựa chọn, Ngữ văn có cụm chuyên đề, Ngoại ngữ 2 ở danh sách tự chọn.",
+        "distractors": {
+          "opt-f7fb5829": "Ngoại ngữ 2 thuộc nhóm tự chọn, Địa lí thuộc nhóm lựa chọn.",
+          "opt-bd5c2134": "Ngoại ngữ 2 không thuộc danh sách môn có cụm chuyên đề. Ngữ văn không phải môn tự chọn.",
+          "opt-327579ce": "Ngữ văn là môn bắt buộc nên không thỏa vị trí thứ nhất."
+        }
+      },
+      "stem": "Trong mục kế hoạch giáo dục cấp trung học phổ thông, tổ hợp nào lần lượt là một môn học lựa chọn, một môn có cụm chuyên đề học tập và một môn học tự chọn?",
       "options": [
         {
-          "id": "opt-d7fb3950",
-          "text": "Trùng với lựa chọn của đa số nhóm khác"
+          "id": "opt-4ca39f02",
+          "text": "Địa lí → Ngữ văn → Ngoại ngữ 2."
         },
         {
-          "id": "opt-9440ab1d",
-          "text": "Có sản phẩm giống mẫu ban đầu của giáo viên"
+          "id": "opt-bd5c2134",
+          "text": "Địa lí → Ngoại ngữ 2 → Ngữ văn."
         },
         {
-          "id": "opt-6539da81",
-          "text": "Do giáo viên từng thực hiện thành công"
+          "id": "opt-f7fb5829",
+          "text": "Ngoại ngữ 2 → Ngữ văn → Địa lí."
         },
         {
-          "id": "opt-1387521d",
-          "text": "Phù hợp mục đích học tập và điều kiện thực tế"
+          "id": "opt-327579ce",
+          "text": "Ngữ văn → Địa lí → Ngoại ngữ 2."
         }
       ],
       "correct_option_ids": [
-        "opt-1387521d"
-      ],
-      "sources": [
-        {
-          "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
-          "start_line": 685,
-          "end_line": 685,
-          "quote": "Đề xuất ý tưởng và chọn chủ đề dự án: Đề tài dự án có thể nảy sinh từ sáng kiến của nhà giáo dục, học sinh hoặc của nhóm học sinh. Học sinh là người quyết định lựa chọn đề tài, nhưng phải đảm bảo nội dung phù hợp với mục đích học tập, phù hợp điều kiện thực tế. Để thực hiện dự án, học sinh phải đóng những vai có thực trong xã hội để tự mình tìm kiếm thông tin và giải quyết công việc."
-        }
-      ],
-      "difficulty": {
-        "level": "vua",
-        "rationale": "Học sinh được lựa chọn đề tài trong giới hạn mục đích và điều kiện thực hiện. Nguồn đề xuất không quyết định tính phù hợp."
-      },
-      "explanation": {
-        "correct": "Học sinh được lựa chọn đề tài trong giới hạn mục đích và điều kiện thực hiện. Nguồn đề xuất không quyết định tính phù hợp.",
-        "distractors": {
-          "opt-d7fb3950": "Học sinh được lựa chọn đề tài trong giới hạn mục đích và điều kiện thực hiện. Nguồn đề xuất không quyết định tính phù hợp.",
-          "opt-9440ab1d": "Học sinh được lựa chọn đề tài trong giới hạn mục đích và điều kiện thực hiện. Nguồn đề xuất không quyết định tính phù hợp.",
-          "opt-6539da81": "Học sinh được lựa chọn đề tài trong giới hạn mục đích và điều kiện thực hiện. Nguồn đề xuất không quyết định tính phù hợp."
-        }
-      }
+        "opt-4ca39f02"
+      ]
     },
     {
-      "id": "gdh-c03-q41",
       "number": 41,
+      "id": "gdh-c03-q41",
       "type": "single",
-      "stem": "Nhóm đã làm xong sản phẩm dự án. Việc nào còn thuộc giai đoạn báo cáo và đánh giá?",
-      "options": [
-        {
-          "id": "opt-a3f2939e",
-          "text": "Tự nhận xét quá trình làm việc và phản hồi sản phẩm nhóm khác"
-        },
-        {
-          "id": "opt-99dcc250",
-          "text": "Xác định kinh phí dự kiến cho sản phẩm"
-        },
-        {
-          "id": "opt-94688948",
-          "text": "Thỏa thuận đề tài với giáo viên hướng dẫn"
-        },
-        {
-          "id": "opt-6f88e65a",
-          "text": "Lập danh sách nhiệm vụ cần triển khai"
-        }
-      ],
-      "correct_option_ids": [
-        "opt-a3f2939e"
-      ],
       "sources": [
         {
           "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
-          "start_line": 695,
-          "end_line": 695,
-          "quote": "Học sinh thu thập kết quả, công bố sản phẩm trước lớp. Sau đó, nhà giáo dục và học sinh tiến hành đánh giá. Học sinh có thể tự nhận xét quá trình thực hiện dự án, tự đánh giá sản phẩm của nhóm mình và đánh giá nhóm khác. Nhà giáo dục đánh giá toàn bộ quá trình thực hiện dự án của học sinh, đánh giá sản phẩm và rút kinh nghiệm để thực hiện những dự án tiếp theo."
+          "start_line": 674,
+          "end_line": 674,
+          "quote": "Phương pháp tổ chức dự án có các đặc điểm sau:"
+        },
+        {
+          "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
+          "start_line": 676,
+          "end_line": 676,
+          "quote": "Định hướng thực tiễn: Chủ đề của dự án xuất phát từ những tình huống của thực tiễn đời sống, xã hội, nghề nghiệp. Nhiệm vụ của dự án chứa đựng những vấn đề phù hợp với trình độ và khả năng nhận thức của học sinh. Các dự án học tập góp phần gắn lí thuyết với thực hành, học tập, giáo dục trong nhà trường với thực tiễn đời sống, xã hội. Trong những trường hợp lí tưởng, việc thực hiện các dự án của học sinh phổ thông có thể mang lại những tác động xã hội tích cực."
+        },
+        {
+          "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
+          "start_line": 678,
+          "end_line": 678,
+          "quote": "Định hướng học sinh: Học sinh được tham gia chọn đề tài, nội dung học tập phù hợp với khả năng và hứng thú cá nhân. Ngoài ra, hứng thú của học sinh cần được tiếp tục phát triển trong quá trình thực hiện dự án. Trong quá trình thực hiện dự án có sự kết hợp giữa nghiên cứu lí thuyết và vận dụng lí thuyết vào trong hoạt động thực tiễn, thực hành. Thông qua đó, kiểm tra, củng cố, mở rộng hiểu biết lí thuyết cũng như rèn luyện kĩ năng hành động, kinh nghiệm thực tiễn của học sinh. Trong tổ chức thực hiện dự án, học sinh tham gia tích cực, tự lực vào các giai đoạn của dự án, điều đó cũng đòi hỏi và khuyến khích tính trách nhiệm, sự sáng tạo của học sinh. Nhà giáo dục chủ yếu đóng vai trò tư vấn, hướng dẫn, giúp đỡ. Tuy nhiên, mức độ tự lực cần phù hợp với kinh nghiệm, khả năng của học sinh và mức độ khó khăn của nhiệm vụ. Các dự án học tập thường được thực hiện theo nhóm, trong đó có sự hợp tác làm việc giữa các thành viên trong nhóm. Tổ chức thực hiện dự án đòi hỏi và rèn luyện tính sẵn sàng và kĩ năng cộng tác làm việc giữa các thành viên tham gia, giữa học sinh và nhà giáo dục cũng như với các lực lượng xã hội khác tham gia trong dự án."
+        },
+        {
+          "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
+          "start_line": 680,
+          "end_line": 680,
+          "quote": "Định hướng sản phẩm: Trong quá trình thực hiện dự án, các sản phẩm được tạo ra không chỉ giới hạn trong những thu hoạch lí thuyết, mà trong đa số trường hợp, các dự án học tập tạo ra những sản phẩm vật chất của hoạt động thực tiễn, thực hành. Những sản phẩm này có thể sử dụng, công bố, giới thiệu bằng nhiều hình thức khác nhau với các quy mô khác nhau."
+        },
+        {
+          "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
+          "start_line": 683,
+          "end_line": 683,
+          "quote": "Giai đoạn 1: Chuẩn bị dự án"
+        },
+        {
+          "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
+          "start_line": 691,
+          "end_line": 691,
+          "quote": "Giai đoạn 2: Thực hiện dự án"
+        },
+        {
+          "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
+          "start_line": 694,
+          "end_line": 694,
+          "quote": "Giai đoạn 3: Báo cáo và đánh giá dự án"
         }
       ],
+      "learning_objective": "Gọi đúng ba đặc điểm của phương pháp tổ chức dự án",
       "difficulty": {
         "level": "vua",
-        "rationale": "Sản phẩm được công bố và đánh giá cùng quá trình thực hiện. Ba việc còn lại thuộc chuẩn bị."
+        "rationale": "Gọi đúng ba đặc điểm của phương pháp tổ chức dự án. Cần đối chiếu cả hai vị trí hoặc phân biệt các bước và phạm vi gần nhau."
       },
       "explanation": {
-        "correct": "Sản phẩm được công bố và đánh giá cùng quá trình thực hiện. Ba việc còn lại thuộc chuẩn bị.",
+        "correct": "Ba đặc điểm trả lời dự án xuất phát từ đâu, người học tham gia thế nào và tạo ra sản phẩm gì. Quy trình triển khai lại gồm chuẩn bị, thực hiện, báo cáo và đánh giá.",
         "distractors": {
-          "opt-99dcc250": "Sản phẩm được công bố và đánh giá cùng quá trình thực hiện. Ba việc còn lại thuộc chuẩn bị.",
-          "opt-94688948": "Sản phẩm được công bố và đánh giá cùng quá trình thực hiện. Ba việc còn lại thuộc chuẩn bị.",
-          "opt-6f88e65a": "Sản phẩm được công bố và đánh giá cùng quá trình thực hiện. Ba việc còn lại thuộc chuẩn bị."
+          "opt-393cba7a": "Đây là ba giai đoạn.",
+          "opt-325aee6e": "Lập kế hoạch là một việc ở giai đoạn chuẩn bị.",
+          "opt-a612f947": "Chọn chủ đề và báo cáo là công việc trong tiến trình."
         }
-      }
+      },
+      "stem": "Khi phân biệt đặc điểm của dự án với các giai đoạn tiến hành, ba cụm nào là tên ba đặc điểm trong giáo trình?",
+      "options": [
+        {
+          "id": "opt-325aee6e",
+          "text": "Định hướng thực tiễn, lập kế hoạch, định hướng sản phẩm."
+        },
+        {
+          "id": "opt-a612f947",
+          "text": "Chọn chủ đề, định hướng học sinh, báo cáo sản phẩm."
+        },
+        {
+          "id": "opt-3377fd03",
+          "text": "Định hướng thực tiễn, định hướng học sinh, định hướng sản phẩm."
+        },
+        {
+          "id": "opt-393cba7a",
+          "text": "Chuẩn bị dự án, thực hiện dự án, báo cáo và đánh giá dự án."
+        }
+      ],
+      "correct_option_ids": [
+        "opt-3377fd03"
+      ]
     },
     {
       "id": "gdh-c03-q42",
@@ -2231,173 +2642,262 @@
       }
     },
     {
-      "id": "gdh-c03-q43",
       "number": 43,
+      "id": "gdh-c03-q43",
       "type": "single",
-      "stem": "Sau khi học sinh đã nhận lỗi, việc nào giúp giáo viên biết biện pháp trách phạt có tác dụng giáo dục?",
-      "options": [
-        {
-          "id": "opt-7c0d0a8f",
-          "text": "So sánh mức phạt với lớp bên cạnh"
-        },
-        {
-          "id": "opt-996f25af",
-          "text": "Ghi số lần lỗi cũ được nhắc lại trước lớp"
-        },
-        {
-          "id": "opt-3a531988",
-          "text": "Thống kê số bạn đồng ý với hình thức phạt"
-        },
-        {
-          "id": "opt-b064b4bd",
-          "text": "Theo dõi sự thay đổi và tạo cơ hội sửa sai"
-        }
-      ],
-      "correct_option_ids": [
-        "opt-b064b4bd"
-      ],
       "sources": [
         {
-          "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
-          "start_line": 728,
-          "end_line": 728,
-          "quote": "Sau khi trách phạt cần theo dõi chuyển biến của học sinh, tạo điều kiện cho học sinh sửa chữa lỗi lầm và không nên nhắc lại lỗi lầm trước đây của họ."
+          "section": "3.1.1. Hệ thống giáo dục quốc dân Việt Nam",
+          "start_line": 290,
+          "end_line": 290,
+          "quote": "Sơ đồ 1. Khung cơ cấu hệ thống giáo dục quốc dân Việt Nam (2016)"
+        },
+        {
+          "section": "3.1.1. Hệ thống giáo dục quốc dân Việt Nam",
+          "start_line": 297,
+          "end_line": 297,
+          "quote": "Đại học định hướng nghiên cứu (3-5 năm) <-> Đại học định hướng ứng dụng (3-5 năm); Cao đẳng (2-3 năm)"
+        },
+        {
+          "section": "3.1.1. Hệ thống giáo dục quốc dân Việt Nam",
+          "start_line": 299,
+          "end_line": 299,
+          "quote": "Tuổi 18: Tốt nghiệp THPT / Trung cấp"
+        },
+        {
+          "section": "3.1.1. Hệ thống giáo dục quốc dân Việt Nam",
+          "start_line": 301,
+          "end_line": 301,
+          "quote": "Trung học phổ thông (3 năm) <-> Trung cấp (3 năm)"
+        },
+        {
+          "section": "3.1.1. Hệ thống giáo dục quốc dân Việt Nam",
+          "start_line": 303,
+          "end_line": 303,
+          "quote": "Tuổi 15: Vào THPT / Trung cấp"
+        },
+        {
+          "section": "3.1.1. Hệ thống giáo dục quốc dân Việt Nam",
+          "start_line": 305,
+          "end_line": 305,
+          "quote": "Trung học cơ sở (4 năm)"
+        },
+        {
+          "section": "3.1.1. Hệ thống giáo dục quốc dân Việt Nam",
+          "start_line": 307,
+          "end_line": 307,
+          "quote": "Tuổi 11: Vào THCS"
+        },
+        {
+          "section": "3.1.1. Hệ thống giáo dục quốc dân Việt Nam",
+          "start_line": 309,
+          "end_line": 309,
+          "quote": "Tiểu học (5 năm)"
+        },
+        {
+          "section": "3.1.1. Hệ thống giáo dục quốc dân Việt Nam",
+          "start_line": 311,
+          "end_line": 311,
+          "quote": "Tuổi 6: Vào Tiểu học"
+        },
+        {
+          "section": "3.1.1. Hệ thống giáo dục quốc dân Việt Nam",
+          "start_line": 318,
+          "end_line": 318,
+          "quote": "Bên cạnh là luồng Giáo dục thường xuyên xuyên suốt các cấp học; có chú thích mũi tên: Chuyển đổi cùng cấp, Chuyển tiếp giữa các cấp]"
         }
       ],
+      "learning_objective": "Đọc hai hướng học ở mốc 15 tuổi trong sơ đồ khung năm 2016",
       "difficulty": {
         "level": "vua",
-        "rationale": "Sự chuyển biến sau tác động mới cho thấy hiệu quả giáo dục. Ba con số còn lại không đo chuyển biến của người mắc lỗi."
+        "rationale": "Đọc hai hướng học ở mốc 15 tuổi trong sơ đồ khung năm 2016. Cần đối chiếu cả hai vị trí hoặc phân biệt các bước và phạm vi gần nhau."
       },
       "explanation": {
-        "correct": "Sự chuyển biến sau tác động mới cho thấy hiệu quả giáo dục. Ba con số còn lại không đo chuyển biến của người mắc lỗi.",
+        "correct": "Đọc sơ đồ từ dưới lên: vào tiểu học ở mốc 6 tuổi, vào trung học cơ sở ở mốc 11 tuổi. Đến mốc 15 tuổi, hai hướng ghi trong sơ đồ là trung học phổ thông và trung cấp. Đây là cách đọc sơ đồ minh họa năm 2016.",
         "distractors": {
-          "opt-7c0d0a8f": "Sự chuyển biến sau tác động mới cho thấy hiệu quả giáo dục. Ba con số còn lại không đo chuyển biến của người mắc lỗi.",
-          "opt-996f25af": "Sự chuyển biến sau tác động mới cho thấy hiệu quả giáo dục. Ba con số còn lại không đo chuyển biến của người mắc lỗi.",
-          "opt-3a531988": "Sự chuyển biến sau tác động mới cho thấy hiệu quả giáo dục. Ba con số còn lại không đo chuyển biến của người mắc lỗi."
+          "opt-e0166b7d": "Cao đẳng được đặt ở tầng sau trong sơ đồ.",
+          "opt-44649906": "Cặp này bỏ cấp trung học phổ thông và đưa cao đẳng vào sai vị trí.",
+          "opt-711a4a2c": "Trung học cơ sở nằm ở đoạn trước mốc này."
         }
-      }
-    },
-    {
-      "id": "gdh-c03-q44",
-      "number": 44,
-      "type": "single",
-      "stem": "Giáo viên phát hiện nhiều em hiểu sai một khái niệm giữa chủ đề. Cách dùng kết quả nào phục vụ ngay mục tiêu đánh giá vì sự tiến bộ?",
+      },
+      "stem": "Trong Sơ đồ 1 về khung cơ cấu hệ thống giáo dục quốc dân năm 2016, cặp nào được đặt tại mốc 15 tuổi, sau giai đoạn trung học cơ sở?",
       "options": [
         {
-          "id": "opt-fa9f0206",
-          "text": "Chốt kết quả chủ đề ngay ở lần kiểm tra này"
+          "id": "opt-711a4a2c",
+          "text": "Trung học cơ sở và trung cấp."
         },
         {
-          "id": "opt-a673e68e",
-          "text": "Điều chỉnh nhiệm vụ học tiếp theo theo lỗi vừa thấy"
+          "id": "opt-f4ae5005",
+          "text": "Trung học phổ thông và trung cấp."
         },
         {
-          "id": "opt-d6e877c9",
-          "text": "Lưu điểm để xếp hạng vào cuối kì"
+          "id": "opt-e0166b7d",
+          "text": "Trung học phổ thông và cao đẳng."
         },
         {
-          "id": "opt-71e6cc59",
-          "text": "Ghi số lượt phát biểu vào sổ thi đua"
+          "id": "opt-44649906",
+          "text": "Trung cấp và cao đẳng."
         }
       ],
       "correct_option_ids": [
-        "opt-a673e68e"
-      ],
+        "opt-f4ae5005"
+      ]
+    },
+    {
+      "number": 44,
+      "id": "gdh-c03-q44",
+      "type": "single",
       "sources": [
         {
           "section": "3.3.4. Đánh giá kết quả hoạt động giáo dục",
-          "start_line": 737,
-          "end_line": 737,
-          "quote": "Mục tiêu đánh giá kết quả giáo dục là cung cấp thông tin chính xác, kịp thời, có giá trị về mức độ đáp ứng yêu cầu cần đạt của chương trình và sự tiến bộ của học sinh để hướng dẫn hoạt động học tập, điều chỉnh các hoạt động dạy học, quản lí và phát triển chương trình, bảo đảm sự tiến bộ của từng học sinh và nâng cao chất lượng giáo dục."
+          "start_line": 739,
+          "end_line": 739,
+          "quote": "Căn cứ đánh giá là các yêu cầu cần đạt về phẩm chất, năng lực được quy định trong chương trình tổng thể và các chương trình môn học, hoạt động giáo dục."
+        },
+        {
+          "section": "3.3.4. Đánh giá kết quả hoạt động giáo dục",
+          "start_line": 743,
+          "end_line": 743,
+          "quote": "Đánh giá kết quả giáo dục bằng các hình thức đánh giá định tính và định lượng thông qua đánh giá thường xuyên và đánh giá định kì ở cơ sở giáo dục"
+        },
+        {
+          "section": "3.3.4. Đánh giá kết quả hoạt động giáo dục",
+          "start_line": 745,
+          "end_line": 745,
+          "quote": "Phương pháp đánh giá theo tiếp cận năng lực học sinh là phối hợp các phương pháp đánh giá gồm: phương pháp quan sát, vấn đáp, kiểm tra viết bằng trắc nghiệm, tự luận hoặc kết hợp trắc nghiệm và tự luận, phương pháp đánh giá qua hồ sơ học tập, các sản phẩm, hoạt động của học sinh,... với việc sử dụng đa dạng các kĩ thuật, công cụ đánh giá thường xuyên học sinh như phiếu quan sát, bảng kiểm tra, nhật kí ghi chép, hỏi – đáp nhanh, sản phẩm học sinh, bài trắc nghiệm, bài thực hành, dự án học tập, bài báo cáo, trình diễn thực, phiếu hỏi, kịch bản phỏng vấn,... và một số công cụ khác tạo cơ hội cho học sinh tham gia tích cực vào quá trình đánh giá."
         }
       ],
+      "learning_objective": "Phân biệt hình thức đánh giá và các phương pháp thu thập minh chứng",
       "difficulty": {
         "level": "vua",
-        "rationale": "Thông tin giữa quá trình có giá trị khi giúp điều chỉnh dạy và học kịp thời."
+        "rationale": "Phân biệt hình thức đánh giá và các phương pháp thu thập minh chứng. Cần đối chiếu cả hai vị trí hoặc phân biệt các bước và phạm vi gần nhau."
       },
       "explanation": {
-        "correct": "Thông tin giữa quá trình có giá trị khi giúp điều chỉnh dạy và học kịp thời.",
+        "correct": "Định tính và định lượng nói về cách thể hiện kết quả. Thường xuyên và định kì nói về thời điểm đánh giá trong quá trình học. Để đánh giá, giáo viên có thể quan sát, vấn đáp hoặc dùng bài viết và hồ sơ học tập.",
         "distractors": {
-          "opt-fa9f0206": "Thông tin giữa quá trình có giá trị khi giúp điều chỉnh dạy và học kịp thời.",
-          "opt-d6e877c9": "Thông tin giữa quá trình có giá trị khi giúp điều chỉnh dạy và học kịp thời.",
-          "opt-71e6cc59": "Thông tin giữa quá trình có giá trị khi giúp điều chỉnh dạy và học kịp thời."
+          "opt-42b0ae0e": "Hai cặp đúng nhưng được đặt ngược vị trí.",
+          "opt-1343e10f": "Quan sát và vấn đáp là phương pháp thu thập thông tin.",
+          "opt-41e0b48b": "Quan sát và vấn đáp không phân loại việc đánh giá theo thời điểm."
         }
-      }
-    },
-    {
-      "id": "gdh-c03-q45",
-      "number": 45,
-      "type": "single",
-      "stem": "Trường đã đủ giáo viên và có kế hoạch học thực hành, nhưng thiết bị không đáp ứng các thao tác dự kiến. Cần xem lại điều kiện nào trước?",
+      },
+      "stem": "Mục 3.3.4 ghép hai cách thể hiện kết quả đánh giá với hai loại đánh giá theo thời điểm như thế nào?",
       "options": [
         {
-          "id": "opt-3d0bc865",
-          "text": "Hình thức ghi kết quả học tập"
+          "id": "opt-41e0b48b",
+          "text": "Định tính và định lượng; quan sát và vấn đáp."
         },
         {
-          "id": "opt-3702570b",
-          "text": "Cơ sở vật chất và thiết bị"
+          "id": "opt-42b0ae0e",
+          "text": "Thường xuyên và định kì; định tính và định lượng."
         },
         {
-          "id": "opt-439d050e",
-          "text": "Mục tiêu phát triển phẩm chất"
+          "id": "opt-1343e10f",
+          "text": "Quan sát và vấn đáp; thường xuyên và định kì."
         },
         {
-          "id": "opt-ea216f9e",
-          "text": "Cơ cấu tổ chuyên môn"
+          "id": "opt-d561682d",
+          "text": "Định tính và định lượng; thường xuyên và định kì."
         }
       ],
       "correct_option_ids": [
-        "opt-3702570b"
-      ],
+        "opt-d561682d"
+      ]
+    },
+    {
+      "number": 45,
+      "id": "gdh-c03-q45",
+      "type": "single",
       "sources": [
         {
           "section": "3.3.5. Điều kiện tổ chức hoạt động giáo dục",
-          "start_line": 756,
-          "end_line": 756,
-          "quote": "Nguồn lực kinh phí, cơ sở vật chất, thiết bị dạy học, giáo dục như địa điểm, diện tích, quy mô nhà trường; khối phòng học tập; khối phòng hỗ trợ học tập; thư viện; khối phòng hành chính – quản trị; khu sân chơi, thể dục thể thao; khối phụ trợ; khối phục vụ sinh hoạt; hạ tầng kĩ thuật và thiết bị dạy học tối thiểu bảo đảm theo quy định của Bộ Giáo dục và Đào tạo."
+          "start_line": 749,
+          "end_line": 749,
+          "quote": "Tổ chức và quản lí nhà trường phổ thông"
+        },
+        {
+          "section": "3.3.5. Điều kiện tổ chức hoạt động giáo dục",
+          "start_line": 752,
+          "end_line": 752,
+          "quote": "Đội ngũ cán bộ quản lí, giáo viên, nhân viên"
+        },
+        {
+          "section": "3.3.5. Điều kiện tổ chức hoạt động giáo dục",
+          "start_line": 755,
+          "end_line": 755,
+          "quote": "Nguồn lực kinh phí, cơ sở vật chất, thiết bị dạy học, giáo dục"
+        },
+        {
+          "section": "3.3.5. Điều kiện tổ chức hoạt động giáo dục",
+          "start_line": 758,
+          "end_line": 758,
+          "quote": "Xã hội hoá giáo dục"
+        },
+        {
+          "section": "3.3.5. Điều kiện tổ chức hoạt động giáo dục",
+          "start_line": 759,
+          "end_line": 759,
+          "quote": "Nhà trường chủ động tham mưu với cấp uỷ Đảng, chính quyền và phối hợp với các cá nhân, tổ chức ở địa phương để huy động đa dạng các nguồn lực tham gia các hoạt động giáo dục và hỗ trợ kinh phí, cơ sở vật chất nhà trường, xây dựng môi trường giáo dục lành mạnh, an toàn. Phối hợp tốt giáo dục nhà trường, giáo dục gia đình và giáo dục xã hội để thực hiện thành công hoạt động giáo dục trong nhà trường phổ thông."
         }
       ],
+      "learning_objective": "Nhớ bốn nhóm điều kiện tổ chức hoạt động giáo dục",
       "difficulty": {
         "level": "vua",
-        "rationale": "Trở ngại nằm ở phương tiện để thực hiện nhiệm vụ, dù nhân sự và kế hoạch đã có."
+        "rationale": "Nhớ bốn nhóm điều kiện tổ chức hoạt động giáo dục. Cần đối chiếu cả hai vị trí hoặc phân biệt các bước và phạm vi gần nhau."
       },
       "explanation": {
-        "correct": "Trở ngại nằm ở phương tiện để thực hiện nhiệm vụ, dù nhân sự và kế hoạch đã có.",
+        "correct": "Điều kiện thứ tư là xã hội hoá giáo dục, huy động sự tham gia của gia đình, các tổ chức và cộng đồng vào giáo dục.",
         "distractors": {
-          "opt-3d0bc865": "Trở ngại nằm ở phương tiện để thực hiện nhiệm vụ, dù nhân sự và kế hoạch đã có.",
-          "opt-439d050e": "Trở ngại nằm ở phương tiện để thực hiện nhiệm vụ, dù nhân sự và kế hoạch đã có.",
-          "opt-ea216f9e": "Trở ngại nằm ở phương tiện để thực hiện nhiệm vụ, dù nhân sự và kế hoạch đã có."
+          "opt-98277c48": "Đây là một định hướng nội dung.",
+          "opt-0a2568dd": "Ý này thuộc việc đáp ứng đặc điểm cá nhân.",
+          "opt-0ed4cebe": "Đây là một cách biểu thị kết quả đánh giá."
         }
-      }
-    },
-    {
-      "id": "gdh-c03-q46",
-      "number": 46,
-      "type": "single",
-      "stem": "Giáo viên đã chọn phương án xử lí một mâu thuẫn trong lớp. Trước khi rút ra bài học kinh nghiệm, còn phải làm gì?",
+      },
+      "stem": "Ngoài tổ chức và quản lí nhà trường, đội ngũ cán bộ quản lí, giáo viên, nhân viên và các nguồn lực kinh phí, cơ sở vật chất, thiết bị, mục 3.3.5 còn nêu điều kiện nào?",
       "options": [
         {
-          "id": "opt-4e7ce47c",
-          "text": "Bổ sung thêm phương án để có nhiều lựa chọn"
+          "id": "opt-21b1ea39",
+          "text": "Xã hội hoá giáo dục."
         },
         {
-          "id": "opt-8c9c2c22",
-          "text": "Lí giải cơ sở khoa học của phương án đã chọn"
+          "id": "opt-0a2568dd",
+          "text": "Cá biệt hoá yêu cầu giáo dục."
         },
         {
-          "id": "opt-df5cac2d",
-          "text": "Phát biểu lại vấn đề cần giải quyết"
+          "id": "opt-0ed4cebe",
+          "text": "Định lượng kết quả giáo dục."
         },
         {
-          "id": "opt-c7771939",
-          "text": "Liệt kê lần đầu các dữ kiện quan trọng"
+          "id": "opt-98277c48",
+          "text": "Phân hoá nội dung giáo dục."
         }
       ],
       "correct_option_ids": [
-        "opt-8c9c2c22"
-      ],
+        "opt-21b1ea39"
+      ]
+    },
+    {
+      "number": 46,
+      "id": "gdh-c03-q46",
+      "type": "single",
       "sources": [
+        {
+          "section": "3.3.6. Xử lí tình huống giáo dục",
+          "start_line": 765,
+          "end_line": 765,
+          "quote": "Quy trình giải quyết tình huống giáo dục bao gồm các bước:"
+        },
+        {
+          "section": "3.3.6. Xử lí tình huống giáo dục",
+          "start_line": 767,
+          "end_line": 767,
+          "quote": "Phân tích dữ kiện đã cho trong tình huống và xác định dữ kiện quan trọng, chủ yếu: Bước này yêu cầu người học nghiên cứu kĩ tình huống, phân tích các dữ kiện đã cho trong tình huống, xác định dữ kiện nào là quan trọng, chủ yếu. Các dữ kiện đó đề cập đến đối tượng giáo dục, chủ thể giáo dục nào, những thuộc tính, phẩm chất cơ bản của họ, những hiện tượng, sự kiện, hành động và mối liên hệ, quan hệ giữa chúng, hoàn cảnh, thời gian, không gian, địa điểm diễn ra tình huống..."
+        },
+        {
+          "section": "3.3.6. Xử lí tình huống giáo dục",
+          "start_line": 769,
+          "end_line": 769,
+          "quote": "Biểu đạt vấn đề cần giải quyết: Thực chất của bước này là việc người học ý thức rõ nhiệm vụ cần giải quyết, chỉ ra vấn đề đã giải quyết đến đâu, cần phải tiếp tục giải quyết như thế nào cho thỏa đáng, phát biểu vấn đề cần giải quyết."
+        },
         {
           "section": "3.3.6. Xử lí tình huống giáo dục",
           "start_line": 771,
@@ -2409,20 +2909,49 @@
           "start_line": 773,
           "end_line": 773,
           "quote": "Chứng minh giả thuyết: Bước này đòi hỏi sự vận dụng toàn bộ những tri thức khoa học về tâm lí học, giáo dục học, những tri thức khoa học liên quan, những kĩ năng, kinh nghiệm đã tích lũy trong quá trình học tập và cuộc sống... để phân tích, chứng minh, lí giải cơ sở khoa học của phương án (cách thức) giải quyết hợp lí, tối ưu nhất."
+        },
+        {
+          "section": "3.3.6. Xử lí tình huống giáo dục",
+          "start_line": 775,
+          "end_line": 775,
+          "quote": "Rút ra kết luận sư phạm: Nêu những kết luận sư phạm, bài học kinh nghiệm cho bản thân trong công tác giáo dục học sinh."
         }
       ],
+      "learning_objective": "Nhớ trật tự năm bước giải quyết tình huống giáo dục",
       "difficulty": {
         "level": "vua",
-        "rationale": "Chứng minh giả thuyết là bước tiếp theo sau lựa chọn. Phân tích dữ kiện và đề xuất phương án xảy ra trước đó."
+        "rationale": "Nhớ trật tự năm bước giải quyết tình huống giáo dục. Cần đối chiếu cả hai vị trí hoặc phân biệt các bước và phạm vi gần nhau."
       },
       "explanation": {
-        "correct": "Chứng minh giả thuyết là bước tiếp theo sau lựa chọn. Phân tích dữ kiện và đề xuất phương án xảy ra trước đó.",
+        "correct": "Nhớ theo năm động tác: phân tích dữ kiện, biểu đạt vấn đề, nêu giả thuyết và chọn phương án, chứng minh, rút kết luận. Bước chứng minh yêu cầu lí giải cơ sở khoa học của phương án đã chọn.",
         "distractors": {
-          "opt-4e7ce47c": "Chứng minh giả thuyết là bước tiếp theo sau lựa chọn. Phân tích dữ kiện và đề xuất phương án xảy ra trước đó.",
-          "opt-df5cac2d": "Chứng minh giả thuyết là bước tiếp theo sau lựa chọn. Phân tích dữ kiện và đề xuất phương án xảy ra trước đó.",
-          "opt-c7771939": "Chứng minh giả thuyết là bước tiếp theo sau lựa chọn. Phân tích dữ kiện và đề xuất phương án xảy ra trước đó."
+          "opt-005ad2b1": "Phải có giả thuyết trước khi chứng minh.",
+          "opt-77c037a9": "Chứng minh phải đi trước kết luận.",
+          "opt-af8b1708": "Kết luận là bước cuối."
         }
-      }
+      },
+      "stem": "Một giáo viên đã phân tích dữ kiện và biểu đạt vấn đề cần giải quyết. Theo mục 3.3.6, ba bước còn lại phải theo thứ tự nào?",
+      "options": [
+        {
+          "id": "opt-af8b1708",
+          "text": "Rút ra kết luận sư phạm → chứng minh giả thuyết → nêu giả thuyết và chọn phương án tối ưu."
+        },
+        {
+          "id": "opt-005ad2b1",
+          "text": "Chứng minh giả thuyết → nêu giả thuyết và chọn phương án tối ưu → rút ra kết luận sư phạm."
+        },
+        {
+          "id": "opt-77c037a9",
+          "text": "Nêu giả thuyết và chọn phương án tối ưu → rút ra kết luận sư phạm → chứng minh giả thuyết."
+        },
+        {
+          "id": "opt-5ba95693",
+          "text": "Nêu giả thuyết và chọn phương án tối ưu → chứng minh giả thuyết → rút ra kết luận sư phạm."
+        }
+      ],
+      "correct_option_ids": [
+        "opt-5ba95693"
+      ]
     },
     {
       "id": "gdh-c03-q47",
@@ -2462,94 +2991,132 @@
       }
     },
     {
-      "id": "gdh-c03-q48",
       "number": 48,
+      "id": "gdh-c03-q48",
       "type": "true_false",
-      "stem": "Hai nhóm đạt kết quả như nhau thì chỉ cần xét kết quả đó là đủ căn cứ khen thưởng.",
+      "sources": [
+        {
+          "section": "3.3.1. Mục tiêu hoạt động giáo dục",
+          "start_line": 447,
+          "end_line": 447,
+          "quote": "Năng lực chung (được hình thành, phát triển thông qua tất cả các môn học và hoạt động giáo dục) gồm: năng lực tự chủ và tự học, năng lực giao tiếp và hợp tác, năng lực giải quyết vấn đề và sáng tạo."
+        },
+        {
+          "section": "3.3.1. Mục tiêu hoạt động giáo dục",
+          "start_line": 449,
+          "end_line": 449,
+          "quote": "Năng lực đặc thù (được hình thành, phát triển chủ yếu thông qua một số môn học và hoạt động giáo dục nhất định) gồm: năng lực ngôn ngữ, năng lực tính toán, năng lực khoa học, năng lực công nghệ, năng lực tin học, năng lực thẩm mĩ, năng lực thể chất."
+        }
+      ],
+      "learning_objective": "Phân biệt con đường hình thành năng lực chung và năng lực đặc thù",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân biệt con đường hình thành năng lực chung và năng lực đặc thù. Cần đối chiếu cả hai vị trí hoặc phân biệt các bước và phạm vi gần nhau."
+      },
+      "explanation": {
+        "correct": "Năng lực chung được hình thành qua tất cả các môn học và hoạt động giáo dục. Với năng lực đặc thù, sách dùng cụm “chủ yếu thông qua một số môn học và hoạt động giáo dục nhất định”.",
+        "distractors": {
+          "opt-a44174a8": "Cụm “chủ yếu thông qua một số môn học” chỉ ứng với năng lực đặc thù."
+        }
+      },
+      "stem": "Theo Bảng 3.1, cả năng lực chung lẫn năng lực đặc thù đều được mô tả là hình thành và phát triển chủ yếu thông qua một số môn học và hoạt động giáo dục nhất định.",
       "options": [
         {
-          "id": "opt-07bcaff3",
+          "id": "opt-a44174a8",
           "text": "Đúng"
         },
         {
-          "id": "opt-6defd06d",
+          "id": "opt-a087296f",
           "text": "Sai"
         }
       ],
       "correct_option_ids": [
-        "opt-6defd06d"
-      ],
-      "sources": [
-        {
-          "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
-          "start_line": 709,
-          "end_line": 709,
-          "quote": "Khen thưởng phải dựa trên cơ sở quá trình tiến bộ, hành động, hành vi thực tế của học sinh. Khen thưởng không chỉ đánh giá kết quả hành động mà còn chú ý đến cả động cơ và phương thức để đạt được kết quả đó."
-        }
-      ],
-      "difficulty": {
-        "level": "vua",
-        "rationale": "Còn phải xét động cơ, cách thức đạt kết quả và quá trình tiến bộ."
-      },
-      "explanation": {
-        "correct": "Còn phải xét động cơ, cách thức đạt kết quả và quá trình tiến bộ.",
-        "distractors": {
-          "opt-07bcaff3": "Còn phải xét động cơ, cách thức đạt kết quả và quá trình tiến bộ."
-        }
-      }
+        "opt-a087296f"
+      ]
     },
     {
-      "id": "gdh-c03-q49",
       "number": 49,
+      "id": "gdh-c03-q49",
       "type": "multi",
-      "stem": "Chọn tất cả việc thuộc bước lập kế hoạch dự án.",
+      "sources": [
+        {
+          "section": "3.2.2. Đặc điểm của hoạt động giáo dục",
+          "start_line": 390,
+          "end_line": 390,
+          "quote": "Hoạt động giáo dục tổng thể và các hoạt động giáo dục bộ phận ở trường phổ thông là một hệ thống, một chỉnh thể thống nhất các thành tố như chủ thể và đối tượng giáo dục, mục tiêu giáo dục, nội dung giáo dục, phương thức tổ chức giáo dục, kết quả giáo dục, môi trường và điều kiện giáo dục."
+        },
+        {
+          "section": "3.2.3. Nguyên tắc của hoạt động giáo dục",
+          "start_line": 426,
+          "end_line": 426,
+          "quote": "Hoạt động giáo dục trong nhà trường phổ thông là một hệ thống, có cấu trúc bởi nhiều thành tố gồm chủ thể và đối tượng giáo dục, mục tiêu giáo dục, nội dung giáo dục, hình thức, phương pháp, phương tiện giáo dục, môi trường, điều kiện giáo dục và kết quả giáo dục. Thông qua mối quan hệ thống nhất biện chứng giữa hoạt động của chủ thể – nhà giáo dục và hoạt động của đối tượng – người được giáo dục, các thành tố có mối quan hệ tương tác biện chứng với nhau, khi một thành tố thay đổi sẽ kéo theo sự thay đổi của các thành tố khác, vì vậy, khi tổ chức hoạt động giáo dục cần thực hiện đồng bộ, đảm bảo sự thống nhất biện chứng của các thành tố trong hệ thống hoạt động giáo dục."
+        },
+        {
+          "section": "3.3.1. Mục tiêu hoạt động giáo dục",
+          "start_line": 451,
+          "end_line": 451,
+          "quote": "Mục tiêu giáo dục bài học, chủ đề giáo dục (hay mục tiêu học tập) là kết quả dự kiến học sinh đạt được sau khi kết thúc môn học/hoạt động giáo dục, bài học/chủ đề giáo dục thể hiện ở các yêu cầu cần đạt về phẩm chất và năng lực biết, hiểu, vận dụng tri thức, kĩ năng, thái độ của học sinh như thế nào."
+        },
+        {
+          "section": "3.3.2. Nội dung hoạt động giáo dục",
+          "start_line": 453,
+          "end_line": 453,
+          "quote": "Trong hoạt động giáo dục ở trường phổ thông, nội dung giáo dục là hệ thống những kinh nghiệm xã hội, giá trị xã hội, hệ thống tri thức, kĩ năng khoa học mà loài người đã tích lũy, được các nhà giáo dục chọn lọc, gia công sư phạm cho phù hợp với mục tiêu giáo dục cũng như đặc điểm tâm lí của học sinh. Qua đó, giúp học sinh có thể nhận thức được các hiện tượng, quy luật về tự nhiên, xã hội để phát triển bản thân. Trong cấu trúc của hoạt động giáo dục, nội dung là yếu tố chịu sự quy định trực tiếp của mục tiêu giáo dục, nhưng đồng thời nó có ảnh hưởng trở lại đối với việc thực hiện mục tiêu giáo dục. Có thể nói, nếu không có nội dung giáo dục thì cũng sẽ không có hoạt động giáo dục, chất lượng nội dung giáo dục quy định chất lượng hoạt động giáo dục. (Phạm Viết Vượng, 2005)"
+        },
+        {
+          "section": "3.3.4. Đánh giá kết quả hoạt động giáo dục",
+          "start_line": 737,
+          "end_line": 737,
+          "quote": "Mục tiêu đánh giá kết quả giáo dục là cung cấp thông tin chính xác, kịp thời, có giá trị về mức độ đáp ứng yêu cầu cần đạt của chương trình và sự tiến bộ của học sinh để hướng dẫn hoạt động học tập, điều chỉnh các hoạt động dạy học, quản lí và phát triển chương trình, bảo đảm sự tiến bộ của từng học sinh và nâng cao chất lượng giáo dục."
+        },
+        {
+          "section": "3.3.4. Đánh giá kết quả hoạt động giáo dục",
+          "start_line": 739,
+          "end_line": 739,
+          "quote": "Căn cứ đánh giá là các yêu cầu cần đạt về phẩm chất, năng lực được quy định trong chương trình tổng thể và các chương trình môn học, hoạt động giáo dục. Phạm vi đánh giá bao gồm các môn học và hoạt động giáo dục bắt buộc, môn học và chuyên đề học tập lựa chọn và môn học tự chọn. Đối tượng đánh giá là sản phẩm và quá trình học tập, rèn luyện của học sinh, ghi nhận, khích lệ sự tiến bộ của học sinh."
+        },
+        {
+          "section": "Hướng dẫn ôn tập Chương 3",
+          "start_line": 789,
+          "end_line": 789,
+          "quote": "Vận dụng cấu trúc thành tố của hoạt động giáo dục để xác định nội dung các thành tố của hoạt động dạy học theo môn học hoặc hoạt động trải nghiệm ở cấp học cụ thể."
+        }
+      ],
+      "learning_objective": "Vận dụng các thành tố vào một hoạt động trải nghiệm cụ thể",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Vận dụng các thành tố vào một hoạt động trải nghiệm cụ thể. Cần đối chiếu cả hai vị trí hoặc phân biệt các bước và phạm vi gần nhau."
+      },
+      "explanation": {
+        "correct": "Mục tiêu nêu kết quả mong đợi. Nội dung là điều học sinh cần chiếm lĩnh. Đánh giá xem học sinh đạt yêu cầu đến đâu. Cùng một hoạt động nhưng mỗi thành tố trả lời một câu hỏi khác nhau.",
+        "distractors": {
+          "opt-5d545343": "Làm việc nhóm rồi trình bày là cách tổ chức. Vật mẫu hoặc thẻ tên nhóm rác mới có thể làm phương tiện."
+        }
+      },
+      "stem": "Lớp tổ chức một hoạt động trải nghiệm về phân loại rác. Chọn tất cả những cặp “thành tố – biểu hiện” được xác định đúng.",
       "options": [
         {
-          "id": "opt-bf83ce88",
-          "text": "Xác định thời gian thực hiện"
+          "id": "opt-0f70b977",
+          "text": "Nội dung – các nhóm rác và dấu hiệu dùng để phân biệt từng nhóm."
         },
         {
-          "id": "opt-cc8c553e",
-          "text": "Dự kiến kinh phí"
+          "id": "opt-e8e7d0bd",
+          "text": "Đánh giá kết quả – đối chiếu cách học sinh phân loại vật mẫu với yêu cầu đã đặt ra."
         },
         {
-          "id": "opt-d313af58",
-          "text": "Công bố sản phẩm đã hoàn thành"
+          "id": "opt-48235e07",
+          "text": "Mục tiêu – sau hoạt động, học sinh phân loại đúng các vật mẫu và giải thích được lựa chọn."
         },
         {
-          "id": "opt-c31e284b",
-          "text": "Đánh giá sản phẩm nhóm khác"
+          "id": "opt-5d545343",
+          "text": "Phương tiện – học sinh làm việc theo nhóm rồi trình bày trước lớp."
         }
       ],
       "correct_option_ids": [
-        "opt-cc8c553e",
-        "opt-bf83ce88"
-      ],
-      "sources": [
-        {
-          "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
-          "start_line": 689,
-          "end_line": 689,
-          "quote": "Lập kế hoạch: Nhà giáo dục hướng dẫn các nhóm học sinh lập kế hoạch thực hiện dự án, trong đó, học sinh cần xác định chính xác chủ đề, mục tiêu, những công việc cần làm, kinh phí, thời gian và phương pháp thực hiện. Ở giai đoạn này, đòi hỏi ở học sinh tính tự lực và tính cộng tác để xây dựng kế hoạch của nhóm. Sản phẩm tạo ra ở giai đoạn này là bản kế hoạch dự án."
-        },
-        {
-          "section": "3.3.3. Hình thức, phương pháp tổ chức hoạt động giáo dục",
-          "start_line": 695,
-          "end_line": 695,
-          "quote": "Học sinh thu thập kết quả, công bố sản phẩm trước lớp. Sau đó, nhà giáo dục và học sinh tiến hành đánh giá. Học sinh có thể tự nhận xét quá trình thực hiện dự án, tự đánh giá sản phẩm của nhóm mình và đánh giá nhóm khác. Nhà giáo dục đánh giá toàn bộ quá trình thực hiện dự án của học sinh, đánh giá sản phẩm và rút kinh nghiệm để thực hiện những dự án tiếp theo."
-        }
-      ],
-      "difficulty": {
-        "level": "vua",
-        "rationale": "Kinh phí và thời gian là đầu vào của kế hoạch. Công bố và đánh giá sản phẩm diễn ra sau thực hiện."
-      },
-      "explanation": {
-        "correct": "Kinh phí và thời gian là đầu vào của kế hoạch. Công bố và đánh giá sản phẩm diễn ra sau thực hiện.",
-        "distractors": {
-          "opt-d313af58": "Kinh phí và thời gian là đầu vào của kế hoạch. Công bố và đánh giá sản phẩm diễn ra sau thực hiện.",
-          "opt-c31e284b": "Kinh phí và thời gian là đầu vào của kế hoạch. Công bố và đánh giá sản phẩm diễn ra sau thực hiện."
-        }
-      }
+        "opt-48235e07",
+        "opt-0f70b977",
+        "opt-e8e7d0bd"
+      ]
     },
     {
       "id": "gdh-c03-q50",
@@ -2597,6 +3164,97 @@
           "opt-da593f64": "Phân tích làm rõ đối tượng, hành động và liên hệ. Chọn cách xử lí và rút kinh nghiệm là những bước sau."
         }
       }
+    }
+  ],
+  "review_objectives": [
+    {
+      "start_line": 779,
+      "objective": "Mô tả khung cơ cấu hệ thống giáo dục quốc dân Việt Nam. Trình bày vai trò, mục tiêu chương trình giáo dục phổ thông hiện nay.",
+      "question_ids": [
+        "gdh-c03-q01",
+        "gdh-c03-q11",
+        "gdh-c03-q12",
+        "gdh-c03-q21",
+        "gdh-c03-q22",
+        "gdh-c03-q23",
+        "gdh-c03-q25",
+        "gdh-c03-q43"
+      ]
+    },
+    {
+      "start_line": 781,
+      "objective": "Tìm hiểu, nhận xét về cơ cấu tổ chức của một trường tiểu học, trung học cơ sở, trung học phổ thông cụ thể.",
+      "question_ids": [
+        "gdh-c03-q14",
+        "gdh-c03-q24"
+      ]
+    },
+    {
+      "start_line": 783,
+      "objective": "Phân tích bản chất, đặc điểm của hoạt động giáo dục và rút ra những kết luận sư phạm cần thiết.",
+      "question_ids": [
+        "gdh-c03-q02",
+        "gdh-c03-q03",
+        "gdh-c03-q04",
+        "gdh-c03-q05",
+        "gdh-c03-q26",
+        "gdh-c03-q27",
+        "gdh-c03-q28",
+        "gdh-c03-q47"
+      ]
+    },
+    {
+      "start_line": 785,
+      "objective": "Trình bày nội dung các nguyên tắc của hoạt động giáo dục và cho ví dụ vận dụng nguyên tắc trong hoạt động dạy học và giáo dục cụ thể.",
+      "question_ids": [
+        "gdh-c03-q06",
+        "gdh-c03-q07",
+        "gdh-c03-q08",
+        "gdh-c03-q29",
+        "gdh-c03-q30",
+        "gdh-c03-q31",
+        "gdh-c03-q32"
+      ]
+    },
+    {
+      "start_line": 787,
+      "objective": "Giải thích mục tiêu, nội dung, hình thức, phương pháp và đánh giá kết quả hoạt động giáo dục ở nhà trường phổ thông.",
+      "question_ids": [
+        "gdh-c03-q09",
+        "gdh-c03-q10",
+        "gdh-c03-q15",
+        "gdh-c03-q18",
+        "gdh-c03-q19",
+        "gdh-c03-q33",
+        "gdh-c03-q34",
+        "gdh-c03-q35",
+        "gdh-c03-q36",
+        "gdh-c03-q37",
+        "gdh-c03-q38",
+        "gdh-c03-q39",
+        "gdh-c03-q40",
+        "gdh-c03-q41",
+        "gdh-c03-q42",
+        "gdh-c03-q44",
+        "gdh-c03-q45",
+        "gdh-c03-q48"
+      ]
+    },
+    {
+      "start_line": 789,
+      "objective": "Vận dụng cấu trúc thành tố của hoạt động giáo dục để xác định nội dung các thành tố của hoạt động dạy học theo môn học hoặc hoạt động trải nghiệm ở cấp học cụ thể.",
+      "question_ids": [
+        "gdh-c03-q49"
+      ]
+    },
+    {
+      "start_line": 791,
+      "objective": "Vận dụng những cơ sở lí luận về hoạt động giáo dục để xử lí các tình huống giáo dục cụ thể.",
+      "question_ids": [
+        "gdh-c03-q20",
+        "gdh-c03-q46",
+        "gdh-c03-q50"
+      ]
     }
   ]
 }
