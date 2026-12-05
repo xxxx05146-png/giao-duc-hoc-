@@ -40,3 +40,10 @@
 .review-option { border: 1px solid var(--divider); border-radius: 10px; padding: 10px 12px; margin-block: 6px; }
 .review-option.right { color: var(--success); background: var(--success-soft); }
 .review-option.wrong { color: var(--danger); background: var(--danger-soft); }
+.study-actions { display: flex; gap: 8px 12px; align-items: baseline; flex-wrap: wrap; }
+.study-actions .quiz-back { margin-bottom: 4px; }
+.study-actions [aria-pressed="true"] { color: var(--success); border-color: var(--success); }
+.study-actions [role="status"] { font-size: 14px; }
+.history-tabs { justify-content: center; }
+.history-scroll { overflow-x: auto; }
+.attempt-detail { margin: 0; white-space: nowrap; }

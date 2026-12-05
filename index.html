@@ -7,7 +7,7 @@
 
 <link rel="stylesheet" href="exam.css?v=2">
 <link rel="stylesheet" href="quiz-tools.css?v=1">
-<link rel="stylesheet" href="quiz-review.css?v=1">
+<link rel="stylesheet" href="quiz-review.css?v=2">
 </head>
 <body>
 
@@ -52,6 +52,7 @@
 
         <div class="footer-actions">
             <button class="btn-history" onclick="showHistory()">Lịch sử &amp; đáp án chi tiết</button>
+            <button class="btn-history" onclick="showHistory(true)">Bài lưu để ôn</button>
             <button class="btn-history" onclick="exportData()">Xuất dữ liệu</button>
             <button class="btn-history" onclick="document.getElementById('import-file').click()">Nhập dữ liệu</button>
             <input type="file" id="import-file" accept=".json,application/json" class="hidden" onchange="importData(this)">
@@ -67,7 +68,7 @@
             <div id="question-container"></div>
             <div class="quiz-end-actions">
                 <button type="button" class="btn-submit-sidebar" onclick="submitQuiz()">Nộp bài</button>
-                <button type="button" class="btn-exit-sidebar" onclick="exitQuiz()">← Danh sách đề</button>
+                <button type="button" class="btn-exit-sidebar" onclick="exitQuiz()">Lưu và thoát</button>
             </div>
         </div>
         <div class="timer-box quiz-floating-timer" id="timer-box" role="timer" aria-label="Thời gian còn lại">
@@ -87,6 +88,7 @@
     <!-- MÀN HÌNH KẾT QUẢ -->
     <div id="result-screen" class="hidden">
         <button type="button" class="quiz-back" onclick="goHome()">← Danh sách đề</button>
+        <div id="exam-study" class="study-actions"></div>
         <div id="exam-review"></div>
         <div id="review-container"></div>
     </div>
@@ -94,16 +96,20 @@
     <!-- MÀN HÌNH LỊCH SỬ -->
     <div id="history-screen" class="hidden">
         <h2 style="text-align:center; font-size:22px; font-weight:700;">Lịch sử làm bài</h2>
-        <p class="subtitle" style="text-align:center;">Giữ lại <span id="history-cap"></span> lần làm gần nhất.</p>
-        <table>
+        <div class="review-filters history-tabs" role="group" aria-label="Loại danh sách">
+            <button id="recent-attempts" type="button" onclick="showHistory()">Gần đây</button>
+            <button id="saved-attempts" type="button" onclick="showHistory(true)">Bài lưu để ôn</button>
+        </div>
+        <p id="recent-limit" class="subtitle" style="text-align:center;">Giữ lại <span id="history-cap"></span> lần làm gần nhất.</p>
+        <div class="history-scroll"><table>
             <thead>
                 <tr><th>Thời gian</th><th>Đề</th><th>Đúng</th><th>Điểm</th><th>Xem lại</th></tr>
             </thead>
             <tbody id="history-body"></tbody>
-        </table>
+        </table></div>
         <div class="history-actions">
             <button class="btn-secondary" onclick="goHome()">Quay lại</button>
-            <button class="btn-danger" onclick="clearHistory()">Xóa lịch sử</button>
+            <button id="delete-attempts" class="btn-danger" onclick="clearHistory()">Xóa lịch sử</button>
         </div>
     </div>
 
@@ -114,8 +120,10 @@
 <script src="script.js"></script>
 <script src="quiz-tools.js?v=2"></script>
 <script src="quiz-review.js?v=1"></script>
-<script src="exam-review.js?v=1"></script>
-<script src="chapter-history.js?v=1"></script>
+<script src="exam-review.js?v=2"></script>
+<script src="chapter-history.js?v=2"></script>
+<script src="study-entries.js?v=1"></script>
+<script src="attempt-list.js?v=1"></script>
 
 <script>
 "use strict";
@@ -248,12 +256,12 @@ const Store = (function () {
         addHistory: function (entry) {
             const h = this.getHistory();
             h.unshift(entry);
-            write(K.history, h.slice(0, CONFIG.historyLimit));
+            return write(K.history, h.slice(0, CONFIG.historyLimit));
         },
         clearHistory: function () { drop(K.history); },
 
         getSession: function () { return read(K.session, null); },
-        setSession: function (s) { write(K.session, s); },
+        setSession: function (s) { return write(K.session, s); },
         clearSession: function () { drop(K.session); },
 
         getWrongBank: function () { const b = read(K.wrongBank, {}); return (b && typeof b === "object") ? b : {}; },
@@ -269,12 +277,14 @@ const Store = (function () {
                 version: 2,
                 exportedAt: new Date().toISOString(),
                 history: this.getHistory(),
+                savedHistory: studyEntries.list(),
                 wrongBank: this.getWrongBank()
             };
         },
         importAll: function (data) {
             if (!data || typeof data !== "object") throw new Error("Tệp không đúng định dạng.");
-            const incoming = Array.isArray(data.history) ? data.history : [];
+            const incoming = Array.isArray(data.history) ? data.history.filter(item => item?.exam) : [];
+            if (Array.isArray(data.savedHistory) && data.savedHistory.length) studyEntries.merge(data.savedHistory);
             const merged = this.getHistory().concat(incoming);
             const seen = {};
             const unique = merged.filter(function (it) {
@@ -283,7 +293,9 @@ const Store = (function () {
                 seen[key] = true;
                 return true;
             });
-            write(K.history, unique.slice(0, CONFIG.historyLimit));
+            if (!write(K.history, unique.slice(0, CONFIG.historyLimit))) {
+                throw Error("Không ghi được lịch sử vào trình duyệt.");
+            }
 
             if (data.wrongBank && typeof data.wrongBank === "object") {
                 const bank = this.getWrongBank();
@@ -426,7 +438,7 @@ window.addEventListener("DOMContentLoaded", function () {
     renderResumeBanner();
     renderStorageNote();
     document.addEventListener("keydown", handleKeyboardInput);
-    if (location.hash === "#history") showHistory();
+    if (location.hash === "#history" || location.hash === "#saved") showHistory(location.hash === "#saved");
 });
 
 /* ============================================================
@@ -487,8 +499,13 @@ async function renderChapterSection() {
         if (!response.ok) throw Error();
         const catalog = await response.json();
         list.replaceChildren(...catalog.map(chapter => {
+            const draft = chapterHistory.readProgress(chapter.chapter_id);
+            const inProgress = draft && !draft.submitted && draft.revision === chapter.revision &&
+                Object.values(draft.answers || {}).some(answer => Object.values(answer || {}).some(Boolean));
+            const subText = inProgress ? "Làm tiếp · Bài đã lưu" :
+                chapter.file ? "50 câu · Ôn chương" : "Chưa có bộ ôn tập";
             const card = examCard("Chương " + chapter.chapter_id + " · " + chapter.chapter_title,
-                chapter.file ? "50 câu · Ôn chương" : "Chưa có bộ ôn tập", "exam-card chapter-card",
+                subText, "exam-card chapter-card",
                 () => { location.href = "chapter.html?id=" + chapter.chapter_id; });
             card.disabled = !chapter.file;
             return card;
@@ -546,24 +563,26 @@ function renderResumeBanner() {
     host.innerHTML = "";
     if (!s || !Array.isArray(s.questions) || !s.questions.length) return;
 
-    const left = Math.max(0, Math.round((s.endAt - Date.now()) / 1000));
-    if (left <= 0) { Store.clearSession(); return; }
+    const left = Math.ceil(sessionTimeLeft(s) / 1000);
 
     const answered = Object.keys(s.answers || {}).length;
     const div = document.createElement("div");
     div.className = "resume-banner";
     div.innerHTML =
         "<p><strong>" + escapeHtml(s.title) + "</strong> đang làm dở — " +
-        answered + "/" + s.questions.length + " câu, còn " + Math.floor(left / 60) + " phút.</p>";
+        answered + "/" + s.questions.length + " câu · " +
+        (left > 0 ? "còn " + Math.floor(left / 60) + " phút" : "đã hết giờ") + ".</p>";
 
     const wrap = document.createElement("div");
     const go = document.createElement("button");
-    go.className = "btn-primary"; go.textContent = "Làm tiếp";
+    go.className = "btn-primary"; go.textContent = left > 0 ? "Làm tiếp" : "Xem kết quả";
     go.onclick = resumeSession;
     const drop = document.createElement("button");
     drop.className = "btn-secondary"; drop.textContent = "Bỏ bài này";
     drop.style.marginLeft = "8px";
-    drop.onclick = function () { Store.clearSession(); renderResumeBanner(); };
+    drop.onclick = function () {
+        if (confirm("Bỏ bài làm dở này?")) { Store.clearSession(); renderResumeBanner(); }
+    };
     wrap.appendChild(go); wrap.appendChild(drop);
     div.appendChild(wrap);
     host.appendChild(div);
@@ -612,7 +631,7 @@ function beginExam(title, rawQuestions) {
     if (!rawQuestions.length) { toast("Nội dung ôn tập chưa có câu hỏi."); return; }
 
     const existing = Store.getSession();
-    if (existing && existing.endAt > Date.now() &&
+    if (existing &&
         !confirm("Bạn đang có một bài làm dở. Bắt đầu đề mới sẽ bỏ bài đó. Tiếp tục?")) {
         return;
     }
@@ -628,6 +647,10 @@ function beginExam(title, rawQuestions) {
     renderQuiz();
 }
 
+function sessionTimeLeft(session) {
+    return Math.max(0, session.remainingMs ?? (session.endAt - Date.now()));
+}
+
 function resumeSession() {
     const s = Store.getSession();
     if (!s) { renderResumeBanner(); return; }
@@ -635,16 +658,18 @@ function resumeSession() {
     state.questions = s.questions;
     state.answers = s.answers || {};
     state.index = 0;
-    state.endAt = s.endAt;
+    state.endAt = Date.now() + sessionTimeLeft(s);
+    persistSession();
     renderQuiz();
 }
 
-function persistSession() {
-    Store.setSession({
+function persistSession(pause = false) {
+    return Store.setSession({
         title: state.title,
         questions: state.questions,
         answers: state.answers,
         endAt: state.endAt,
+        remainingMs: pause ? Math.max(0, state.endAt - Date.now()) : undefined,
         savedAt: Date.now()
     });
 }
@@ -795,6 +820,7 @@ function startTimer() {
    10. NỘP BÀI & TÍNH ĐIỂM
    ============================================================ */
 function submitQuiz(auto) {
+    if (document.getElementById("quiz-screen").classList.contains("hidden")) return;
     if (!auto) {
         const missing = state.questions.findIndex(function (q) { return state.answers[q.id] === undefined; });
         if (missing !== -1) {
@@ -824,10 +850,9 @@ function submitQuiz(auto) {
             bank[q.id] = (bank[q.id] || 0) + 1;
         }
     });
-    Store.setWrongBank(bank);
-
     const points = (correct / state.questions.length) * CONFIG.maxPoints;
     const entry = {
+        attemptId: crypto.randomUUID(),
         time: new Date().toLocaleString("vi-VN"),
         exam: state.title,
         correct: correct,
@@ -836,58 +861,32 @@ function submitQuiz(auto) {
         qData: state.questions,
         uAns: state.answers
     };
-    Store.addHistory(entry);
-    Store.clearSession();
+    if (Store.addHistory(entry)) {
+        Store.setWrongBank(bank);
+        Store.clearSession();
+    } else {
+        toast("Chưa lưu được vào lịch sử. Bài làm dở vẫn còn nếu trình duyệt đã lưu trước đó.", "warn");
+    }
 
     if (auto) toast("Hết giờ, hệ thống đã tự động nộp bài.", "warn");
     showResult(entry);
 }
 
 function exitQuiz() {
+    if (!persistSession(true)) {
+        toast("Chưa lưu được bài dở. Hãy giữ trang này mở.", "bad");
+        return;
+    }
     clearInterval(state.timer);
-    persistSession();
     goHome();
+    toast("Đã lưu bài dở. Chọn Làm tiếp khi quay lại.");
 }
 
 /* ============================================================
    11. LỊCH SỬ & SAO LƯU DỮ LIỆU
    ============================================================ */
-async function showHistory() {
-    toggleScreen("history-screen");
-    document.getElementById("history-cap").textContent = CONFIG.historyLimit;
-    const body = document.getElementById("history-body");
-    body.innerHTML = '<tr><td colspan="5">Đang tải lịch sử…</td></tr>';
-    await chapterHistory.recover();
-    const h = Store.getHistory();
-
-    if (!h.length) {
-        body.innerHTML = '<tr><td colspan="5"><div class="empty-state">Chưa có bài làm nào được lưu.</div></td></tr>';
-        return;
-    }
-    body.innerHTML = h.map(function (item, idx) {
-        return "<tr><td>" + escapeHtml(item.time || "Không rõ") + "</td><td>" + escapeHtml(item.exam) + "</td>" +
-               "<td>" + item.correct + "/" + item.total + "</td>" +
-               "<td><strong>" + Number(item.points).toFixed(2) + "</strong></td>" +
-               '<td><button class="btn-primary" style="padding:6px 16px; font-size:12px;" data-history-index="' + idx + '">Xem lại</button></td></tr>';
-    }).join("");
-    body.onclick = (event) => {
-        const button = event.target.closest("[data-history-index]");
-        if (button) viewDetail(h[Number(button.dataset.historyIndex)]);
-    };
-}
-
-function viewDetail(item) {
-    if (item?.chapterId && item.attemptId) {
-        const params = new URLSearchParams({id: item.chapterId, attempt: item.attemptId});
-        location.href = "chapter.html?" + params;
-        return;
-    }
-    if (!item?.qData?.length) { toast("Bài làm này không còn dữ liệu chi tiết."); return; }
-    showResult(item);
-}
-
 function clearHistory() {
-    if (!confirm("Xóa toàn bộ lịch sử và danh sách câu sai? Thao tác này không thể hoàn tác.")) return;
+    if (!confirm("Xóa lượt làm gần đây và danh sách câu sai? Bài bạn đã lưu để ôn vẫn được giữ.")) return;
     try {
         chapterHistory.markCleared();
     } catch {
@@ -896,7 +895,7 @@ function clearHistory() {
     }
     Store.clearHistory();
     Store.clearWrongBank();
-    toast("Đã xóa toàn bộ lịch sử.");
+    toast("Đã xóa lịch sử gần đây.");
     goHome();
 }
 
@@ -919,8 +918,8 @@ function importData(input) {
     const reader = new FileReader();
     reader.onload = function () {
         try {
-            const n = Store.importAll(JSON.parse(reader.result));
-            toast("Đã nhập thành công " + n + " bài làm.");
+            Store.importAll(JSON.parse(reader.result));
+            toast("Đã nhập tệp sao lưu.");
             goHome();
         } catch (e) {
             toast("Tệp không đọc được: " + e.message, "bad");
@@ -945,7 +944,7 @@ function toggleScreen(id) {
 }
 
 function goHome() {
-    if (location.hash === "#history") history.replaceState(null, "", location.pathname + location.search);
+    if (location.hash === "#history" || location.hash === "#saved") history.replaceState(null, "", location.pathname + location.search);
     clearInterval(state.timer);
     toggleScreen("menu-screen");
     buildMenu();

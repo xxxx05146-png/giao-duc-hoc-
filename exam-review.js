@@ -2,8 +2,9 @@
 
 const examReview = setupQuizReview(document.getElementById("exam-review"));
 
-function showResult(entry) {
+function showResult(entry, backToSaved = false) {
     toggleScreen("result-screen");
+    studyEntries.addControls(document.getElementById("exam-study"), entry, backToSaved);
     document.getElementById("review-container").innerHTML = entry.qData.map(function (q, i) {
         const picked = entry.uAns[q.id];
         const isCorrect = picked === q.answer;

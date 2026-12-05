@@ -5,6 +5,11 @@ const chapterHistory = (() => {
     const limit = 40;
     const progressPrefix = "gdh.chapter.v1.progress.";
 
+    function readProgress(chapterId) {
+        try { return JSON.parse(localStorage.getItem(progressPrefix + chapterId)); }
+        catch { return null; }
+    }
+
     function getProgressKeys() {
         const keys = [];
         for (let i = 0; i < localStorage.length; i++) {
@@ -53,13 +58,11 @@ const chapterHistory = (() => {
         return Array.isArray(entries) ? entries : [];
     }
 
-    function record(chapter, progress) {
+    function buildEntry(chapter, progress) {
         const attemptId = progress.attemptId || "legacy-" + chapter.chapter_id + "-" + chapter.revision;
-        const entries = read();
-        if (entries.some(item => item?.attemptId === attemptId)) return;
         const correct = chapter.questions.filter(question => matches(question, progress.answers[question.id])).length;
         const total = chapter.questions.length;
-        const entry = {
+        return {
             attemptId,
             chapterId: chapter.chapter_id,
             revision: chapter.revision,
@@ -70,6 +73,12 @@ const chapterHistory = (() => {
             points: Number((correct * 10 / total).toFixed(2)),
             uAns: progress.answers,
         };
+    }
+
+    function record(chapter, progress) {
+        const entry = buildEntry(chapter, progress);
+        const entries = read();
+        if (entries.some(item => item?.attemptId === entry.attemptId)) return;
         if (progress.submittedAt) entries.unshift(entry);
         else entries.push(entry);
         localStorage.setItem(key, JSON.stringify(entries.slice(0, limit)));
@@ -99,5 +108,5 @@ const chapterHistory = (() => {
         }
     }
 
-    return {key, limit, matches, loadRevision, record, read, recover, markCleared};
+    return {key, limit, matches, loadRevision, buildEntry, record, read, readProgress, recover, markCleared};
 })();

@@ -2,7 +2,8 @@
 const paper = document.querySelector("#paper"),
   actions = document.querySelector("#actions"),
   statusLine = document.querySelector("#status");
-let viewingHistory = false,
+let historicalEntry,
+  viewingSaved = false,
   chapter,
   progress,
   storageKey,
@@ -25,9 +26,11 @@ function save() {
   accountTime();
   try {
     localStorage.setItem(storageKey, JSON.stringify(progress));
+    return true;
   } catch {
     statusLine.textContent =
       "Trình duyệt chưa lưu được bài. Hãy giữ trang này mở.";
+    return false;
   }
 }
 function fresh() {
@@ -595,19 +598,24 @@ function submit() {
 }
 function restartChapter() {
   if (!confirm("Bắt đầu lại chương này?")) return;
-  const needsRecord = !progress.historyRecorded;
-  const previous = progress;
-  fresh();
-  if (needsRecord) {
+  if (!progress.historyRecorded) {
     try {
-      chapterHistory.record(chapter, previous);
+      chapterHistory.record(chapter, progress);
     } catch {
-      statusLine.textContent = "Chưa lưu được lượt vừa làm vào lịch sử.";
+      statusLine.textContent = "Chưa lưu được lượt vừa làm. Hãy thử lưu bài trước khi làm lại.";
+      return;
     }
   }
+  fresh();
   window.scrollTo(0, 0);
   paper.firstElementChild.focus({preventScroll: true});
 }
+function saveAndExit() {
+  if (!save()) return;
+  visibleSince = null;
+  location.href = studyEntries.home;
+}
+
 function draw() {
   paper.replaceChildren();
   actions.replaceChildren();
@@ -618,6 +626,8 @@ function draw() {
   chapterReview.close();
   paletteToggle.hidden = progress.submitted;
   resultRoot.hidden = !progress.submitted;
+  const study = document.querySelector("#chapter-study");
+  study.hidden = !progress.submitted;
   document.querySelector("#chapter-title").hidden = progress.submitted;
   timer.hidden = progress.submitted;
   document.body.classList.toggle("has-timer", !progress.submitted);
@@ -651,10 +661,12 @@ function draw() {
   }
   if (progress.submitted) {
     chapterReview.render(document.querySelector("#chapter-title").textContent, paper, "Làm lại chương",
-      viewingHistory ? null : restartChapter);
+      historicalEntry ? null : restartChapter);
+    studyEntries.addControls(study, historicalEntry || chapterHistory.buildEntry(chapter, progress), viewingSaved);
     return;
   }
-  actions.append(button("Nộp bài", submit, "btn-submit-sidebar"));
+  actions.append(button("Nộp bài", submit, "btn-submit-sidebar"),
+    button("Lưu và thoát", saveAndExit, "btn-exit-sidebar"));
   refresh();
   trackScroll();
   resumeClock();
@@ -669,15 +681,17 @@ async function openChapter() {
   const id = Number(params.get("id"));
   const attemptId = params.get("attempt");
   if (attemptId) {
-    viewingHistory = true;
+    viewingSaved = params.get("from") === "saved";
     const back = document.querySelector(".quiz-back");
-    back.href = "index.html#history";
-    back.textContent = "← Lịch sử làm bài";
-    const attempt = chapterHistory.read().find(item => item?.chapterId === id && item.attemptId === attemptId);
+    back.href = studyEntries.home + (viewingSaved ? "#saved" : "#history");
+    back.textContent = viewingSaved ? "← Bài lưu để ôn" : "← Lịch sử làm bài";
+    const attempt = [...chapterHistory.read(), ...studyEntries.list()]
+      .find(item => item?.chapterId === id && item.attemptId === attemptId);
     if (!attempt) {
       statusLine.textContent = "Không tìm thấy lượt làm bài này trong lịch sử.";
       return;
     }
+    historicalEntry = attempt;
     chapter = await chapterHistory.loadRevision(id, attempt.revision);
     progress = {submitted: true, answers: attempt.uAns};
     document.querySelector("#chapter-title").textContent = attempt.exam;
