@@ -3,7 +3,7 @@
   "chapter_id": 2,
   "chapter_title": "Những vấn đề chung của Giáo dục học",
   "mode": "A",
-  "revision": 1,
+  "revision": 2,
   "book_sha256": "5b810803012dc85acce320091e79d2089631d4c837ac801f253f0329ae449f5d",
   "coverage": [
     {
@@ -1440,7 +1440,7 @@
           "o-2b7bf368": "Cùng môi trường chưa phải cơ chế truyền đạt và lĩnh hội."
         }
       },
-      "stem": "Vì sao giáo trình ví giáo dục như một kiểu “di truyền xã hội”?",
+      "stem": "Vì sao có thể ví giáo dục với một hình thức “di truyền xã hội”?",
       "options": [
         {
           "id": "o-ea9d183a",
@@ -1578,7 +1578,7 @@
           "o-a0e198e6": "Đây là kết quả đào tạo từng người. Đoạn xếp hạng các nguồn vốn dựa vào vai trò khai thác và sử dụng vốn."
         }
       },
-      "stem": "Trong phần chức năng kinh tế – sản xuất, vì sao sách coi vốn nhân lực là quan trọng nhất trong các nguồn vốn?",
+      "stem": "Hai nền kinh tế có nguồn tài nguyên và mức đầu tư tương đương nhưng thu được kết quả sản xuất khác nhau. Nhận định nào giải thích rõ nhất vì sao vốn nhân lực có thể tạo ra sự khác biệt đó?",
       "options": [
         {
           "id": "o-a0e198e6",
@@ -1626,7 +1626,7 @@
           "o-b3d38b96": "Vế đầu sai với thuyết tiền định."
         }
       },
-      "stem": "Theo phần phân tích của giáo trình, thuyết tiền định và thuyết duy cảm lần lượt tuyệt đối hóa những yếu tố nào?",
+      "stem": "Thuyết tiền định và thuyết duy cảm giải thích sự phát triển nhân cách khác nhau ở điểm nào? Chọn cặp yếu tố mà hai thuyết lần lượt xem là quyết định.",
       "options": [
         {
           "id": "o-0dc364f7",
@@ -1692,7 +1692,7 @@
           "o-69dce04f": "Chọn hoạt động vừa sức thuộc hướng dẫn hoạt động cá nhân."
         }
       },
-      "stem": "Theo cách chia trong sách, phát hiện tư chất để bồi dưỡng năng khiếu, xây dựng nhóm bạn lành mạnh và hướng dẫn cá nhân chọn hoạt động vừa sức lần lượt tác động đến những yếu tố nào?",
+      "stem": "Để giúp một học sinh tiến bộ, giáo viên lần lượt nhận ra tư chất sẵn có của em và chọn cách bồi dưỡng, giúp em xây dựng quan hệ bạn bè lành mạnh rồi hướng dẫn em chọn việc vừa sức. Ba việc đó lần lượt gắn với những yếu tố nào trong sự phát triển của học sinh?",
       "options": [
         {
           "id": "o-449ce980",
@@ -1740,7 +1740,7 @@
           "o-9672cf31": "Đây là công việc xây dựng chương trình."
         }
       },
-      "stem": "Theo giáo trình, ở tự giáo dục, cá nhân làm gì với những yêu cầu của giáo dục?",
+      "stem": "Trong quá trình tự giáo dục, học sinh làm gì với những yêu cầu mà thầy cô và tập thể đặt ra?",
       "options": [
         {
           "id": "o-c954a87b",
@@ -1752,7 +1752,7 @@
         },
         {
           "id": "o-7bcc7388",
-          "text": "Tự vận động để chuyển hóa các yêu cầu ấy thành phẩm chất và năng lực của bản thân."
+          "text": "Tự chuyển hóa các yêu cầu ấy thành phẩm chất và năng lực của bản thân."
         },
         {
           "id": "o-e8a738e3",
@@ -1806,7 +1806,7 @@
           "o-8c2aa79a": "Khoa học độc lập hình thành muộn hơn thực tiễn."
         }
       },
-      "stem": "Trình tự nào phù hợp với phần lịch sử hình thành Giáo dục học trong chương?",
+      "stem": "Quá trình hình thành Giáo dục học với tư cách một khoa học độc lập đã diễn ra theo trình tự nào?",
       "options": [
         {
           "id": "o-8c2aa79a",
@@ -1833,7 +1833,7 @@
       "id": "gdh-c02-q29",
       "number": 29,
       "type": "single",
-      "learning_objective": "Nhớ đủ năm tiêu chuẩn của Giáo dục học với tư cách khoa học",
+      "learning_objective": "Phân biệt căn cứ để công nhận một khoa học với điều kiện tổ chức giảng dạy một môn học.",
       "difficulty": {
         "level": "vua",
         "rationale": "Nhớ đủ năm tiêu chuẩn của Giáo dục học với tư cách khoa học. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
@@ -1854,7 +1854,7 @@
           "o-5cdfb5c2": "Đây là những yếu tố của thực hành giáo dục."
         }
       },
-      "stem": "Ngoài đối tượng, nhiệm vụ và phương pháp nghiên cứu, hai tiêu chuẩn nào hoàn thành danh sách năm tiêu chuẩn của một khoa học nêu trong chương?",
+      "stem": "Một sinh viên giải thích rằng Giáo dục học là một khoa học vì có đối tượng, nhiệm vụ và phương pháp nghiên cứu riêng. Hai đặc điểm nào còn cần bổ sung để lập luận đầy đủ?",
       "options": [
         {
           "id": "o-952a1307",
@@ -1908,7 +1908,7 @@
           "o-c9b590c9": "Sách xác định đối tượng tổng quát là hiện tượng giáo dục."
         }
       },
-      "stem": "Điền đúng tên đối tượng nghiên cứu của Giáo dục học vào hai vị trí theo thứ tự: xét tổng quát, rồi xét cụ thể.",
+      "stem": "Một nhà nghiên cứu xem xét việc truyền kinh nghiệm qua các thế hệ, người khác đi sâu vào cách nhà trường tổ chức giáo dục học sinh. Đối tượng nghiên cứu của Giáo dục học ở bình diện tổng quát và bình diện cụ thể lần lượt là gì?",
       "options": [
         {
           "id": "o-38dda3dc",
@@ -1935,7 +1935,7 @@
       "id": "gdh-c02-q31",
       "number": 31,
       "type": "single",
-      "learning_objective": "Nhớ cấu trúc của hoạt động giáo dục tổng thể",
+      "learning_objective": "Nhận ra hai bộ phận của hoạt động giáo dục tổng thể qua công việc của nhà trường.",
       "difficulty": {
         "level": "vua",
         "rationale": "Nhớ cấu trúc của hoạt động giáo dục tổng thể. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
@@ -1962,7 +1962,7 @@
           "o-454a90a1": "Đây là cách phân theo hình thức tổ chức."
         }
       },
-      "stem": "Mục 2.2.2 chia hoạt động giáo dục tổng thể thành hai bộ phận lớn nào?",
+      "stem": "Một trường tổ chức cả giờ Toán lẫn những buổi sinh hoạt để học sinh rèn cách ứng xử. Xét theo chức năng giáo dục, hai ví dụ này đại diện cho hai bộ phận nào của hoạt động giáo dục tổng thể?",
       "options": [
         {
           "id": "o-ce6d2221",
@@ -2022,7 +2022,7 @@
           "o-b3cc9c52": "Thiết kế chương trình không phải tư cách thứ hai trong đoạn."
         }
       },
-      "stem": "Cặp nào diễn tả đúng hai tư cách mà mục 2.2.2 gán cho cùng một người học?",
+      "stem": "Sau khi nhận góp ý của cô, một học sinh tự đặt mục tiêu và theo dõi cách mình sửa lỗi. Hai vai trò nào của người học cùng thể hiện trong tình huống này?",
       "options": [
         {
           "id": "o-784360fa",
@@ -2088,7 +2088,7 @@
           "o-94271568": "Môi trường là điều kiện bên trong hoặc bên ngoài của hoạt động."
         }
       },
-      "stem": "Theo phần trình bày các thành tố của hoạt động giáo dục, mô hình nhân cách cần đào tạo và công cụ dùng để thực hiện nội dung giáo dục lần lượt thuộc hai thành tố nào?",
+      "stem": "Giáo viên xác định những phẩm chất muốn hình thành ở học sinh rồi chọn học liệu để triển khai bài dạy. Đích muốn đạt và học liệu được chọn lần lượt là hai thành tố nào của hoạt động giáo dục?",
       "options": [
         {
           "id": "o-925d8c73",
@@ -2160,7 +2160,7 @@
           "o-28746288": "Đây là các công việc khi thiết kế nghiên cứu."
         }
       },
-      "stem": "Khi nêu các nhiệm vụ nghiên cứu của Giáo dục học, sách chỉ ra mâu thuẫn nào cần góp phần giải quyết trong điều kiện đáp ứng còn hạn chế?",
+      "stem": "Số học sinh trong độ tuổi đến trường tăng nhanh, trong khi số giáo viên và phòng học tăng chậm. Nghiên cứu giáo dục cần giúp giải quyết hai yêu cầu song song nào?",
       "options": [
         {
           "id": "o-93fccdd5",
@@ -2238,7 +2238,7 @@
           "o-d167196c": "Hệ thống hóa tài liệu là nghiên cứu lý luận, không phải thống kê."
         }
       },
-      "stem": "Một nghiên cứu lần lượt hệ thống hóa tài liệu lý thuyết, phỏng vấn giáo viên rồi dùng thống kê toán học xử lí dữ liệu. Theo cách chia của chương, ba bước thuộc những nhóm nào?",
+      "stem": "Một nhóm tổng hợp các công trình đã công bố, phỏng vấn giáo viên rồi tính mức chênh lệch giữa các nhóm từ dữ liệu thu được. Ba công việc đó lần lượt sử dụng những nhóm phương pháp nghiên cứu nào?",
       "options": [
         {
           "id": "o-d167196c",
@@ -2285,14 +2285,14 @@
         }
       ],
       "explanation": {
-        "correct": "Quan sát, thực nghiệm, tổng kết kinh nghiệm đều thuộc nhóm thực tiễn. Riêng mục điều tra chia thành trò chuyện và dùng phiếu hỏi.",
+        "correct": "Phỏng vấn thu câu trả lời qua trò chuyện. Phiếu hỏi thu câu trả lời bằng văn bản. Quan sát, nghiên cứu sản phẩm và thực nghiệm cũng dùng để nghiên cứu thực tiễn, nhưng thu thập minh chứng bằng những cách khác.",
         "distractors": {
           "o-fdd673b6": "Đây là hai phương pháp thực tiễn khác.",
           "o-ec06fc57": "Hai phương pháp này được liệt kê riêng với điều tra.",
           "o-49730a07": "Hai phương pháp này cũng được liệt kê riêng."
         }
       },
-      "stem": "Trong danh sách phương pháp nghiên cứu thực tiễn, cặp nào là hai hình thức của riêng phương pháp điều tra giáo dục?",
+      "stem": "Muốn điều tra những khó khăn mà học sinh gặp khi tự học, nhóm nghiên cứu có thể trực tiếp thu câu trả lời của các em bằng hai cách nào?",
       "options": [
         {
           "id": "o-fdd673b6",
@@ -2352,7 +2352,7 @@
           "o-184cf260": "Mục đích chung phản ánh yêu cầu của xã hội đối với cả nền giáo dục."
         }
       },
-      "stem": "Theo sách, mục đích chung của hệ thống giáo dục quốc dân và mục tiêu của từng cấp học có quan hệ như thế nào?",
+      "stem": "Mục tiêu của từng cấp học có quan hệ như thế nào với mục đích chung của hệ thống giáo dục quốc dân?",
       "options": [
         {
           "id": "o-7bd8d146",
@@ -2412,7 +2412,7 @@
           "o-5d345130": "Thời lượng và thống kê không phải hai ý nghĩa còn lại."
         }
       },
-      "stem": "Bộ ba nào nêu đủ các ý nghĩa của việc xác định mục đích, mục tiêu giáo dục?",
+      "stem": "Một tổ giáo viên dùng mục tiêu đã thống nhất để chọn hoạt động, xem lớp đã tiến bộ đến đâu và giúp học sinh có lí do phấn đấu. Ba cách sử dụng này thể hiện những vai trò nào của mục tiêu giáo dục?",
       "options": [
         {
           "id": "o-72c9895b",
@@ -2544,7 +2544,7 @@
           "o-2cf86a30": "Đây là điều kiện thực hiện việc bồi dưỡng."
         }
       },
-      "stem": "Khi bàn về nhân tài, giáo trình yêu cầu việc bồi dưỡng phải đi đôi với việc gì?",
+      "stem": "Địa phương đã phát hiện và đào tạo được một số người có tài. Muốn họ có điều kiện phát huy năng lực sau đào tạo, địa phương cần chú trọng việc gì?",
       "options": [
         {
           "id": "o-f78d7bce",
@@ -2571,7 +2571,7 @@
       "id": "gdh-c02-q41",
       "number": 41,
       "type": "single",
-      "learning_objective": "Nhớ đủ năm phẩm chất chủ yếu",
+      "learning_objective": "Nhận diện năm phẩm chất chủ yếu qua cách học sinh ứng xử trong một dự án.",
       "difficulty": {
         "level": "vua",
         "rationale": "Nhớ đủ năm phẩm chất chủ yếu. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
@@ -2591,14 +2591,14 @@
         }
       ],
       "explanation": {
-        "correct": "Đọc theo thứ tự trong sách: yêu nước, nhân ái, chăm chỉ, trung thực, trách nhiệm. Tự chủ, hợp tác và sáng tạo xuất hiện trong tên các năng lực ở dòng 236.",
+        "correct": "Giữ gìn di sản quê hương thể hiện lòng yêu nước. Giúp bạn thể hiện lòng nhân ái. Kiên trì khảo sát là chăm chỉ, ghi đúng kết quả là trung thực, còn nhận sửa phần việc là trách nhiệm.",
         "distractors": {
           "o-7d301732": "Tự chủ thay nhầm cho chăm chỉ.",
           "o-b4fdb0f3": "Hợp tác thay nhầm cho nhân ái.",
           "o-7fe39693": "Sáng tạo thay nhầm cho trung thực."
         }
       },
-      "stem": "Theo danh sách của Chương trình giáo dục phổ thông 2018 mà Chương 2 dẫn, nhóm nào ghi đúng cả năm phẩm chất chủ yếu?",
+      "stem": "Khi làm dự án về di tích quê hương, một học sinh đề xuất bảo vệ di tích, giúp bạn gặp khó, kiên trì khảo sát, ghi đúng cả kết quả trái dự đoán và nhận sửa phần việc còn thiếu. Năm hành vi ấy thể hiện nhóm phẩm chất nào trong Chương trình giáo dục phổ thông 2018?",
       "options": [
         {
           "id": "o-b4fdb0f3",
@@ -2625,10 +2625,10 @@
       "id": "gdh-c02-q42",
       "number": 42,
       "type": "single",
-      "learning_objective": "Nhớ định nghĩa năng lực và ba cặp năng lực chung cốt lõi",
+      "learning_objective": "Nhận diện ba năng lực chung qua việc tự quản lí học tập, hợp tác và giải quyết vấn đề.",
       "difficulty": {
         "level": "vua",
-        "rationale": "Nhớ định nghĩa năng lực và ba cặp năng lực chung cốt lõi. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+        "rationale": "Cả bốn phương án đều dùng đúng tên ba năng lực. Cần nhận ra dấu hiệu trong từng việc và ghép đúng thứ tự."
       },
       "sources": [
         {
@@ -2645,30 +2645,30 @@
         }
       ],
       "explanation": {
-        "correct": "Năng lực cho phép cá nhân huy động kiến thức, kĩ năng và những thuộc tính khác để thực hiện thành công hoạt động trong điều kiện cụ thể. Ba cặp được gọi tên đúng như phương án đã chọn.",
+        "correct": "Tự lập kế hoạch và theo dõi tiến độ thể hiện tự chủ và tự học. Bàn bạc, phân công thể hiện giao tiếp và hợp tác. Tìm và thử phương án mới thể hiện giải quyết vấn đề và sáng tạo.",
         "distractors": {
-          "o-ee235a28": "Tự học và hợp tác bị đổi chỗ.",
-          "o-69682187": "Hợp tác và sáng tạo bị đổi chỗ.",
-          "o-7b058b84": "Tự học và sáng tạo bị đổi chỗ."
+          "o-7b058b84": "Hai việc cuối bị đảo: phân công cần hợp tác, còn thử phương án mới là giải quyết vấn đề.",
+          "o-ee235a28": "Tự theo dõi tiến độ cá nhân và bàn bạc trong nhóm đã bị đổi chỗ.",
+          "o-69682187": "Tự lập kế hoạch học là tự chủ và tự học. Dấu hiệu giải quyết vấn đề nằm ở việc tìm phương án mới."
         }
       },
-      "stem": "Theo Chương 2, cách ghép nào giữ đúng cả ba tên năng lực chung cốt lõi của học sinh?",
+      "stem": "Khi thực hiện một dự án, học sinh lần lượt (1) tự lập kế hoạch học và kiểm tra tiến độ của mình, (2) bàn bạc để phân công việc trong nhóm, (3) đề xuất và thử một cách xử lí mới khi phương án cũ thất bại. Ba việc này lần lượt thể hiện rõ nhất những năng lực chung nào?",
       "options": [
         {
           "id": "o-3e6e58cd",
-          "text": "Tự chủ và tự học; giao tiếp và hợp tác; giải quyết vấn đề và sáng tạo."
+          "text": "Tự chủ và tự học → Giao tiếp và hợp tác → Giải quyết vấn đề và sáng tạo."
         },
         {
           "id": "o-7b058b84",
-          "text": "Tự chủ và sáng tạo; giao tiếp và hợp tác; giải quyết vấn đề và tự học."
+          "text": "Tự chủ và tự học → Giải quyết vấn đề và sáng tạo → Giao tiếp và hợp tác."
         },
         {
           "id": "o-ee235a28",
-          "text": "Tự chủ và hợp tác; giao tiếp và tự học; giải quyết vấn đề và sáng tạo."
+          "text": "Giao tiếp và hợp tác → Tự chủ và tự học → Giải quyết vấn đề và sáng tạo."
         },
         {
           "id": "o-69682187",
-          "text": "Tự chủ và tự học; giao tiếp và sáng tạo; giải quyết vấn đề và hợp tác."
+          "text": "Giải quyết vấn đề và sáng tạo → Giao tiếp và hợp tác → Tự chủ và tự học."
         }
       ],
       "correct_option_ids": [
@@ -2700,7 +2700,7 @@
           "o-eb287516": "Vế đầu thuộc trung học cơ sở."
         }
       },
-      "stem": "Trong phần trình bày mục tiêu các cấp theo Luật Giáo dục 2019, hai cụm “học vấn phổ thông nền tảng” và “hoàn thiện học vấn phổ thông” lần lượt thuộc cấp nào?",
+      "stem": "Luật Giáo dục 2019 phân biệt mục tiêu bảo đảm cho học sinh có “học vấn phổ thông nền tảng” với mục tiêu “hoàn thiện học vấn phổ thông”. Hai mục tiêu này lần lượt gắn với cấp học nào?",
       "options": [
         {
           "id": "o-96410cae",
@@ -2756,7 +2756,7 @@
           "o-3689047f": "Hai việc đều nghiêng về thái độ và niềm tin."
         }
       },
-      "stem": "Theo phần nói về năng lực cá nhân, kĩ năng thực hành giỏi và kĩ năng sống lần lượt biểu hiện rõ qua những việc nào?",
+      "stem": "Biểu hiện nào lần lượt cho thấy một người có kĩ năng thực hành nghề nghiệp tốt và có kĩ năng sống?",
       "options": [
         {
           "id": "o-3a170679",
@@ -2810,7 +2810,7 @@
           "o-f62cb58e": "Đây là căn cứ và cách thức đánh giá."
         }
       },
-      "stem": "Theo mục “Học đi đôi với hành”, việc thực hành và áp dụng những lí luận khoa học đã học nhằm trực tiếp hình thành điều gì?",
+      "stem": "Sau khi học một quy tắc, học sinh luyện tập rồi vận dụng quy tắc đó trong nhiều tình huống hằng ngày. Theo nguyên lí học đi đôi với hành, việc luyện tập này trực tiếp giúp các em hình thành điều gì?",
       "options": [
         {
           "id": "o-f62cb58e",
@@ -2864,7 +2864,7 @@
           "o-ecfdd519": "Sách xác định vai trò chủ đạo của nhà trường."
         }
       },
-      "stem": "Khi nhà trường, gia đình và xã hội cùng giáo dục học sinh, cách phân vai nào đúng theo Chương 2?",
+      "stem": "Nhà trường, gia đình và địa phương cùng xây dựng kế hoạch giúp học sinh duy trì thói quen đọc sách. Ba bên nên phối hợp theo cách nào?",
       "options": [
         {
           "id": "o-f2acfdaf",
@@ -2916,7 +2916,7 @@
           "o-768a1a11": "Nhận định bỏ mất tác động trở lại của giáo dục."
         }
       },
-      "stem": "Theo Chương 2, xã hội quy định sự phát triển của giáo dục, còn giáo dục chỉ phản ánh những biến đổi đã diễn ra trong xã hội.",
+      "stem": "Khi xã hội thay đổi, giáo dục chịu ảnh hưởng của những thay đổi đó nhưng chỉ có thể phản ánh những gì xã hội đã đạt được.",
       "options": [
         {
           "id": "o-768a1a11",
@@ -2954,7 +2954,7 @@
           "o-8ebf32fe": "Dòng 237 nêu rõ chiều tác động này từ tri thức, kĩ năng đến thái độ."
         }
       },
-      "stem": "Theo mô hình nhân cách trong chương, tri thức và kĩ năng còn là phương tiện để cá nhân thực hiện lí tưởng, bồi dưỡng tình cảm và củng cố niềm tin.",
+      "stem": "Tri thức và kĩ năng mà một người tích lũy được còn giúp người đó thực hiện lí tưởng, bồi dưỡng tình cảm và củng cố niềm tin.",
       "options": [
         {
           "id": "o-e0553cd1",
@@ -3016,7 +3016,7 @@
           "o-68ef9230": "Trong mối phối hợp ba lực lượng, sách phân vai chủ đạo cho nhà trường."
         }
       },
-      "stem": "Trong các phương án dưới đây, chọn tất cả những điều kiện mà giáo trình nêu để giáo dục thực sự giữ vai trò chủ đạo đối với sự phát triển cá nhân.",
+      "stem": "Để giáo dục giữ được vai trò chủ đạo trong sự phát triển của mỗi học sinh, cần đáp ứng những điều kiện nào?",
       "options": [
         {
           "id": "o-0c0e2d2d",
@@ -3077,7 +3077,7 @@
           "o-4d3427df": "Sách gắn tiếp thu văn hóa nhân loại với giữ gìn, phát huy giá trị dân tộc."
         }
       },
-      "stem": "Ở bài ôn về “người công dân toàn cầu”, hãy chọn tất cả các biểu hiện phù hợp với cách Chương 2 trình bày phẩm chất và năng lực của con người Việt Nam.",
+      "stem": "Một lớp ở Việt Nam thực hiện dự án chung với các bạn ở nước ngoài. Những cách ứng xử nào thể hiện tinh thần hội nhập văn hóa hoặc năng lực hợp tác của học sinh?",
       "options": [
         {
           "id": "o-4d3427df",

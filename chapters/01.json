@@ -3,7 +3,7 @@
   "chapter_id": 1,
   "chapter_title": "Nhập môn nghề giáo",
   "mode": "A",
-  "revision": 1,
+  "revision": 2,
   "book_sha256": "5b810803012dc85acce320091e79d2089631d4c837ac801f253f0329ae449f5d",
   "coverage": [
     {
@@ -1320,7 +1320,7 @@
         "level": "de",
         "rationale": "Phân biệt hai nghĩa của thuật ngữ sư phạm. Có thể đối chiếu trực tiếp với khái niệm hoặc cách phân nhóm trong sách."
       },
-      "stem": "Cách hiểu nào dùng từ “sư phạm” theo nghĩa khoa học mà giáo trình phân biệt với nghĩa thông thường?",
+      "stem": "Khi dùng “sư phạm” như một thuật ngữ khoa học, ta đang nói đến điều gì?",
       "options": [
         {
           "id": "o-e104ccd6",
@@ -1482,7 +1482,7 @@
         "level": "vua",
         "rationale": "Phân loại đồng thời nhiệm vụ và quyền. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
       },
-      "stem": "Theo bản gốc Luật Giáo dục 2019 được giáo trình trích, cặp nào lần lượt là một nhiệm vụ và một quyền của nhà giáo?",
+      "stem": "Trong Luật Giáo dục 2019 khi mới ban hành, cặp nào lần lượt là một nhiệm vụ và một quyền của nhà giáo?",
       "options": [
         {
           "id": "o-326fa2f3",
@@ -1545,7 +1545,7 @@
         "level": "kho",
         "rationale": "Đối chiếu quyền tự chủ với phạm vi trách nhiệm. Cần kết hợp các dữ kiện trong tình huống để loại những cách xử lí chỉ đáp ứng một phần yêu cầu."
       },
-      "stem": "Theo Điều lệ trường tiểu học năm 2020 trong giáo trình, lớp học thiếu thiết bị dùng cho một hoạt động. Giáo viên muốn đổi phương pháp. Phương án nào thực hiện đúng quyền tự chủ và trách nhiệm đi kèm?",
+      "stem": "Một lớp tiểu học thiếu thiết bị để làm thí nghiệm theo kế hoạch. Theo Điều lệ trường tiểu học năm 2020, giáo viên có thể điều chỉnh cách dạy thế nào trong trường hợp này?",
       "options": [
         {
           "id": "o-399b7f20",
@@ -1602,7 +1602,7 @@
         "level": "vua",
         "rationale": "Nhận ra điều kiện còn thiếu của quyền thỉnh giảng. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
       },
-      "stem": "Theo Điều lệ trường trung học năm 2020 được dẫn trong sách, một giáo viên đã thu xếp để hoàn thành nhiệm vụ ở trường và được trường khác mời thỉnh giảng. Người này còn cần điều kiện nào?",
+      "stem": "Một giáo viên trung học nhận lời mời thỉnh giảng và đã thu xếp để hoàn thành nhiệm vụ ở trường mình. Theo Điều lệ trường trung học năm 2020, giáo viên còn cần sự chấp thuận nào?",
       "options": [
         {
           "id": "o-3ba4fb0c",
@@ -1665,7 +1665,7 @@
         "level": "vua",
         "rationale": "Nhận diện nhiệm vụ có điều kiện ở một cấp học. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
       },
-      "stem": "Theo hai điều lệ năm 2020 được trích ở mục 1.1.2, việc nào được liệt kê cho giáo viên tiểu học với điều kiện hiệu trưởng phân công?",
+      "stem": "Theo Điều lệ trường tiểu học năm 2020, nhiệm vụ nào sau đây chỉ đặt ra cho giáo viên khi được hiệu trưởng phân công?",
       "options": [
         {
           "id": "o-021f27e6",
@@ -1729,7 +1729,7 @@
         "level": "vua",
         "rationale": "Tách chuẩn đào tạo khỏi minh chứng phát triển nghề nghiệp. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
       },
-      "stem": "Theo hai điều lệ năm 2020 mà mục 1.2.2 của sách dẫn lại, với con đường có bằng cử nhân chuyên ngành phù hợp, giấy tờ nào bổ sung cho bằng khi đối chiếu chuẩn đào tạo?",
+      "stem": "Khi đối chiếu chuẩn đào tạo theo các điều lệ trường tiểu học và trung học năm 2020, một ứng viên có bằng cử nhân chuyên ngành phù hợp ngoài ngành đào tạo giáo viên. Ứng viên cần bổ sung giấy tờ nào tương ứng với cấp học sẽ dạy?",
       "options": [
         {
           "id": "o-743d23cb",
@@ -2183,7 +2183,7 @@
         "level": "vua",
         "rationale": "Xác định mục đích của việc thu thập dữ liệu. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
       },
-      "stem": "Một giáo viên thu thập thông tin về quan hệ bạn bè, xử lí kết quả rồi chọn cách tiếp cận phù hợp với một học sinh mới chuyển trường. Chuỗi việc này thuộc nhóm năng lực nào ở mục 1.2.1?",
+      "stem": "Một học sinh mới chuyển trường thường ngồi một mình. Giáo viên hỏi chuyện em, quan sát lúc em làm việc nhóm rồi đối chiếu các thông tin để chọn cách hỗ trợ. Qua quá trình đó, giáo viên thể hiện rõ nhất nhóm năng lực nào?",
       "options": [
         {
           "id": "o-d4cd68e6",
@@ -2291,7 +2291,7 @@
         "level": "vua",
         "rationale": "Phân biệt phối hợp lực lượng với tổ chức hoạt động lớp. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
       },
-      "stem": "Giáo viên đã thiết kế, tổ chức và đánh giá một dự án của lớp. Sau đó cô thương lượng với thư viện và cha mẹ học sinh để duy trì hoạt động đọc cuối tuần. Theo cách chia ở mục 1.2.1, nhóm năng lực nổi bật ở bước sau là gì?",
+      "stem": "Sau khi tổ chức dự án đọc sách ở lớp, cô giáo bàn với thủ thư và cha mẹ học sinh để các em có chỗ đọc vào cuối tuần. Việc kết nối những người cùng tham gia thể hiện rõ nhất nhóm năng lực nghề nghiệp nào của cô?",
       "options": [
         {
           "id": "o-a5e67de8",
@@ -2345,7 +2345,7 @@
         "level": "de",
         "rationale": "Phân biệt tiêu chuẩn phẩm chất với chuyên môn và môi trường. Có thể đối chiếu trực tiếp với khái niệm hoặc cách phân nhóm trong sách."
       },
-      "stem": "Theo khung chuẩn của Thông tư 20/2018/TT-BGDĐT được học trong chương, cặp nào cùng thuộc tiêu chuẩn Phẩm chất nhà giáo?",
+      "stem": "Một giáo viên được góp ý về cách đối xử với học sinh và tác phong khi đứng lớp. Theo chuẩn nghề nghiệp ban hành năm 2018, hai mặt nào của phẩm chất nhà giáo đang được xem xét?",
       "options": [
         {
           "id": "o-be4710b9",
@@ -2414,7 +2414,7 @@
         "level": "vua",
         "rationale": "Xếp minh chứng vào đúng tiêu chuẩn năm 2018. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
       },
-      "stem": "Theo khung chuẩn của Thông tư 20/2018/TT-BGDĐT trong sách, minh chứng nào thuộc tiêu chuẩn Phát triển chuyên môn, nghiệp vụ?",
+      "stem": "Khi đánh giá giáo viên theo chuẩn nghề nghiệp ban hành năm 2018, tổ chuyên môn cần minh chứng cho năng lực phát triển chuyên môn, nghiệp vụ. Việc nào dưới đây phù hợp?",
       "options": [
         {
           "id": "o-712b923d",
@@ -2477,7 +2477,7 @@
         "level": "kho",
         "rationale": "Phân loại hai minh chứng có cùng đích giáo dục. Cần kết hợp các dữ kiện trong tình huống để loại những cách xử lí chỉ đáp ứng một phần yêu cầu."
       },
-      "stem": "Hai minh chứng gồm (1) tổ chức để học sinh góp ý nội quy nhà trường và (2) phối hợp với người giám hộ để giáo dục lối sống cho học sinh. Theo Thông tư 20/2018/TT-BGDĐT được giáo trình trích, chúng lần lượt thuộc hai tiêu chuẩn nào?",
+      "stem": "Cô giáo tổ chức cho học sinh góp ý nội quy trường, sau đó phối hợp với người giám hộ để rèn nếp sống cho một em. Theo chuẩn nghề nghiệp ban hành năm 2018, hai việc này lần lượt thuộc những tiêu chuẩn nào?",
       "options": [
         {
           "id": "o-ba2abcdf",
@@ -2535,39 +2535,39 @@
           "quote": "Tiêu chuẩn 5. Sử dụng ngoại ngữ hoặc tiếng dân tộc, ứng dụng công nghệ thông tin, khai thác và sử dụng thiết bị công nghệ trong dạy học, giáo dục: Sử dụng được ngoại ngữ hoặc tiếng dân tộc, ứng dụng công nghệ thông tin, khai thác và sử dụng các thiết bị công nghệ trong dạy học, giáo dục. Tiêu chuẩn 5 gồm: Tiêu chí 14. Sử dụng ngoại ngữ hoặc tiếng dân tộc; Tiêu chí 15. Ứng dụng công nghệ thông tin, khai thác và sử dụng thiết bị công nghệ trong dạy học, giáo dục."
         }
       ],
-      "learning_objective": "Phân biệt hai tiêu chí trong tiêu chuẩn 5",
+      "learning_objective": "Phân biệt việc sử dụng công nghệ khi tổ chức học trên lớp với việc soạn, lưu hoặc số hóa hồ sơ.",
       "difficulty": {
         "level": "vua",
-        "rationale": "Phân biệt hai tiêu chí trong tiêu chuẩn 5. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
+        "rationale": "Cả bốn minh chứng đều là tệp điện tử. Người làm phải xét hoạt động được ghi nhận, người tham gia và việc hoạt động đã diễn ra hay mới được dự kiến."
       },
-      "stem": "Khi chấm minh chứng theo khung Thông tư 20/2018/TT-BGDĐT, tổ chuyên môn muốn đánh giá tiêu chí 15 của tiêu chuẩn 5. Cần xem trực tiếp phần việc nào của giáo viên?",
+      "stem": "Một giáo viên nộp bốn minh chứng dưới dạng tệp điện tử. Minh chứng nào cho thấy cô đã trực tiếp dùng công nghệ để tổ chức cho học sinh học trên lớp?",
       "options": [
         {
           "id": "o-1e1db084",
-          "text": "Dùng ngoại ngữ để đọc tài liệu chuyên ngành phục vụ bài dạy"
+          "text": "Bản dịch một tài liệu nước ngoài mà cô đã đọc để chuẩn bị bài."
         },
         {
           "id": "o-601e6131",
-          "text": "Thiết kế tiêu chí đánh giá năng lực hợp tác của học sinh"
+          "text": "Bản quét phiếu tiêu chí cô đã dùng để nhận xét hoạt động nhóm."
         },
         {
           "id": "o-ab5a0a04",
-          "text": "Khai thác thiết bị công nghệ và sử dụng học liệu số khi dạy"
+          "text": "Đoạn ghi tiết học trong đó cô hướng dẫn học sinh thay đổi tham số trên mô phỏng và so sánh kết quả."
         },
         {
           "id": "o-cd15c3c6",
-          "text": "Lập kế hoạch dạy học theo yêu cầu phát triển năng lực"
+          "text": "Giáo án điện tử nêu dự kiến cho học sinh dùng mô phỏng ở tiết sau."
         }
       ],
       "correct_option_ids": [
         "o-ab5a0a04"
       ],
       "explanation": {
-        "correct": "Khung 2018 đặt ngoại ngữ hoặc tiếng dân tộc ở tiêu chí 14, công nghệ thông tin và thiết bị công nghệ ở tiêu chí 15. Đây là khung chuẩn năm 2018. Thông tư 30/2026/TT-BGDĐT có hiệu lực từ 14/04/2026, có quy định chuyển tiếp đến hết năm học 2025–2026.",
+        "correct": "Trong đoạn ghi tiết học, học sinh thực sự thay đổi tham số và đọc kết quả dưới sự hướng dẫn của cô. Đây là minh chứng cho việc ứng dụng công nghệ thông tin, khai thác và sử dụng thiết bị công nghệ trong dạy học. Khung 2018 đặt ngoại ngữ hoặc tiếng dân tộc ở tiêu chí 14, công nghệ thông tin và thiết bị công nghệ ở tiêu chí 15. Đây là khung chuẩn năm 2018. Thông tư 30/2026/TT-BGDĐT có hiệu lực từ 14/04/2026, có quy định chuyển tiếp đến hết năm học 2025–2026.",
         "distractors": {
-          "o-1e1db084": "Ngoại ngữ thuộc tiêu chí 14 của cùng tiêu chuẩn.",
-          "o-cd15c3c6": "Lập kế hoạch thuộc tiêu chuẩn 2.",
-          "o-601e6131": "Kiểm tra, đánh giá thuộc tiêu chuẩn 2."
+          "o-1e1db084": "Bản dịch cho thấy cô sử dụng ngoại ngữ khi chuẩn bị bài. Tệp này chưa cho thấy học sinh học bằng công nghệ như thế nào.",
+          "o-cd15c3c6": "Giáo án thể hiện ý định sử dụng mô phỏng. Tư liệu dự giờ mới cho thấy hoạt động đó đã được thực hiện.",
+          "o-601e6131": "Bản quét ghi lại công cụ đánh giá. Việc số hoá phiếu để nộp không cho biết cách cô tổ chức hoạt động học trên lớp."
         }
       },
       "legal_context": {
@@ -2609,7 +2609,7 @@
         "level": "vua",
         "rationale": "Vận dụng tự đánh giá vào lập kế hoạch học tập. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
       },
-      "stem": "Một sinh viên sư phạm đặt mục tiêu “học thêm công nghệ” nhưng chưa biết nên học công cụ nào. Việc nào giúp xây dựng kế hoạch tự rèn theo đúng tiến trình chương 1?",
+      "stem": "Một sinh viên sư phạm đặt mục tiêu “học thêm công nghệ” nhưng chưa biết mình cần học gì. Bạn ấy nên bắt đầu từ đâu để lập kế hoạch tự bồi dưỡng phù hợp?",
       "options": [
         {
           "id": "o-48b03842",
@@ -2663,7 +2663,7 @@
         "level": "vua",
         "rationale": "Phân biệt sinh hoạt chuyên môn hợp tác với công việc hành chính. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
       },
-      "stem": "Một tổ muốn tìm nguyên nhân học sinh cùng mắc lỗi sau một bài dạy. Cách sinh hoạt nào thể hiện cộng đồng học tập chuyên môn mà chương mô tả?",
+      "stem": "Nhiều học sinh ở hai lớp cùng mắc một lỗi sau bài học. Tổ chuyên môn nên làm gì để các giáo viên cùng tìm nguyên nhân và thử cách dạy khác?",
       "options": [
         {
           "id": "o-faff82be",
@@ -2825,7 +2825,7 @@
         "level": "vua",
         "rationale": "Phân biệt sản phẩm trực tiếp với hiệu quả kinh tế. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
       },
-      "stem": "Sách xếp lao động sư phạm vào dạng sản xuất “phi vật chất” và thừa nhận hoạt động này đem lại hiệu quả kinh tế.",
+      "stem": "Lao động sư phạm có thể đem lại hiệu quả kinh tế cho xã hội dù sản phẩm trực tiếp của nó là sự phát triển nhân cách của người học.",
       "options": [
         {
           "id": "o-16dd0099",
@@ -2875,7 +2875,7 @@
         "level": "de",
         "rationale": "Nhận diện tính liên tục của phát triển nghề nghiệp. Có thể đối chiếu trực tiếp với khái niệm hoặc cách phân nhóm trong sách."
       },
-      "stem": "Theo chương 1, khi đã đạt chuẩn nghề nghiệp ở một thời điểm, giáo viên có thể xem quá trình phát triển nghề nghiệp của mình là hoàn tất.",
+      "stem": "Một giáo viên đã đạt chuẩn nghề nghiệp trong đợt đánh giá cuối năm. Như vậy, quá trình phát triển nghề nghiệp của giáo viên ấy đã hoàn tất.",
       "options": [
         {
           "id": "o-6f95de2a",
@@ -2919,7 +2919,7 @@
         "level": "vua",
         "rationale": "Phân loại nhiệm vụ theo đối tượng của kế hoạch. Phải đối chiếu cả bốn phương án với điều kiện trong câu và chọn đủ tập đáp án."
       },
-      "stem": "Chọn tất cả việc thuộc nhóm năng lực tổ chức dạy học và giáo dục ở mục 1.2.1.",
+      "stem": "Tổ chuyên môn cần nhận xét năng lực tổ chức dạy học và giáo dục của một giáo viên. Những việc nào của giáo viên là minh chứng trực tiếp cho năng lực này?",
       "options": [
         {
           "id": "o-2a67eded",
