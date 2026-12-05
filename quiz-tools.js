@@ -1,6 +1,6 @@
 "use strict";
 
-function setupQuizTools(root) {
+function setupQuizTools(root, panelAction) {
     const toggle = root.querySelector(".quiz-palette-toggle");
     const panel = root.querySelector(".quiz-question-panel");
     const icon = toggle.firstElementChild;
@@ -18,6 +18,11 @@ function setupQuizTools(root) {
         panel.hidden = false;
         toggle.setAttribute("aria-expanded", "true");
         icon.textContent = "×";
+        if (panelAction && !panelAction.hidden) {
+            panel.scrollTop = 0;
+            panelAction.focus({preventScroll: true});
+            return;
+        }
         const current = panel.querySelector(".current-view") || panel.querySelector(".palette-item");
         current?.focus();
     });
