@@ -426,7 +426,7 @@ function review(box, q) {
   const a = progress.answers[q.id],
     good = matches(q);
   box.append(
-    el("strong", good ? "Đúng · 1 điểm" : "0 điểm", good ? "right" : "wrong"),
+    el("strong", good ? "Đúng · 1 điểm" : box.dataset.status === "blank" ? "Bỏ trống · 0 điểm" : "Sai · 0 điểm", good ? "right" : "wrong"),
   );
   if (q.type === "cloze") {
     box.append(el("p", q.stem.replace(/{{b(\d+)}}/g, "[$1]")));
@@ -486,8 +486,9 @@ function review(box, q) {
   }
 }
 const palette = document.querySelector("#palette");
-const restart = document.querySelector("#restart-chapter");
-const quizTools = setupQuizTools(document, restart);
+const resultRoot = document.querySelector("#chapter-review");
+const quizTools = setupQuizTools(document);
+const chapterReview = setupQuizReview(resultRoot);
 const paletteToggle = document.querySelector("#palette-toggle");
 const timer = document.querySelector("#chapter-timer");
 const clock = document.querySelector("#clock");
@@ -569,7 +570,7 @@ function highlight(i) {
 }
 function trackScroll() {
   const cards = paper.children;
-  if (!cards.length || window.scrollY === jumpPosition) return;
+  if (progress?.submitted || !cards.length || window.scrollY === jumpPosition) return;
   jumpPosition = null;
   const threshold = Math.max(80, innerHeight * 0.25);
   let lo = 0, hi = cards.length - 1;
@@ -589,12 +590,12 @@ function submit() {
   draw();
   window.scrollTo(0, 0);
 }
-restart.onclick = () => {
+function restartChapter() {
   if (!confirm("Bắt đầu lại chương này?")) return;
   fresh();
   window.scrollTo(0, 0);
   paper.firstElementChild.focus({preventScroll: true});
-};
+}
 function draw() {
   paper.replaceChildren();
   actions.replaceChildren();
@@ -602,25 +603,32 @@ function draw() {
   currentCard = -1;
   jumpPosition = null;
   quizTools.close();
-  paletteToggle.hidden = false;
-  restart.hidden = !progress.submitted;
+  chapterReview.close();
+  paletteToggle.hidden = progress.submitted;
+  resultRoot.hidden = !progress.submitted;
+  document.querySelector("#chapter-title").hidden = progress.submitted;
   timer.hidden = progress.submitted;
   document.body.classList.toggle("has-timer", !progress.submitted);
   const total = chapter.questions.length;
+  document.querySelector("#description").hidden = progress.submitted;
   document.querySelector("#description").textContent = "Ôn tập theo chương · " + total + " câu";
   statusLine.textContent = progress.submitted
-    ? "Kết quả · " + chapter.questions.filter(matches).length + "/" + total + " điểm"
+    ? ""
     : "Nhấn giữ và kéo từ vào ô trống, chạm từ rồi chạm ô, hoặc bấm chữ cái để điền ngay.";
   for (const [i, q] of chapter.questions.entries()) {
     const box = el("article", null, "question-block");
     box.tabIndex = -1;
     box.setAttribute("aria-label", "Câu " + q.number);
     if (progress.submitted) {
+      const answer = progress.answers[q.id];
+      const attempted = Object.values(answer || {}).some(Boolean);
+      box.dataset.status = matches(q) ? "correct" : attempted ? "wrong" : "blank";
       box.append(el("h3", "Câu " + q.number, "question-text"));
       review(box, q);
     } else if (q.type === "cloze") cloze(box, q);
     else choices(box, q);
     paper.append(box);
+    if (progress.submitted) continue;
     palette.append(button(q.number, () => {
       quizTools.close();
       box.focus({preventScroll: true});
@@ -629,7 +637,11 @@ function draw() {
       highlight(i);
     }, "palette-item"));
   }
-  if (!progress.submitted) actions.append(button("Nộp bài", submit, "btn-submit-sidebar"));
+  if (progress.submitted) {
+    chapterReview.render(document.querySelector("#chapter-title").textContent, paper, "Làm lại chương", restartChapter);
+    return;
+  }
+  actions.append(button("Nộp bài", submit, "btn-submit-sidebar"));
   refresh();
   trackScroll();
   resumeClock();

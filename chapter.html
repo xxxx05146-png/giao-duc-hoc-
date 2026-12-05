@@ -7,8 +7,10 @@
   <link rel="stylesheet" href="exam.css?v=2">
   <link rel="stylesheet" href="quiz-tools.css?v=1">
   <link rel="stylesheet" href="chapter.css?v=6">
+  <link rel="stylesheet" href="quiz-review.css?v=1">
   <script src="quiz-tools.js?v=2" defer></script>
-  <script src="chapter.js?v=7" defer></script>
+  <script src="quiz-review.js?v=1" defer></script>
+  <script src="chapter.js?v=8" defer></script>
 </head>
 <body>
   <main class="main-wrapper">
@@ -20,8 +22,9 @@
         <p class="subtitle" id="status" role="status">Đang tải bộ ôn tập…</p>
       </header>
       <section class="quiz-main" aria-labelledby="chapter-title">
-        <a id="back-link" href="index.html">← Danh sách đề</a>
+        <a class="quiz-back" href="index.html">← Danh sách đề</a>
         <h2 id="chapter-title">Ôn tập theo chương</h2>
+        <div id="chapter-review" hidden></div>
         <div id="paper"></div>
         <div id="actions"></div>
       </section>
@@ -33,7 +36,6 @@
       </button>
       <section id="question-panel" class="quiz-question-panel" aria-labelledby="panel-title" hidden>
         <h2 id="panel-title" class="quiz-panel-title">Bảng câu hỏi</h2>
-        <button id="restart-chapter" class="btn-submit-sidebar" type="button" hidden>Làm lại chương</button>
         <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
         <div class="progress-label" id="progress-label"></div>
         <nav class="palette-grid" id="palette" aria-labelledby="panel-title"></nav>
