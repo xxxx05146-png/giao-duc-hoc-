@@ -8,6 +8,7 @@ let chapter,
   pending,
   active,
   undo = new Map();
+let archivedAttempt;
 function el(tag, text, cls) {
   const node = document.createElement(tag);
   if (text != null) node.textContent = text;
@@ -42,16 +43,6 @@ function fresh() {
   pending = active = null;
   draw();
   save();
-}
-function matches(q) {
-  const a = progress.answers[q.id];
-  if (q.type === "cloze")
-    return q.blanks.every((b) => a?.[b.id] === b.correct_option_id);
-  return (
-    Array.isArray(a) &&
-    a.length === q.correct_option_ids.length &&
-    q.correct_option_ids.every((id) => a.includes(id))
-  );
 }
 function mark(q, blank, id) {
   if (progress.submitted || (id && !blank.options.some((o) => o.id === id)))
@@ -424,7 +415,7 @@ function choices(box, q) {
 }
 function review(box, q) {
   const a = progress.answers[q.id],
-    good = matches(q);
+    good = box.dataset.status === "correct";
   box.append(
     el("strong", good ? "Đúng · 1 điểm" : box.dataset.status === "blank" ? "Bỏ trống · 0 điểm" : "Sai · 0 điểm", good ? "right" : "wrong"),
   );
@@ -583,11 +574,18 @@ function trackScroll() {
 }
 window.addEventListener("scroll", trackScroll, {passive: true});
 function submit() {
-  if (!confirm("Nộp bài và xem lời giải?")) return;
+  if (progress.submitted || !confirm("Nộp bài và xem lời giải?")) return;
   pauseClock();
   progress.submitted = true;
+  progress.attemptId = crypto.randomUUID();
+  progress.submittedAt = new Date().toISOString();
   save();
+  progress.historyArchived = QuizHistory.add(chapterHistoryEntry(chapter, progress));
+  if (progress.historyArchived) save();
   draw();
+  if (!progress.historyArchived) {
+    statusLine.textContent = "Chưa lưu được lần làm này vào lịch sử. Bạn vẫn có thể xem kết quả ở đây.";
+  }
   window.scrollTo(0, 0);
 }
 function restartChapter() {
@@ -620,9 +618,7 @@ function draw() {
     box.tabIndex = -1;
     box.setAttribute("aria-label", "Câu " + q.number);
     if (progress.submitted) {
-      const answer = progress.answers[q.id];
-      const attempted = Object.values(answer || {}).some(Boolean);
-      box.dataset.status = matches(q) ? "correct" : attempted ? "wrong" : "blank";
+      box.dataset.status = chapterAnswerStatus(q, progress.answers[q.id]);
       box.append(el("h3", "Câu " + q.number, "question-text"));
       review(box, q);
     } else if (q.type === "cloze") cloze(box, q);
@@ -638,7 +634,14 @@ function draw() {
     }, "palette-item"));
   }
   if (progress.submitted) {
-    chapterReview.render(document.querySelector("#chapter-title").textContent, paper, "Làm lại chương", restartChapter);
+    const title = document.querySelector("#chapter-title").textContent;
+    if (archivedAttempt) {
+      chapterReview.render(title, paper, "Mở chương", () => {
+        location.href = "chapter.html?id=" + encodeURIComponent(archivedAttempt.chapterId);
+      });
+    } else {
+      chapterReview.render(title, paper, "Làm lại chương", restartChapter);
+    }
     return;
   }
   actions.append(button("Nộp bài", submit, "btn-submit-sidebar"));
@@ -651,8 +654,27 @@ async function json(url) {
   if (!r.ok) throw Error();
   return r.json();
 }
+function openArchivedAttempt(attemptId) {
+  const back = document.querySelector(".quiz-back");
+  back.href = "index.html?view=history";
+  back.textContent = "← Lịch sử làm bài";
+  archivedAttempt = QuizHistory.read().find(entry => entry.kind === "chapter" && entry.attemptId === attemptId);
+  if (!archivedAttempt?.qData?.length) {
+    statusLine.textContent = "Bài làm này không còn dữ liệu chi tiết.";
+    return;
+  }
+  document.querySelector("#chapter-title").textContent = archivedAttempt.exam;
+  chapter = {questions: archivedAttempt.qData};
+  progress = {submitted: true, answers: archivedAttempt.uAns};
+  draw();
+}
 async function openChapter() {
-  const id = Number(new URLSearchParams(location.search).get("id"));
+  const params = new URLSearchParams(location.search);
+  if (params.has("attempt")) {
+    openArchivedAttempt(params.get("attempt"));
+    return;
+  }
+  const id = Number(params.get("id"));
   const entry = (await json("chapters/index.json")).find(
     (c) => c.chapter_id === id,
   );
@@ -675,7 +697,8 @@ async function openChapter() {
     chapter.questions.length !== 50
   )
     throw Error();
-  storageKey = "gdh.chapter.v1.progress." + id;
+  storageKey = QuizHistory.chapterProgressKey(id);
+  QuizHistory.recoverChapter(chapter);
   let saved;
   try {
     saved = JSON.parse(localStorage.getItem(storageKey));

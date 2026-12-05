@@ -94,7 +94,7 @@
     <!-- MÀN HÌNH LỊCH SỬ -->
     <div id="history-screen" class="hidden">
         <h2 style="text-align:center; font-size:22px; font-weight:700;">Lịch sử làm bài</h2>
-        <p class="subtitle" style="text-align:center;">Giữ lại <span id="history-cap"></span> lần làm gần nhất.</p>
+        <p class="subtitle" style="text-align:center;">Giữ tối đa <span id="history-cap"></span> lần làm gần nhất của cả hai phần.</p>
         <table>
             <thead>
                 <tr><th>Thời gian</th><th>Đề</th><th>Đúng</th><th>Điểm</th><th>Xem lại</th></tr>
@@ -114,6 +114,7 @@
 <script src="script.js"></script>
 <script src="quiz-tools.js?v=2"></script>
 <script src="quiz-review.js?v=1"></script>
+<script src="quiz-history.js?v=1"></script>
 <script src="exam-review.js?v=1"></script>
 
 <script>
@@ -127,7 +128,6 @@ const CONFIG = {
     fixedExamCount: 10,
     durationMinutes: 60,
     maxPoints: 10,
-    historyLimit: 40,
     subject: "Giáo dục học"
 };
 
@@ -143,7 +143,7 @@ const SUPABASE_ANON_KEY = "sb_publishable_-TEJt1D7UZtQPIA8j-hgqg_dh_uqgJW";
 const Store = (function () {
     const PREFIX = "gdh.v2.";
     const K = {
-        history: PREFIX + "history",
+        history: QuizHistory.key,
         session: PREFIX + "session",
         wrongBank: PREFIX + "wrongBank",
         theme: PREFIX + "theme"
@@ -216,8 +216,8 @@ const Store = (function () {
                         uAns: it.uAns || {}
                     };
                 });
-                const merged = read(K.history, []).concat(converted).slice(0, CONFIG.historyLimit);
-                write(K.history, merged);
+                const merged = QuizHistory.read().concat(converted);
+                if (!QuizHistory.write(merged)) return;
             }
             localStorage.removeItem(LEGACY_KEY);
         } catch (e) {
@@ -243,13 +243,7 @@ const Store = (function () {
         migrateLegacy: migrateLegacy,
         usedBytes: usedBytes,
 
-        getHistory: function () { const h = read(K.history, []); return Array.isArray(h) ? h : []; },
-        addHistory: function (entry) {
-            const h = this.getHistory();
-            h.unshift(entry);
-            write(K.history, h.slice(0, CONFIG.historyLimit));
-        },
-        clearHistory: function () { drop(K.history); },
+        getHistory: QuizHistory.read,
 
         getSession: function () { return read(K.session, null); },
         setSession: function (s) { write(K.session, s); },
@@ -265,7 +259,7 @@ const Store = (function () {
         exportAll: function () {
             return {
                 app: "on-tap-giao-duc-hoc",
-                version: 2,
+                version: 3,
                 exportedAt: new Date().toISOString(),
                 history: this.getHistory(),
                 wrongBank: this.getWrongBank()
@@ -275,14 +269,14 @@ const Store = (function () {
             if (!data || typeof data !== "object") throw new Error("Tệp không đúng định dạng.");
             const incoming = Array.isArray(data.history) ? data.history : [];
             const merged = this.getHistory().concat(incoming);
-            const seen = {};
+            const seen = new Set();
             const unique = merged.filter(function (it) {
-                const key = (it.time || "") + "|" + (it.exam || "") + "|" + (it.points || "");
-                if (seen[key]) return false;
-                seen[key] = true;
+                const key = it.attemptId || (it.time || "") + "|" + (it.exam || "") + "|" + (it.points || "");
+                if (seen.has(key)) return false;
+                seen.add(key);
                 return true;
             });
-            write(K.history, unique.slice(0, CONFIG.historyLimit));
+            if (!QuizHistory.write(unique)) throw new Error("Không đủ bộ nhớ để lưu lịch sử.");
 
             if (data.wrongBank && typeof data.wrongBank === "object") {
                 const bank = this.getWrongBank();
@@ -424,6 +418,7 @@ window.addEventListener("DOMContentLoaded", function () {
     renderStats();
     renderResumeBanner();
     renderStorageNote();
+    if (new URLSearchParams(location.search).get("view") === "history") showHistory();
     document.addEventListener("keydown", handleKeyboardInput);
 });
 
@@ -491,8 +486,27 @@ async function renderChapterSection() {
             card.disabled = !chapter.file;
             return card;
         }));
+        recoverChapterAttempts(catalog);
     } catch {
         list.textContent = "Chưa tải được danh sách chương. Hãy tải lại trang.";
+    }
+}
+
+async function recoverChapterAttempts(catalog) {
+    const candidates = catalog.filter(chapter =>
+        chapter.file && QuizHistory.unarchivedChapterProgress(chapter.chapter_id)?.revision === chapter.revision);
+    const results = await Promise.allSettled(candidates.map(async chapter => {
+        const response = await fetch("chapters/" + chapter.file, {cache: "no-cache"});
+        if (!response.ok) return false;
+        const data = await response.json();
+        if (data.schema_version !== "gdh.chapter.v1" || data.chapter_id !== chapter.chapter_id ||
+            data.revision !== chapter.revision || !data.questions?.length) return false;
+        return QuizHistory.recoverChapter(data);
+    }));
+    if (results.some(result => result.status === "fulfilled" && result.value)) {
+        renderStats();
+        renderStorageNote();
+        if (!document.getElementById("history-screen").classList.contains("hidden")) renderHistory();
     }
 }
 
@@ -826,6 +840,7 @@ function submitQuiz(auto) {
 
     const points = (correct / state.questions.length) * CONFIG.maxPoints;
     const entry = {
+        attemptId: crypto.randomUUID(),
         time: new Date().toLocaleString("vi-VN"),
         exam: state.title,
         correct: correct,
@@ -834,7 +849,7 @@ function submitQuiz(auto) {
         qData: state.questions,
         uAns: state.answers
     };
-    Store.addHistory(entry);
+    if (!QuizHistory.add(entry)) toast("Chưa lưu được lần làm này vào lịch sử.", "bad");
     Store.clearSession();
 
     if (auto) toast("Hết giờ, hệ thống đã tự động nộp bài.", "warn");
@@ -852,7 +867,11 @@ function exitQuiz() {
    ============================================================ */
 function showHistory() {
     toggleScreen("history-screen");
-    document.getElementById("history-cap").textContent = CONFIG.historyLimit;
+    renderHistory();
+}
+
+function renderHistory() {
+    document.getElementById("history-cap").textContent = QuizHistory.limit;
     const h = Store.getHistory();
     const body = document.getElementById("history-body");
 
@@ -860,23 +879,42 @@ function showHistory() {
         body.innerHTML = '<tr><td colspan="5"><div class="empty-state">Chưa có bài làm nào được lưu.</div></td></tr>';
         return;
     }
-    body.innerHTML = h.map(function (item, idx) {
-        return "<tr><td>" + escapeHtml(item.time) + "</td><td>" + escapeHtml(item.exam) + "</td>" +
-               "<td>" + item.correct + "/" + item.total + "</td>" +
-               "<td><strong>" + Number(item.points).toFixed(2) + "</strong></td>" +
-               '<td><button class="btn-primary" style="padding:6px 16px; font-size:12px;" onclick="viewDetail(' + idx + ')">Xem lại</button></td></tr>';
-    }).join("");
+    body.replaceChildren(...h.map(function (item) {
+        const row = document.createElement("tr");
+        row.insertCell().textContent = item.time || "Chưa ghi thời gian";
+        row.insertCell().textContent = item.exam;
+        row.insertCell().textContent = item.correct + "/" + item.total;
+        const points = document.createElement("strong");
+        points.textContent = Number(item.points).toFixed(2);
+        row.insertCell().append(points);
+        const detail = document.createElement("button");
+        detail.type = "button";
+        detail.className = "btn-primary";
+        detail.style.cssText = "padding:6px 16px; font-size:12px;";
+        detail.textContent = "Xem lại";
+        detail.onclick = () => viewDetail(item);
+        row.insertCell().append(detail);
+        return row;
+    }));
 }
 
-function viewDetail(idx) {
-    const item = Store.getHistory()[idx];
+function viewDetail(item) {
     if (!item?.qData?.length) { toast("Bài làm này không còn dữ liệu chi tiết."); return; }
+    if (item.kind === "chapter") {
+        location.href = "chapter.html?attempt=" + encodeURIComponent(item.attemptId);
+        return;
+    }
     showResult(item);
 }
 
 function clearHistory() {
     if (!confirm("Xóa toàn bộ lịch sử và danh sách câu sai? Thao tác này không thể hoàn tác.")) return;
-    Store.clearHistory();
+    try {
+        QuizHistory.clear();
+    } catch {
+        toast("Không xóa được lịch sử trong trình duyệt.", "bad");
+        return;
+    }
     Store.clearWrongBank();
     toast("Đã xóa toàn bộ lịch sử.");
     goHome();
@@ -927,6 +965,9 @@ function toggleScreen(id) {
 
 function goHome() {
     clearInterval(state.timer);
+    if (new URLSearchParams(location.search).get("view") === "history") {
+        history.replaceState(null, "", location.pathname);
+    }
     toggleScreen("menu-screen");
     buildMenu();
     renderStats();
