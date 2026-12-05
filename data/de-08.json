@@ -1,0 +1,556 @@
+{
+  "id": 8,
+  "title": "Đề số 8",
+  "questions": [
+    {
+      "id": 351,
+      "question": "Đội ngũ cán bộ tự quản trong tập thể học sinh có chức năng chính là gì?",
+      "options": [
+        "Đảm bảo kỉ luật cho các hoạt động học tập",
+        "Tổ chức và lãnh đạo tập thể học sinh.",
+        "Duy trì các quy định thi đua",
+        "Báo cáo cho giáo viên chủ nhiệm"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 352,
+      "question": "Giáo viên chủ nhiệm cần nắm vững điều gì để giáo dục học sinh hiệu quả?",
+      "options": [
+        "Đặc điểm chung của trường học.",
+        "Đặc điểm chung của lớp học và từng học sinh.",
+        "Mục tiêu của nhà trường.",
+        "Nội dung học tập của từng môn học."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 353,
+      "question": "Vai trò chính của giáo viên chủ nhiệm trong một lớp học là gì?",
+      "options": [
+        "Dạy học các môn chuyên ngành",
+        "Thay mặt hiệu trưởng quản lý và giáo dục toàn diện học sinh trong lớp học.",
+        "Giám sát kỷ luật học sinh trong nhà trường.",
+        "Thực hiện các công việc hành chính."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 354,
+      "question": "Chức năng quản lý và giáo dục toàn diện học sinh của giáo viên chủ nhiệm bao gồm nhiệm vụ nào sau đây?",
+      "options": [
+        "Xây dựng kế hoạch phát triển tập thể và cá nhân học sinh.",
+        "Tổ chức hoạt động kiểm tra giáo viên trong trường.",
+        "Hướng dẫn giáo viên khác lập kế hoạch giảng dạy.",
+        "Đánh giá kết quả học tập của học sinh trường khác"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 355,
+      "question": "Quản lý và giáo dục trong công tác chủ nhiệm có mối quan hệ như thế nào?",
+      "options": [
+        "Quản lý và giáo dục là hai nhiệm vụ riêng biệt.",
+        "Quản lý tốt giúp giáo dục tốt, và giáo dục tốt cần quản lý tốt.",
+        "Giáo dục quan trọng hơn quản lý",
+        "Quản lý quan trọng hơn giáo dục."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 356,
+      "question": "Để thực hiện tốt chức năng quản lý và giáo dục, giáo viên chủ nhiệm cần có năng lực nào sau đây?",
+      "options": [
+        "Kỹ năng giảng dạy chuyên môn sâu.",
+        "Kỹ năng giao tiếp sư phạm và tổ chức hoạt động.",
+        "Kỹ năng tổ chức thi cử và chấm điểm.",
+        "Kỹ năng ứng dụng công nghệ trong giảng dạy."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 357,
+      "question": "Một trong những năng lực quan trọng nhất của giáo viên chủ nhiệm trong công tác quản lý lớp học là gì?",
+      "options": [
+        "Kỹ năng lập kế hoạch giáo dục phù hợp và khoa học.",
+        "Kỹ năng tổ chức hội họp thường xuyên.",
+        "Kỹ năng xử lý văn bản hành chính",
+        "Kỹ năng xây dựng giáo án giảng dạy môn học."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 358,
+      "question": "Chức năng cố vấn của giáo viên chủ nhiệm trong hoạt động tự quản của tập thể học sinh là gì?",
+      "options": [
+        "Trực tiếp tổ chức và điều hành mọi hoạt động của lớp học.",
+        "Định hướng, hướng dẫn và hỗ trợ học sinh trong việc tự quản.",
+        "Thay học sinh thực hiện nhiệm vụ học tập và rèn luyện.",
+        "Giao hoàn toàn quyền tự quản cho học sinh mà không hỗ trợ."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 359,
+      "question": "Giáo viên chủ nhiệm không nên làm gì khi thực hiện chức năng cố vấn?",
+      "options": [
+        "Định hướng xây dựng kế hoạch hoạt động của tập thể học sinh.",
+        "Tư vấn và giúp đỡ học sinh giải quyết khó khăn.",
+        "Trực tiếp tổ chức và điều hành công việc của lớp.",
+        "Hướng dẫn học sinh lựa chọn nội dung hoạt động."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 360,
+      "question": "Điều kiện quan trọng nhất để giáo viên chủ nhiệm thực hiện tốt chức năng cố vấn là gì?",
+      "options": [
+        "Xây dựng đội ngũ cán bộ lớp có năng lực và bồi dưỡng các phần tử tích cực",
+        "Giám sát chặt chẽ mọi hoạt động của tập thể học sinh.",
+        "Giải quyết toàn bộ khó khăn cho học sinh trong mọi tình huống.",
+        "Giao việc tự do mà không yêu cầu kiểm tra, đánh giá."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 361,
+      "question": "Giáo viên chủ nhiệm cần làm gì để phát huy sức mạnh tự quản của tập thể học sinh?",
+      "options": [
+        "Thả lỏng và để học sinh tự do quyết định mọi hoạt động.",
+        "Kích thích tiềm năng sáng tạo và lôi cuốn học sinh tham gia hoạt động.",
+        "Thay học sinh xây dựng và thực hiện kế hoạch hoạt động.",
+        "Chỉ giao nhiệm vụ cho đội ngũ cán bộ lớp mà không hỗ trợ."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 362,
+      "question": "Giáo viên chủ nhiệm cần yêu cầu gì từ học sinh trong hoạt động tự quản?",
+      "options": [
+        "Tính tự quản, chủ động và tích cực.",
+        "Sự tuân thủ hoàn toàn các chỉ đạo của giáo viên.",
+        "Sự phụ thuộc vào đội ngũ cán bộ lớp.",
+        "Sự hoàn thành nhiệm vụ mà không cần kế hoạch."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 363,
+      "question": "Giáo viên chủ nhiệm đóng vai trò gì khi đại diện cho nhà trường?",
+      "options": [
+        "Trực tiếp tổ chức tất cả các hoạt động giáo dục trong lớp học.",
+        "Truyền đạt chủ trương, yêu cầu, kế hoạch giáo dục của nhà trường đến học sinh.",
+        "Chỉ giám sát việc thực hiện nội quy của học sinh.",
+        "Đánh giá kết quả học tập của học sinh thay giáo viên bộ môn."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 364,
+      "question": "Giáo viên chủ nhiệm cần làm gì để học sinh thực hiện nghiêm túc các yêu cầu của nhà trường?",
+      "options": [
+        "Sử dụng kỷ luật nghiêm khắc để ép buộc học sinh.",
+        "Thuyết phục, sự gương mẫu, kinh nghiệm sư phạm và uy tín của mình.",
+        "Giao cho cán bộ lớp toàn quyền triển khai các kế hoạch của nhà trường.",
+        "Tăng cường giám sát chặt chẽ các hoạt động của học sinh."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 365,
+      "question": "Khi truyền đạt yêu cầu của nhà trường, giáo viên chủ nhiệm cần lưu ý điều gì?",
+      "options": [
+        "Chỉ tập trung vào những học sinh có năng lực tốt nhất",
+        "Đảm bảo yêu cầu chung phù hợp với điều kiện và khả năng của lớp.",
+        "Áp dụng hình phạt nghiêm khắc nếu lớp không đạt mục tiêu.",
+        "Giao toàn bộ trách nhiệm thực hiện kế hoạch cho học sinh."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 366,
+      "question": "Giáo viên chủ nhiệm là đại diện cho tập thể học sinh trong việc gì?",
+      "options": [
+        "Đưa ra các biện pháp kỷ luật học sinh.",
+        "Tập hợp ý kiến, nguyện vọng của học sinh và phản ánh với ban giám hiệu.",
+        "Kiểm tra kết quả học tập và rèn luyện của từng cá nhân.",
+        "Xây dựng nội dung giảng dạy thay giáo viên bộ môn."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 367,
+      "question": "Giáo viên chủ nhiệm cần phối hợp với các lực lượng giáo dục trong nhà trường nhằm mục đích gì?",
+      "options": [
+        "Tạo điều kiện học tập và rèn luyện thuận lợi cho học sinh.",
+        "Xây dựng kế hoạch khen thưởng lớp học.",
+        "Giám sát toàn bộ hoạt động của các học sinh khác trong trường.",
+        "Hướng dẫn giáo viên khác trong quá trình giảng dạy."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 368,
+      "question": "Giáo viên chủ nhiệm cần thể hiện điều gì khi phối hợp với các lực lượng giáo dục để bảo vệ quyền lợi của học sinh?",
+      "options": [
+        "Sự linh hoạt trong việc bỏ qua các quy định chung.",
+        "Sự kiên định, tinh thần trách nhiệm và khả năng thuyết phục.",
+        "Thái độ áp đặt và bắt buộc các bên phải tuân thủ ý kiến.",
+        "Khả năng thỏa hiệp với mọi yêu cầu mà không cần xem xét."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 369,
+      "question": "Giáo viên chủ nhiệm phối hợp với Đoàn Thanh niên, Đội Thiếu niên Tiền phong nhằm mục đích nào?",
+      "options": [
+        "Thay thế vai trò giáo dục của gia đình.",
+        "Tổ chức các hoạt động ngoại khóa, giáo dục nhân cách học sinh.",
+        "Đánh giá thành tích học tập của học sinh.",
+        "Giám sát chặt chẽ hành vi vi phạm của học sinh"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 370,
+      "question": "Giáo viên chủ nhiệm phối hợp với cha mẹ học sinh thông qua hình thức nào dưới đây?",
+      "options": [
+        "Chỉ liên lạc khi học sinh gặp vấn đề kỷ luật.",
+        "Hội nghị cha mẹ học sinh định kỳ, phiếu liên lạc, trao đổi thông tin qua công nghệ.",
+        "Yêu cầu cha mẹ học sinh ký cam kết về kết quả học tập của con em mình.",
+        "Họp tổ chuyên môn để thống nhất cách đánh giá kết quả học tập."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 371,
+      "question": "Giáo viên chủ nhiệm cần làm gì để đảm bảo trách nhiệm của mình đối với học sinh?",
+      "options": [
+        "Giữ gìn phẩm chất, đạo đức, thương yêu và tôn trọng nhân cách của học sinh.",
+        "Chỉ tập trung vào kết quả học tập của học sinh giỏi",
+        "Giao toàn bộ trách nhiệm giáo dục cho các lực lượng giáo dục khác.",
+        "Thực hiện mọi yêu cầu từ học sinh mà không cân nhắc."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 372,
+      "question": "Cách thức nào KHÔNG phải là phương pháp tìm hiểu học sinh của giáo viên chủ nhiệm?",
+      "options": [
+        "Nghiên cứu hồ sơ học sinh",
+        "Quan sát học sinh thông qua các tình huống tự nhiên và nhân tạo",
+        "Đánh giá học sinh dựa vào ấn tượng ban đầu",
+        "Nghiên cứu sản phẩm hoạt động của học sinh"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 373,
+      "question": "Tại sao giáo viên chủ nhiệm cần ghi chép và lưu giữ thông tin về học sinh?",
+      "options": [
+        "Để có thể đưa ra các kết luận khách quan, chính xác và khoa học",
+        "Để đánh giá học sinh một cách nhanh chóng",
+        "Để so sánh học sinh này với học sinh khác",
+        "Để giảm tải công việc trong suốt năm học"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 374,
+      "question": "Kế hoạch giáo dục của lớp chủ nhiệm có ý nghĩa gì đối với giáo viên chủ nhiệm?",
+      "options": [
+        "Giúp giáo viên nắm bắt được đặc điểm của học sinh",
+        "Thấy được điểm mạnh, điểm yếu của học sinh",
+        "Vạch ra phương hướng phát triển đi lên của học sinh",
+        "Đánh giá kết quả học tập của học sinh"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 375,
+      "question": "Đặc điểm nào sau đây không phải là đặc trưng của tập thể học sinh?",
+      "options": [
+        "Có mục đích chung.",
+        "Hoạt động cá nhân độc lập",
+        "Có đội ngũ cán bộ tự quản",
+        "Có hệ thống các quan hệ phức hợp."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 376,
+      "question": "Trong tập thể học sinh, hoạt động chung không bao gồm hoạt động nào sau đây?",
+      "options": [
+        "Hoạt động học tập",
+        "Hoạt động lao động và hoạt động xã hội – công ích.",
+        "Các hoạt động văn hóa - thể thao.",
+        "Các hoạt động cá nhân mang tính riêng lẻ."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 377,
+      "question": "Ở giai đoạn phát triển tập thể học sinh, tập thể thường phân hóa thành mấy nhóm?",
+      "options": [
+        "Hai nhóm: nhóm tích cực và nhóm thụ động",
+        "Ba nhóm: tích cực, thụ động, và chậm tiến, cá biệt",
+        "Một nhóm: chỉ có thành phần tích cực",
+        "Không có sự phân hóa rõ rệt"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 378,
+      "question": "Có mấy biện pháp cơ bản xây dựng và giáo dục tập thể học sinh?",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "3"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 379,
+      "question": "Vai trò của dư luận tập thể bắt đầu thể hiện rõ nhất ở giai đoạn nào?",
+      "options": [
+        "Giai đoạn hình thành",
+        "Giai đoạn phát triển",
+        "Giai đoạn phát triển vững mạnh",
+        "Không rõ vai trò ở giai đoạn nào"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 380,
+      "question": "Trong một phong trào thi đua, giáo viên chủ nhiệm có thể dùng căn cứ nào để định hướng cách học sinh nhận xét đóng góp của các bạn?",
+      "options": [
+        "Các tiêu chí thi đua, khen thưởng, trách phạt.",
+        "Qua các hoạt động tập thể",
+        "Các buổi ngoại khóa",
+        "Điểm số"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 381,
+      "question": "Đội ngũ cán bộ tự quản trong tập thể học sinh có chức năng chính là gì?",
+      "options": [
+        "Đảm bảo kỉ luật cho các hoạt động học tập",
+        "Tổ chức và lãnh đạo tập thể học sinh.",
+        "Theo dõi và đánh giá năng lực của học sinh.",
+        "Tạo ra các hoạt động giải trí cho tập thể."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 382,
+      "question": "Các cán sự bộ môn có vai trò gì trong lớp?",
+      "options": [
+        "Quản lý các tổ viên trong tổ",
+        "Hỗ trợ lớp phó học tập trong các môn mình phụ trách",
+        "Tổ chức các buổi cắm trại và giao lưu tập thể",
+        "Theo dõi tình hình học sinh vi phạm nội quy"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 383,
+      "question": "Vai trò của giáo viên chủ nhiệm trong việc hỗ trợ cán bộ lớp là gì?",
+      "options": [
+        "Quyết định mọi hoạt động của lớp",
+        "Giao việc, cố vấn, và tạo điều kiện để cán bộ lớp phát huy vai trò lãnh đạo",
+        "Thay thế cán bộ lớp trong việc tổ chức hoạt động",
+        "Xây dựng quy định riêng cho từng cán bộ lớp"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 384,
+      "question": "Mục tiêu dài hạn có tác dụng gì đối với học sinh?",
+      "options": [
+        "Thỏa mãn nhu cầu tức thời của học sinh.",
+        "Lôi cuốn sự quan tâm chú ý của học sinh trong thời gian dài.",
+        "Giúp học sinh hoàn thành các nhiệm vụ đơn giản",
+        "Khuyến khích học sinh tập trung vào các cảm xúc cá nhân."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 385,
+      "question": "Mục tiêu ngắn hạn trong mục tiêu phát triển tập thể theo từng giai học sinh thường có đặc điểm nào sau đây?",
+      "options": [
+        "Đòi hỏi thời gian thực hiện kéo dài, nhiều công sức.",
+        "Xuất phát từ yêu cầu tập thể và nhu cầu cá nhân.",
+        "Thường là các kế hoạch cho một năm học.",
+        "Không cần tạo sự hứng thú hay trạng thái mong đợi."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 386,
+      "question": "Một trong những biện pháp quan trọng của giáo viên chủ nhiệm để hình thành dư luận lành mạnh là gì?",
+      "options": [
+        "Tổ chức các hoạt động sinh hoạt tập thể, diễn đàn.",
+        "Chỉ tập trung vào giảng dạy trên lớp.",
+        "Giao toàn bộ trách nhiệm cho cán bộ lớp.",
+        "Phát hiện và xử lý hành vi xấu mà không cần tổ chức hoạt động."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 387,
+      "question": "Mục đích của tổ chức hoạt động học tập cho học sinh là gì?",
+      "options": [
+        "Nâng cao kết quả học tập",
+        "Đảm bảo học sinh có thời gian vui chơi.",
+        "Phát triển kỹ năng xã hội của học sinh.",
+        "Tăng cường năng lực lãnh đạo của học sinh."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 388,
+      "question": "Theo nội dung, việc theo dõi và kiểm tra việc thực hiện nội quy học tập của học sinh cần phải được thực hiện như thế nào?",
+      "options": [
+        "Chỉ kiểm tra một lần vào đầu năm học.",
+        "Theo dõi thường xuyên, chặt chẽ, nhận xét và phản hồi kịp thời.",
+        "Chỉ theo dõi vào các kỳ thi.",
+        "Không cần kiểm tra nếu học sinh đã hiểu nội quy."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 389,
+      "question": "Yếu tố nào dưới đây giúp thúc đẩy tính tích cực học tập của học sinh?",
+      "options": [
+        "Đề ra nhiệm vụ học tập phù hợp",
+        "Đề ra nhiệm vụ học tập quá khó",
+        "Đề ra nhiệm vụ học tập quá dễ",
+        "Không giao nhiệm vụ học tập"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 390,
+      "question": "Mục đích chính của việc đổi mới phương pháp dạy học là gì?",
+      "options": [
+        "Khuyến khích sự chuyên cần và tích cực trong học tập của học sinh",
+        "Giảm tải cho giáo viên trong việc giảng dạy",
+        "Tạo cơ hội cho học sinh chơi nhiều hơn",
+        "Chỉ tập trung vào học sinh khá giỏi"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 391,
+      "question": "Chương trình Hoạt động trải nghiệm ở cấp tiểu học và trung học cơ sở được thiết kế như thế nào?",
+      "options": [
+        "Được tổ chức vào cuối mỗi học kỳ",
+        "Được xây dựng theo các mạch nội dung từ đơn giản đến nâng cao",
+        "Chỉ tập trung vào các hoạt động thể thao",
+        "Chỉ là các hoạt động học tập trong lớp học"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 392,
+      "question": "Nhiệm vụ hàng đầu của giáo viên chủ nhiệm trong việc tổ chức hoạt động học tập là gì?",
+      "options": [
+        "Đổi mới phương pháp dạy học",
+        "Tổ chức có kế hoạch hoạt động học tập để nâng cao kết quả học tập",
+        "Phát động phong trào thi đua học tập",
+        "Sử dụng các biện pháp tâm lý – giao tiếp"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 393,
+      "question": "Một trong những lợi ích khi giáo viên tham khảo ý kiến học sinh để xây dựng nội quy học tập là gì?",
+      "options": [
+        "Học sinh sẽ ít bị phạt hơn khi vi phạm nội quy.",
+        "Nội quy sẽ trở nên ngắn gọn và dễ hiểu hơn.",
+        "Học sinh sẽ ghi nhớ và tuân thủ nội quy một cách nghiêm túc hơn.",
+        "Giáo viên không cần phải theo dõi việc thực hiện nội quy."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 394,
+      "question": "Giáo viên cần chú ý điều gì khi giao nhiệm vụ học tập cho học sinh?",
+      "options": [
+        "Đề ra nhiệm vụ học tập khó hơn năng lực của học sinh.",
+        "Giao thêm bài tập cho tất cả học sinh ngay khi hoàn thành nhiệm vụ.",
+        "Đề ra nhiệm vụ phù hợp với trình độ của đại bộ phận học sinh.",
+        "Chỉ giao nhiệm vụ cho học sinh giỏi để tiết kiệm thời gian."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 395,
+      "question": "Mục tiêu của việc tổ chức phong trào thi đua học tập là gì?",
+      "options": [
+        "Thúc đẩy sự hòa nhập xã hội của học sinh",
+        "Kích thích và động viên học sinh nỗ lực học tập, khẳng định vị trí của mình.",
+        "Giúp học sinh yếu kém cải thiện kiến thức nhanh chóng.",
+        "Đánh giá kết quả học tập của học sinh một cách công bằng."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 396,
+      "question": "Mục đích chính của hoạt động trải nghiệm và các hoạt động giáo dục khác trong trường phổ thông là gì?",
+      "options": [
+        "Thúc đẩy học sinh đạt điểm cao trong các môn học.",
+        "Hình thành, phát triển toàn diện nhân cách học sinh",
+        "Tăng cường sự cạnh tranh giữa các học sinh trong trường.",
+        "Đào tạo học sinh trở thành chuyên gia trong một lĩnh vực cụ thể."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 397,
+      "question": "Chương trình Hoạt động trải nghiệm và hướng nghiệp được xây dựng như thế nào ở các cấp học?",
+      "options": [
+        "Độc lập và không liên quan đến các môn học khác.",
+        "Theo các mạch nội dung từ đơn giản đến nâng cao, mở rộng dần qua các cấp học.",
+        "Chỉ áp dụng ở cấp trung học phổ thông.",
+        "Chủ yếu tập trung vào hoạt động thể dục thể thao."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 398,
+      "question": "Giáo viên chủ nhiệm có vai trò gì trong hoạt động trải nghiệm tại trường phổ thông?",
+      "options": [
+        "Chỉ hỗ trợ giáo viên bộ môn tổ chức hoạt động",
+        "Phụ trách chính tiết Sinh hoạt lớp trong Chương trình Hoạt động trải nghiệm.",
+        "Không tham gia thiết kế hoạt động trải nghiệm.",
+        "Chỉ tổ chức các hoạt động trải nghiệm ngoại khóa."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 399,
+      "question": "Nội dung các hoạt động giáo dục ngoại khóa bao gồm các lĩnh vực nào sau đây?",
+      "options": [
+        "Chính trị – xã hội, khoa học – kỹ thuật, văn hóa – nghệ thuật, thể dục thể thao.",
+        "Chỉ có lao động công ích và vui chơi – giải trí.",
+        "Giới hạn trong việc định hướng nghề nghiệp cho học sinh.",
+        "Các môn học chính khóa được giảng dạy ngoài giờ học."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 400,
+      "question": "Theo phần phân tích môi trường giáo dục lớp học ở mục 4.2.5 của giáo trình, lớp học được xem là gì?",
+      "options": [
+        "Một không gian học tập độc lập và không cần quản lý.",
+        "Một tập thể có tổ chức, có chức năng quản lí và giáo dục học sinh.",
+        "Nơi chỉ dành riêng cho việc truyền thụ kiến thức.",
+        "Tập thể tự quản hoàn toàn không có sự can thiệp của giáo viên."
+      ],
+      "answer": 1
+    }
+  ]
+}

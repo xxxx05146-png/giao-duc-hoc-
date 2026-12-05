@@ -1,0 +1,542 @@
+{
+  "id": 5,
+  "title": "Đề số 5",
+  "questions": [
+    {
+      "id": 201,
+      "question": "Để trở thành một người quản lí – giáo dục toàn diện cho một lớp học, người giáo viên chủ nhiệm cần phải thực hiện điều gì?",
+      "options": [
+        "Trau dồi một trái tim chân thành nhưng thiếu nhiệt huyết.",
+        "Đảm bảo tính biện chứng giữa hoạt động truyền đạt và hoạt động quản lí.",
+        "Dẫn dât tập thể học sinh một cách bất định.",
+        "Lựa chọn phương pháp quản lí – giáo dục tương thích với mỗi tập thể học sinh."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 202,
+      "question": "Theo bản ban đầu của Luật Giáo dục 2019, nhiệm vụ nào được nêu trực tiếp trong danh mục nhiệm vụ chung của nhà giáo?",
+      "options": [
+        "Tổ chức các hoạt động dạy học, giáo dục theo kế hoạch.",
+        "Gương mẫu thực hiện nghĩa vụ công dân, các quy định của pháp luật và điều lệ nhà trường.",
+        "Tham gia công tác phổ cập giáo dục THCS, THPT ở địa phương.",
+        "Phối hợp với các tổ chức để tổ chức hoạt động giáo dục."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 203,
+      "question": "Nhiệm vụ nào sau đây không phải là nhiệm vụ chung của giáo viên?",
+      "options": [
+        "Giáo dục, giảng dạy theo mục tiêu, nguyên lí giáo dục.",
+        "Giữ gìn phẩm chất, uy tín, danh dự của nhà giáo.",
+        "Chủ trì sinh hoạt chuyên môn và phân công nhiệm vụ cho giáo viên trong tổ.",
+        "Không ngừng học tập, rèn luyện để nâng cao trình độ."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 204,
+      "question": "Nhiệm vụ nào dưới đây gắn với vị trí giáo viên kiêm nhiệm công tác Đoàn ở trường có cấp THPT?",
+      "options": [
+        "Phụ trách công tác Đoàn của nhà trường theo phân công.",
+        "Gương mẫu thực hiện nghĩa vụ công dân, các quy định của pháp luật và điều lệ nhà trường.",
+        "Giữ gìn phẩm chất, uy tín, danh dự của nhà giáo.",
+        "Không ngừng học tập, rèn luyện để nâng cao trình độ."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 205,
+      "question": "Nhiệm vụ nào của giáo viên THCS, THPT trực tiếp liên quan đến việc thực hiện chương trình giáo dục?",
+      "options": [
+        "Tham gia công tác phổ cập giáo dục THCS, THPT ở địa phương.",
+        "Giáo dục, giảng dạy theo mục tiêu, nguyên lí giáo dục.",
+        "Giữ gìn phẩm chất, uy tín, danh dự của nhà giáo.",
+        "Không ngừng học tập, rèn luyện để nâng cao trình độ."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 206,
+      "question": "Giáo viên có được phép đối xử bất công với người học không?",
+      "options": [
+        "Có",
+        "Không"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 207,
+      "question": "Giáo viên có trách nhiệm gì đối với việc nâng cao trình độ chuyên môn, nghiệp vụ?",
+      "options": [
+        "Không ngừng học tập, rèn luyện để nâng cao trình độ.",
+        "Chỉ cần hoàn thành chương trình đào tạo ban đầu.",
+        "Không cần thiết phải tham gia tập huấn, bồi dưỡng.",
+        "Tùy thuộc vào ý muốn cá nhân."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 208,
+      "question": "Khi phối hợp với các tổ chức của thanh thiếu niên để giáo dục học sinh, giáo viên có thể liên hệ những tổ chức nào?",
+      "options": [
+        "Đội Thiếu niên Tiền phong, Đoàn Thanh niên và Hội Liên hiệp Thanh niên Việt Nam.",
+        "Ban đại diện cha mẹ học sinh, hội khuyến học và các hội nghề nghiệp ở địa phương.",
+        "Ủy ban nhân dân, cơ quan văn hóa và cơ quan quản lí giáo dục ở địa phương.",
+        "Tất cả các đáp án trên."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 209,
+      "question": "Giáo viên có cần thiết phải tham gia tập huấn, bồi dưỡng chuyên môn, nghiệp vụ không?",
+      "options": [
+        "Có",
+        "Không"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 210,
+      "question": "Theo phần trích Điều lệ trường trung học năm 2020 trong giáo trình, giáo viên có trách nhiệm gì đối với sức khỏe của bản thân?",
+      "options": [
+        "Học tập rèn luyện để nâng cao sức khỏe.",
+        "Chỉ cần đảm bảo không bị bệnh nghiêm trọng.",
+        "Không cần thiết phải quan tâm đến sức khỏe cá nhân.",
+        "Tùy thuộc vào thể trạng từng người."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 211,
+      "question": "Ngoài các nhiệm vụ giảng dạy và giáo dục, nhiệm vụ khác của giáo viên được xác định như thế nào?",
+      "options": [
+        "Không có nhiệm vụ nào khác.",
+        "Các nhiệm vụ khác theo quy định của pháp luật.",
+        "Chỉ có các nhiệm vụ được quy định trong Luật Giáo dục 2019.",
+        "Tùy thuộc vào yêu cầu của từng trường học."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 212,
+      "question": "Trong bản ban đầu của Luật Giáo dục 2019, quyền nào của nhà giáo trực tiếp phục vụ việc phát triển trình độ nghề nghiệp?",
+      "options": [
+        "Được tự chủ thực hiện nhiệm vụ chuyên môn.",
+        "Được đào tạo nâng cao trình độ, bồi dưỡng chuyên môn, nghiệp vụ.",
+        "Được thay đổi chức danh nghề nghiệp.",
+        "Được hưởng các quyền lợi về vật chất và tinh thần theo quy định."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 213,
+      "question": "Quyền hạn nào sau đây không phải là quyền hạn chung của giáo viên?",
+      "options": [
+        "Được giảng dạy theo chuyên ngành đào tạo.",
+        "Được bảo vệ nhân phẩm, danh dự.",
+        "Quyết định mức phụ cấp nghề nghiệp cho giáo viên trong tổ chuyên môn.",
+        "Được nghỉ hè, nghỉ Tết âm lịch, nghỉ học kì theo quy định."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 214,
+      "question": "Quyền nào cho phép giáo viên THCS, THPT quyết định cách triển khai bài dạy trong phạm vi chương trình được giao?",
+      "options": [
+        "Được tự chủ thực hiện nhiệm vụ chuyên môn.",
+        "Được giảng dạy theo chuyên ngành đào tạo.",
+        "Được đào tạo nâng cao trình độ, bồi dưỡng chuyên môn, nghiệp vụ.",
+        "Được bảo vệ nhân phẩm, danh dự."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 215,
+      "question": "Khi được phân công môn dạy ở THCS, THPT, giáo viên có quyền nào liên quan trực tiếp đến trình độ đào tạo?",
+      "options": [
+        "Được thay đổi chức danh nghề nghiệp.",
+        "Được nghỉ hè, nghỉ Tết âm lịch, nghỉ học kì theo quy định.",
+        "Được bảo vệ nhân phẩm, danh dự.",
+        "Được giảng dạy theo chuyên ngành đào tạo."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 216,
+      "question": "Giáo viên có được phép hợp đồng thỉnh giảng và nghiên cứu khoa học không?",
+      "options": [
+        "Chỉ được nghiên cứu khoa học ngoài giờ; quyền thỉnh giảng phát sinh sau khi chuyển công tác sang cơ sở mời.",
+        "Có. Khi thỉnh giảng phải hoàn thành nhiệm vụ chính; nếu dùng giờ làm việc, cần văn bản đồng ý của người đứng đầu đơn vị."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 217,
+      "question": "Giáo viên có quyền được nghỉ hè không?",
+      "options": [
+        "Không",
+        "Có, theo quy định của Bộ trưởng Bộ Giáo dục và Đào tạo và các ngày nghỉ khác theo quy định của Bộ luật Lao động."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 218,
+      "question": "Giáo viên có quyền được bảo vệ nhân phẩm, danh dự không?",
+      "options": [
+        "Không",
+        "Có"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 219,
+      "question": "Giáo viên THCS, THPT có được hưởng lương, chế độ phụ cấp, chính sách ưu đãi không?",
+      "options": [
+        "Không",
+        "Có, theo quy định."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 220,
+      "question": "Giáo viên THCS, THPT có được học tập, bồi dưỡng nâng cao trình độ chính trị, chuyên môn, nghiệp vụ không?",
+      "options": [
+        "Có; cả trường hợp tự đăng kí và được cử đi đều hưởng nguyên lương trong thời gian học.",
+        "Có; chế độ lương và phụ cấp trong thời gian học áp dụng khi giáo viên được cử đi."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 221,
+      "question": "Ngoài quyền giảng dạy và bồi dưỡng chuyên môn, giáo viên còn có thể hưởng những quyền nào?",
+      "options": [
+        "Không có quyền nào khác.",
+        "Các quyền khác theo quy định của pháp luật.",
+        "Chỉ có các quyền được quy định trong Luật Giáo dục 2019.",
+        "Tùy thuộc vào yêu cầu của từng trường học."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 222,
+      "question": "Cô Lan thấy cách minh họa có sẵn chưa giúp học sinh hiểu bài Toán. Cô tự thiết kế một cách biểu diễn khác. Việc tạo ra cách biểu diễn ấy thể hiện rõ nét tính nào trong hoạt động sư phạm?",
+      "options": [
+        "Tính khoa học",
+        "Tính nghệ thuật",
+        "Tính sáng tạo",
+        "Cả ba đáp án trên"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 223,
+      "question": "Thấy một học sinh buồn, thầy Nam đợi đến cuối buổi mới trò chuyện riêng và lựa lời để em dễ chia sẻ. Cách chọn thời điểm và lời nói của thầy thể hiện rõ nhất điều gì?",
+      "options": [
+        "Tính khoa học",
+        "Tính nghệ thuật",
+        "Tính sáng tạo",
+        "Cả ba đáp án trên"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 224,
+      "question": "Để chuẩn bị cho bài giảng về lịch sử Việt Nam, cô Hoa đã dày công nghiên cứu tài liệu, tìm kiếm thông tin mới nhất và thiết kế bài giảng một cách logic, khoa học. Điều này thể hiện rõ nhất tính nào trong hoạt động sư phạm của cô?",
+      "options": [
+        "Tính khoa học",
+        "Tính nghệ thuật",
+        "Tính sáng tạo",
+        "Cả ba đáp án trên"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 225,
+      "question": "Thầy Bình, giáo viên môn Ngữ văn, thường xuyên tổ chức thảo luận nhóm, đóng vai để học sinh tự do thể hiện ý kiến và phát triển tư duy sáng tạo. Trong quan hệ giữa người dạy và người học, cách tổ chức này thể hiện rõ nhất đặc điểm nào?",
+      "options": [
+        "Tính khoa học",
+        "Tính nghệ thuật",
+        "Tính tương tác",
+        "Cả ba đáp án trên"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 226,
+      "question": "Trong quá trình giảng dạy, cô Mai nhận thấy một số học sinh gặp khó khăn trong việc tiếp thu kiến thức. Cô đã kiên nhẫn tìm hiểu, đưa ra các phương pháp hỗ trợ phù hợp với từng đối tượng. Điều này thể hiện điều gì?",
+      "options": [
+        "Tính khoa học",
+        "Tính cá biệt của giáo dục",
+        "Tính sáng tạo",
+        "Cả ba đáp án trên"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 227,
+      "question": "Để giúp học sinh hiểu rõ hơn về các tác phẩm văn học, thầy Tùng thường xuyên tổ chức các buổi ngoại khóa, đưa học sinh đến tham quan bảo tàng, di tích lịch sử. Đây là một ví dụ về tính nào trong hoạt động sư phạm?",
+      "options": [
+        "Tính khoa học",
+        "Tính nghệ thuật",
+        "Sự gắn kết giữa học tập và thực tiễn",
+        "Cả ba đáp án trên"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 228,
+      "question": "Cô Hà, giáo viên mầm non, luôn tạo ra không khí học tập vui vẻ, thân thiện, khuyến khích trẻ tự do khám phá, tìm hiểu thế giới xung quanh. Điều này thể hiện rõ nét tính nào trong hoạt động sư phạm của cô?",
+      "options": [
+        "Tính khoa học",
+        "Tôn trọng tính chủ động của trẻ",
+        "Tính sáng tạo",
+        "Cả ba đáp án trên"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 229,
+      "question": "Trong một buổi sinh hoạt lớp, thầy Hùng đã tổ chức trò chơi \"Giải mã ô chữ\" để giúp học sinh ôn lại kiến thức đã học một cách thú vị. Đây là một ví dụ về tính nào trong hoạt động sư phạm?",
+      "options": [
+        "Tính khoa học",
+        "Tính nghệ thuật",
+        "Khơi gợi hứng thú học tập",
+        "Cả ba đáp án trên"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 230,
+      "question": "Để đánh giá năng lực học sinh một cách toàn diện, cô Phương đã kết hợp nhiều hình thức kiểm tra, đánh giá khác nhau, như kiểm tra trắc nghiệm, tự luận, thuyết trình, làm dự án. Điều này thể hiện điều gì?",
+      "options": [
+        "Đa dạng hóa cách đánh giá",
+        "Tính nghệ thuật",
+        "Tính sáng tạo",
+        "Cả ba đáp án trên"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 231,
+      "question": "Thầy Long, giáo viên thể dục, luôn tìm tòi các bài tập mới, sáng tạo để giúp học sinh phát triển toàn diện về thể chất và tinh thần. Đây là biểu hiện của tính nào trong hoạt động sư phạm?",
+      "options": [
+        "Tính khoa học",
+        "Tính nghệ thuật",
+        "Tính sáng tạo",
+        "Cả ba đáp án trên"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 232,
+      "question": "Năng lực nghề nghiệp của người giáo viên phổ thông được định nghĩa là gì?",
+      "options": [
+        "Khả năng thực hiện các hoạt động vui chơi, giải trí cho học sinh.",
+        "Khả năng thực hiện công việc, nhiệm vụ dạy học, giáo dục được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kỹ năng sư phạm cần thiết.",
+        "Khả năng quản lý lớp học và duy trì kỷ luật.",
+        "Khả năng giao tiếp tốt với phụ huynh học sinh."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 233,
+      "question": "Nhóm năng lực nào sau đây không thuộc năng lực nghề nghiệp của giáo viên phổ thông?",
+      "options": [
+        "Năng lực tìm hiểu và nắm vững đặc điểm học sinh.",
+        "Năng lực tổ chức các hoạt động ngoại khóa.",
+        "Năng lực tổ chức dạy học và giáo dục học sinh.",
+        "Năng lực nghiên cứu khoa học sư phạm ứng dụng."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 234,
+      "question": "Mục đích của việc tìm hiểu và nắm vững đặc điểm học sinh là gì?",
+      "options": [
+        "Để giáo viên có cái nhìn tổng quan về học sinh.",
+        "Để giáo viên có thể áp dụng các phương pháp dạy học phù hợp.",
+        "Để giáo viên có thể hỗ trợ và giúp đỡ học sinh một cách tốt nhất.",
+        "Tất cả các đáp án trên."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 235,
+      "question": "Đâu là một trong những cách thức để tìm hiểu, nắm vững học sinh?",
+      "options": [
+        "Quan sát thái độ và hành vi của học sinh.",
+        "Trao đổi trực tiếp với học sinh.",
+        "Giao tiếp và trao đổi với phụ huynh.",
+        "Tất cả các đáp án trên."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 236,
+      "question": "Lập kế hoạch trước khi thu thập và đối chiếu thông tin về học sinh phục vụ trực tiếp mục đích nào?",
+      "options": [
+        "Để tránh gây ra cảm giác khó chịu cho học sinh.",
+        "Để đảm bảo việc tìm hiểu học sinh diễn ra một cách hiệu quả.",
+        "Để xây dựng mối quan hệ tốt đẹp với học sinh.",
+        "Tất cả các đáp án trên."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 237,
+      "question": "Kỹ năng nào sau đây giúp giáo viên có cái nhìn đa chiều khi xem xét, đánh giá về một học sinh?",
+      "options": [
+        "Kỹ năng thu thập và xử lý thông tin học sinh.",
+        "Kỹ năng giao tiếp sư phạm.",
+        "Kỹ năng tổ chức hoạt động dạy học.",
+        "Kỹ năng nghiên cứu khoa học."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 238,
+      "question": "Nhóm năng lực tổ chức dạy học và giáo dục học sinh bao gồm những thành phần nào?",
+      "options": [
+        "Thiết kế kế hoạch dạy học và giáo dục học sinh.",
+        "Tổ chức hoạt động dạy học và giáo dục học sinh theo kế hoạch.",
+        "Đánh giá kết quả dạy học và giáo dục học sinh.",
+        "Tất cả các đáp án trên."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 239,
+      "question": "Phương án nào nêu đầy đủ nhất mục đích trực tiếp của việc thiết kế kế hoạch dạy học và giáo dục?",
+      "options": [
+        "Xác định được nội dung cho buổi học.",
+        "Đảm bảo tiến độ học tập và kiểm tra.",
+        "Tạo ra một môi trường học tập tốt hơn.",
+        "Dự kiến mục tiêu, công việc và điều kiện thực hiện."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 240,
+      "question": "Đâu là một trong những yêu cầu của kế hoạch dạy học và giáo dục?",
+      "options": [
+        "Giúp học sinh làm chủ kiến thức phổ thông.",
+        "Giúp học sinh hình thành nền móng cho sự phát triển toàn diện về nhân cách.",
+        "Giúp học sinh tự điều chỉnh hành vi và hoàn thiện phẩm chất, năng lực.",
+        "Xác định mục tiêu, nội dung và biện pháp khả thi, phù hợp với đặc điểm người học."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 241,
+      "question": "Mô hình tổ chức hoạt động dạy học và giáo dục bao gồm những hoạt động nào?",
+      "options": [
+        "Hoạt động khởi động.",
+        "Hoạt động hình thành kiến thức.",
+        "Hoạt động luyện tập.",
+        "Tất cả các đáp án trên."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 242,
+      "question": "Phương án nào nêu đầy đủ nhất mục đích đánh giá kết quả dạy học và giáo dục?",
+      "options": [
+        "Xác định mức độ hoàn thành nhiệm vụ rèn luyện của học sinh.",
+        "Cung cấp thông tin chính xác, kịp thời cho phụ huynh và các bên liên quan.",
+        "Giúp các tổ chức xã hội nắm bắt thông tin chính xác về tình hình giáo dục.",
+        "Cung cấp thông tin về mức đáp ứng yêu cầu và tiến bộ của học sinh để điều chỉnh việc dạy và học."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 243,
+      "question": "Nếu phân theo cách biểu đạt kết quả học tập, có những hình thức đánh giá nào?",
+      "options": [
+        "Đánh giá bằng nhận xét.",
+        "Đánh giá bằng điểm số.",
+        "Đánh giá bằng các bài kiểm tra, bài thi.",
+        "Đánh giá bằng nhận xét và đánh giá bằng điểm số."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 244,
+      "question": "Nghiên cứu khoa học sư phạm ứng dụng là gì?",
+      "options": [
+        "Là một loại hình nghiên cứu trong giáo dục nhằm thực hiện một tác động hoặc can thiệp sư phạm và đánh giá ảnh hưởng của nó.",
+        "Là một loại hình nghiên cứu về tâm lý học sinh.",
+        "Là một loại hình nghiên cứu về phương pháp dạy học.",
+        "Là một loại hình nghiên cứu về lịch sử phát triển của giáo dục."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 245,
+      "question": "Những công việc nào dưới đây có thể thuộc quá trình thực hiện nghiên cứu khoa học sư phạm ứng dụng?",
+      "options": [
+        "Xác định hiện trạng và nguyên nhân gây ra hạn chế trong dạy học.",
+        "Đề xuất giải pháp thay thế.",
+        "Thiết kế nghiên cứu và thu thập dữ liệu.",
+        "Tất cả các đáp án trên."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 246,
+      "question": "Vì sao giáo viên cần phối hợp với các lực lượng giáo dục?",
+      "options": [
+        "Để tạo ra một môi trường giáo dục thống nhất và hiệu quả.",
+        "Để tận dụng được sức mạnh tổng hợp của các lực lượng giáo dục.",
+        "Để nâng cao chất lượng giáo dục.",
+        "Tất cả các đáp án trên."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 247,
+      "question": "Đâu là một trong những hình thức phối hợp với các lực lượng giáo dục?",
+      "options": [
+        "Phối hợp giữa giáo viên với giáo viên.",
+        "Phối hợp giữa giáo viên với phụ huynh.",
+        "Phối hợp giữa giáo viên với các cơ quan địa phương.",
+        "Tất cả các đáp án trên."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 248,
+      "question": "Giáo viên có vai trò gì trong việc tư vấn, tham vấn cho học sinh?",
+      "options": [
+        "Định hướng nghề nghiệp cho học sinh.",
+        "Hỗ trợ học sinh nhận diện khó khăn tâm lí và tìm sự giúp đỡ phù hợp.",
+        "Hỗ trợ học sinh trong học tập và cuộc sống.",
+        "Tất cả các đáp án trên."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 249,
+      "question": "Vì sao giáo viên cần tự học, tự bồi dưỡng và phát triển bản thân?",
+      "options": [
+        "Vì kiến thức là vô tận và luôn thay đổi.",
+        "Vì để đáp ứng yêu cầu ngày càng cao của xã hội đối với giáo viên.",
+        "Vì để nâng cao năng lực chuyên môn và nghiệp vụ.",
+        "Tất cả các đáp án trên."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 250,
+      "question": "Đâu là một trong những cách thức tự học, tự bồi dưỡng của giáo viên?",
+      "options": [
+        "Tham gia các lớp tập huấn, bồi dưỡng chuyên môn.",
+        "Trao đổi kinh nghiệm với đồng nghiệp.",
+        "Khai thác học liệu số để tự bồi dưỡng chuyên môn.",
+        "Tất cả các đáp án trên."
+      ],
+      "answer": 3
+    }
+  ]
+}

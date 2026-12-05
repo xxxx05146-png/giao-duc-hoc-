@@ -1,0 +1,556 @@
+{
+  "id": 9,
+  "title": "Đề số 9",
+  "questions": [
+    {
+      "id": 401,
+      "question": "Mục tiêu chính khi xây dựng môi trường vật chất lớp học an toàn là gì?",
+      "options": [
+        "Trang trí lớp học đẹp mắt và tiết kiệm chi phí.",
+        "Tạo không gian thẩm mỹ, thân thiện, linh hoạt, hỗ trợ học sinh học tập và rèn luyện.",
+        "Sắp xếp đồ dùng học tập để dễ kiểm soát việc sử dụng của học sinh.",
+        "Đảm bảo lớp học có đầy đủ trang thiết bị theo tiêu chuẩn quy định."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 402,
+      "question": "Thành tố nào sau đây đóng vai trò trung tâm, kết nối các thành tố khác trong cấu trúc của quá trình dạy học?",
+      "options": [
+        "Mục đích, nhiệm vụ dạy học",
+        "Hoạt động tương tác giữa người dạy và người học",
+        "Nội dung dạy học",
+        "Phương tiện và hình thức dạy học"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 403,
+      "question": "Khái niệm \"Tri thức khoa học\" trong nội dung dạy học bao gồm những thành phần cơ bản nào?",
+      "options": [
+        "Sự thật, khái niệm, định luật, học thuyết và phương pháp nhận thức",
+        "Lý thuyết, bài tập và đề thi",
+        "Sách giáo khoa, giáo án và bài giảng",
+        "Kiến thức phổ thông và kiến thức chuyên sâu"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 404,
+      "question": "Trong các phương pháp dạy học sau, phương pháp nào phản ánh rõ nhất đặc trưng của dạy học tích cực?",
+      "options": [
+        "Thuyết trình giải thích - minh họa",
+        "Dạy học phát hiện và giải quyết vấn đề",
+        "Đọc - chép bài giảng",
+        "Trình bày trực quan thuần túy"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 405,
+      "question": "Yếu tố nào thuộc về người trực tiếp lựa chọn và thực hiện phương pháp dạy học, qua đó ảnh hưởng đến hiệu quả đổi mới?",
+      "options": [
+        "Cơ sở vật chất của nhà trường",
+        "Năng lực và sự tâm huyết của người giáo viên",
+        "Số lượng sách tham khảo",
+        "Trình độ học vấn của cha mẹ học sinh"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 406,
+      "question": "Theo Chương trình GDPT 2018, việc đánh giá kết quả giáo dục học sinh nhằm mục đích chính là gì?",
+      "options": [
+        "Xếp loại thi đua giữa các lớp trong trường",
+        "Cung cấp thông tin chính xác nhằm hỗ trợ sự tiến bộ của học sinh",
+        "Sàng lọc và loại trừ những học sinh yếu kém",
+        "So sánh thành tích giữa các trường học"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 407,
+      "question": "Hoạt động trải nghiệm, hướng nghiệp ở trường phổ thông được thiết kế theo các tuyến nội dung chính nào?",
+      "options": [
+        "Hoạt động hướng vào bản thân, hướng đến xã hội, hướng đến tự nhiên và hướng nghiệp",
+        "Hoạt động văn nghệ, thể thao, lao động và học tập",
+        "Hoạt động trong lớp, ngoài lớp, trong trường và ngoài trường",
+        "Hoạt động cá nhân, hoạt động nhóm và hoạt động toàn trường"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 408,
+      "question": "Sự kết hợp giữa nhà trường, gia đình và xã hội trong giáo dục học sinh dựa trên nguyên tắc nào?",
+      "options": [
+        "Nhà trường quyết định toàn bộ, gia đình và xã hội hỗ trợ kinh phí",
+        "Thống nhất mục tiêu, nội dung và phương pháp tác động giáo dục",
+        "Gia đình chịu trách nhiệm hoàn toàn về đạo đức, nhà trường chịu trách nhiệm về kiến thức",
+        "Xã hội quản lý học sinh ngoài giờ học, nhà trường quản lý trong giờ học"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 409,
+      "question": "Yếu tố nào sau đây giữ vai trò chủ đạo đối với sự phát triển nhân cách học sinh?",
+      "options": [
+        "Yếu tố di truyền - bẩm sinh",
+        "Môi trường sống xung quanh",
+        "Giáo dục của nhà trường và xã hội",
+        "Hoạt động cá nhân độc lập"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 410,
+      "question": "Phương án nào khái quát chức năng của giáo viên chủ nhiệm lớp ở trường phổ thông?",
+      "options": [
+        "Lập danh sách học sinh thu nộp các khoản quỹ",
+        "Cố vấn, quản lý và tổ chức giáo dục toàn diện học sinh lớp chủ nhiệm",
+        "Giảng dạy nhiều tiết nhất trong tuần cho lớp",
+        "Xử phạt nghiêm khắc các vi phạm kỷ luật của học sinh"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 411,
+      "question": "Trong việc xây dựng tập thể học sinh, giai đoạn phát triển cao nhất của tập thể được đặc trưng bởi điều gì?",
+      "options": [
+        "Giáo viên trực tiếp ra lệnh và điều hành mọi công việc",
+        "Đội ngũ cán bộ lớp bắt đầu xuất hiện và làm việc",
+        "Dư luận tập thể lành mạnh được hình thành, tập thể tự quản tích cực",
+        "Học sinh hoạt động hoàn toàn tự do không cần hướng dẫn"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 412,
+      "question": "Yếu tố nào dưới đây cho thấy trực tiếp lợi ích của giai cấp cầm quyền được phản ánh trong giáo dục?",
+      "options": [
+        "Hình thức tổ chức hoạt động trên lớp",
+        "Mục đích và chính sách giáo dục",
+        "Tâm lý lứa tuổi của người học",
+        "Quy luật sinh lý của con người"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 413,
+      "question": "Phương pháp giáo dục nào dưới đây thuộc nhóm phương pháp kích thích hoạt động và điều chỉnh hành vi ứng xử?",
+      "options": [
+        "Giảng giải đạo đức",
+        "Khen thưởng và trách phạt",
+        "Đàm thoại",
+        "Kể chuyện tấm gương"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 414,
+      "question": "Nội dung nào sau đây là yêu cầu sư phạm bắt buộc khi sử dụng biện pháp trách phạt học sinh?",
+      "options": [
+        "Trách phạt trước toàn trường để răn đe người khác",
+        "Dùng hình phạt thể xác để học sinh nhớ lâu",
+        "Tôn trọng nhân cách học sinh, công bằng, khách quan và giúp học sinh nhận ra lỗi sai",
+        "Tùy thuộc vào tâm trạng vui buồn của giáo viên"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 415,
+      "question": "Yếu tố nào đóng vai trò là động lực bên trong của quá trình dạy học?",
+      "options": [
+        "Việc nhà trường kiểm tra định kỳ tiến độ thực hiện nhiệm vụ học tập",
+        "Giải quyết mâu thuẫn giữa nhiệm vụ học tập và trình độ hiện có",
+        "Sự thi đua khen thưởng cuối năm",
+        "Áp lực điểm số từ phía gia đình"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 416,
+      "question": "Một trong những phẩm chất quan trọng nhất thuộc đạo đức nghề nghiệp của nhà giáo là gì?",
+      "options": [
+        "Tính nghiêm khắc tuyệt đối",
+        "Lòng yêu thương con người và tôn trọng nhân cách học sinh",
+        "Sự cầu toàn trong mọi việc",
+        "Tham vọng đạt nhiều thành tích cá nhân"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 417,
+      "question": "Hoạt động học tập của học sinh phổ thông có bản chất là gì?",
+      "options": [
+        "Quá trình tái tạo lại tri thức loài người cho bản thân dưới sự hướng dẫn của giáo viên",
+        "Quá trình phát minh ra những tri thức hoàn toàn mới cho nhân loại",
+        "Quá trình học thuộc lòng tất cả các cuốn sách giáo khoa",
+        "Quá trình tiếp nhận thụ động thông tin từ bài giảng"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 418,
+      "question": "Chương trình Giáo dục phổ thông 2018 chú trọng chuyển từ giáo dục chú trọng truyền thụ kiến thức sang giáo dục phát triển cái gì?",
+      "options": [
+        "Kỹ năng học thuộc lòng nhanh",
+        "Phẩm chất và năng lực của người học",
+        "Số lượng bài tập thực hành",
+        "Điểm số bài thi rèn luyện"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 419,
+      "question": "Khái niệm \"Ứng xử sư phạm\" được hiểu là gì?",
+      "options": [
+        "Sự áp đặt quy định nhà trường lên học sinh",
+        "Cách giáo viên lựa chọn lời nói và hành động phù hợp trong tình huống giáo dục.",
+        "Việc tuân thủ cứng nhắc các bước trong giáo án",
+        "Cách giáo viên trao đổi với đồng nghiệp trong giờ nghỉ"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 420,
+      "question": "Trong quy trình thực hiện một tiết sinh hoạt lớp, vai trò của học sinh nên được thể hiện như thế nào?",
+      "options": [
+        "Nghe giáo viên đọc bản nhận xét và ghi chép",
+        "Chủ động đánh giá, thảo luận, điều hành và đề ra kế hoạch tuần tới dưới sự cố vấn của giáo viên",
+        "Chỉ tham gia khi giáo viên yêu cầu trả lời câu hỏi",
+        "Ngồi trật tự đến hết giờ sinh hoạt"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 421,
+      "question": "Điểm khác biệt cơ bản giữa khen thưởng trong giáo dục và phần thưởng vật chất thuần túy là gì?",
+      "options": [
+        "Khen thưởng trong giáo dục mang ý nghĩa động viên tinh thần, ghi nhận sự nỗ lực và tiến bộ",
+        "Phần thưởng vật chất có giá trị cao hơn",
+        "Khen thưởng giáo dục không tốn kém tài chính",
+        "Không có sự khác biệt nào"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 422,
+      "question": "Nội dung giáo dục đạo đức cho học sinh phổ thông bao gồm những mặt cơ bản nào?",
+      "options": [
+        "Bồi dưỡng nhận thức đạo đức, tình cảm đạo đức và rèn luyện thói quen hành vi đạo đức",
+        "Học thuộc các bài hát truyền thống",
+        "Tham gia đầy đủ các buổi lao động công ích",
+        "Đạt điểm giỏi môn Giáo dục công dân / Giáo dục kinh tế và pháp luật"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 423,
+      "question": "Tính lịch sử của giáo dục thể hiện ở điều nào sau đây?",
+      "options": [
+        "Giáo dục chỉ tồn tại trong giai đoạn xã hội có giai cấp",
+        "Mục đích, nội dung, phương pháp giáo dục biến đổi theo từng giai đoạn phát triển của lịch sử xã hội",
+        "Giáo dục xuất hiện trước khi con người biết lao động",
+        "Giáo dục sẽ mất đi khi xã hội loài người phát triển cao"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 424,
+      "question": "Kế hoạch bài dạy (Giáo án) của giáo viên có vai trò gì trong quá trình dạy học?",
+      "options": [
+        "Là văn bản hành chính dùng để đối phó khi kiểm tra",
+        "Kịch bản sư phạm định hướng mục tiêu, nội dung, phương pháp và tiến trình dạy học",
+        "Tài liệu cho học sinh chép vào vở",
+        "Bản tóm tắt các câu hỏi kiểm tra cuối kỳ"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 425,
+      "question": "Đối với học sinh có hành vi cá biệt trong lớp, giáo viên chủ nhiệm nên lựa chọn cách ứng xử nào?",
+      "options": [
+        "Phê bình gay gắt trước lớp để làm gương",
+        "Tìm hiểu nguyên nhân tâm lý, hoàn cảnh gia đình và phối hợp hỗ trợ, giáo dục cảm hóa",
+        "Lờ đi và coi như không thấy",
+        "Đề nghị nhà trường đuổi học ngay lập tức"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 426,
+      "question": "Hình thức tổ chức dạy học nào sau đây giúp phát huy tốt nhất năng lực hợp tác của học sinh?",
+      "options": [
+        "Dạy học toàn lớp",
+        "Dạy học theo nhóm nhỏ",
+        "Học tập cá nhân độc lập",
+        "Xem video bài giảng"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 427,
+      "question": "Mối quan hệ giữa Hoạt động dạy của giáo viên và Hoạt động học của học sinh là mối quan hệ gì?",
+      "options": [
+        "Song song và độc lập",
+        "Thống nhất biện chứng, trong đó dạy giữ vai trò chủ đạo, học giữ vai trò chủ động",
+        "Thống nhất biện chứng, trong đó học hoàn toàn thụ động theo dạy",
+        "Đối kháng và mâu thuẫn gay gắt"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 428,
+      "question": "Nguyên tắc \"Đảm bảo sự thống nhất giữa lý luận và thực tiễn\" trong dạy học đòi hỏi giáo viên phải làm gì?",
+      "options": [
+        "Chỉ giảng dạy lý thuyết thật kĩ",
+        "Giúp học sinh hiểu sâu lý thuyết và biết vận dụng lý thuyết vào giải quyết vấn đề thực tiễn",
+        "Cho học sinh thực hành mà không cần học lý thuyết",
+        "Bắt học sinh làm thật nhiều bài tập nâng cao"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 429,
+      "question": "Một trong những kỹ năng giao tiếp sư phạm quan trọng của người giáo viên khi đứng lớp là gì?",
+      "options": [
+        "Kỹ năng lắng nghe, quan sát và phản hồi tích cực với học sinh",
+        "Kỹ năng nói liên tục không ngừng nghỉ",
+        "Kỹ năng giữ khoảng cách lạnh lùng",
+        "Kỹ năng sử dụng ngôn ngữ phức tạp, khó hiểu"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 430,
+      "question": "Đặc điểm tâm lý nổi bật của học sinh lứa tuổi trung học cơ sở (11-15 tuổi) là gì?",
+      "options": [
+        "Tính phụ thuộc tuyệt đối vào cha mẹ",
+        "Sự phát triển mạnh về tự ý thức và muốn khẳng định bản thân như người lớn",
+        "Sự suy giảm khả năng tư duy trừu tượng",
+        "Thái độ hoàn toàn thờ ơ với bạn bè đồng lứa"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 431,
+      "question": "Việc ứng dụng Công nghệ thông tin trong dạy học cần tuân thủ nguyên tắc cốt lõi nào?",
+      "options": [
+        "Làm cho tiết học càng nhiều hiệu ứng hình ảnh càng tốt",
+        "Phục vụ hiệu quả cho mục tiêu bài học và nâng cao tính tích cực của học sinh",
+        "Thay thế hoàn toàn vai trò của giáo viên đứng lớp",
+        "Chỉ áp dụng trong các tiết hội giảng"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 432,
+      "question": "Cấu trúc của một bài học (tiết lên lớp) theo định hướng phát triển năng lực thường gồm các bước nào?",
+      "options": [
+        "Mở đầu/Khởi động -> Hình thành kiến thức mới -> Luyện tập -> Vận dụng",
+        "Kiểm tra bài cũ -> Giảng bài mới -> Củng cố -> Dặn dò",
+        "Đọc sách giáo khoa -> Làm bài tập -> Chấm điểm",
+        "Thảo luận -> Chơi trò chơi -> Giáo viên kết luận"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 433,
+      "question": "Quyền tự chủ chuyên môn của giáo viên phổ thông được thể hiện ở điểm nào?",
+      "options": [
+        "Chủ động phân phối thời lượng, sắp xếp nội dung theo chương trình và lựa chọn học liệu phù hợp.",
+        "Được tự ý bỏ tiết học không cần lý do",
+        "Được thay đổi hoàn toàn mục tiêu chương trình quốc gia",
+        "Được tự ra đề kiểm tra không theo khung chuẩn kiến thức"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 434,
+      "question": "Môi trường văn hóa nhà trường lành mạnh có tác dụng gì đối với sự hình thành nhân cách học sinh?",
+      "options": [
+        "Tạo bầu không khí an toàn, thân thiện, nuôi dưỡng các giá trị đạo đức và lối sống chuẩn mực",
+        "Tăng áp lực thi đua thành tích cho học sinh",
+        "Giảm thời gian học tập các môn văn hóa",
+        "Giúp học sinh dễ dàng đạt điểm cao"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 435,
+      "question": "Phương pháp đàm thoại gợi mở trong dạy học có ưu điểm nổi bật nào?",
+      "options": [
+        "Truyền đạt được khối lượng tri thức lớn trong thời gian ngắn",
+        "Kích thích tư duy độc lập, dẫn dắt học sinh tự tìm ra tri thức mới",
+        "Không tốn thời gian chuẩn bị câu hỏi",
+        "Đảm bảo 100% học sinh thuộc bài tại lớp"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 436,
+      "question": "Trong công tác chủ nhiệm, họp phụ huynh học sinh đầu năm nhằm mục đích quan trọng nào?",
+      "options": [
+        "Thông báo các khoản đóng góp quỹ",
+        "Xây dựng mối quan hệ hợp tác, thống nhất kế hoạch giáo dục học sinh giữa nhà trường và gia đình",
+        "Phê bình những học sinh học yếu",
+        "Bầu Ban đại diện cha mẹ học sinh để làm thay việc của lớp"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 437,
+      "question": "Phương pháp quan sát trong nghiên cứu người học giúp giáo viên thu thập được thông tin gì?",
+      "options": [
+        "Những biểu hiện hành vi, thái độ thực tế của học sinh trong các hoàn cảnh tự nhiên",
+        "Chỉ số IQ chính xác của học sinh",
+        "Lịch sử gia đình học sinh",
+        "Điểm số bài kiểm tra sắp tới"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 438,
+      "question": "Nguyên tắc \"Vừa sức\" trong dạy học có nghĩa là gì?",
+      "options": [
+        "Nội dung và phương pháp dạy học phải phù hợp với đặc điểm lứa tuổi và trình độ nhận thức của học sinh",
+        "Chỉ dạy những kiến thức cực kỳ dễ",
+        "Giảm tải tối đa chương trình học",
+        "Tất cả học sinh trong lớp đều làm chung một dạng bài tập"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 439,
+      "question": "Khái niệm \"Giáo dục kỹ năng sống\" cho học sinh phổ thông hướng tới mục tiêu nào?",
+      "options": [
+        "Giúp học sinh có khả năng ứng phó tích cực trước các tình huống của cuộc sống",
+        "Trở thành chuyên gia tâm lý học",
+        "Rèn luyện sức khỏe thể lực thuần túy",
+        "Đạt điểm cao trong các kỳ thi học sinh giỏi"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 440,
+      "question": "Biện pháp nào sau đây giúp phát huy hiệu quả của việc kiểm tra miệng đầu giờ?",
+      "options": [
+        "Đặt câu hỏi gợi mở suy luận thay vì chỉ yêu cầu học thuộc lòng câu chữ.",
+        "Gọi học sinh yếu lên bảng để hạ điểm",
+        "Dành nửa thời gian tiết học cho kiểm tra miệng",
+        "Chỉ kiểm tra những học sinh không ghi chép bài"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 441,
+      "question": "Phương pháp dạy học theo dự án (Project-based learning) phù hợp nhất với mục tiêu giáo dục nào?",
+      "options": [
+        "Phát triển năng lực giải quyết vấn đề thực tiễn, năng lực sáng tạo và làm việc nhóm",
+        "Rèn luyện kỹ năng làm bài trắc nghiệm nhanh",
+        "Tăng cường khả năng ghi nhớ lý thuyết",
+        "Giảm tương tác giữa các học sinh"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 442,
+      "question": "Trong xử lý tình huống sư phạm, \"sự khéo léo sư phạm\" đòi hỏi người giáo viên phải có điều gì?",
+      "options": [
+        "Sự tinh tế, bình tĩnh, làm chủ cảm xúc và chọn biện pháp tác động phù hợp hoàn cảnh",
+        "Quyền lực tuyệt đối để áp đặt học sinh",
+        "Sự nghiêm khắc răn đe lập tức",
+        "Thái độ né tránh không xử lý"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 443,
+      "question": "Dư luận tập thể lớp học có vai trò như thế nào trong giáo dục học sinh?",
+      "options": [
+        "Sức mạnh tinh thần giúp điều chỉnh hành vi, thái độ của các cá nhân trong lớp",
+        "Nguồn gây mất trật tự trong giờ học",
+        "Yếu tố cản trở sự tự do của học sinh",
+        "Không có ảnh hưởng nào đáng kể"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 444,
+      "question": "Yêu cầu đổi mới kiểm tra đánh giá theo định hướng phát triển năng lực đòi hỏi giáo viên chú trọng hình thức nào?",
+      "options": [
+        "Đánh giá quá trình (đánh giá thường xuyên) kết hợp đánh giá tổng kết",
+        "Chỉ đánh giá qua một bài thi học kỳ duy nhất",
+        "Chỉ sử dụng hình thức trắc nghiệm khách quan",
+        "Không chấm điểm hay nhận xét gì"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 445,
+      "question": "Vai trò của sách giáo khoa trong dạy học hiện nay theo Chương trình 2018 là gì?",
+      "options": [
+        "Học liệu cụ thể hóa yêu cầu của chương trình, định hướng hoạt động dạy học và đánh giá.",
+        "Pháp lệnh duy nhất bắt buộc phải dạy đúng từng chữ",
+        "Tài liệu duy nhất được phép sử dụng trong lớp",
+        "Cuốn sách chỉ dành riêng cho giáo viên đọc"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 446,
+      "question": "Biện pháp nào phòng ngừa bạo lực học đường bằng cách rèn cho học sinh cách ứng xử khi có xung đột?",
+      "options": [
+        "Rèn kĩ năng kiểm soát cảm xúc và giải quyết bất đồng",
+        "Tăng cường giám sát tại các khu vực học sinh thường xảy ra xung đột",
+        "Tăng cường các hình phạt đuổi học",
+        "Cấm học sinh giao lưu tiếp xúc với nhau"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 447,
+      "question": "Tính nhân văn của giáo dục thể hiện ở tinh thần nào?",
+      "options": [
+        "Tôn trọng phẩm giá, phát triển tiềm năng và vì sự tiến bộ của mỗi con người",
+        "Sự ưu tiên tuyệt đối cho học sinh giỏi",
+        "Tuyển chọn khắt khe để loại bỏ học sinh kém",
+        "Bỏ qua mọi kỷ luật trong nhà trường"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 448,
+      "question": "Trong mô hình dạy học đảo ngược (Flipped Classroom), hoạt động hình thành kiến thức cơ bản diễn ra khi nào?",
+      "options": [
+        "Học sinh tự nghiên cứu tài liệu/video ở nhà trước khi đến lớp",
+        "Giáo viên giảng lý thuyết trên lớp trong 45 phút",
+        "Trong giờ kiểm tra 1 tiết",
+        "Sau khi học sinh đã làm xong bài thi"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 449,
+      "question": "Tự học có vai trò quyết định như thế nào đối với sự phát triển trí tuệ của người học?",
+      "options": [
+        "Giúp chuyển hóa tri thức bên ngoài thành tri thức, năng lực bên trong của chính mình",
+        "Giúp tiết kiệm thời gian đến trường",
+        "Thay thế hoàn toàn vai trò của giáo viên",
+        "Chỉ giúp học sinh đạt điểm cao"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 450,
+      "question": "Một bài giảng điện tử hiệu quả cần đảm bảo tiêu chí quan trọng nào?",
+      "options": [
+        "Nội dung chuẩn xác, trực quan, cô đọng và hỗ trợ tốt cho tương tác dạy - học",
+        "Sử dụng càng nhiều hiệu ứng âm thanh càng tốt",
+        "Chứa đầy đủ toàn bộ văn bản của sách giáo khoa",
+        "Chỉ gồm các hình ảnh minh họa đẹp mắt"
+      ],
+      "answer": 0
+    }
+  ]
+}

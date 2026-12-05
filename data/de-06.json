@@ -1,0 +1,552 @@
+{
+  "id": 6,
+  "title": "Đề số 6",
+  "questions": [
+    {
+      "id": 251,
+      "question": "Kỹ năng nào sau đây giúp giáo viên phát triển bản thân?",
+      "options": [
+        "Kỹ năng giao tiếp.",
+        "Kỹ năng làm việc nhóm.",
+        "Kỹ năng giải quyết vấn đề.",
+        "Tất cả các đáp án trên."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 252,
+      "question": "Hiện tượng giáo dục xuất hiện trong xã hội loài người là nhờ và do yếu tố nào trong các yếu tố dưới đây?",
+      "options": [
+        "Do con người có ý thức.",
+        "Do con người có ngôn ngữ.",
+        "Do con người có tư duy.",
+        "Do con người có lao động."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 253,
+      "question": "Hiện tượng giáo dục chỉ diễn ra trong xã hội loài người vì:",
+      "options": [
+        "Chỉ có con người mới có ý thức.",
+        "Chỉ có con người mới có khả năng lao động.",
+        "Chỉ có con người mới có khả năng ngôn ngữ.",
+        "Chỉ có con người mới có khả năng tư duy.",
+        "Con người truyền lại và lĩnh hội kinh nghiệm lịch sử – xã hội giữa các thế hệ."
+      ],
+      "answer": 4
+    },
+    {
+      "id": 254,
+      "question": "Tính chất đặc trưng của hiện tượng giáo dục là:",
+      "options": [
+        "Tính tự nhiên.",
+        "Tính bản năng.",
+        "Tính xã hội.",
+        "Tính giai cấp."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 255,
+      "question": "Cơ chế nào giải thích giáo dục là hiện tượng đặc trưng của xã hội loài người?",
+      "options": [
+        "Con người là một sinh vật có tính xã hội.",
+        "Xã hội loài người có nhu cầu truyền thụ và tiếp thu kinh nghiệm xã hội.",
+        "Giáo dục là phương thức để duy trì và phát triển xã hội loài người.",
+        "Cả a, b, c."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 256,
+      "question": "Chức năng xã hội của giáo dục là:",
+      "options": [
+        "Chức năng kinh tế – sản xuất.",
+        "Chức năng chính trị – xã hội.",
+        "Chức năng tư tưởng – văn hoá.",
+        "Cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 257,
+      "question": "Mối quan hệ giữa giáo dục với các hiện tượng xã hội khác là mối quan hệ:",
+      "options": [
+        "Một chiều.",
+        "Hai chiều, tác động qua lại lẫn nhau.",
+        "Độc lập, không phụ thuộc nhau.",
+        "Tùy thuộc vào từng thời kỳ lịch sử."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 258,
+      "question": "Giáo dục là điều kiện không thể thiếu được để duy trì và phát triển đời sống của con người, của xã hội loài người vì:",
+      "options": [
+        "Giáo dục tái sản xuất những nhu cầu và năng lực của con người.",
+        "Giáo dục tái sản xuất những sức mạnh bản chất của con người.",
+        "Giáo dục tái sản xuất những nhân cách, sức lao động cần thiết phù hợp với yêu cầu xã hội.",
+        "Giáo dục tái sản xuất các hoạt động sống khác của xã hội."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 259,
+      "question": "Xét nhu cầu duy trì đời sống xã hội, vì sao ở đâu có cộng đồng người thì ở đó có giáo dục?",
+      "options": [
+        "Giáo dục là một hoạt động có mục đích của con người.",
+        "Giáo dục là một hoạt động có ý thức của con người.",
+        "Giáo dục là một chức năng đặc trưng của xã hội loài người.",
+        "Giáo dục là yêu cầu cần thiết của xã hội.",
+        "Cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 260,
+      "question": "Giáo dục là một hiện tượng phổ biến của xã hội loài người vì:",
+      "options": [
+        "GD là phương thức để tái sản xuất sức lao động xã hội.",
+        "GD là phương thức để tái sản xuất những nhân cách phù hợp với yêu cầu xã hội.",
+        "Mọi cộng đồng đều cần truyền lại kinh nghiệm sống cho thế hệ kế tiếp.",
+        "GD là phương thức để tái sản xuất những hoạt động sống của xã hội."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 261,
+      "question": "GD là một tất yếu và không bao giờ mất đi (vĩnh hằng) vì:",
+      "options": [
+        "GD ra đời sau sự ra đời của xã hội.",
+        "GD ảnh hưởng to lớn đến sự phát triển của xã hội.",
+        "GD là nhân tố tái sản xuất xã hội.",
+        "Cả a, b, c."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 262,
+      "question": "Mèo dạy con bắt chuột là một hiện tượng:",
+      "options": [
+        "Bản năng.",
+        "Giáo dục.",
+        "Bắt chước."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 263,
+      "question": "Trong thế giới động vật có hiện tượng giáo dục không?",
+      "options": [
+        "Có.",
+        "Không."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 264,
+      "question": "Giáo dục là một hiện tượng:",
+      "options": [
+        "Tự nhiên.",
+        "Xã hội.",
+        "Xã hội đặc biệt.",
+        "Tự nhiên – xã hội."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 265,
+      "question": "Quá trình sư phạm có phải là hiện tượng giáo dục không?",
+      "options": [
+        "Có.",
+        "Không."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 266,
+      "question": "Có thể xác định đối tượng nghiên cứu cụ thể của Giáo dục học chỉ bằng cách liệt kê mọi hiện tượng liên quan đến giáo dục. Nhận định này đúng hay sai?",
+      "options": [
+        "Đúng.",
+        "Sai."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 267,
+      "question": "Những hiện tượng giáo dục nào dưới đây là đối tượng nghiên cứu của Giáo dục học:",
+      "options": [
+        "Các hiện tượng GD diễn ra ở các cung thiếu nhi.",
+        "Các hiện tượng GD diễn ra ở các câu lạc bộ văn hoá.",
+        "Các hiện tượng GD diễn ra ở các trường học.",
+        "Cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 268,
+      "question": "Quá trình sư phạm là sự thống nhất của hai quá trình bộ phận, đó là:",
+      "options": [
+        "Quá trình dạy và quá trình học.",
+        "Quá trình dạy học và quá trình giáo dục.",
+        "Quá trình giáo dục và quá trình tự giáo dục.",
+        "Quá trình truyền thụ kinh nghiệm xã hội và quá trình tiếp thu kinh nghiệm xã hội."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 269,
+      "question": "Phương án nào nêu đầy đủ nhất chức năng trội của quá trình dạy học?",
+      "options": [
+        "Võ trang cho người học những tri thức về tự nhiên, xã hội và tư duy.",
+        "Tổ chức lĩnh hội tri thức khoa học, rèn kĩ năng, kĩ xảo và phát triển năng lực môn học.",
+        "Hình thành những kỹ năng, kỹ xảo nhận thức hoạt động."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 270,
+      "question": "Chức năng trội của quá trình giáo dục (nghĩa hẹp) là:",
+      "options": [
+        "Xây dựng hệ thống niềm tin, lý tưởng, động cơ, thái độ, tính cách, thói quen.",
+        "Hình thành và phát triển những phẩm chất về thế giới quan khoa học, chính trị, đạo đức, thẩm mỹ... của cá nhân người học.",
+        "Cả a, b."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 271,
+      "question": "Người sinh viên vừa phải học tri thức, vừa phải rèn luyện đạo đức vì:",
+      "options": [
+        "Quá trình đào tạo ở đại học bao gồm cả quá trình dạy học và quá trình GD.",
+        "Xã hội yêu cầu con người phải có cả tài và đức.",
+        "Quá trình đào tạo ở đại học là quá trình hình thành nhân cách toàn diện cho người sinh viên.",
+        "Cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 272,
+      "question": "Quá trình dạy học là sự thống nhất biện chứng của quá trình giảng dạy và quá trình học tập. Vì vậy, trong quá trình dạy học, người học đóng vai trò:",
+      "options": [
+        "Chủ thể của quá trình dạy học.",
+        "Khách thể của quá trình dạy học.",
+        "Vừa là chủ thể, vừa là khách thể của quá trình dạy học."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 273,
+      "question": "Nhiệm vụ nghiên cứu của Giáo dục học là:",
+      "options": [
+        "Nghiên cứu bản chất, cấu trúc và những tính quy luật của quá trình GD.",
+        "Nghiên cứu mối quan hệ giữa giáo dục với các bộ phận khác của xã hội.",
+        "Nghiên cứu những vấn đề đặt ra khi đổi mới hệ thống giáo dục quốc dân.",
+        "Xác định nhiệm vụ, nội dung, phương pháp, phương tiện và hình thức tổ chức GD để quá trình đó vận hành tối ưu.",
+        "Cả a, b, c, d."
+      ],
+      "answer": 4
+    },
+    {
+      "id": 274,
+      "question": "Tên gọi chung của quá trình giáo dục thế giới quan, lí tưởng đạo đức, thái độ thẩm mĩ và thể chất cho người học là gì?",
+      "options": [
+        "Quá trình giáo dục thể chất.",
+        "Quá trình giáo dục đạo đức.",
+        "Quá trình giáo dục thẩm mỹ.",
+        "Quá trình giáo dục (nghĩa hẹp).",
+        "Cả a, b, c, d."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 275,
+      "question": "Theo nghĩa hẹp, khái niệm giáo dục được hiểu là:",
+      "options": [
+        "Là khái niệm bao gồm cả giáo dưỡng, dạy học và tất cả các tác động hình thành phẩm chất.",
+        "Là quá trình hoạt động nhằm tạo ra cơ sở khoa học của thế giới quan, lý tưởng đạo đức, thái độ thẩm mỹ.",
+        "Là hoạt động đan xen giữa giáo viên và học sinh.",
+        "Là hoạt động chung của người dạy và người học."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 276,
+      "question": "Trong quá trình dạy học, vai trò chủ đạo của người giáo viên thể hiện ở chỗ:",
+      "options": [
+        "Định hướng việc truyền thụ tri thức, kỹ năng, kỹ xảo đến người học một cách hợp lý, khoa học.",
+        "Tổ chức việc truyền thụ tri thức, kỹ năng, kỹ xảo đến người học một cách hợp lý, khoa học.",
+        "Cả a và b."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 277,
+      "question": "Trong quá trình dạy học, vai trò chủ thể của người học thể hiện ở chỗ:",
+      "options": [
+        "Người học tiếp thu một cách có ý thức hệ thống kiến thức, kỹ năng và kỹ xảo hoạt động.",
+        "Năng lực tiếp thu một cách độc lập và sáng tạo hệ thống kiến thức, kỹ năng và kỹ xảo hoạt động.",
+        "Người học hình thành năng lực và thái độ học tập đúng đắn.",
+        "Cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 278,
+      "question": "Vai trò chủ động, tích cực, năng động của người học trong quá trình học tập có ý nghĩa quyết định đối với:",
+      "options": [
+        "Sự lĩnh hội kiến thức.",
+        "Sự phát triển trí tuệ.",
+        "Sự hoàn thiện nhân cách.",
+        "Cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 279,
+      "question": "Phân ngành nào của Giáo dục học nghiên cứu bản chất, quy luật của quá trình sư phạm toàn vẹn, cũng như mục đích và nội dung của quá trình đó?",
+      "options": [
+        "Lý luận dạy học.",
+        "GDH đại cương.",
+        "Lý luận giáo dục.",
+        "Lý luận quản lý nhà trường.",
+        "Lý luận về các phương pháp giảng dạy bộ môn."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 280,
+      "question": "GDH đại cương có nhiệm vụ nghiên cứu:",
+      "options": [
+        "Quá trình dạy học với tư cách là một quá trình sư phạm bộ phận.",
+        "Các vấn đề lý luận chung, về phương pháp luận, về phương pháp của GDH.",
+        "Quá trình GD với tư cách là một quá trình sư phạm bộ phận.",
+        "Xác định quy luật của việc giảng dạy và học tập từng môn học."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 281,
+      "question": "Việc học môn GDH đại cương có ý nghĩa như thế nào đối với sinh viên đại học?",
+      "options": [
+        "Giúp sinh viên hình thành được kỹ năng tổ chức học tập hợp lý.",
+        "Giúp sinh viên có được kỹ năng ứng xử đúng đắn trong các mối quan hệ ở nhà trường.",
+        "Giúp sinh viên đại học xác định được vị trí, vai trò, trách nhiệm của người học sinh.",
+        "Góp phần hình thành ở sinh viên những phẩm chất và năng lực trí tuệ cơ bản ở giai đoạn đại cương."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 282,
+      "question": "Sự phát triển cá nhân thường bao gồm những mặt nào?",
+      "options": [
+        "Sự tăng trưởng về chiều cao, sự biến đổi các quá trình nhận thức.",
+        "Sự phát triển về mặt thể chất, sự phát triển về mặt tâm lý và xã hội.",
+        "Sự hoàn thiện các giác quan, sự biến đổi cơ bản của các quá trình tình cảm."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 283,
+      "question": "Sự phát triển cá nhân là:",
+      "options": [
+        "Quá trình biến đổi về lượng trong mỗi con người.",
+        "Quá trình biến đổi về chất trong mỗi con người.",
+        "Quá trình biến đổi về lượng dẫn đến sự biến đổi thay đổi về chất."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 284,
+      "question": "Để có được nhân cách của con người lao động sáng tạo, năng động, có kỹ luật, có kỹ thuật, người sinh viên đại học phải học tập và tu dưỡng như thế nào?",
+      "options": [
+        "Người sinh viên phải là chủ thể có ý thức trong mọi hoạt động của nhà trường.",
+        "Người sinh viên cần tự giác tích cực tham gia vào các hoạt động.",
+        "Người sinh viên cần chủ động tu dưỡng rèn luyện bản thân.",
+        "Cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 285,
+      "question": "Sự hình thành và phát triển cá nhân chịu tác động của các yếu tố nào?",
+      "options": [
+        "Bẩm sinh, di truyền.",
+        "Môi trường.",
+        "Giáo dục.",
+        "Hoạt động cá nhân.",
+        "Cả 4 yếu tố trên."
+      ],
+      "answer": 4
+    },
+    {
+      "id": 286,
+      "question": "Yếu tố bẩm sinh, di truyền giữ vai trò gì đối với sự phát triển cá nhân?",
+      "options": [
+        "Quyết định trực tiếp đến sự phát triển cá nhân.",
+        "Là tiền đề vật chất của sự phát triển cá nhân.",
+        "Ảnh hưởng quan trọng đến sự phát triển cá nhân.",
+        "Giữ vai trò chủ đạo đối với sự phát triển cá nhân."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 287,
+      "question": "Những đặc điểm nào của cha mẹ được di truyền cho thế hệ sau?",
+      "options": [
+        "Cấu tạo cơ thể và tiền đề sinh học.",
+        "Những phẩm chất của trí tuệ.",
+        "Những phẩm chất của nhân cách.",
+        "Cả a, b, c."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 288,
+      "question": "Những điều kiện nào dưới đây có thể tạo thuận lợi để cá nhân phát triển tài năng trong một lĩnh vực?",
+      "options": [
+        "Có những tư chất bẩm sinh di truyền thuận lợi.",
+        "Có điều kiện xã hội thuận lợi.",
+        "Có hoạt động cá nhân tích cực.",
+        "Cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 289,
+      "question": "Điều kiện nào sau đây thuộc về tiền đề bẩm sinh để cá nhân phát triển tài năng trong một lĩnh vực?",
+      "options": [
+        "Có điều kiện học tập thuận lợi.",
+        "Có sự quan tâm đầu tư của gia đình.",
+        "Có những tư chất, năng khiếu thuận lợi.",
+        "Có sự hoạt động tích cực, tự giác của cá nhân."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 290,
+      "question": "Những yếu tố nào sau đây thuộc môi trường xã hội của cá nhân?",
+      "options": [
+        "Các quan hệ xã hội trong một xã hội nhất định.",
+        "Nền văn hoá vật chất và tinh thần của xã hội.",
+        "Các thiết chế xã hội.",
+        "Cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 291,
+      "question": "Nói \"GD có vai trò chủ đạo đối với sự phát triển nhân cách\", điều đó có nghĩa là:",
+      "options": [
+        "GD vạch ra mục đích, phương hướng cho nhân cách phát triển.",
+        "GD tổ chức, hướng dẫn nhân cách phát triển theo mục đích, phương hướng đã vạch ra.",
+        "GD điều chỉnh, can thiệp đến các yếu tố khác ảnh hưởng đến sự phát triển nhân cách.",
+        "Cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 292,
+      "question": "GD có khả năng phát huy những nhân tố thuận lợi của bẩm sinh di truyền nhằm đảm bảo cho sự phát triển con người ngày càng hoàn hảo hơn. Điều đó thể hiện ở chỗ:",
+      "options": [
+        "GD phát hiện và bồi dưỡng năng khiếu sẵn có ở con người.",
+        "GD tạo ra năng khiếu và năng lực ở con người.",
+        "Cả a và b."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 293,
+      "question": "Giáo dục có thể hỗ trợ người học khắc phục khó khăn do khuyết tật trong những trường hợp nào sau đây?",
+      "options": [
+        "Dạy học cho những trẻ em bị mù.",
+        "Dạy học cho những trẻ em bị câm.",
+        "Dạy học cho những trẻ em bị điếc.",
+        "Dạy học cho những trẻ em bị trí tuệ thiểu năng.",
+        "Cả a, b, c, d."
+      ],
+      "answer": 4
+    },
+    {
+      "id": 294,
+      "question": "Yếu tố môi trường có vai trò như thế nào đối với sự phát triển nhân cách?",
+      "options": [
+        "Quyết định trực tiếp sự phát triển nhân cách.",
+        "Là tiền đề vật chất.",
+        "Ảnh hưởng quan trọng đến sự phát triển nhân cách.",
+        "Giữ vai trò chủ đạo."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 295,
+      "question": "Năng lực là gì?",
+      "options": [
+        "Tổ hợp các đặc điểm tâm lý của con người đáp ứng được yêu cầu của một hoạt động nhất định.",
+        "Tổ hợp các tiềm năng di truyền.",
+        "Khả năng học thuộc lòng bài giảng.",
+        "Trình độ văn hóa của cá nhân."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 296,
+      "question": "Hệ thống tiền đề bên trong dựa trên những tư chất bẩm sinh di truyền được phát triển trong đời sống cá thể, cho con người năng lực giải quyết với chất lượng cao những yêu cầu đặt ra, là:",
+      "options": [
+        "Tài năng.",
+        "Thiên tài.",
+        "Năng lực.",
+        "Tư chất.",
+        "Thông minh.",
+        "Năng khiếu."
+      ],
+      "answer": 5
+    },
+    {
+      "id": 297,
+      "question": "Tác phẩm \"Lý luận dạy học vĩ đại\" (Didactica Magna) là của ai?",
+      "options": [
+        "J.J. Rousseau",
+        "J.A. Comenius (Cômenxki)",
+        "A.S. Makarenko",
+        "K.D. Ushinsky"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 298,
+      "question": "Những đặc điểm của cuộc cách mạng khoa học công nghệ trong thời đại ngày nay đã ảnh hưởng đến các lĩnh vực nào của đời sống xã hội?",
+      "options": [
+        "Ảnh hưởng sâu sắc, toàn diện đến lĩnh vực kinh tế xã hội.",
+        "Ảnh hưởng đến chất lượng giáo dục đào tạo.",
+        "Tác động sâu sắc đến quá trình hình thành nhân cách của con người nói chung, thế hệ trẻ nói riêng.",
+        "Cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 299,
+      "question": "Mặt tích cực của cơ chế thị trường là:",
+      "options": [
+        "Phát huy cao độ tính năng động, sáng tạo của con người.",
+        "Thúc đẩy con người áp dụng nhanh chóng những tiến bộ của khoa học, kỹ thuật vào sản xuất.",
+        "Đưa ra những yêu cầu khách quan đối với thế hệ trẻ.",
+        "Tạo điều kiện thuận lợi để sinh viên có thể hình thành và phát triển nhân cách theo yêu cầu khách quan.",
+        "Cả a, b, c, d."
+      ],
+      "answer": 4
+    },
+    {
+      "id": 300,
+      "question": "Nhận định nào khái quát tác dụng của giáo dục đối với xã hội theo ba chức năng được giáo trình trình bày?",
+      "options": [
+        "GD là phương thức tái sản xuất các hoạt động sống của xã hội.",
+        "Giáo dục thực hiện chức năng kinh tế – sản xuất, chính trị – tư tưởng và văn hóa – xã hội.",
+        "GD làm cho sức lao động mới khéo léo hơn.",
+        "GD là phương thức tái sản xuất sức lao động xã hội."
+      ],
+      "answer": 1
+    }
+  ]
+}

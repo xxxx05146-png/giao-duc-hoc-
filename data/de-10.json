@@ -1,0 +1,556 @@
+{
+  "id": 10,
+  "title": "Đề số 10",
+  "questions": [
+    {
+      "id": 451,
+      "question": "Sự đồng cảm sư phạm giữa giáo viên và học sinh là tiền đề cho điều gì?",
+      "options": [
+        "Xây dựng niềm tin, sự hợp tác chân thành và hiệu quả trong hoạt động giáo dục",
+        "Việc giáo viên bỏ qua các lỗi vi phạm của học sinh",
+        "Học sinh được tùy ý quyết định điểm số",
+        "Sự cạnh tranh thành tích giữa hai bên"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 452,
+      "question": "Tính hai mặt của phương pháp dạy học thể hiện ở mối quan hệ giữa yếu tố nào?",
+      "options": [
+        "Cách thức dạy của thầy và cách thức học của trò",
+        "Lý thuyết và bài tập thực hành",
+        "Mục tiêu bài học và kết quả kiểm tra",
+        "Nội dung chương trình và phương tiện dạy học"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 453,
+      "question": "Bản chất của việc kiểm tra, đánh giá trong dạy học theo định hướng phát triển năng lực là gì?",
+      "options": [
+        "Đo lường mức độ ghi nhớ tri thức sách giáo khoa",
+        "Đánh giá khả năng vận dụng tri thức, kỹ năng vào giải quyết tình huống thực tiễn",
+        "Phân loại học sinh thành các nhóm giỏi, khá, trung bình",
+        "Tuyển chọn học sinh xuất sắc cho các kỳ thi học sinh giỏi"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 454,
+      "question": "Khái niệm \"Tập thể học sinh\" khác với \"Nhóm học sinh ngẫu nhiên\" ở điểm cốt lõi nào?",
+      "options": [
+        "Số lượng học sinh đông hơn",
+        "Có mục đích hoạt động chung mang ý nghĩa xã hội và có bộ máy tự quản",
+        "Học chung cùng một phòng học",
+        "Do cùng một giáo viên chủ nhiệm quản lý"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 455,
+      "question": "Theo Luật Giáo dục 2019, trình độ chuẩn được đào tạo của giáo viên mầm non là gì?",
+      "options": [
+        "Có bằng tốt nghiệp trung cấp sư phạm",
+        "Có bằng tốt nghiệp cao đẳng sư phạm trở lên",
+        "Có bằng tốt nghiệp đại học sư phạm",
+        "Có chứng chỉ bồi dưỡng nghiệp vụ sư phạm"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 456,
+      "question": "Theo điểm b khoản 1 Điều 72 Luật Giáo dục 2019 ở bản ban đầu, chuẩn trình độ đào tạo của giáo viên tiểu học, THCS, THPT được quy định thế nào?",
+      "options": [
+        "Cao đẳng sư phạm trở lên. Nếu môn học chưa đủ giáo viên có bằng này, có thể dùng bằng cao đẳng chuyên ngành phù hợp kèm chứng chỉ bồi dưỡng nghiệp vụ sư phạm.",
+        "Cử nhân ngành đào tạo giáo viên trở lên. Nếu môn học chưa đủ giáo viên có bằng này, có thể dùng bằng cử nhân chuyên ngành phù hợp kèm chứng chỉ bồi dưỡng nghiệp vụ sư phạm.",
+        "Có bằng tốt nghiệp trung cấp sư phạm trở lên",
+        "Có bằng thạc sĩ chuyên ngành giáo dục"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 457,
+      "question": "Dạy học vi mô (Micro-teaching) là hình thức rèn luyện kỹ năng sư phạm có đặc điểm gì?",
+      "options": [
+        "Giảng dạy cho toàn thể học sinh trong thời gian 2 tiết",
+        "Giảng dạy một trích đoạn bài học ngắn cho nhóm nhỏ người học và có ghi hình phân tích",
+        "Dạy học trực tuyến qua internet",
+        "Dạy học cá nhân 1-1 cho học sinh yếu kém"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 458,
+      "question": "Hệ thống tri thức trong chương trình GDPT 2018 được xây dựng theo nguyên tắc nào giữa các cấp học?",
+      "options": [
+        "Tuyến tính tuyệt đối không lặp lại",
+        "Kế thừa và liên thông giữa các cấp học",
+        "Cắt lát ngẫu nhiên theo từng năm học",
+        "Phân mảnh độc lập giữa các cấp"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 459,
+      "question": "Mục tiêu giáo dục đạo đức \"Hình thành niềm tin đạo đức\" có ý nghĩa như thế nào đối với học sinh?",
+      "options": [
+        "Giúp học sinh có cơ sở định hướng giá trị và tự giác thực hiện chuẩn mực đạo đức",
+        "Giúp học sinh học thuộc lòng các quy định nhà trường",
+        "Tránh bị khiển trách khi vi phạm nội quy",
+        "Đạt điểm cao trong các bài kiểm tra tự luận"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 460,
+      "question": "Khi chọn phương pháp và hình thức tổ chức dạy học, cặp thành tố nào xác định đích cần đạt và điều học sinh sẽ lĩnh hội?",
+      "options": [
+        "Mục đích và nội dung dạy học",
+        "Cơ sở vật chất nhà trường",
+        "Thời tiết và thời gian trong ngày",
+        "Sở thích cá nhân của giáo viên"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 461,
+      "question": "Yêu cầu quan trọng nhất khi tổ chức Hoạt động trải nghiệm cho học sinh là gì?",
+      "options": [
+        "Tạo cơ hội cho học sinh trực tiếp tham gia, chiêm nghiệm và rút ra bài học kinh nghiệm",
+        "Thu phí hoạt động đầy đủ từ phụ huynh",
+        "Học sinh phải ghi chép lại toàn bộ lời giáo viên nói",
+        "Phải di chuyển đến địa điểm xa nhà trường"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 462,
+      "question": "Nguyên tắc dạy học nào đòi hỏi giáo viên phải quan tâm đến cá biệt tính của từng học sinh?",
+      "options": [
+        "Đảm bảo sự thống nhất giữa tính vừa sức chung và vừa sức riêng",
+        "Đảm bảo sự thống nhất giữa lý luận và thực tiễn",
+        "Đảm bảo tính khoa học và tính giáo dục",
+        "Đảm bảo tính vững chắc của tri thức"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 463,
+      "question": "Kỹ năng sư phạm nào giúp giáo viên nhanh chóng nhận biết được trạng thái tâm lý của lớp học?",
+      "options": [
+        "Kỹ năng quan sát sư phạm",
+        "Kỹ năng trình bày bảng",
+        "Kỹ năng soạn giáo án",
+        "Kỹ năng chấm bài kiểm tra"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 464,
+      "question": "Chức năng văn hóa – xã hội của giáo dục thể hiện ở nội dung nào?",
+      "options": [
+        "Lưu truyền kinh nghiệm văn hóa và nâng cao trình độ văn hóa chung của xã hội.",
+        "Đào tạo trực tiếp lực lượng lao động kỹ thuật",
+        "Thúc đẩy tăng trưởng kinh tế ngắn hạn",
+        "Duy trì trật tự an ninh quốc phòng"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 465,
+      "question": "Theo chương trình GDPT 2018, ba năng lực chung cốt lõi cần hình thành cho học sinh là gì?",
+      "options": [
+        "Tự chủ và tự học, Giao tiếp và hợp tác, Giải quyết vấn đề và sáng tạo",
+        "Năng lực ngôn ngữ, Năng lực tính toán, Năng lực tin học",
+        "Năng lực thể chất, Năng lực thẩm mỹ, Năng lực công nghệ",
+        "Năng lực lãnh đạo, Năng lực quản lý, Năng lực kinh doanh"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 466,
+      "question": "Yếu tố nào sau đây thuộc về nhận thức của chính học sinh và có thể thúc đẩy tự giáo dục?",
+      "options": [
+        "Khi tự nhận ra khoảng cách giữa yêu cầu và khả năng của mình",
+        "Khi nhận lời phê bình của giáo viên sau một lần vi phạm",
+        "Khi cha mẹ hứa thưởng quà đắt tiền",
+        "Khi sắp đến kỳ thi học kỳ"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 467,
+      "question": "Đặc điểm nào thể hiện \"Tính phức tạp\" của quá trình giáo dục nhân cách?",
+      "options": [
+        "Chịu tác động đồng thời của nhiều yếu tố chủ quan và khách quan, có thể theo các hướng khác nhau",
+        "Diễn ra trong thời gian ngắn vài tuần",
+        "Chỉ do một giáo viên duy nhất quyết định",
+        "Hoàn toàn tuân theo công thức toán học định sẵn"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 468,
+      "question": "Trong các phương pháp dạy học trực quan, việc sử dụng vật thật (mẫu vật) có ưu điểm lớn nhất là gì?",
+      "options": [
+        "Quan sát và thao tác trực tiếp trên chính đối tượng",
+        "Thay đổi tỉ lệ để làm rõ cấu tạo của đối tượng",
+        "Tách rời các chi tiết vốn liền nhau để trình bày",
+        "Xem lại các giai đoạn của một hiện tượng đã diễn ra"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 469,
+      "question": "Nhiệm vụ phát triển trí tuệ trong dạy học bao gồm những nội dung cơ bản nào?",
+      "options": [
+        "Hiểu quy luật và vận dụng tri thức linh hoạt vào tình huống mới",
+        "Tăng số lượng bài tập về nhà",
+        "Ghi nhớ định lý và tái hiện lời giải theo mẫu đã học",
+        "Tăng số tiết học lý thuyết"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 470,
+      "question": "Một trong những nguyên tắc quan trọng trong ứng xử với học sinh cá biệt là gì?",
+      "options": [
+        "Tôn trọng, tin tưởng, kiên trì và tìm ra điểm mạnh để phát huy",
+        "Công khai lỗi lầm để các bạn tránh xa",
+        "Giao cho các nhiệm vụ quá sức để thử thách",
+        "Cách ly hoàn toàn khỏi các hoạt động tập thể"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 471,
+      "question": "Mối quan hệ giữa Tri thức và Kỹ năng trong dạy học được hiểu như thế nào?",
+      "options": [
+        "Tri thức là cơ sở để hình thành kỹ năng, kỹ năng giúp củng cố và sâu sắc hóa tri thức",
+        "Tri thức và kỹ năng là hai khái niệm hoàn toàn độc lập",
+        "Có kỹ năng rồi mới học tri thức",
+        "Chỉ cần tri thức là tự khắc có kỹ năng"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 472,
+      "question": "Phương pháp dạy học phân hóa (Differentiated Instruction) dựa trên cơ sở nào?",
+      "options": [
+        "Sự khác biệt về trình độ, phong cách học tập và nhu cầu cá nhân của người học",
+        "Sự phân chia học sinh theo điều kiện kinh tế gia đình",
+        "Ý muốn ngẫu nhiên của nhà trường",
+        "Giới tính của học sinh trong lớp"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 473,
+      "question": "Trách nhiệm chính của Ban đại diện cha mẹ học sinh lớp là gì?",
+      "options": [
+        "Phối hợp với GVCN tổ chức các hoạt động giáo dục học sinh và kết nối gia đình với nhà trường",
+        "Thu tiền học phí thay cho kế toán nhà trường",
+        "Quyết định việc khen thưởng hay kỷ luật giáo viên",
+        "Soạn thảo chương trình học tập cho lớp"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 474,
+      "question": "Biểu hiện của \"Tính nghệ thuật\" trong lao động sư phạm của giáo viên là gì?",
+      "options": [
+        "Sự ứng biến linh hoạt, tinh tế và sáng tạo trong xử lý các tình huống sư phạm đa dạng",
+        "Khả năng hát hay và múa đẹp",
+        "Việc vẽ tranh minh họa lên bảng",
+        "Việc sử dụng các công cụ nhạc cụ trong giờ học"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 475,
+      "question": "Hình thức đánh giá bằng \"Hồ sơ học tập\" (Portfolio assessment) có ưu điểm nổi bật nào?",
+      "options": [
+        "Phản ánh quá trình nỗ lực, tiến bộ và sự phát triển năng lực của học sinh theo thời gian",
+        "Chấm điểm rất nhanh và tốn ít thời gian",
+        "Không cần học sinh tham gia vào quá trình đánh giá",
+        "Chỉ đánh giá được kiến thức ghi nhớ ngắn hạn"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 476,
+      "question": "Khái niệm \"Môi trường giáo dục an toàn\" bao gồm những mặt nào?",
+      "options": [
+        "An toàn về thể chất, an toàn về tinh thần và tâm lý - xã hội",
+        "Chỉ cần trang bị bình chữa cháy và bảo vệ cổng trường",
+        "Chỉ bao gồm việc giữ vệ sinh khuôn viên lớp học",
+        "An toàn thông tin mạng internet thuần túy"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 477,
+      "question": "Thế nào là \"Tình huống sư phạm\" trong quá trình giáo dục?",
+      "options": [
+        "Hoàn cảnh thực tế nảy sinh mâu thuẫn đòi hỏi giáo viên phải giải quyết nhằm đạt mục tiêu giáo dục",
+        "Một bài tập lý thuyết trong sách giáo khoa",
+        "Giờ ra chơi của học sinh",
+        "Buổi họp giao ban định kỳ của giáo viên"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 478,
+      "question": "Động lực thúc đẩy sự phát triển nhân cách con người xuất phát từ đâu?",
+      "options": [
+        "Giải quyết mâu thuẫn giữa yêu cầu mới và năng lực hiện có",
+        "Các yếu tố di truyền từ cha mẹ",
+        "Sự may mắn trong cuộc sống",
+        "Sức ép buộc cá nhân tuân theo các yêu cầu từ bên ngoài"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 479,
+      "question": "Trong phương pháp thảo luận nhóm, vai trò chủ yếu của giáo viên là gì?",
+      "options": [
+        "Giao nhiệm vụ, quan sát, hỗ trợ khi cần và tổng kết, định hướng tri thức",
+        "Trực tiếp làm bài thay cho các nhóm",
+        "Chỉ ngồi ghi điểm mà không can thiệp",
+        "Đọc đáp án cho học sinh chép ngay từ đầu"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 480,
+      "question": "Tính giai cấp của giáo dục tồn tại trong các hình thái xã hội nào?",
+      "options": [
+        "Các xã hội có sự phân chia giai cấp.",
+        "Tất cả các thời kỳ lịch sử từ công xã nguyên thủy đến nay",
+        "Chỉ trong xã hội phong kiến",
+        "Chỉ trong xã hội tư bản chủ nghĩa"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 481,
+      "question": "Mục tiêu cốt lõi của môn học Giáo dục kinh tế và Pháp luật ở cấp THPT là gì?",
+      "options": [
+        "Vận dụng kiến thức kinh tế, pháp luật trong đời sống công dân",
+        "Rèn kĩ thuật tranh tụng để hành nghề bảo vệ quyền lợi cho khách hàng",
+        "Dạy học sinh cách kinh doanh chứng khoán",
+        "Học thuộc lòng toàn bộ Bộ luật Dân sự"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 482,
+      "question": "Chức năng xã hội nào của giáo dục đóng vai trò là động lực trực tiếp cho sự phát triển kinh tế?",
+      "options": [
+        "Chức năng kinh tế - sản xuất (đào tạo sức lao động)",
+        "Chức năng tư tưởng - văn hóa",
+        "Chức năng chính trị - xã hội",
+        "Chức năng duy trì nòi giống"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 483,
+      "question": "Nguyên tắc \"Đảm bảo tính khoa học\" trong dạy học đòi hỏi nội dung kiến thức phải như thế nào?",
+      "options": [
+        "Phản ánh chính xác chân lý khoa học, thành tựu hiện đại và không bị sai lệch",
+        "Chỉ là các hiện tượng dân gian truyền miệng",
+        "Được giả định hoàn toàn mang tính hư cấu",
+        "Thay đổi liên tục theo cảm nhận cá nhân"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 484,
+      "question": "Giáo viên để học sinh thảo luận và cùng thống nhất nội quy, đồng thời vẫn chịu trách nhiệm định hướng. Đây là phong cách quản lí lớp nào?",
+      "options": [
+        "Phong cách dân chủ",
+        "Phong cách độc đoán",
+        "Phong cách tự do (tự do mặc kệ)",
+        "Phong cách biến đổi ngẫu nhiên"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 485,
+      "question": "Nguyên nhân cốt lõi dẫn đến việc đổi mới Chương trình Giáo dục phổ thông ở Việt Nam là gì?",
+      "options": [
+        "Sự phát triển mạnh mẽ của KH-CN, kinh tế tri thức và yêu cầu hội nhập quốc tế",
+        "Do sự gia tăng số lượng trường học",
+        "Do thay đổi về tuổi đi học của học sinh",
+        "Do nguyện vọng đơn lẻ của một số giáo viên"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 486,
+      "question": "Thành tố nào sau đây giữ vai trò điều khiển, tổ chức quá trình dạy học?",
+      "options": [
+        "Người dạy (Giáo viên)",
+        "Sách giáo khoa",
+        "Phương tiện kỹ thuật",
+        "Thiết bị phòng thí nghiệm"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 487,
+      "question": "Hoạt động tự học của học sinh dưới sự hướng dẫn của giáo viên được gọi là gì?",
+      "options": [
+        "Tự học có hướng dẫn (Guided self-study)",
+        "Tự học tự phát",
+        "Học thêm ngoài giờ",
+        "Học vẹt"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 488,
+      "question": "Một học sinh THCS có hành vi được xác định ở mức độ 3 theo quy định về kỷ luật học sinh. Biện pháp kỷ luật tương ứng là gì?",
+      "options": [
+        "Nhắc nhở và theo dõi việc khắc phục",
+        "Phê bình hành vi vi phạm của học sinh",
+        "Yêu cầu học sinh viết bản tự kiểm điểm",
+        "Yêu cầu học sinh xin lỗi người bị ảnh hưởng"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 489,
+      "question": "Giáo viên chủ nhiệm cần chú trọng xây dựng điều gì để lớp học trở thành một môi trường gắn kết?",
+      "options": [
+        "Truyền thống lớp học, bầu không khí tâm lý đoàn kết, thân thiện và tin cậy",
+        "Bảng quy tắc xử phạt bằng tiền mặt",
+        "Sự cạnh tranh điểm số gay gắt giữa các cá nhân",
+        "Sự phân chia các nhóm học sinh theo học lực"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 490,
+      "question": "Trong quá trình dạy học, khâu \"Củng cố và hoàn thiện tri thức\" có tác dụng gì?",
+      "options": [
+        "Khắc sâu những kiến thức học sinh đã lĩnh hội",
+        "Giúp học sinh phát hiện nội dung kiến thức mới",
+        "Thay thế cho bài kiểm tra định kỳ",
+        "Giảm bớt khối lượng bài tập về nhà"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 491,
+      "question": "Phương pháp \"Sử dụng bản đồ tư duy\" (Mind mapping) trong dạy học chủ yếu hỗ trợ phát triển năng lực nào?",
+      "options": [
+        "Năng lực tư duy logic, hệ thống hóa và ghi nhớ trực quan",
+        "Năng lực vận động thô",
+        "Năng lực giao tiếp phi ngôn ngữ",
+        "Năng lực cảm thụ âm nhạc"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 492,
+      "question": "Khi hội đồng trường của một trường phổ thông công lập kết thúc hoạt động theo luật sửa đổi, ai nhận toàn bộ hồ sơ, tài liệu liên quan?",
+      "options": [
+        "Chủ tịch hội đồng trường trước khi kết thúc hoạt động",
+        "Hiệu trưởng nhà trường",
+        "Đại diện cơ quan quản lý trực tiếp của trường",
+        "Người phụ trách tổ văn phòng của trường"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 493,
+      "question": "Để đánh giá năng lực giải quyết vấn đề của học sinh, giáo viên nên ưu tiên sử dụng dạng câu hỏi/bài tập nào?",
+      "options": [
+        "Bài tập tình huống gắn với thực tiễn đòi hỏi phân tích và đưa ra giải pháp",
+        "Câu hỏi trắc nghiệm nhớ lại sự kiện",
+        "Câu hỏi yêu cầu đọc thuộc định nghĩa",
+        "Bài tập điền từ còn thiếu vào câu cho sẵn"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 494,
+      "question": "Tính nhân văn trong nguyên tắc giáo dục thể hiện ở thái độ nào của giáo viên?",
+      "options": [
+        "Tôn trọng phẩm giá, vị thế cá nhân và tin tưởng vào khả năng tiến bộ của người học",
+        "Sự nghiêm khắc cứng nhắc trong mọi hoàn cảnh",
+        "Sự buông thả không quản lý học sinh",
+        "Sự thiên vị đối với những học sinh ngoan"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 495,
+      "question": "Nội dung giáo dục lao động kỹ thuật tổng hợp nhằm chuẩn bị cho học sinh điều gì?",
+      "options": [
+        "Sẵn sàng tham gia vào các lĩnh vực lao động nghề nghiệp và đời sống xã hội hiện đại",
+        "Trở thành thợ thủ công truyền thống",
+        "Chỉ làm các công việc lao động chân tay",
+        "Tránh xa các ngành công nghệ mới"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 496,
+      "question": "Mối quan hệ giữa dạy học và phát triển trí tuệ là mối quan hệ như thế nào?",
+      "options": [
+        "Dạy học thúc đẩy trí tuệ phát triển và phải tính đến trình độ hiện có của học sinh",
+        "Dạy học và phát triển trí tuệ là hai quá trình diễn ra hoàn toàn độc lập",
+        "Phải đợi trí tuệ phát triển đến mức cần thiết rồi dạy học mới có thể tác động",
+        "Dạy học không ảnh hưởng gì đến phát triển trí tuệ"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 497,
+      "question": "Yếu tố nào sau đây là thước đo cuối cùng đánh giá hiệu quả của quá trình giáo dục?",
+      "options": [
+        "Sự biến đổi tích cực về phẩm chất nhân cách và hành vi thực tế của học sinh",
+        "Số lượng sổ sách giáo viên hoàn thành",
+        "Mức độ hiện đại của trang thiết bị lớp học",
+        "Số lượng bằng khen của giáo viên"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 498,
+      "question": "Thế nào là \"Phương pháp nghiên cứu trường hợp\" (Case study) trong dạy học?",
+      "options": [
+        "Phân tích một tình huống/trường hợp điển hình trong thực tế để rút ra tri thức và bài học kinh nghiệm",
+        "Nghiên cứu lịch sử phát triển của một trường học",
+        "Kiểm tra sức khỏe của từng học sinh",
+        "Khảo sát ý kiến của toàn bộ dân cư"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 499,
+      "question": "Khái niệm \"Tích hợp\" trong phát triển chương trình giáo dục có nghĩa là gì?",
+      "options": [
+        "Kết hợp các nội dung liên quan từ nhiều lĩnh vực tri thức để giải quyết vấn đề một cách toàn diện",
+        "Tách rời các môn học thành những phần nhỏ lập dị",
+        "Bỏ bớt các môn học không quan trọng",
+        "Dạy lại nguyên văn các kiến thức cũ"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 500,
+      "question": "Sự phát triển năng lực tự học của học sinh đóng vai trò gì trong học tập suốt đời?",
+      "options": [
+        "Là chìa khóa cốt lõi giúp cá nhân duy trì sự thích ứng và phát triển trong xã hội biến đổi",
+        "Chỉ có tác dụng khi còn ngồi trên ghế nhà trường",
+        "Giúp học sinh không cần đọc sách nữa",
+        "Là kĩ năng phụ không quan trọng"
+      ],
+      "answer": 0
+    }
+  ]
+}

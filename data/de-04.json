@@ -1,0 +1,556 @@
+{
+  "id": 4,
+  "title": "Đề số 4",
+  "questions": [
+    {
+      "id": 151,
+      "question": "Ở lớp bạn làm công tác chủ nhiệm, có nhiều học sinh khi gặp thầy cô giáo không chào. Trước hiện tượng đó, bạn sẽ chọn cách xử sự nào trong các cách xử sự sau đây?",
+      "options": [
+        "Tìm hiểu nguyên nhân tại sao các em khi gặp thầy, cô giáo lại không chào để có hướng khắc phục.",
+        "Nhắc nhở các em về thái độ đối với thầy, cô giáo.",
+        "Tỏ sự không hài lòng với những học sinh đó.",
+        "Dùng một ít thời gian trong giờ sinh hoạt để nói về truyền thống \"Tôn sư trọng đạo\" của dân tộc."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 152,
+      "question": "Dù trong thời phong kiến, thời kỳ tư bản chủ nghĩa hay thời kỳ định hướng xã hội chủ nghĩa như hiện nay, giáo dục vẫn giúp chăm sóc, răn dạy và giáo dục điều hay lẽ phải cho con người. Điều này thể hiện tính chất gì của giáo dục? (Trang 31)",
+      "options": [
+        "Tính xã hội - lịch sử",
+        "Tính nhân văn",
+        "Tính phổ biến và vĩnh hằng",
+        "Tính giai cấp"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 153,
+      "question": "Trong quá trình học tập tại trường, Hoa được tham gia nhiều hoạt động trải nghiệm như thi đua gói bánh ít, làm bánh chưng, thi múa dân gian. Qua các hoạt động, Hoa cảm thấy quý trọng hơn các giá trị truyền thống của đất nước. Điều này thể hiện chức năng gì của giáo dục? (Trang 36)",
+      "options": [
+        "Kinh tế - sản xuất",
+        "Văn hóa – xã hội",
+        "Chính trị - tư tưởng",
+        "Quốc phòng – an ninh"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 154,
+      "question": "Thời kỳ đầu, công nhân xưởng may A làm việc với năng suất thấp, may ra những chiếc áo thường xuyên bị lỗi. Nhờ sự tận tình tạo điều kiện của công ty cho công nhân trau dồi kỹ năng nghề nghiệp, chỉ sau 3 tháng, công nhân đã làm ra sản phẩm không những nhiều mà còn đẹp. Điều này thể hiện chức năng gì của giáo dục? (Trang 34)",
+      "options": [
+        "Kinh tế - sản xuất",
+        "Quốc phòng – an ninh",
+        "Văn hóa – xã hội",
+        "Chính trị - tư tưởng"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 155,
+      "question": "“Dân trí” được hiểu là gì? (trang 50)",
+      "options": [
+        "Trình độ thành thạo kĩ năng, trình độ văn hóa của người dân trong từng thời kỳ lịch sử nhất định.",
+        "Trình độ hiểu biết, trình độ thẩm thấu của người dân trong từng thời kỳ lịch sử nhất định.",
+        "Trình độ hiểu biết, trình độ văn hóa của người dân trong các thời kỳ lịch sử.",
+        "Trình độ hiểu biết, trình độ văn hóa của người dân trong từng thời kỳ lịch sử nhất định."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 156,
+      "question": "Đâu KHÔNG PHẢI là một trong những năng lực thuộc nhóm năng lực tìm hiểu và nắm vững đặc điểm học sinh? (Trang 21)",
+      "options": [
+        "Xác định cách thức để tìm hiểu, nắm vững học sinh",
+        "Xác định mục tiêu tìm hiểu học sinh",
+        "Lập kế hoạch cụ thể để tìm hiểu học sinh.",
+        "Xác định nội dung tìm hiểu học sinh"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 157,
+      "question": "Theo Thông tư số 32/2018/TT-BGDĐT (2018), Chương trình giáo dục phổ thông hướng tới việc giúp học sinh vận dụng thực tiễn và xây dựng quá trình nào ở học sinh? (Trang 66)",
+      "options": [
+        "Tự học suốt đời",
+        "Tự học tăng cường",
+        "Tự học theo năng lực",
+        "Tự học có định hướng"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 158,
+      "question": "Trong tình huống thời Bắc thuộc, chính quyền đô hộ buộc người học tiếp nhận hệ tư tưởng có lợi cho việc duy trì quyền cai trị. Nếu xét vì sao chính quyền ấy lựa chọn nội dung học, tình huống minh họa tính chất nào của giáo dục?",
+      "options": [
+        "Tính giai cấp",
+        "Tính phổ biến và vĩnh hằng",
+        "Tính xã hội - lịch sử",
+        "Tính nhân văn"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 159,
+      "question": "Theo phần so sánh mạch nội dung giữa các cấp học của giáo trình, ở cấp nào việc tự đánh giá sở trường, hứng thú để lựa chọn ngành nghề trở thành trọng tâm rõ nhất?",
+      "options": [
+        "Tiểu học",
+        "Trung học phổ thông",
+        "Trung học cơ sở",
+        "Mầm non"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 160,
+      "question": "Theo nhà thơ Ấn Độ Tagore: “… Giáo dục một người thầy được cả một _____.”. Hãy điền vào chỗ trống.",
+      "options": [
+        "Gia đình",
+        "Người đàn ông",
+        "Xã hội",
+        "Người đàn bà"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 161,
+      "question": "Trong nhiều tuần, một số thành viên chỉ làm khi được giao, vẫn chấp hành quy định và ít khi tự tham gia vào việc chung. Theo ba nhóm ở giai đoạn tập thể phát triển, biểu hiện này gần nhóm nào nhất?",
+      "options": [
+        "Nhóm chậm tiến, cá biệt",
+        "Nhóm thành viên thụ động",
+        "Nhóm hạt nhân tích cực",
+        "Chưa có sự phân hóa thành nhóm"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 162,
+      "question": "Điền hai từ còn thiếu trong nhận định của giáo trình: “Nền giáo dục xã hội chủ nghĩa của Việt Nam là nền giáo dục mang tính _______, tính _______ sâu sắc”.",
+      "options": [
+        "dân tộc – dân chủ",
+        "nhân dân – nhân đạo",
+        "dân chủ - nhân dân.",
+        "dân chủ - nhân đạo"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 163,
+      "question": "Hình thức hoạt động giáo dục theo chủ đề trong việc tổ chức hoạt động trải nghiệm được tổ chức thành 2 dạng:",
+      "options": [
+        "học kỳ - năm học",
+        "tuần – tháng",
+        "thường xuyên – định kỳ",
+        "quý – năm học"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 164,
+      "question": "Bản chất chung của giáo dục là:",
+      "options": [
+        "Quá trình xã hội hóa nội dung giảng dạy",
+        "Quá trình xã hội hóa con người",
+        "Quá trình xã hội hóa giáo dục",
+        "Quá trình xã hội hóa thói quen đời sống"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 165,
+      "question": "Đâu KHÔNG PHẢI là mục đích giáo dục trên bình diện xã hội?",
+      "options": [
+        "Nâng cao dân trí",
+        "Giáo dục phẩm chất",
+        "Đào tạo nhân lực",
+        "Bồi dưỡng nhân tài"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 166,
+      "question": "Trong những cách phân công đội ngũ cán bộ lớp, phương án nào sau đây có phần dân chủ hơn các phương án còn lại?",
+      "options": [
+        "Dựa trên kết quả học tập của ứng cử viên",
+        "Dựa trên kết quả bầu chọn của tất cả các học sinh trong lớp học",
+        "Dựa trên quyết định chủ quan của giáo viên chủ nhiệm",
+        "Dựa trên ý kiến từ phía phụ huynh học sinh"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 167,
+      "question": "Một trò chơi cho thấy các nhóm đang dùng hai cách xử lí xung đột khác nhau. Giáo viên giữ lại cả hai cách, dùng sự khác biệt để lớp đặt vấn đề sẽ nghiên cứu tiếp. Nếu xét mục đích của bước vừa thực hiện, đây là hoạt động nào?",
+      "options": [
+        "Hoạt động thực hành",
+        "Hoạt động kết nối kinh nghiệm",
+        "Hoạt động khám phá",
+        "Hoạt động đánh giá"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 168,
+      "question": "Cụm từ nào sau đây miêu tả rõ nhất vai trò, trọng trách của giáo viên?",
+      "options": [
+        "“Dũng sĩ áo trắng”",
+        "“Sợi dây chuyền giữa các thế hệ”",
+        "“Bàn tay thầm lặng”",
+        "“Người bảo vệ công lý”"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 169,
+      "question": "Đâu là mục tiêu của chương trình Hoạt động trải nghiệm, hướng nghiệp 2018 đối với cấp THCS? (Trang 146)",
+      "options": [
+        "Hình thành các giá trị của cá nhân theo chuẩn mực chung của xã hội.",
+        "Thích ứng với những thay đổi của xã hội hiện đại",
+        "Hình thành những hành vi giao tiếp, ứng xử có văn hóa",
+        "Xây dựng được kế hoạch rèn luyện đáp ứng yêu cầu nghề nghiệp và trở thành người công dân có ích"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 170,
+      "question": "Mục tiêu đổi mới được Nghị quyết số 88/2014/QH13 ngày 28 tháng 11 năm 2014 quy định có đoạn: “… góp phần chuyển nền giáo dục nặng về _______ sang nền giáo dục phát triển toàn diện…”. Hãy điền vào chỗ trống trong đoạn trích trên. (Trang 64)",
+      "options": [
+        "Lý thuyết giáo điều",
+        "Xây dựng bài học",
+        "Thực hành tích hợp",
+        "Truyền thụ kiến thức"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 171,
+      "question": "Sản phẩm của hoạt động sư phạm là gì?",
+      "options": [
+        "Sự tái tạo tri thức có mục đích của học sinh.",
+        "Nhân cách toàn diện của người học",
+        "Bài học gắn với chủ đề môn học",
+        "Thái độ, tình cảm tích cực của học sinh"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 172,
+      "question": "Theo đoạn giáo trình dẫn lời Hồ Chí Minh, cụm nào hoàn tất phần trích “… những người thầy giáo tốt là những ____”?",
+      "options": [
+        "anh hùng áo vải",
+        "người lính vẻ vang",
+        "chiến sĩ mặt trận",
+        "anh hùng vô danh"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 173,
+      "question": "Đâu là một trong những thành tố của môi trường giáo dục an toàn?",
+      "options": [
+        "Môi trường tinh thần",
+        "Môi trường văn hóa – xã hội",
+        "Môi trường tâm lý – xã hội",
+        "Môi trường tâm lý – giáo dục"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 174,
+      "question": "Hội đồng thi đua khen thưởng được thành lập vào thời gian nào ở trường phổ thông? (Trang 68)",
+      "options": [
+        "Đầu năm học",
+        "Giữa năm học",
+        "Cuối năm học",
+        "Không có thời gian cụ thể"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 175,
+      "question": "Học sinh trong thời đại công nghệ 4.0 ngoài việc nghe những lời dạy của cha mẹ, thầy cô thì cũng dễ tiếp xúc với những tư tưởng, quan điểm tích cực hoặc sai trái trên mạng xã hội, Internet. Điều này phản ánh rõ nhất đặc điểm gì trong hoạt động giáo dục? (Trang 73)",
+      "options": [
+        "Tính mục đích",
+        "Tính lâu dài",
+        "Tính thống nhất biện chứng",
+        "Tính phức hợp"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 176,
+      "question": "Mối quan hệ giữa mục đích và mục tiêu giáo dục là gì?",
+      "options": [
+        "Giao nhau",
+        "Bao hàm",
+        "Đối chọi",
+        "Mâu thuẫn"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 177,
+      "question": "Người giáo viên trong quá trình tổ chức hoạt động sư phạm cần phải nắm được kiến thức về tâm lý và giáo dục có hệ thống. Điều này phản ánh tính chất gì trong hoạt động sư phạm của giáo viên?",
+      "options": [
+        "Tính nghệ thuật",
+        "Tính khoa học.",
+        "Tính sáng tạo",
+        "Tính độc lập"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 178,
+      "question": "Nội dung nào sau đây là một trong những thành tố của nguyên lí giáo dục của Việt Nam? (Trang 56)",
+      "options": [
+        "Nội dung dạy học gắn liền với nhu cầu người học",
+        "Gắn tính tích cực chủ động của người học và tính chủ đạo của nhà giáo dục",
+        "Lí luận gắn liền với thực tiễn",
+        "Đổi mới giáo dục gắn liền với đổi mới cách thức kiểm tra, đánh giá"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 179,
+      "question": "Mối quan hệ giữa nhà giáo dục và người học trong hoạt động giáo dục mang tính chất nào dưới đây?",
+      "options": [
+        "Hoàn toàn độc lập",
+        "Tương đối ổn định",
+        "Liên kết đa lĩnh vực",
+        "Tương tác biện chứng"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 180,
+      "question": "Theo khoản 3 Điều 20 của Quy định ban hành kèm Thông tư 22/2021/TT-BGDĐT, công việc nào thuộc trách nhiệm của giáo viên chủ nhiệm khi đánh giá học sinh THCS và THPT?",
+      "options": [
+        "Đánh giá định kỳ kết quả học tập của mọi môn trong lớp",
+        "Phê duyệt việc sửa điểm của tất cả các lớp trong trường",
+        "Quyết định lên lớp cho học sinh trong danh sách đã tổng hợp",
+        "Đánh giá kết quả rèn luyện của học sinh từng học kì và cả năm học"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 181,
+      "question": "Đâu là chức năng đặc trưng của người giáo viên chủ nhiệm?",
+      "options": [
+        "Giáo viên chủ nhiệm là người tổ chức, phối hợp với các lực lượng giáo dục ngoài nhà trường",
+        "Giáo viên chủ nhiệm là cố vấn cho các hoạt động tự quản của tập thể học sinh",
+        "Giáo viên chủ nhiệm là cầu nối giữa tập thể học sinh với các lực lượng giáo dục trong nhà trường.",
+        "Giáo viên chủ nhiệm là người quản lý – giáo dục toàn diện học sinh một lớp học."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 182,
+      "question": "Sau một tháng hỗ trợ học sinh mới, giáo viên cần biết các em đã có quan hệ làm việc hai chiều với bạn cùng lớp chưa. Nếu chỉ được giữ một dữ kiện, dữ kiện nào cung cấp ít bằng chứng trực tiếp nhất cho câu hỏi đó?",
+      "options": [
+        "Số lần em và bạn đổi vai khi cùng hoàn thành một nhiệm vụ",
+        "Số lần em trả lời đúng câu hỏi cá nhân của giáo viên",
+        "Số lần em vừa đề nghị vừa nhận được sự hỗ trợ từ bạn",
+        "Số lần các bạn tiếp nối đóng góp của em trong thảo luận"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 183,
+      "question": "Phương pháp nào sau đây thuộc hình thức thể nghiệm, tương tác? (Trang 149)",
+      "options": [
+        "Phương pháp tổ chức hoạt động tình nguyện",
+        "Phương pháp tổ chức diễn đàn, giao lưu",
+        "Phương pháp tổ chức tham quan",
+        "Phương pháp tổ chức lao động công ích"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 184,
+      "question": "Đâu KHÔNG PHẢI là một thành tố trong mạch nội dung “Hoạt động hướng nghiệp” (CT 2018)?",
+      "options": [
+        "Hoạt động lựa chọn hướng nghề nghiệp và lập kế hoạch học tập theo định hướng nghề nghiệp",
+        "Hoạt động tìm hiểu về nghề nghiệp",
+        "Hoạt động khám phá bản thân",
+        "Hoạt động rèn luyện phẩm chất, năng lực phù hợp với định hướng nghề nghiệp"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 185,
+      "question": "Đầu tháng 9, lớp cần chọn một mục tiêu ngắn hạn của tập thể. Đề xuất nào đáp ứng đồng thời phạm vi tập thể và thời gian thực hiện được mô tả trong giáo trình?",
+      "options": [
+        "Trong tuần, từng em tự chọn một bài đọc cho kế hoạch riêng",
+        "Cuối năm, cả lớp hoàn thành hồ sơ dự án của các tổ",
+        "Trong tháng, các tổ phối hợp tổ chức một buổi đón học sinh mới của lớp",
+        "Trong tháng, mỗi em hoàn thành một mục tiêu cá nhân tự giữ kín"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 186,
+      "question": "Sau khi nhà trường ấn định lịch thu học phí, cô chủ nhiệm giải thích cho lớp cách áp dụng lịch ấy. Hôm sau, cô mới tổng hợp các vướng mắc gửi ban giám hiệu. Nếu chỉ xét việc làm ngày đầu, cô đang thực hiện phần việc nào?",
+      "options": [
+        "Phản ánh đề xuất của lớp đến ban giám hiệu",
+        "Phối hợp với cha mẹ để điều chỉnh kế hoạch",
+        "Tham gia quyết định thời hạn thực hiện",
+        "Chuyển yêu cầu của nhà trường tới học sinh"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 187,
+      "question": "“Sư phạm” được hiểu theo nghĩa thông thường là: (Trang 9)",
+      "options": [
+        "Người định hướng chiến lược phát triển nhân cách của học sinh.",
+        "Người soi đường cho con đường học tập của học sinh.",
+        "Người thầy khuôn phép, mẫu mực, tấm gương sáng.",
+        "Người chuyển giao của thế hệ"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 188,
+      "question": "Khi thiết kế một bài dạy về chủ đề “Bạo lực học đường”, cô A đã ghi rõ những phẩm chất và năng lực mà cô nghĩ học sinh cần đáp ứng. Điều này phản ánh rõ nhất tính chất gì trong hoạt động giáo dục?",
+      "options": [
+        "Tính lâu dài",
+        "Tính cá biệt",
+        "Tính thống nhất biện chứng",
+        "Tính mục đích"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 189,
+      "question": "Lớp mở hộp thư để học sinh có thể phản ánh kín về việc bị trêu chọc. Cách xử lí nào dễ làm mất cảm giác an toàn của người gửi dù giáo viên muốn cả lớp cùng góp ý?",
+      "options": [
+        "Hẹn trao đổi riêng với em để xác định tình huống",
+        "Dùng tình huống đã bỏ các chi tiết nhận diện để thảo luận quy tắc chung",
+        "Trao đổi với người trực tiếp hỗ trợ trong phạm vi cần thiết",
+        "Đọc thư đã che tên nhưng giữ các chi tiết khiến lớp nhận ra em"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 190,
+      "question": "Hoạt động của học sinh có tính chất nào trong việc thực hiện hoạt động giáo dục?",
+      "options": [
+        "Chủ động, tự giác",
+        "Thụ động, tự vấn",
+        "Chăm chỉ, kiên trì",
+        "Chủ động, an toàn"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 191,
+      "question": "Đâu không phải là một thành tố thuộc nhóm năng lực hoạt động xã hội của người giáo viên?",
+      "options": [
+        "Tự bồi dưỡng chuyên môn.",
+        "Phối hợp với các lực lượng giáo dục",
+        "Giao tiếp, tham vấn, hỗ trợ học sinh",
+        "Xử lí tình huống giáo dục"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 192,
+      "question": "Nội dung hoạt động trải nghiệm được tiến hành theo:",
+      "options": [
+        "quyết định của ban giám hiệu",
+        "mạch nội dung",
+        "định hướng của tổ chuyên môn",
+        "chủ điểm từng tháng"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 193,
+      "question": "Trong các công cụ dưới đây, công cụ nào không được giáo trình liệt kê ở đoạn giới thiệu cách đánh giá sản phẩm học tập của học sinh?",
+      "options": [
+        "Bảng khảo sát",
+        "Thang đánh giá",
+        "Bảng kiểm",
+        "Phiếu đánh giá"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 194,
+      "question": "Nhà trường muốn thu bằng chứng phù hợp nhất với định nghĩa năng lực nghề nghiệp của giáo viên phổ thông trong giáo trình. Hồ sơ nào cho thấy đủ cả phạm vi công việc và cơ sở để thực hiện công việc đó?",
+      "options": [
+        "Kế hoạch dạy học và giáo dục, kèm bảng tiến độ và khối lượng công việc đã hoàn thành",
+        "Bài dạy và bài kiểm tra môn học, kèm lý giải sư phạm cho thiết kế của cả hai",
+        "Kế hoạch chủ nhiệm và sinh hoạt lớp, kèm lý giải sư phạm cho hai cách can thiệp",
+        "Bài dạy và hoạt động giáo dục, kèm phân tích cách vận dụng kiến thức và kĩ năng sư phạm"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 195,
+      "question": "Hoạt động trải nghiệm, hướng nghiệp được tổ chức bao nhiêu tiết trong một năm học?",
+      "options": [
+        "35 tiết",
+        "140 tiết",
+        "105 tiết",
+        "70 tiết"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 196,
+      "question": "Đoạn giáo trình bàn về lao động đã qua đào tạo nhận xét chất lượng việc làm ở Việt Nam như thế nào?",
+      "options": [
+        "Thấp",
+        "Có bước tiến triển",
+        "Tương đối ổn định",
+        "Chất lượng cao"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 197,
+      "question": "Ba người cùng theo dõi việc một học sinh chuẩn bị dụng cụ. Mỗi người ghi riêng em cần được nhắc sau từng thao tác, chỉ khi bắt đầu hay có thể tự làm. Giáo viên muốn so sánh mức tự chủ mà ba người ghi nhận ở cùng hành vi. Công cụ nào diễn đạt chính xác nhất cách ghi này?",
+      "options": [
+        "Bảng kiểm hành vi",
+        "Thang đo mức độ",
+        "Nhật kí quan sát",
+        "Phiếu đánh giá theo nhiều tiêu chí"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 198,
+      "question": "Ở cấp học nào, mục tiêu được giáo trình mô tả bằng cụm “những hiểu biết ban đầu về kĩ thuật và hướng nghiệp”?",
+      "options": [
+        "Đại học",
+        "Trung học phổ thông",
+        "Trung học cơ sở",
+        "Tiểu học"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 199,
+      "question": "Theo Điều lệ trường phổ thông hiện hành, chức danh nào điều hành công việc do hiệu trưởng phân công hoặc ủy quyền và chịu trách nhiệm trước hiệu trưởng, cấp có thẩm quyền và pháp luật về nhiệm vụ quản lý được giao?",
+      "options": [
+        "Phó Hiệu trưởng",
+        "Tổ trưởng tổ chuyên môn",
+        "Tổ trưởng tổ văn phòng",
+        "Chủ tịch Hội đồng trường."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 200,
+      "question": "Trong sự phối hợp giữa các lực lượng nhằm phát triển toàn diện nhân cách học sinh, con đường giáo dục nào giữ vai trò chủ đạo?",
+      "options": [
+        "Giáo dục theo phương thức nhà trường.",
+        "Giáo dục đạo đức",
+        "Giáo dục đời sống.",
+        "Giáo dục gia đình"
+      ],
+      "answer": 0
+    }
+  ]
+}

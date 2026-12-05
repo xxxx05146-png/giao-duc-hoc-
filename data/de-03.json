@@ -1,0 +1,556 @@
+{
+  "id": 3,
+  "title": "Đề số 3",
+  "questions": [
+    {
+      "id": 101,
+      "question": "Trong giờ học, giáo viên nghe hai học sinh nêu cùng một kết quả rồi yêu cầu mỗi em giải thích một bước khác nhau, tùy theo lập luận vừa nghe. Phương pháp nào cung cấp bằng chứng để giáo viên quyết định hỏi tiếp điều gì?",
+      "options": [
+        "Quan sát",
+        "Vấn đáp",
+        "Trắc nghiệm tự luận",
+        "Trắc nghiệm khách quan"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 102,
+      "question": "Giáo viên giữ nguyên một đoạn văn, bỏ một thuật ngữ và chấp nhận cả những từ đồng nghĩa do học sinh tự viết. Khi so đáp án, tổ bộ môn phải thống nhất thêm cách cho điểm. Câu hỏi thuộc dạng nào?",
+      "options": [
+        "Đúng – sai theo từng mệnh đề",
+        "Chọn một phương án trong nhiều lựa chọn",
+        "Ghép các phần tử của hai tập hợp",
+        "Điền khuyết bằng câu trả lời tự tạo"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 103,
+      "question": "Thầy Sơn được phân công dạy Toán lớp 11A1 - lớp chất lượng cao. Để \"thử tài\" học sinh, ngay ở tiết đầu tiên thầy đã ra một bài tập khó trong chương trình toán lớp 12 để học sinh làm. Kết quả là không một học sinh nào giải được bài toán đó. Thầy nói làm như thế để nắm bắt được trình độ của học sinh, từ đó để tìm được các biện pháp dạy học phù hợp. Theo bạn, thầy Sơn đã vi phạm nguyên tắc dạy học nào dưới đây ?",
+      "options": [
+        "Đảm bảo sự thống nhất giữa tính vững chắc của tri thức và tính mềm dẻo của tư duy trong dạy học",
+        "Bảo đảm sự thống nhất giữa lý luận và thực tiễn trong dạy học",
+        "Bảo đảm sự thống nhất giữa cái cụ thể và cái trừu tượng trong dạy học",
+        "Bảo đảm sự thống nhất giữa tính vừa sức chung và vừa sức riêng trong dạy học"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 104,
+      "question": "Học sinh đã biết hai cách chứng minh. Khi một giả thiết thay đổi làm cách đang dùng mất tác dụng, em chuyển ngay sang cách còn lại và điều chỉnh các bước sau. Phẩm chất trí tuệ nào bộc lộ rõ nhất?",
+      "options": [
+        "Tính định hướng của trí tuệ",
+        "Bề rộng của trí tuệ",
+        "Tính linh hoạt của trí tuệ",
+        "Tính độc lập của trí tuệ"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 105,
+      "question": "Lớp được cung cấp cùng một bộ số liệu. Khi chưa có câu hỏi gợi ý, một học sinh phát hiện điểm bất thường, tự đặt giả thuyết rồi kiểm tra. Phẩm chất nào thể hiện ở việc em tự xác lập cả vấn đề lẫn hướng giải?",
+      "options": [
+        "Tính định hướng của trí tuệ",
+        "Bề rộng của trí tuệ",
+        "Tính linh hoạt của trí tuệ",
+        "Tính độc lập của trí tuệ"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 106,
+      "question": "Cùng một đề mở, mỗi học sinh nộp một bản lập luận riêng. Giáo viên đánh giá mạch suy luận và cách dùng dẫn chứng trên bản nộp, kể cả khi kết luận khác đáp án mẫu. Đây là phương pháp nào?",
+      "options": [
+        "Tự luận",
+        "Trắc nghiệm khách quan",
+        "Vấn đáp",
+        "Quan sát"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 107,
+      "question": "Cuối chương, lớp làm lại hai bài từng giải rồi dùng kết quả để lập sơ đồ quan hệ giữa các khái niệm của cả chương. Nếu xét đích của toàn bộ buổi học, giáo viên đang dùng phương pháp nào?",
+      "options": [
+        "Luyện tập",
+        "Ôn tập",
+        "Thí nghiệm",
+        "Vấn đáp"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 108,
+      "question": "Kết luận sư phạm sau đây được rút ra từ vai trò của yếu tố nào đối với sự hình thành và phát triển nhân cách: Trong công tác giáo dục nhà giáo dục phải quan tâm đúng mức đến việc phát huy những tư chất ban đầu ở học sinh ?",
+      "options": [
+        "Di truyền",
+        "Giáo dục",
+        "Hoạt động",
+        "Môi trường"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 109,
+      "question": "Đây là phương pháp dạy học nào: là phương pháp nhận thức cảm tính để thu thập những sự kiện, hình thành những biểu tượng ban đầu về đối tượng của thế giới xung quanh ?",
+      "options": [
+        "Quan sát",
+        "Vấn đáp",
+        "Luyện tập",
+        "Ôn tập"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 110,
+      "question": "Hai học sinh được tập luyện như nhau nhưng có điểm xuất phát khác nhau về thính giác. Giáo viên dùng khác biệt ban đầu ấy để chọn bài tập, thay vì dùng nó để dự đoán thành tích cuối cùng. Yếu tố nào được xem là tiền đề trong quyết định này?",
+      "options": [
+        "Di truyền",
+        "Giáo dục",
+        "Hoạt động",
+        "Môi trường"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 111,
+      "question": "Giáo dục là một hiện tượng:",
+      "options": [
+        "Tự nhiên",
+        "Tự nhiên-xã hội",
+        "Xã hội đặc biệt",
+        "Bao gồm những điều nói trên"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 112,
+      "question": "Vai trò chủ đạo của giáo dục thể hiện ở:",
+      "options": [
+        "Điều tiết ảnh hưởng của di truyền đến sự hình thành và phát triển của nhân cách",
+        "Chọn lọc, tổ chức các tác động giáo dục của môi trường đến sự hình thành và phát triển của nhân cách",
+        "Định hướng hoạt động cá nhân",
+        "Bao gồm những điều nói trên"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 113,
+      "question": "Hai lớp cùng học một chuẩn mực và cùng phải giải thích được chuẩn mực đó. Một lớp tranh biện qua thẻ tình huống, lớp kia phân tích hành vi qua video. Thành tố nào tạo nên khác biệt trực tiếp trong cách hai bên làm việc?",
+      "options": [
+        "Mục đích, nhiệm vụ giáo dục",
+        "Nội dung giáo dục",
+        "Phương pháp, phương tiện giáo dục",
+        "Kết quả giáo dục"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 114,
+      "question": "Giữ nguyên mục tiêu rèn trách nhiệm và cách thảo luận theo nhóm, giáo viên thay các chuẩn mực về giữ lời bằng các chuẩn mực về thực hiện phần việc chung. Thành tố nào đã đổi?",
+      "options": [
+        "Mục đích, nhiệm vụ giáo dục",
+        "Nội dung giáo dục",
+        "Phương pháp, phương tiện giáo dục",
+        "Kết quả giáo dục"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 115,
+      "question": "Kết quả của quá trình giáo dục phản ánh tập trung nhất ở đâu?",
+      "options": [
+        "Điểm kết thúc của một quá trình giáo dục đã qua",
+        "Điểm mở đầu cho một quá trình giáo dục tiếp theo",
+        "Sự vận động trong một thời gian nhất định của các yếu tố tạo nên quá trình giáo dục",
+        "Sự hình thành và phát triển một bước các phẩm chất nhân cách của học sinh"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 116,
+      "question": "Giáo viên đã thống nhất chuẩn mực cần dạy và biểu hiện cần đạt. Trước buổi học, cô còn phải quyết định giữa tranh biện và đóng vai, giữa dùng phiếu vai và dùng đoạn phim. Hai quyết định ấy thuộc thành tố nào?",
+      "options": [
+        "Mục đích, nhiệm vụ giáo dục",
+        "Nội dung giáo dục",
+        "Phương pháp, phương tiện giáo dục",
+        "Kết quả giáo dục"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 117,
+      "question": "Quá trình nhà giáo dục tổ chức cuộc sống, sinh hoạt, học tập, lao động, giao lưu... của học sinh theo đúng các chuẩn mực đạo đức được gọi là gì?",
+      "options": [
+        "Mục đích, nhiệm vụ của quá trình giáo dục",
+        "Nội dung của quá trình giáo dục",
+        "Bản chất của quá trình giáo dục",
+        "Phương pháp, phương tiện của quá trình giáo dục."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 118,
+      "question": "Kết luận sư phạm sau đây được rút ra từ đặc điểm nào của quá trình giáo dục: Cần tổ chức và phối hợp tất cả các tác động theo hướng tích cực?",
+      "options": [
+        "Quá trình giáo dục có tính phức hợp",
+        "Quá trình giáo dục có tính lâu dài",
+        "Quá trình giáo dục có tính cá biệt",
+        "Quá trình giáo dục gắn bó chặt chẽ với quá trình dạy học"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 119,
+      "question": "Đặc điểm nào của quá trình giáo dục đòi hỏi nhà giáo dục phải hiểu rõ từng đối tượng giáo dục, từng tình huống giáo dục?",
+      "options": [
+        "Quá trình giáo dục có tính phức tạp",
+        "Quá trình giáo dục có tính lâu dài",
+        "Quá trình giáo dục có tính cá biệt",
+        "Quá trình giáo dục có tính biện chứng"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 120,
+      "question": "Đây là đặc điểm nào của quá trình giáo dục: quá trình giáo dục luôn vận động và phát triển không ngừng và luôn có sự xuất hiện và giải quyết các mâu thuẫn?",
+      "options": [
+        "Quá trình giáo dục có tính phức hợp",
+        "Quá trình giáo dục có tính lâu dài",
+        "Quá trình giáo dục có tính cá biệt",
+        "Quá trình giáo dục có tính biện chứng"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 121,
+      "question": "Lớp đã hiểu quy tắc phản biện và tài liệu đã cập nhật. Khi tự điều hành, các nhóm vẫn phải nhờ giáo viên can thiệp mới giữ được quy tắc ấy. Mâu thuẫn nào thể hiện trực tiếp qua khoảng cách này?",
+      "options": [
+        "Giữa mục tiêu mới và nội dung đang dạy",
+        "Giữa yêu cầu giáo dục và khả năng tự điều chỉnh của học sinh",
+        "Giữa nội dung đang dạy và phương tiện tổ chức",
+        "Giữa yêu cầu của gia đình và yêu cầu của nhà trường"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 122,
+      "question": "Trong quá trình giáo dục, khâu tổ chức và điều khiển học sinh nắm vững tri thức về các chuẩn mực xã hội tác động chủ yếu đến phương diện nào của đời sống tâm lý con người ?",
+      "options": [
+        "Ý thức",
+        "Thói quen, hành vi",
+        "Tình cảm",
+        "Thái độ"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 123,
+      "question": "Bốn học sinh đều giải thích đúng quy tắc giữ lời. Bằng chứng nào trực tiếp nhất về việc một em đã thực hiện quy tắc ấy trong đời sống của lớp?",
+      "options": [
+        "Em giải thích được vì sao cần giữ lời",
+        "Em nhiều lần thực hiện phần đã nhận dù thiếu người nhắc",
+        "Em bày tỏ sự áy náy khi nghe chuyện thất hứa",
+        "Em tán thành quy định báo trước khi đổi hẹn"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 124,
+      "question": "Quá trình vận động ý chí và tự ý thức được biểu hiện ra thành hành động để tự hoàn thiện mình được gọi là:",
+      "options": [
+        "Giáo dục",
+        "Giáo dục lại",
+        "Tự giáo dục",
+        "Bao gồm cả a, b, c"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 125,
+      "question": "Một học sinh đã nhiều lần gây áp lực buộc bạn làm hộ. Em cùng giáo viên xem lại cách ứng xử cũ và tập cách phân công công bằng qua nhiều lần làm việc nhóm. Nếu xét mục tiêu thay đổi kiểu hành vi đã hình thành, đây là quá trình nào?",
+      "options": [
+        "Hình thành hiểu biết ban đầu về chuẩn mực",
+        "Tự giáo dục do học sinh tự khởi xướng",
+        "Giáo dục lại một cách ứng xử đã thành nếp",
+        "Đánh giá kết quả rèn luyện theo đợt"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 126,
+      "question": "Nguyên tắc giáo dục nào đòi hỏi mọi tác động, mọi biện pháp giáo dục phải góp phần thực hiện mục tiêu giáo dục?",
+      "options": [
+        "Đảm bảo tính mục đích của công tác giáo dục.",
+        "Thống nhất giữa ý thức và hành động trong giáo dục.",
+        "Giáo dục trong tập thể và bằng tập thể.",
+        "Tôn trọng nhân cách học sinh kết hợp với yêu cầu cao"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 127,
+      "question": "Nguyên tắc giáo dục nào đòi hỏi phải xem tập thể là môi trường, phương tiện giáo dục?",
+      "options": [
+        "Đảm bảo tính mục đích của công tác giáo dục.",
+        "Đảm bảo tính hệ thống, kế tiếp và liên tục trong hoạt động giáo dục",
+        "Tôn trọng nhân cách kết hợp với yêu cầu cao.",
+        "Giáo dục trong tập thể và bằng tập thể."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 128,
+      "question": "Lớp có thể chọn hai hoạt động đều vừa sức, đều cần hợp tác và mất cùng một buổi. Giáo viên chọn hoạt động tạo cơ hội cho học sinh biểu hiện đúng phẩm chất đã xác định từ đầu học kỳ. Quyết định ấy thể hiện nguyên tắc nào trực tiếp nhất?",
+      "options": [
+        "Đảm bảo tính mục đích của công tác giáo dục.",
+        "Thống nhất giữa ý thức và hành động trong giáo dục.",
+        "Giáo dục trong tập thể và bằng tập thể.",
+        "Tôn trọng nhân cách học sinh kết hợp với yêu cầu cao"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 129,
+      "question": "Giáo viên muốn thực hiện nguyên tắc giáo dục trong tập thể và bằng tập thể khi một nhóm hay nộp muộn. Cách nào sử dụng chính quan hệ giữa các thành viên làm phương tiện giáo dục?",
+      "options": [
+        "Giáo viên nhận bản cam kết riêng của từng thành viên",
+        "Tổ trưởng gửi giáo viên danh sách những bạn nộp muộn",
+        "Nhóm thống nhất mốc bàn giao rồi góp ý cho nhau qua từng lần phối hợp",
+        "Giáo viên ấn định cùng một mức nhắc nhở cho mọi thành viên"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 130,
+      "question": "Giáo viên lần lượt giải thích chuẩn mực, tổ chức cho lớp thực hành ứng xử, rồi khen những tiến bộ quan sát được. Theo cách phân nhóm ở mục Phương pháp giáo dục, trình tự nào đúng?",
+      "options": [
+        "Sử dụng ngôn ngữ → khám phá, thực hành, trải nghiệm → kích thích và điều chỉnh hoạt động",
+        "Khám phá, thực hành, trải nghiệm → sử dụng ngôn ngữ → kích thích và điều chỉnh hoạt động",
+        "Sử dụng ngôn ngữ → kích thích và điều chỉnh hoạt động → khám phá, thực hành, trải nghiệm",
+        "Kích thích và điều chỉnh hoạt động → khám phá, thực hành, trải nghiệm → sử dụng ngôn ngữ"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 131,
+      "question": "Đây là phương pháp giáo dục gì: Nhà giáo dục dùng lý lẽ, lập luận để giải thích, làm rõ một vấn đề đạo đức nào đó để giúp cho học sinh có những hiểu biết đúng đắn và chính xác về chúng?",
+      "options": [
+        "Đàm thoại",
+        "Giảng giải",
+        "Kể chuyện",
+        "Nêu gương"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 132,
+      "question": "Hai lớp có cùng mục tiêu, nội dung, thiết bị và thời lượng. Một lớp đã quen phản biện, lớp kia còn né tránh bất đồng. Giáo viên chỉ đổi cách tổ chức ở lớp thứ hai. Căn cứ nào giải thích quyết định này?",
+      "options": [
+        "Tác dụng, các ưu điểm và hạn chế của từng phương pháp giáo dục.",
+        "Quan hệ giữa phương pháp giáo dục với mục tiêu giáo dục.",
+        "Quan hệ giữa nội dung giáo dục và phương pháp giáo dục.",
+        "Sự phù hợp giữa phương pháp giáo dục với đối tượng giáo dục."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 133,
+      "question": "Cùng nhằm giữ gìn không gian lớp, cách nào tác động trực tiếp nhất đến việc hình thành thói quen của học sinh?",
+      "options": [
+        "So sánh hai cách bố trí đồ dùng và giải thích lựa chọn",
+        "Lặp lại việc tự kiểm tra chỗ ngồi sau mỗi buổi, giảm dần lời nhắc",
+        "Phân tích ý nghĩa của việc giữ gìn đồ dùng chung",
+        "Bình chọn tổ có cách bố trí đồ dùng hợp lí nhất"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 134,
+      "question": "Giáo viên giới thiệu mẫu xử lí bất đồng. Mỗi cặp lần lượt thử cách xử lí ấy, đối chiếu với mẫu rồi đổi vai làm lại. Phương pháp nào chi phối khâu sau khi mẫu đã được giới thiệu?",
+      "options": [
+        "Thực hành",
+        "Giao nhiệm vụ",
+        "Nêu gương",
+        "Đàm thoại"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 135,
+      "question": "Học sinh nêu hai cách hiểu trái nhau về lòng trung thực. Giáo viên tự phân tích từng lập luận và chỉ ra điều kiện khiến một cách hiểu không đứng vững. Xét phần việc giáo viên vừa làm, đây là phương pháp nào?",
+      "options": [
+        "Đàm thoại",
+        "Kể chuyện",
+        "Giảng giải",
+        "Nêu gương"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 136,
+      "question": "Trong các nhóm phương pháp giáo dục sau đây, nhóm nào có tác dụng trực tiếp hình thành hành vi mới cho học sinh?",
+      "options": [
+        "Nhóm phương pháp hình thành ý thức cá nhân.",
+        "Nhóm phương pháp khám phá, thực hành, trải nghiệm",
+        "Nhóm phương pháp kích thích và điều chỉnh hành vi",
+        "Nhóm phương pháp kiểm tra đánh giá."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 137,
+      "question": "Một tổ làm hỏng dụng cụ trong giờ trực. Ba em cùng có mặt nhưng chưa rõ mỗi em đã làm gì. Trước khi xác định biện pháp giáo dục, giáo viên cần làm rõ điều nào?",
+      "options": [
+        "Phần việc ban đầu được giao cho từng em trong tổ",
+        "Ý kiến của đa số thành viên về người chịu trách nhiệm",
+        "Phần đóng góp của từng em khi tổ khắc phục hậu quả",
+        "Hành vi thực tế và mức độ liên quan của từng em"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 138,
+      "question": "Một nhóm cùng khôi phục góc học tập sau sự cố. Giáo viên đã biết người làm hỏng và người chỉ có mặt. Kết luận nào phù hợp khi nhận xét từng học sinh?",
+      "options": [
+        "Cùng khắc phục là bằng chứng đã cùng gây ra sự cố",
+        "Phần việc khắc phục quyết định mức độ lỗi ban đầu",
+        "Người có mặt phải nhận mức trách nhiệm như người trực tiếp gây ra",
+        "Có thể cùng khắc phục dù mức độ trách nhiệm ban đầu khác nhau"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 139,
+      "question": "Hai học sinh liên tục đi muộn, một em phải đưa em nhỏ đến trường, em kia chưa tự sắp xếp được buổi sáng. Nội dung công tác nào cung cấp căn cứ trực tiếp để giáo viên chọn hai cách hỗ trợ khác nhau?",
+      "options": [
+        "Nghiên cứu, nắm vững đường lối quan điểm, lý luận giáo dục để vận dụng vào công tác chủ nhiệm lớp.",
+        "Nắm vững mục tiêu giáo dục, kế hoạch dạy học - giáo dục của năm học",
+        "Nắm vững chức năng, nhiệm vụ của các tổ chức nhà trường",
+        "Tìm hiểu đặc điểm, hoàn cảnh và nguyên nhân của hành vi ở từng học sinh"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 140,
+      "question": "Sau nhiều lần được bạn góp ý, một học sinh vẫn hoàn thành phần việc chung ngay cả khi tổ trưởng vắng mặt. Xét sự chuyển biến ở chính học sinh đó, chức năng nào của tập thể được thể hiện?",
+      "options": [
+        "Chức năng tổ chức",
+        "Chức năng kích thích",
+        "Chức năng giáo dục",
+        "Chức năng chia sẻ"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 141,
+      "question": "Ở giai đoạn phát triển nào của tập thể học sinh, giáo viên cần phải dựa vào các thành viên tích cực để tác động có hiệu quả đến các thành viên khác trong tập thể?",
+      "options": [
+        "Giai đoạn 1",
+        "Giai đoạn 2",
+        "Giai đoạn 3",
+        "Ở tất cả các giai đoạn trên."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 142,
+      "question": "Qua nhận xét của cả lớp về cách ứng xử công bằng, một học sinh tự điều chỉnh dù nội quy không thay đổi. Yếu tố nào tác động trực tiếp trong tình huống này?",
+      "options": [
+        "Mục đích của tập thể.",
+        "Dư luận của tập thể",
+        "Hoạt động của tập thể.",
+        "Kỷ luật của tập thể."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 143,
+      "question": "Khi lớp đang so sánh hai lời giải, một nhóm mất tập trung vì chưa hiểu bước nối giữa chúng. Giáo viên muốn đưa nhóm trở lại nhiệm vụ ngay trong trao đổi chung và đồng thời biết các em vướng ở đâu. Cách nào đáp ứng cả hai yêu cầu?",
+      "options": [
+        "Nhắc lại yêu cầu giữ trật tự rồi trình bày tiếp",
+        "Để nhóm nghe hết hai lời giải, cuối giờ nhận phiếu phản hồi",
+        "Mời nhóm nêu điểm khác nhau đầu tiên rồi hỏi tiếp từ câu trả lời ấy",
+        "Chuyển nhóm sang ghi lại đầy đủ cả hai lời giải"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 144,
+      "question": "Giáo viên đã kiểm tra và xác nhận mình nêu sai một định luật. Học sinh phát hiện chỗ mâu thuẫn nhưng chưa biết phát biểu đúng, cả lớp đã chép xong. Cách nào hoàn tất việc sửa kiến thức ngay trong giờ?",
+      "options": [
+        "Cho lớp chép lại sách rồi chuyển sang phần vận dụng",
+        "Ghi nhận phát hiện, tự đính chính và cho lớp sửa phần đã ghi",
+        "Mời học sinh phản biện thêm rồi hẹn đối chiếu ở tiết sau",
+        "Ghi nhận phát hiện và giao em tự sửa phát biểu cho lớp"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 145,
+      "question": "Trong lúc trả bài kiểm tra, một học sinh vừa nhận được bài làm của mình đã vò nát và ném ngay xuống lớp. Nếu bạn là giáo viên, khi trông thấy việc làm của em học sinh nọ, bạn sẽ chọn cách xử sự nào trong các cách sau đây:",
+      "options": [
+        "Đề nghị em học sinh đó viết bản tự kiểm điểm về hành vi của mình.",
+        "Yêu cầu học sinh đó nhặt bài kiểm tra của mình lên và phê bình ngay khi đó.",
+        "Báo cáo với giáo viên chủ nhiệm lớp về hành vi của em học sinh đó.",
+        "Tìm hiểu xem tại sao khi nhận được bài làm của mình, em học sinh đó lại làm như vậy để có biện pháp giáo dục thích hợp."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 146,
+      "question": "Khi được giao làm công tác chủ nhiệm ở một lớp mới, công việc đầu tiên mà bạn sẽ làm là gì? Chọn một trong số các công việc sau đây mà bạn cho rằng cần phải làm trước tiên:",
+      "options": [
+        "Xây dựng kế hoạch chủ nhiệm.",
+        "Tìm hiểu tình hình học sinh một cách toàn diện",
+        "Lựa chọn đội ngũ cán bộ lớp.",
+        "Tổ chức họp phụ huynh."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 147,
+      "question": "Giáo viên chủ nhiệm theo dõi cả học tập lẫn rèn luyện của một lớp và báo cáo kết quả với hiệu trưởng. Công việc đó trực tiếp thể hiện chức năng nào?",
+      "options": [
+        "Là cầu nối giữa Hiệu trưởng, các tổ chức trong trường, các giáo viên bộ môn với tập thể học sinh lớp chủ nhiệm.",
+        "Thay mặt hiệu trưởng quản lí, giáo dục toàn diện học sinh của một lớp.",
+        "Là cố vấn cho hoạt động tự quản của tập thể học sinh.",
+        "Là người chịu trách nhiệm phối hợp các lực lượng giáo dục"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 148,
+      "question": "Ở giai đoạn phát triển nào của tập thể, giáo viên chủ nhiệm lớp chỉ đóng vai trò là người chỉ đạo, định hướng cho học sinh hoạt động?",
+      "options": [
+        "Giai đoạn 1",
+        "Giai đoạn 3",
+        "Giai đoạn 2",
+        "Tất cả các giai đoạn."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 149,
+      "question": "Tiếng huýt sáo ngắn lặp lại khi lớp làm bài. Các nhóm vẫn tiếp tục làm việc, giáo viên chưa xác định được nguồn. Cô cần thu thêm thông tin ngay mà vẫn duy trì công việc đang diễn ra. Bước nào phù hợp?",
+      "options": [
+        "Ghi lại thời điểm và đợi lớp báo cáo cuối buổi",
+        "Hỏi cả lớp xem bạn nào vừa gây tiếng động",
+        "Duy trì nhiệm vụ, di chuyển và quan sát khu vực phát ra tiếng",
+        "Dừng hoạt động để thống nhất lại quy tắc làm việc"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 150,
+      "question": "Lớp 10B được cô X, dạy môn Anh văn. Một học kỳ trôi qua mà cả lớp hầu như không nắm được văn phạm tiếng Anh. Lo lắng vì một số em dự định chọn tiếng Anh khi thi tốt nghiệp THPT, cả lớp đã làm đơn và nhờ cô chủ nhiệm gửi lên trường, đề nghị nhà trường cho đổi giáo viên anh văn khác. Nếu bạn là giáo viên chủ nhiệm của lớp 10 B, bạn sẽ chọn cách xử sự nào dưới đây :",
+      "options": [
+        "Gửi đơn đề nghị của lớp lên nhà trường",
+        "Gặp cô X trao đổi về những băn khoăn, lo lắng của học sinh",
+        "Yêu cầu học sinh không nên có những đề nghị với thầy cô giáo",
+        "Nhắc nhở học sinh xem lại tinh thần, thái độ học tập của bản thân đối với môn Anh văn"
+      ],
+      "answer": 1
+    }
+  ]
+}

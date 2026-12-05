@@ -1,0 +1,556 @@
+{
+  "id": 1,
+  "title": "Đề số 1",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Nhân tố nào dưới đây đặc trưng cho tính chất hai mặt của quá trình giáo dục?",
+      "options": [
+        "Mục đích, nhiệm vụ giáo dục",
+        "Nội dung, phương pháp giáo dục",
+        "Nhà giáo dục và người được giáo dục",
+        "Bao gồm những nhân tố trên."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 2,
+      "question": "Trong các yếu tố sau đây, yếu tố nào thể hiện tập trung nhất tính giai cấp của giáo dục?",
+      "options": [
+        "Mục đích giáo dục",
+        "Phương pháp giáo dục",
+        "Nội dung giáo dục",
+        "Hình thức tổ chức giáo dục"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 3,
+      "question": "Ở góc độ nào khái niệm giáo dục được hiểu là quá trình truyền thụ và lĩnh hội kinh nghiệm lịch sử-xã hội?",
+      "options": [
+        "Bản chất",
+        "Hoạt động",
+        "Phạm vi",
+        "Bao gồm các góc độ nói trên"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 4,
+      "question": "Trong các khoa học sau đây khoa học nào được coi là cơ sở tự nhiên của Giáo dục học?",
+      "options": [
+        "Tâm lý học",
+        "Triết học",
+        "Sinh lý học",
+        "Xã hội học"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 5,
+      "question": "Yếu tố nào dưới đây là đối tượng của Giáo dục học?",
+      "options": [
+        "Con người",
+        "Một hoạt động giáo dục riêng lẻ",
+        "Quá trình giáo dục tổng thể",
+        "Kết quả giáo dục"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 6,
+      "question": "Phương án nào nêu đầy đủ nhất tính chất của giáo dục thể hiện qua việc giáo dục tồn tại ở mọi thời đại, mọi chế độ xã hội, gắn với nhu cầu đào tạo sức lao động cho xã hội?",
+      "options": [
+        "Tính phổ biến",
+        "Tính lịch sử",
+        "Tính phổ biến và vĩnh hằng",
+        "Tính giai cấp"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 7,
+      "question": "Cách thức hoạt động phối hợp giữa nhà giáo dục và người được giáo dục nhằm thực hiện tốt các nhiệm vụ giáo dục đã đề ra được gọi là:",
+      "options": [
+        "Mục đích giáo dục",
+        "Phương pháp giáo dục",
+        "Nội dung giáo dục",
+        "Kết quả giáo dục"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 8,
+      "question": "Trong các yếu tố sau đây, yếu tố nào đóng vai trò tiền đề cần thiết cho sự phát triển nhân cách?",
+      "options": [
+        "Môi trường",
+        "Di truyền",
+        "Giáo dục",
+        "Tất cả các yếu tố nói trên"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 9,
+      "question": "Khi nào con người được xem là một nhân cách?",
+      "options": [
+        "Đại diện cho loài",
+        "Chủ thể hoạt động và giao lưu",
+        "Thành viên xã hội",
+        "Những điều nói trên đều không đúng."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 10,
+      "question": "Trong các yếu tố sau đây, yếu tố nào là điều kiện cho sự hình thành và phát triển nhân cách?",
+      "options": [
+        "Di truyền",
+        "Môi trường",
+        "Hoạt động cá nhân",
+        "Giáo dục"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 11,
+      "question": "Trong các yếu tố sau đây, yếu tố nào giữ vai trò chủ đạo đối với sự hình thành và phát triển nhân cách?",
+      "options": [
+        "Di truyền",
+        "Môi trường",
+        "Hoạt động cá nhân",
+        "Giáo dục"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 12,
+      "question": "Những biến đổi về quá trình nhận thức, tình cảm, ý chí, nhu cầu được xem là sự phát triển về phương diện nào của nhân cách?",
+      "options": [
+        "Thể chất",
+        "Xã hội",
+        "Tâm lý",
+        "Bao gồm các mặt nói trên"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 13,
+      "question": "Theo sơ đồ hệ thống giáo dục quốc dân trong giáo trình, hai chương trình đều nhận người vừa tốt nghiệp THPT và đều có thể kéo dài ba năm. Riêng chương trình của Hạnh còn có thể hoàn thành trong hai năm theo khoảng thời gian ghi ở sơ đồ. Hạnh theo trình độ nào?",
+      "options": [
+        "Cao đẳng",
+        "Đại học định hướng ứng dụng",
+        "Thạc sĩ định hướng ứng dụng",
+        "Đại học định hướng nghiên cứu"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 14,
+      "question": "Một tổ chuyên môn giữ nguyên yêu cầu cần đạt và cách kiểm tra cuối kỳ, nhưng thay đổi các khái niệm, ví dụ và kỹ năng được đưa vào một chủ đề. Thành tố nào đã thay đổi?",
+      "options": [
+        "Nhiệm vụ dạy học",
+        "Phương pháp dạy học",
+        "Kết quả dạy học",
+        "Nội dung dạy học"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 15,
+      "question": "Trong các nhiệm vụ dạy học sau đây, nhiệm vụ nào vừa là mục đích, kết quả, vừa là cơ sở tư tưởng, động cơ thúc đẩy việc chiếm lĩnh tri thức, kỹ năng, kỹ xảo của học sinh?",
+      "options": [
+        "Giáo dưỡng",
+        "Giáo dục",
+        "Phát triển",
+        "Bao gồm những nhiệm vụ nói trên"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 16,
+      "question": "Mối quan hệ nào phải hiện diện để một hoạt động truyền đạt kiến thức và một hoạt động nhận thức hợp thành quá trình dạy học?",
+      "options": [
+        "Giữa mục đích truyền đạt và nội dung được lựa chọn",
+        "Giữa nội dung tri thức và con đường tiếp cận",
+        "Giữa hoạt động của người dạy và hoạt động của người học",
+        "Giữa trình độ xuất phát và yêu cầu cần đạt"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 17,
+      "question": "Trong các mối quan hệ sau đây, mối quan hệ nào phản ánh bản chất của quá trình dạy học?",
+      "options": [
+        "Mục đích, nhiệm vụ dạy học và Nội dung, phương pháp dạy học",
+        "Nội dung dạy học và phương pháp dạy học",
+        "Hoạt động của giáo viên và hoạt động của học sinh",
+        "Mục đích, nhiệm vụ dạy học và kết quả dạy học"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 18,
+      "question": "Nhiệm vụ dạy học nào vừa là kết quả của việc lĩnh hội tri thức, vừa là điều kiện để lĩnh hội tri thức ở mức độ cao hơn?",
+      "options": [
+        "Giáo dưỡng",
+        "Giáo dục",
+        "Phát triển",
+        "Bao gồm những nhiệm vụ nói trên"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 19,
+      "question": "Trong các qui luật sau đây, đâu là qui luật cơ bản của quá trình dạy học?",
+      "options": [
+        "Qui luật về tính qui định xã hội đối với quá trình dạy học",
+        "Qui luật thống nhất biện chứng giữa dạy và học",
+        "Qui luật thống nhất giữa nội dung dạy học và phương pháp, phương tiện dạy học",
+        "Qui luật thống nhất giữa dạy học và giáo dục"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 20,
+      "question": "Trong các mâu thuẫn sau đây, mâu thuẫn nào khi được giải quyết sẽ tạo ra động lực chủ yếu của quá trình dạy học?",
+      "options": [
+        "Mâu thuẫn giữa mục đích, nhiệm vụ dạy học với kết quả dạy học",
+        "Mâu thuẫn giữa nội dung dạy học và phương pháp dạy học",
+        "Mâu thuẫn giữa việc truyền thụ của giáo viên và sự lĩnh hội của học sinh.",
+        "Mâu thuẫn giữa yêu cầu nhiệm vụ học tập ngày càng cao và trình độ nhận thức, trình độ tự học, tự phát triển còn hạn chế của học sinh."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 21,
+      "question": "Trình tự vận động hợp quy luật của quá trình dạy học giúp cho người học chiếm lĩnh tri thức, kỹ năng, kỹ xảo được gọi là:",
+      "options": [
+        "Bản chất của quá trình dạy học",
+        "Lôgíc của quá trình dạy học",
+        "Động lực của quá trình dạy học",
+        "Quy luật của quá trình dạy học"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 22,
+      "question": "Khâu nào của quá trình dạy học giúp cho giáo viên và học sinh thu được các thông tin ngược để tự hoàn thiện hoạt động của mình?",
+      "options": [
+        "Tổ chức điều khiển người học lĩnh hội tri thức mới.",
+        "Tổ chức điều khiển người học củng cố tri thức",
+        "Tổ chức điều khiển người học rèn luyện kỹ năng, kỹ xảo.",
+        "Kiểm tra đánh giá tri thức, kỹ năng, kỹ xảo của người học"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 23,
+      "question": "Những luận điểm cơ bản có tính quy luật của lý luận dạy học được gọi là:",
+      "options": [
+        "Mục đích, nhiệm vụ dạy học",
+        "Bản chất của quá trình dạy học",
+        "Nguyên tắc dạy học",
+        "Hình thức tổ chức dạy học"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 24,
+      "question": "Đây là bản chất của nguyên tắc dạy học nào: kết hợp chặt chẽ giữa dạy chữ và dạy người?",
+      "options": [
+        "Bảo đảm sự thống nhất giữa tính khoa học và tính giáo dục trong dạy học",
+        "Bảo đảm sự thống nhất giữa lý luận và thực tiễn trong dạy học",
+        "Bảo đảm sự thống nhất giữa cái cụ thể và cái trừu tượng trong dạy học",
+        "Bảo đảm sự thống nhất giữa tính vừa sức chung và vừa sức riêng trong dạy học"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 25,
+      "question": "Đây là bản chất của nguyên tắc dạy học nào: kết hợp chặt chẽ giữa học với hành, giáo dục với lao động sản xuất?",
+      "options": [
+        "Bảo đảm sự thống nhất giữa tính khoa học và tính giáo dục trong dạy học",
+        "Bảo đảm sự thống nhất giữa lý luận và thực tiễn trong dạy học",
+        "Bảo đảm sự thống nhất giữa cái cụ thể và cái trừu tượng trong dạy học",
+        "Bảo đảm sự thống nhất giữa tính vừa sức chung và vừa sức riêng trong dạy học"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 26,
+      "question": "Thành phần nào của nội dung dạy học giúp học sinh có phương thức ứng xử đúng đắn, thích hợp với mọi mối quan hệ?",
+      "options": [
+        "Hệ thống tri thức khoa học về tự nhiên, xã hội và tư duy",
+        "Hệ thống kỹ năng, kỹ xảo hoạt động trí óc và lao động chân tay",
+        "Hệ thống kinh nghiệm hoạt động sáng tạo",
+        "Hệ thống chuẩn mực, thái độ đối với tự nhiên, xã hội, con người"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 27,
+      "question": "Đây là nguyên tắc nào trong việc xây dựng nội dung, chương trình dạy học: Nội dung chương trình dạy học phải thích ứng với đại đa số giáo viên và học sinh?",
+      "options": [
+        "Nguyên tắc mục tiêu",
+        "Nguyên tắc sư phạm và khoa học",
+        "Nguyên tắc thống nhất",
+        "Nguyên tắc khả thi"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 28,
+      "question": "Ai là người đầu tiên trong lịch sử nhà trường đã đề xuất hệ thống các nguyên tắc dạy học tương đối hoàn chỉnh?",
+      "options": [
+        "Arixtôt",
+        "J. A. Cômenxki",
+        "Khổng Tử",
+        "A.S. Macarencô"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 29,
+      "question": "Thành phần nào của nội dung dạy học chuẩn bị cho học sinh tìm tòi, giải quyết những vấn đề mới nảy sinh từ lý luận và thực tiễn?",
+      "options": [
+        "Hệ thống kinh nghiệm hoạt động sáng tạo.",
+        "Hệ thống kỹ năng kỹ xảo, hoạt động trí óc và lao động chân tay.",
+        "Hệ thống tri thức khoa học",
+        "Hệ thống chuẩn mực về thái độ đối với tự nhiên, xã hội, con người."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 30,
+      "question": "Trong chương trình giáo dục phổ thông tổng thể, bộ phận nào xác định các môn học, hoạt động giáo dục và thời lượng tương ứng ở từng cấp học?",
+      "options": [
+        "Yêu cầu cần đạt về năng lực",
+        "Chương trình của từng môn học",
+        "Kế hoạch giáo dục",
+        "Định hướng phương pháp giáo dục"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 31,
+      "question": "Hai lớp học cùng chủ đề, cùng tài liệu và đều chia nhóm. Ở lớp thứ hai, thay vì nghe giáo viên giải đáp, học sinh phải tự lập luận và bảo vệ lời giải. Giáo viên đã thay đổi thành tố nào để phát huy tính tích cực nhận thức?",
+      "options": [
+        "Mục đích dạy học",
+        "Phương pháp dạy học",
+        "Nội dung dạy học",
+        "Hình thức tổ chức dạy học"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 32,
+      "question": "Đây là phương pháp dạy học nào: Giáo viên tổ chức cho học sinh lặp đi lặp lại một số hành động nhất định để hình thành và phát triển kỹ năng, kỹ xảo?",
+      "options": [
+        "Thuyết trình",
+        "Vấn đáp",
+        "Trực quan",
+        "Luyện tập"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 33,
+      "question": "Cùng dạy một nội dung và cùng hướng tới một mục tiêu, giáo viên chọn hai cách triển khai khác nhau vì trình độ của hai lớp và kinh nghiệm điều hành của người dạy khác nhau. Các dữ kiện sau cùng thuộc cặp căn cứ nào?",
+      "options": [
+        "Mục tiêu giáo dục và yêu cầu cần đạt",
+        "Nội dung giáo dục và điều kiện vật chất",
+        "Đặc điểm phương pháp và thời lượng thực hiện",
+        "Đặc điểm người học và năng lực vận dụng của giáo viên"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 34,
+      "question": "Đây là phương pháp dạy học nào: Dùng lời nói sinh động của giáo viên để trình bày tài liệu học tập một cách có hệ thống?",
+      "options": [
+        "Thuyết trình",
+        "Sử dụng tài liệu học tập và sách giáo khoa",
+        "Vấn đáp",
+        "Trực quan"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 35,
+      "question": "Đây là ưu điểm của phương pháp dạy học nào: Học sinh dễ hiểu, dễ nhớ tài liệu, phát triển năng lực chú ý, năng lực quan sát, óc tò mò khoa học cho các em?",
+      "options": [
+        "Phương pháp thí nghiệm",
+        "Phương pháp thuyết trình",
+        "Phương pháp đàm thoại",
+        "Phương pháp trình bày trực quan"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 36,
+      "question": "Đây là ưu điểm của PPDH nào: phát triển năng lực hợp tác, năng lực giao tiếp, tăng cường sự tự tin cho học sinh?",
+      "options": [
+        "Thảo luận nhóm",
+        "Vấn đáp",
+        "Nghiên cứu tình huống",
+        "Thuyết trình"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 37,
+      "question": "Tổ chức cho học sinh tri giác tài liệu học tập để hình thành biểu tượng thuộc khâu nào của quá trình dạy học?",
+      "options": [
+        "Kích thích thái độ học tập tích cực của học sinh.",
+        "Tổ chức điều khiển học sinh lĩnh hội tri thức mới.",
+        "Tổ chức điều khiển học sinh củng cố tri thức",
+        "Kiểm tra đánh giá tri thức, kỹ năng, kỹ xảo của học sinh."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 38,
+      "question": "Đây là hạn chế của phương pháp dạy học nào: Dễ làm cho học sinh thụ động trong quá trình lĩnh hội tri thức?",
+      "options": [
+        "Phương pháp thuyết trình",
+        "Phương pháp đàm thoại",
+        "Phương pháp trình bày trực quan",
+        "Phương pháp luyện tập"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 39,
+      "question": "Việc lựa chọn phương pháp dạy học ở trường phổ thông cần căn cứ vào những cơ sở nào?",
+      "options": [
+        "Mục đích dạy học của từng chương, từng bài.",
+        "Nội dung dạy học và đặc điểm môn học",
+        "Đặc điểm lứa tuổi học sinh, trình độ và tài nghệ sư phạm của giáo viên.",
+        "Tất cả các cơ sở nói trên."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 40,
+      "question": "Ai là người đầu tiên trong lịch sử nhà trường đã hệ thống hóa kinh nghiệm nhà trường và xây dựng lý luận về hình thức dạy học lớp – bài?",
+      "options": [
+        "K.Ð Usinxki",
+        "V.A Xukhômlinxki",
+        "J. A. Cômenxki",
+        "J.J. Rútxô"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 41,
+      "question": "Trong các hình thức tổ chức dạy học sau đây, đâu là hình thức tổ chức dạy học cơ bản?",
+      "options": [
+        "Học ở nhà",
+        "Thảo luận",
+        "Lên lớp",
+        "Ngoại khoá"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 42,
+      "question": "Cùng nhận kết quả của một bài kiểm tra, tổ chuyên môn xem lại độ phủ của đề, giáo viên điều chỉnh bài dạy, còn một người dùng nét sửa ở bài đầu để kiểm tra cách lập luận ở bài kế tiếp. Xét lần sử dụng cuối, đánh giá đang phục vụ trực tiếp cho hoạt động nào?",
+      "options": [
+        "Điều chỉnh tiến độ dạy chung của tổ",
+        "Lựa chọn nhiệm vụ tiếp theo cho cả lớp",
+        "Tự điều chỉnh cách học của người làm bài",
+        "Hiệu chỉnh tiêu chí chấm của người ra đề"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 43,
+      "question": "Đây là yêu cầu sư phạm nào đối với việc kiểm tra đánh giá học sinh: Việc kiểm tra đánh giá phải tạo điều kiện để mọi học sinh bộc lộ đúng khả năng và trình độ của mình?",
+      "options": [
+        "Toàn diện",
+        "Hệ thống",
+        "Khách quan",
+        "Công khai"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 44,
+      "question": "Đây là yêu cầu sư phạm nào của việc kiểm tra đánh giá học sinh: Không chỉ đánh giá về mặt tri thức mà còn phải đánh giá cả về mặt kỹ năng; không chỉ đánh giá về mặt lý thuyết mà còn đánh giá cả về mặt thực hành?",
+      "options": [
+        "Toàn diện",
+        "Hệ thống",
+        "Khách quan",
+        "Công khai"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 45,
+      "question": "Đặc điểm nào giúp giải thích vì sao hai giám khảo chấm độc lập cùng một bài trắc nghiệm khách quan thường cho kết quả giống nhau?",
+      "options": [
+        "Nội dung được trải rộng qua nhiều câu",
+        "Thời gian dành cho mỗi câu tương đương",
+        "Quy tắc cho điểm đã được xác lập cho từng lựa chọn",
+        "Các câu được sắp xếp theo mức độ nhận thức"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 46,
+      "question": "Chủ thể của quá trình giáo dục là:",
+      "options": [
+        "Nhà trường",
+        "Nhà giáo dục",
+        "Nhà giáo dục và người được giáo dục",
+        "Người được giáo dục"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 47,
+      "question": "Quá trình hình thành nhận thức, thái độ, thói quen hành vi, các phẩm chất đạo đức cho học sinh được gọi là:",
+      "options": [
+        "Giáo dục (nghĩa rộng)",
+        "Giáo dưỡng",
+        "Dạy học",
+        "Giáo dục (nghĩa hẹp)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 48,
+      "question": "Đây là tính chất nào của giáo dục: giáo dục hướng vào sự phát triển con người, cho con người và vì con người?",
+      "options": [
+        "Tính giai cấp",
+        "Tính dân tộc",
+        "Tính lịch sử",
+        "Tính nhân văn"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 49,
+      "question": "Trong một tiết học, giáo viên điều chỉnh câu hỏi sau khi nghe cách giải của học sinh. Học sinh dựa vào câu hỏi mới để tự sửa lập luận. Mối quan hệ nào bộc lộ trực tiếp qua hai lần điều chỉnh này?",
+      "options": [
+        "Giữa yêu cầu cần đạt và kết quả học tập",
+        "Giữa nội dung và phương pháp dạy học",
+        "Giữa hoạt động dạy và hoạt động học",
+        "Giữa phương pháp dạy và hình thức tổ chức lớp"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 50,
+      "question": "Chức năng kinh tế-sản xuất của giáo dục thể hiện đầy đủ nhất ở nhiệm vụ:",
+      "options": [
+        "Nâng cao dân trí.",
+        "Bồi dưỡng nhân tài.",
+        "Đào tạo nhân lực",
+        "Tất cả những điều nói trên"
+      ],
+      "answer": 2
+    }
+  ]
+}

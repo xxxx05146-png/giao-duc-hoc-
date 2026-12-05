@@ -1,0 +1,559 @@
+{
+  "id": 7,
+  "title": "Đề số 7",
+  "questions": [
+    {
+      "id": 301,
+      "question": "Khoá họp lần thứ 27 của tổ chức UNESCO (1993) đã khẳng định vai trò của GD là:",
+      "options": [
+        "Phát triển tiềm năng của con người.",
+        "Điều kiện tiên quyết để thực hiện nhân quyền.",
+        "Điều kiện để hợp tác trí tuệ, bình đẳng và tôn trọng lẫn nhau.",
+        "Cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 302,
+      "question": "Khoá họp lần thứ 27 của tổ chức UNESCO (1993) đã khẳng định vai trò của GD là:",
+      "options": [
+        "Phát triển tiềm năng của con người.",
+        "Điều kiện tiên quyết để thực hiện nhân quyền.",
+        "Điều kiện để hợp tác trí tuệ, bình đẳng và tôn trọng lẫn nhau.",
+        "Cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 303,
+      "question": "Những biện pháp nào sau đây góp phần tạo điều kiện phát triển giáo dục?",
+      "options": [
+        "Tăng cường đầu tư GD.",
+        "Từng bước xã hội hoá GD.",
+        "Từng bước dân chủ hoá GD.",
+        "Cả a, b và c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 304,
+      "question": "Mục đích GD là:",
+      "options": [
+        "Kiểu mẫu nhân cách con người mới cần GD đào tạo.",
+        "Các phẩm chất, các yêu cầu về mô hình của \"con người thời đại\", phản ánh tính quy định của xã hội.",
+        "Cả a, b."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 305,
+      "question": "Mô hình nhân cách con người mà mỗi thời đại cần GD đào tạo được phản ánh tập trung ở:",
+      "options": [
+        "Mục đích GD.",
+        "Mục tiêu GD.",
+        "Nội dung GD.",
+        "Phương pháp GD."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 306,
+      "question": "Chuẩn mực cụ thể của một cấp học, bậc học, ở một giai đoạn GD đào tạo là:",
+      "options": [
+        "Mục đích GD.",
+        "Mục tiêu GD.",
+        "Nội dung GD.",
+        "Phương pháp GD."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 307,
+      "question": "Biểu hiện của con người phát triển toàn diện là:",
+      "options": [
+        "Nhân cách được phát triển đầy đủ về các mặt cấu trúc xã hội, phong phú trong quan hệ và trong hoạt động xã hội.",
+        "Hình thành các nhu cầu, năng lực phong phú, cần thiết để sống trong xã hội.",
+        "Phát triển hài hoà giữa thể chất và tâm hồn.",
+        "Những khả năng và nét riêng của cá nhân được tạo điều kiện phát triển.",
+        "Cả a, b, c, d."
+      ],
+      "answer": 4
+    },
+    {
+      "id": 308,
+      "question": "Thời gian để hình thành và phát triển con người toàn diện phải là:",
+      "options": [
+        "Cả đời người.",
+        "Cả thế hệ.",
+        "Thế hệ này sang thế hệ khác.",
+        "Lâu dài và phát triển dần theo sự phát triển của xã hội."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 309,
+      "question": "Khi một giai cấp xác định hình mẫu người mà nhà trường cần đào tạo, tính giai cấp của giáo dục được biểu hiện trực tiếp qua thành tố nào?",
+      "options": [
+        "Mục đích GD.",
+        "Nội dung GD.",
+        "Phương pháp GD.",
+        "Hình thức tổ chức GD."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 310,
+      "question": "Đối tượng của GD là:",
+      "options": [
+        "Con người.",
+        "Quá trình GD.",
+        "Hoạt động GD.",
+        "Sản phẩm GD."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 311,
+      "question": "Mục đích GD do:",
+      "options": [
+        "Các nhà GD định ra.",
+        "Người được GD định ra.",
+        "Nhà trường định ra.",
+        "Yêu cầu khách quan của xã hội và yêu cầu phát triển cá nhân của người GD quy định."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 312,
+      "question": "Xét theo cơ cấu của hệ thống giáo dục quốc dân, mục tiêu giáo dục là gì?",
+      "options": [
+        "Sự cụ thể hoá mục đích GD vào trong các hoạt động GD.",
+        "Sự cụ thể hoá mục đích GD vào các cấp học, ngành học.",
+        "Sự cụ thể hoá mục đích GD vào nội dung, phương pháp GD.",
+        "Tất cả những điều nói trên đều không đúng."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 313,
+      "question": "Khi lựa chọn cách giáo dục học sinh, giáo viên phân biệt các giai đoạn phát triển của người học để làm gì?",
+      "options": [
+        "Đoán trước xu thế phát triển tâm lý con người.",
+        "Xác định mục tiêu, nội dung giáo dục phù hợp với từng độ tuổi.",
+        "Quy định tuổi đi học cho học sinh.",
+        "Cả a, b, c."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 314,
+      "question": "Đổi mới GD nước ta hiện nay là:",
+      "options": [
+        "Đổi mới cách hiểu về vị trí, vai trò của GD.",
+        "Đổi mới về mục tiêu, phương pháp, nội dung GD.",
+        "Đổi mới về công tác đào tạo giáo viên, cán bộ quản lý GD.",
+        "Cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 315,
+      "question": "Nhiệm vụ GD là:",
+      "options": [
+        "Chăm sóc, nuôi dạy thế hệ trẻ từ lọt lòng đến tuổi trưởng thành.",
+        "Thực hiện phổ cập GD, nâng cao dân trí.",
+        "Chuẩn bị nghề và đào tạo nghề cho thế hệ trẻ và những người lao động.",
+        "Cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 316,
+      "question": "Phải chăm sóc, nuôi dạy thế hệ trẻ từ lọt lòng đến tuổi trưởng thành vì:",
+      "options": [
+        "Lứa tuổi ấu thơ đang chứa đựng những mầm mống của tính cách con người tương lai.",
+        "Lứa tuổi ấu thơ đang chứa đựng những năng khiếu của con người tương lai.",
+        "Lứa tuổi ấu thơ đang chứa đựng những tiềm lực phát triển về trí tuệ và tình cảm của con người tương lai.",
+        "Sự hình thành nhân cách diễn ra liên tục và cần được chăm sóc, giáo dục phù hợp ở từng giai đoạn."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 317,
+      "question": "Con đường GD là:",
+      "options": [
+        "Những hình thức tổ chức GD.",
+        "Việc phân công người phụ trách từng hoạt động giáo dục.",
+        "Cách tổ chức hoạt động, giao tiếp để giáo dục người học."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 318,
+      "question": "Việc chăm sóc, nuôi dạy thế hệ trẻ từ lọt lòng đến tuổi trưởng thành được thể hiện cụ thể ở những mặt nào?",
+      "options": [
+        "Phải quan tâm đến những học sinh có năng khiếu đặc biệt.",
+        "Phải quan tâm đến những học sinh có khuyết tật hay trí tuệ chậm phát triển.",
+        "Tạo điều kiện để người học tiếp tục học tập hoặc chuẩn bị nghề phù hợp với khả năng và nguyện vọng.",
+        "Cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 319,
+      "question": "Xét yêu cầu phát triển kinh tế – xã hội của đất nước, vì sao phải thực hiện phổ cập giáo dục và nâng cao dân trí?",
+      "options": [
+        "Nhu cầu phát triển của nhân dân cao.",
+        "Nhân dân ta vốn có truyền thống hiếu học.",
+        "Do yêu cầu của công cuộc xây dựng đất nước.",
+        "Cả a, b, c."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 320,
+      "question": "Nội dung GD gồm những mặt nào?",
+      "options": [
+        "GD trí tuệ.",
+        "GD thẩm mỹ.",
+        "GD thể chất.",
+        "GD đạo đức.",
+        "GD lao động.",
+        "Cả a, b, c, d, e."
+      ],
+      "answer": 5
+    },
+    {
+      "id": 321,
+      "question": "Dạy học là hoạt động đặc trưng của nhà trường, là con đường cơ bản nhất để thực hiện các nhiệm vụ và nội dung GD trong nhà trường vì:",
+      "options": [
+        "Dạy học tổ chức cho người học lĩnh hội có hệ thống tri thức, kĩ năng và kĩ xảo.",
+        "Dạy học góp phần phát triển năng lực tư duy qua hoạt động học tập có tổ chức.",
+        "Dạy học góp phần hình thành thế giới quan và phẩm chất của người học.",
+        "Cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 322,
+      "question": "Trong nhà trường, hoạt động GD có vai trò quan trọng trong việc hình thành và phát triển nhân cách người học vì:",
+      "options": [
+        "Hoạt động GD là hoạt động có tổ chức, có kế hoạch, có chương trình, có nội dung, phương tiện, phương pháp.",
+        "Người học lĩnh hội các giá trị xã hội qua giao tiếp với người khác.",
+        "Người học rèn luyện và điều chỉnh hành vi khi tham gia các hoạt động của nhà trường.",
+        "Cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 323,
+      "question": "Trong nhà trường hiện đại, hoạt động nghiên cứu khoa học của sinh viên là một con đường quan trọng để thực hiện các nhiệm vụ và nội dung GD vì:",
+      "options": [
+        "Hoạt động nghiên cứu của người học có tác dụng phát huy tính tích cực, nâng cao tính độc lập, sáng tạo của người học.",
+        "Hoạt động nghiên cứu khoa học có tác dụng hình thành kỹ năng, thói quen tự học, tự nghiên cứu để không ngừng nâng cao trình độ bản thân.",
+        "Hoạt động nghiên cứu khoa học có tác dụng chuẩn bị cho người học thích ứng với yêu cầu thường xuyên đổi mới của tri thức, của thực tiễn đời sống xã hội.",
+        "Cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 324,
+      "question": "Chiến lược phát triển GD có liên quan trực tiếp đến:",
+      "options": [
+        "Chiến lược con người.",
+        "Chiến lược phát triển văn hoá.",
+        "Chiến lược phát triển kinh tế - xã hội.",
+        "Chiến lược phát triển khoa học – kỹ thuật."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 325,
+      "question": "Tự GD là một trong những con đường quan trọng để thực hiện nhiệm vụ và nội dung GD vì:",
+      "options": [
+        "Nhờ tự GD mà người học sinh tích cực, tự giác học tập, rèn luyện theo yêu cầu GD của nhà trường, của tập thể và nỗ lực phấn đấu vượt qua mọi trở ngại.",
+        "Nhờ tự GD mà người học biến những yêu cầu khách quan của xã hội thành yêu cầu chủ quan.",
+        "Nhờ tự GD mà người học trở thành chủ thể tích cực, tự giác của quá trình GD.",
+        "Cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 326,
+      "question": "Hoạt động tập thể là một trong những con đường quan trọng để thực hiện nhiệm vụ và nội dung GD trong nhà trường hiện đại, vì:",
+      "options": [
+        "Hoạt động tập thể là môi trường quan trọng để hình thành và phát triển nhân cách người học.",
+        "Hoạt động tập thể là phương tiện để hình thành và phát triển nhân cách người học.",
+        "Hoạt động tập thể có tác dụng rèn luyện cho học sinh có ý thức và thói quen sống và làm việc có tổ chức, có kỷ luật, biết đoàn kết, tương trợ, quan tâm lẫn nhau.",
+        "Cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 327,
+      "question": "Các cấp học, trình độ đào tạo của hệ thống giáo dục quốc dân Việt Nam được tổ chức trong những lĩnh vực giáo dục nào?",
+      "options": [
+        "Ngành GD mầm non.",
+        "Ngành GD phổ thông.",
+        "Giáo dục nghề nghiệp.",
+        "Ngành GD đại học.",
+        "Cả a, b, c, d."
+      ],
+      "answer": 4
+    },
+    {
+      "id": 328,
+      "question": "Những mục tiêu nào dưới đây thuộc mục tiêu của giáo dục đại học?",
+      "options": [
+        "Đào tạo nhân lực trình độ cao.",
+        "Bồi dưỡng nhân tài.",
+        "Nâng cao dân trí.",
+        "Cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 329,
+      "question": "Công nghệ GD có tác dụng:",
+      "options": [
+        "Nâng cao năng suất của GD.",
+        "Tạo cho GD những nền tảng khoa học mới.",
+        "Cho phép cá thể hoá GD.",
+        "Tăng cường sự bình đẳng trước GD.",
+        "Cả a, b, c, d."
+      ],
+      "answer": 4
+    },
+    {
+      "id": 330,
+      "question": "Khi đánh giá kết quả dạy học, căn cứ nào xác định mức người học cần đạt?",
+      "options": [
+        "Cần dựa vào mục tiêu đào tạo.",
+        "Cần dựa vào sự đánh giá định lượng và định tính kết quả đào tạo.",
+        "Cần dựa vào sự đánh giá đúng đắn và diễn biến của quá trình giảng dạy, đào tạo để điều chỉnh kịp thời.",
+        "Cả a, b, c."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 331,
+      "question": "Mục đích giáo dục là gì?",
+      "options": [
+        "Mô hình nhân cách cần hình thành cho học sinh",
+        "Phương pháp giảng dạy hiệu quả nhất",
+        "Nội dung các môn học cụ thể",
+        "Quy định của nhà trường về kỷ luật"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 332,
+      "question": "Mục tiêu giáo dục ở mỗi quốc gia hoặc cấp học có thể:",
+      "options": [
+        "Luôn giống nhau bất kể thời kỳ",
+        "Thay đổi theo yêu cầu phát triển xã hội",
+        "Được xác định bởi học sinh",
+        "Không thay đổi theo thời gian"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 333,
+      "question": "Hoạt động giáo dục học sinh có đặc điểm gì?",
+      "options": [
+        "Mang tính đơn lẻ và ngắn hạn",
+        "Phức hợp, lâu dài và liên tục",
+        "Chỉ diễn ra trong giờ học chính khóa",
+        "Không có tính mục đích"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 334,
+      "question": "Mối quan hệ giữa các hoạt động giáo dục bộ phận là:",
+      "options": [
+        "Độc lập hoàn toàn và không liên quan",
+        "Mối quan hệ mật thiết, hỗ trợ nhau nhưng không đồng nhất mà có tính độc lập tương đối.",
+        "Xung đột về mục tiêu và phương pháp",
+        "Chỉ tồn tại trong môi trường ngoài nhà trường"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 335,
+      "question": "Nguyên tắc giáo dục được xây dựng dựa trên:",
+      "options": [
+        "Quy luật phát triển con người và thực tiễn giáo dục",
+        "Quy định của cơ quan quản lý giáo dục",
+        "Ý kiến của phụ huynh học sinh",
+        "Các mô hình giáo dục truyền thống"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 336,
+      "question": "Nguyên tắc giáo dục có vai trò gì trong hoạt động giáo dục?",
+      "options": [
+        "Định hướng lựa chọn nội dung và phương thức tổ chức giáo dục",
+        "Bắt buộc học sinh thực hiện nội quy nhà trường",
+        "Đưa ra tiêu chí chấm điểm trong học tập",
+        "Hướng dẫn giáo viên xây dựng giáo án"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 337,
+      "question": "Hoạt động giáo dục bộ phận bao gồm:",
+      "options": [
+        "Hoạt động dạy học, hoạt động giáo dục, trải nghiệm trong nhà trường và hoạt động tự giáo dục của học sinh.",
+        "Chỉ hoạt động trải nghiệm và hướng nghiệp",
+        "Các môn học lý thuyết và ngoại khóa",
+        "Công tác giảng dạy của giáo viên"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 338,
+      "question": "Hoạt động dạy học góp phần phát triển:",
+      "options": [
+        "Hệ thống giá trị và chuẩn mực xã hội",
+        "Năng lực chuyên môn đặc thù trong các môn học và những phẩm chất và năng lực chung của nhân cách",
+        "Kỹ năng sống và năng lực tâm lý – xã hội",
+        "Hoạt động ngoài giờ học"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 339,
+      "question": "Hoạt động trải nghiệm và hướng nghiệp tập trung vào:",
+      "options": [
+        "Rèn luyện kỹ năng tự học cho học sinh",
+        "Phát triển hệ thống tri thức khoa học",
+        "Hướng dẫn học sinh lĩnh hội hệ thống giá trị, chuẩn mực xã hội.",
+        "Đào tạo chuyên môn đặc thù cho học sinh"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 340,
+      "question": "Trong thực tiễn, nguyên tắc giáo dục được đúc kết từ:",
+      "options": [
+        "Quy định của bộ giáo dục và đào tạo",
+        "Những kinh nghiệm giáo dục tiên tiến đã được chứng minh",
+        "Các báo cáo khoa học về giáo dục",
+        "Các hoạt động ngoại khóa của học sinh"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 341,
+      "question": "Hoạt động giáo dục gắn với thực tiễn đời sống nhằm mục đích:",
+      "options": [
+        "Đào tạo học sinh thành chuyên gia trong các lĩnh vực học thuật",
+        "Giáo dục học sinh trở thành công dân và người lao động thích ứng với thực tiễn xã hội",
+        "Giúp học sinh đạt điểm cao trong các kỳ thi quốc gia",
+        "Đào tạo học sinh trở thành nhà lãnh đạo xã hội"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 342,
+      "question": "Xét nguyên tắc gắn giáo dục với thực tiễn đời sống, hiệu quả giáo dục thể hiện trực tiếp ở yếu tố nào?",
+      "options": [
+        "Môi trường học tập hiện đại",
+        "Cách tổ chức lớp học của giáo viên",
+        "Khả năng vận dụng kiến thức và kỹ năng của học sinh vào thực tiễn",
+        "Việc sử dụng công nghệ trong dạy học"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 343,
+      "question": "Thực tiễn xã hội đóng vai trò gì trong giáo dục?",
+      "options": [
+        "Chỉ là một nguồn tham khảo cho giáo trình",
+        "Là môi trường và phương tiện góp phần hình thành nhân cách học sinh",
+        "Không ảnh hưởng đến nội dung bài giảng",
+        "Giới hạn khả năng sáng tạo của học sinh"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 344,
+      "question": "Tôn trọng nhân cách học sinh thể hiện qua:",
+      "options": [
+        "Bỏ qua những thói hư, tật xấu của học sinh",
+        "Không xúc phạm thân thể, nhân phẩm của học sinh",
+        "Áp dụng yêu cầu nghiêm ngặt mà không cần giải thích",
+        "Chỉ đánh giá học sinh qua kết quả học tập"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 345,
+      "question": "Yêu cầu hợp lý trong giáo dục là:",
+      "options": [
+        "Những yêu cầu vượt xa khả năng của học sinh để tạo thử thách",
+        "Những yêu cầu đáp ứng mục tiêu giáo dục và phù hợp sức học sinh",
+        "Những yêu cầu ngẫu nhiên và không nhất quán",
+        "Những yêu cầu mang tính thách đố nhưng không khả thi"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 346,
+      "question": "Đề ra yêu cầu cao đối với học sinh cần đảm bảo:",
+      "options": [
+        "Thái độ chân thành, tin tưởng, thiện chí",
+        "Sự áp đặt từ giáo viên lên học sinh",
+        "Tập trung vào điểm số và thành tích",
+        "Hoàn toàn dựa vào tiêu chuẩn xã hội"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 347,
+      "question": "Phương pháp thuyết trình – giảng giải giúp học sinh:",
+      "options": [
+        "Tiếp nhận tri thức và chuẩn mực xã hội một cách hệ thống",
+        "Học cách vận động trong các hoạt động thể chất",
+        "Thực hiện công việc một cách thụ động",
+        "Ghi nhớ tri thức mà không cần hiểu rõ ý nghĩa"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 348,
+      "question": "Mục đích của phương pháp đàm thoại trong giáo dục là:",
+      "options": [
+        "Truyền đạt tri thức mà không cần sự tham gia của học sinh",
+        "Lôi cuốn học sinh vào nội dung giáo dục gắn với thực tiễn",
+        "Kiểm tra kiến thức của học sinh thông qua câu hỏi khép kín",
+        "Tăng cường khả năng nghe thụ động của học sinh"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 349,
+      "question": "Mục tiêu chính của phương pháp thi đua trong giáo dục là gì?",
+      "options": [
+        "Xây dựng tính kỷ luật chặt chẽ.",
+        "Kích thích khuynh hướng tự khẳng định, phát huy tính tích cực, sáng tạo của học sinh.",
+        "Đánh giá kết quả học tập thông qua các bài kiểm tra.",
+        "Giúp học sinh hình thành các kỹ năng thực hành."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 350,
+      "question": "Giáo viên chủ nhiệm cần nắm vững điều gì để giáo dục học sinh hiệu quả?",
+      "options": [
+        "Đặc điểm chung của trường học.",
+        "Đặc điểm chung của lớp học và từng học sinh.",
+        "Mục tiêu của nhà trường.",
+        "Nội dung học tập của từng môn học."
+      ],
+      "answer": 1
+    }
+  ]
+}
