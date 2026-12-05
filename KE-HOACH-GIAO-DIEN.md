@@ -25,3 +25,7 @@ PREP được đánh giá 4,7/5 từ khoảng 6.600 lượt trên App Store Vi�
 
 - [PREP trên App Store Việt Nam](https://apps.apple.com/vn/app/id1513736434)
 - [Trải nghiệm học và luyện thi trên PREP](https://prepedu.com/vi/toeic?level=42&sub_cat=37&target=40)
+
+## Lịch sử ôn chương
+
+Mỗi lượt đã nộp xuất hiện trong mục **Lịch sử & đáp án chi tiết**. Khi phát hành phiên bản chương, lưu bộ câu hỏi tại `chapters/history/NN-vR.json`, với `NN` là số chương hai chữ số và `R` là số phiên bản. Lịch sử mở đúng phiên bản đã làm để đối chiếu đáp án và lời giải.

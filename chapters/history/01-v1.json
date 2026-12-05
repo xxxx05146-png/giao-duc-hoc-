@@ -1,0 +1,3032 @@
+{
+  "schema_version": "gdh.chapter.v1",
+  "chapter_id": 1,
+  "chapter_title": "Nhập môn nghề giáo",
+  "mode": "A",
+  "revision": 1,
+  "book_sha256": "5b810803012dc85acce320091e79d2089631d4c837ac801f253f0329ae449f5d",
+  "coverage": [
+    {
+      "section": "1.1. Hoạt động sư phạm của giáo viên",
+      "objective": "Phân biệt nghĩa thông thường và nghĩa khoa học của sư phạm.",
+      "question_ids": [
+        "gdh-c01-q21"
+      ]
+    },
+    {
+      "section": "1.1.1. Vai trò, chức năng của giáo viên",
+      "objective": "Giải thích chức năng dạy học, giáo dục và vai trò của giáo viên đối với xã hội, nhà trường, người học.",
+      "question_ids": [
+        "gdh-c01-q01",
+        "gdh-c01-q02",
+        "gdh-c01-q03",
+        "gdh-c01-q04",
+        "gdh-c01-q22",
+        "gdh-c01-q23",
+        "gdh-c01-q30"
+      ]
+    },
+    {
+      "section": "1.1.2. Nhiệm vụ, quyền hạn của giáo viên",
+      "objective": "Phân biệt nhiệm vụ, quyền và các điều kiện thực hiện theo những văn bản được trích trong sách.",
+      "question_ids": [
+        "gdh-c01-q24",
+        "gdh-c01-q25",
+        "gdh-c01-q26",
+        "gdh-c01-q27"
+      ]
+    },
+    {
+      "section": "1.1.3. Đặc điểm hoạt động sư phạm của giáo viên",
+      "objective": "Phân biệt mục đích, đối tượng, công cụ, sản phẩm, môi trường và điều kiện. Giải thích tính khoa học, nghệ thuật của lao động sư phạm.",
+      "question_ids": [
+        "gdh-c01-q05",
+        "gdh-c01-q06",
+        "gdh-c01-q07",
+        "gdh-c01-q08",
+        "gdh-c01-q09",
+        "gdh-c01-q10",
+        "gdh-c01-q29",
+        "gdh-c01-q30",
+        "gdh-c01-q31",
+        "gdh-c01-q32",
+        "gdh-c01-q33",
+        "gdh-c01-q34",
+        "gdh-c01-q47"
+      ]
+    },
+    {
+      "section": "1.2.1. Yêu cầu đối với nhân cách người giáo viên phổ thông",
+      "objective": "Phân biệt phẩm chất với năng lực và nhận diện năm nhóm năng lực qua hành động nghề nghiệp.",
+      "question_ids": [
+        "gdh-c01-q11",
+        "gdh-c01-q12",
+        "gdh-c01-q13",
+        "gdh-c01-q14",
+        "gdh-c01-q35",
+        "gdh-c01-q36",
+        "gdh-c01-q37",
+        "gdh-c01-q38",
+        "gdh-c01-q43",
+        "gdh-c01-q49"
+      ]
+    },
+    {
+      "section": "1.2.2. Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông",
+      "objective": "Phân biệt chuẩn đào tạo và chuẩn nghề nghiệp. Áp dụng năm tiêu chuẩn trong khung giáo trình viện dẫn.",
+      "question_ids": [
+        "gdh-c01-q28",
+        "gdh-c01-q39",
+        "gdh-c01-q40",
+        "gdh-c01-q41",
+        "gdh-c01-q42"
+      ]
+    },
+    {
+      "section": "1.2.3. Phát triển nghề nghiệp giáo viên phổ thông",
+      "objective": "Nhận diện yêu cầu, năm hình thức phát triển nghề nghiệp và vận dụng để lập kế hoạch rèn luyện cá nhân.",
+      "question_ids": [
+        "gdh-c01-q15",
+        "gdh-c01-q16",
+        "gdh-c01-q17",
+        "gdh-c01-q18",
+        "gdh-c01-q19",
+        "gdh-c01-q20",
+        "gdh-c01-q43",
+        "gdh-c01-q44",
+        "gdh-c01-q45",
+        "gdh-c01-q46",
+        "gdh-c01-q48",
+        "gdh-c01-q50"
+      ]
+    }
+  ],
+  "review_objectives": [
+    {
+      "start_line": 89,
+      "objective": "1. Người giáo viên phổ thông có vai trò, chức năng, nhiệm vụ, quyền hạn như thế nào?",
+      "question_ids": [
+        "gdh-c01-q01",
+        "gdh-c01-q02",
+        "gdh-c01-q03",
+        "gdh-c01-q04",
+        "gdh-c01-q22",
+        "gdh-c01-q23",
+        "gdh-c01-q24",
+        "gdh-c01-q25",
+        "gdh-c01-q26",
+        "gdh-c01-q27"
+      ]
+    },
+    {
+      "start_line": 90,
+      "objective": "2. Giải thích quan điểm: Hoạt động sư phạm của giáo viên là dạng hoạt động đặc biệt, vừa mang tính khoa học, vừa mang tính nghệ thuật.",
+      "question_ids": [
+        "gdh-c01-q05",
+        "gdh-c01-q06",
+        "gdh-c01-q07",
+        "gdh-c01-q08",
+        "gdh-c01-q09",
+        "gdh-c01-q10",
+        "gdh-c01-q29",
+        "gdh-c01-q30",
+        "gdh-c01-q31",
+        "gdh-c01-q32",
+        "gdh-c01-q33",
+        "gdh-c01-q34",
+        "gdh-c01-q47"
+      ]
+    },
+    {
+      "start_line": 91,
+      "objective": "3. Sơ đồ hóa và mô tả mô hình nhân cách của người giáo viên phổ thông hiện nay.",
+      "question_ids": [
+        "gdh-c01-q11",
+        "gdh-c01-q12",
+        "gdh-c01-q13",
+        "gdh-c01-q14",
+        "gdh-c01-q28",
+        "gdh-c01-q35",
+        "gdh-c01-q36",
+        "gdh-c01-q37",
+        "gdh-c01-q38",
+        "gdh-c01-q39",
+        "gdh-c01-q40",
+        "gdh-c01-q41",
+        "gdh-c01-q42",
+        "gdh-c01-q49"
+      ]
+    },
+    {
+      "start_line": 92,
+      "objective": "4. Người giáo viên phổ thông cần phát triển nghề nghiệp bằng những cách thức như thế nào?",
+      "question_ids": [
+        "gdh-c01-q15",
+        "gdh-c01-q16",
+        "gdh-c01-q17",
+        "gdh-c01-q18",
+        "gdh-c01-q19",
+        "gdh-c01-q20",
+        "gdh-c01-q44",
+        "gdh-c01-q45",
+        "gdh-c01-q46",
+        "gdh-c01-q48"
+      ]
+    },
+    {
+      "start_line": 93,
+      "objective": "5. Xây dựng kế hoạch học tập, rèn luyện của cá nhân trong quá trình đào tạo để trở thành người giáo viên phổ thông Việt Nam.",
+      "question_ids": [
+        "gdh-c01-q43",
+        "gdh-c01-q50"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "gdh-c01-q01",
+      "number": 1,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "1.1.1. Vai trò, chức năng của giáo viên",
+          "start_line": 13,
+          "end_line": 13,
+          "quote": "Việc hình thành và phát triển nhân cách cho thế hệ đang lớn lên là trách nhiệm của toàn xã hội, của gia đình và nhà trường, trong đó, đội ngũ giáo viên có trách nhiệm to lớn nhất vì họ là những người chuyên trách công việc giáo dục."
+        }
+      ],
+      "learning_objective": "Nhận diện căn cứ của trách nhiệm nghề nghiệp",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Nhận diện căn cứ của trách nhiệm nghề nghiệp. Nhận diện một cụm từ trong ngữ cảnh của đoạn trích."
+      },
+      "stem": "Việc hình thành và phát triển nhân cách cho thế hệ đang lớn lên là trách nhiệm của toàn xã hội, của gia đình và nhà trường, trong đó, đội ngũ giáo viên có trách nhiệm to lớn nhất vì họ là những người {{b1}} công việc giáo dục.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-c11f0166",
+              "text": "giám sát"
+            },
+            {
+              "id": "b1-cfe01a99",
+              "text": "phối hợp"
+            },
+            {
+              "id": "b1-6505a5a1",
+              "text": "chuyên trách"
+            },
+            {
+              "id": "b1-18d8c69a",
+              "text": "khởi xướng"
+            }
+          ],
+          "correct_option_id": "b1-6505a5a1"
+        }
+      ],
+      "explanation": {
+        "correct": "Gia đình, nhà trường và xã hội cùng tham gia. Giáo viên gánh trách nhiệm đặc biệt vì được giao chuyên trách giáo dục.",
+        "distractors": {
+          "b1-18d8c69a": "Khởi xướng chỉ nói ai bắt đầu.",
+          "b1-cfe01a99": "Các lực lượng khác cũng phối hợp giáo dục.",
+          "b1-c11f0166": "Giáo viên trực tiếp thực hiện công việc."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q02",
+      "number": 2,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "1.1.1. Vai trò, chức năng của giáo viên",
+          "start_line": 13,
+          "end_line": 13,
+          "quote": "Nền văn hóa của nhân loại và dân tộc chỉ được bảo tồn và phát triển thông qua sự lĩnh hội và sáng tạo của thế hệ trẻ."
+        }
+      ],
+      "learning_objective": "Nhận ra hai mặt của việc tiếp nối văn hóa",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Nhận ra hai mặt của việc tiếp nối văn hóa. Nhận diện một cụm từ trong ngữ cảnh của đoạn trích."
+      },
+      "stem": "Nền văn hóa của nhân loại và dân tộc chỉ được bảo tồn và phát triển thông qua sự {{b1}} của thế hệ trẻ.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-273415a4",
+              "text": "truyền đạt và kiểm tra"
+            },
+            {
+              "id": "b1-478b148c",
+              "text": "ghi nhớ và tái hiện"
+            },
+            {
+              "id": "b1-53d85d25",
+              "text": "chọn lọc và lưu trữ"
+            },
+            {
+              "id": "b1-ece26a88",
+              "text": "lĩnh hội và sáng tạo"
+            }
+          ],
+          "correct_option_id": "b1-ece26a88"
+        }
+      ],
+      "explanation": {
+        "correct": "Thế hệ sau tiếp thu di sản và tạo ra giá trị mới. Hai hoạt động này gắn việc bảo tồn với phát triển.",
+        "distractors": {
+          "b1-273415a4": "Đây chủ yếu là hoạt động của người dạy.",
+          "b1-478b148c": "Hai thao tác này nghiêng về giữ lại cái đã có.",
+          "b1-53d85d25": "Lưu trữ di sản chưa thể hiện phần đóng góp mới."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q03",
+      "number": 3,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "1.1.1. Vai trò, chức năng của giáo viên",
+          "start_line": 14,
+          "end_line": 14,
+          "quote": "Báo cáo của Ủy ban quốc tế về giáo dục thế kỉ XXI đã khẳng định vai trò quyết định của người giáo viên trong việc chuẩn bị cho thế hệ trẻ có trách nhiệm xây dựng tương lai của nhân loại theo hướng toàn cầu hóa, đoàn kết, hiểu biết, tôn trọng lẫn nhau, sống trong hoà bình, bao dung."
+        }
+      ],
+      "learning_objective": "Nhận diện trách nhiệm của nghề giáo đối với tương lai chung",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Nhận diện trách nhiệm của nghề giáo đối với tương lai chung. Nhận diện một cụm từ trong ngữ cảnh của đoạn trích."
+      },
+      "stem": "Báo cáo của Ủy ban quốc tế về giáo dục thế kỉ XXI đã khẳng định vai trò quyết định của người giáo viên trong việc chuẩn bị cho thế hệ trẻ có trách nhiệm xây dựng tương lai của nhân loại theo hướng {{b1}}, đoàn kết, hiểu biết, tôn trọng lẫn nhau, sống trong hoà bình, bao dung.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-9b2c6a58",
+              "text": "công nghiệp hóa"
+            },
+            {
+              "id": "b1-57b26e34",
+              "text": "toàn cầu hóa"
+            },
+            {
+              "id": "b1-fdd5f9e0",
+              "text": "đô thị hóa"
+            },
+            {
+              "id": "b1-8380fc61",
+              "text": "chuyên môn hóa"
+            }
+          ],
+          "correct_option_id": "b1-57b26e34"
+        }
+      ],
+      "explanation": {
+        "correct": "Báo cáo gắn vai trò của giáo viên với việc chuẩn bị cho thế hệ trẻ sống cùng người khác và chịu trách nhiệm về tương lai chung.",
+        "distractors": {
+          "b1-9b2c6a58": "Công nghiệp hóa nói đến chuyển đổi nền sản xuất.",
+          "b1-8380fc61": "Đây là sự phân chia và đào sâu lĩnh vực công việc.",
+          "b1-fdd5f9e0": "Đô thị hóa nói về sự phát triển đô thị."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q04",
+      "number": 4,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "1.1.1. Vai trò, chức năng của giáo viên",
+          "start_line": 18,
+          "end_line": 18,
+          "quote": "Như vậy, trong xã hội hiện đại, thông qua chức năng dạy học và giáo dục, đội ngũ giáo viên có vai trò vô cùng quan trọng."
+        }
+      ],
+      "learning_objective": "Xác định cặp chức năng của đội ngũ giáo viên",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Xác định cặp chức năng của đội ngũ giáo viên. Nhận diện một cụm từ trong ngữ cảnh của đoạn trích."
+      },
+      "stem": "Như vậy, trong xã hội hiện đại, thông qua chức năng {{b1}}, đội ngũ giáo viên có vai trò vô cùng quan trọng.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-c1488881",
+              "text": "giáo dục và tư vấn"
+            },
+            {
+              "id": "b1-9c9d7c3a",
+              "text": "dạy học và giáo dục"
+            },
+            {
+              "id": "b1-c10e3a62",
+              "text": "tổ chức và hướng dẫn"
+            },
+            {
+              "id": "b1-7ba05b8d",
+              "text": "dạy học và đánh giá"
+            }
+          ],
+          "correct_option_id": "b1-9c9d7c3a"
+        }
+      ],
+      "explanation": {
+        "correct": "Dạy học và giáo dục là hai chức năng được chương dùng để giải thích vai trò xã hội của nghề giáo.",
+        "distractors": {
+          "b1-7ba05b8d": "Đánh giá là một khâu trong công việc của giáo viên.",
+          "b1-c1488881": "Tư vấn là một nhiệm vụ cụ thể.",
+          "b1-c10e3a62": "Đây là hai cách giáo viên thực hiện vai trò của mình."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q05",
+      "number": 5,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "1.1.3. Đặc điểm hoạt động sư phạm của giáo viên",
+          "start_line": 30,
+          "end_line": 30,
+          "quote": "Mục đích của hoạt động sư phạm là hình thành và phát triển toàn diện nhân cách cho người học, chuẩn bị cho họ các năng lực và phẩm chất cần thiết theo yêu cầu của xã hội, phù hợp với trình độ phát triển và tiến bộ xã hội."
+        }
+      ],
+      "learning_objective": "Nhận diện đích hướng tới của lao động sư phạm",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Nhận diện đích hướng tới của lao động sư phạm. Nhận diện một cụm từ trong ngữ cảnh của đoạn trích."
+      },
+      "stem": "Mục đích của hoạt động sư phạm là hình thành và phát triển {{b1}} cho người học, chuẩn bị cho họ các năng lực và phẩm chất cần thiết theo yêu cầu của xã hội, phù hợp với trình độ phát triển và tiến bộ xã hội.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-22d10462",
+              "text": "kĩ năng nghề nghiệp"
+            },
+            {
+              "id": "b1-b674b72e",
+              "text": "hệ thống tri thức"
+            },
+            {
+              "id": "b1-b316c46d",
+              "text": "toàn diện nhân cách"
+            },
+            {
+              "id": "b1-ee10cf2c",
+              "text": "năng lực học tập"
+            }
+          ],
+          "correct_option_id": "b1-b316c46d"
+        }
+      ],
+      "explanation": {
+        "correct": "Mục đích bao quát sự phát triển nhân cách. Các yêu cầu về năng lực và phẩm chất cụ thể hóa mục đích ấy.",
+        "distractors": {
+          "b1-ee10cf2c": "Năng lực học tập là một mặt.",
+          "b1-b674b72e": "Tri thức là một thành phần của quá trình đào tạo.",
+          "b1-22d10462": "Kĩ năng nghề nghiệp thu hẹp mục đích giáo dục."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q06",
+      "number": 6,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "1.1.3. Đặc điểm hoạt động sư phạm của giáo viên",
+          "start_line": 31,
+          "end_line": 31,
+          "quote": "Mục đích của hoạt động sư phạm quy định phương hướng, tổ chức, đánh giá... và những mối quan hệ trong giáo dục. Mục đích đó luôn vận động và biến đổi theo các giai đoạn phát triển của xã hội."
+        }
+      ],
+      "learning_objective": "Nhớ căn cứ xã hội của sự thay đổi mục đích",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Nhớ căn cứ xã hội của sự thay đổi mục đích. Nhận diện một cụm từ trong ngữ cảnh của đoạn trích."
+      },
+      "stem": "Mục đích của hoạt động sư phạm quy định phương hướng, tổ chức, đánh giá... và những mối quan hệ trong giáo dục. Mục đích đó luôn vận động và biến đổi theo {{b1}} của xã hội.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-796d8ced",
+              "text": "các mô hình quản lí"
+            },
+            {
+              "id": "b1-68abb72f",
+              "text": "những chu kì sản xuất"
+            },
+            {
+              "id": "b1-39c47d0a",
+              "text": "những hình thức tổ chức"
+            },
+            {
+              "id": "b1-b558591a",
+              "text": "các giai đoạn phát triển"
+            }
+          ],
+          "correct_option_id": "b1-b558591a"
+        }
+      ],
+      "explanation": {
+        "correct": "Đoạn này giải thích sự thay đổi mục đích giáo dục trong lịch sử bằng sự phát triển của xã hội.",
+        "distractors": {
+          "b1-796d8ced": "Mô hình quản lí là một khía cạnh hẹp hơn.",
+          "b1-39c47d0a": "Hình thức tổ chức không phải đơn vị thời gian lịch sử.",
+          "b1-68abb72f": "Chu kì sản xuất thu hẹp căn cứ vào kinh tế."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q07",
+      "number": 7,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "1.1.3. Đặc điểm hoạt động sư phạm của giáo viên",
+          "start_line": 34,
+          "end_line": 34,
+          "quote": "Người học – đối tượng của hoạt động sư phạm – là một chủ thể năng động, sáng tạo, là một thực thể xã hội có ý thức... cho nên mọi tác động sư phạm chỉ có hiệu quả khi phát huy được tính tích cực, chủ động, sáng tạo của người học, khi có sự thống nhất giữa giáo dục và tự giáo dục, tự hoàn thiện."
+        }
+      ],
+      "learning_objective": "Nối vai trò chủ thể với điều kiện để tác động sư phạm có hiệu quả",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nối vai trò chủ thể với điều kiện để tác động sư phạm có hiệu quả. Phải khôi phục đúng hai cụm từ và đúng thứ tự."
+      },
+      "stem": "Người học – đối tượng của hoạt động sư phạm – là {{b1}}, là một thực thể xã hội có ý thức... cho nên mọi tác động sư phạm chỉ có hiệu quả khi phát huy được tính tích cực, chủ động, sáng tạo của người học, khi có sự thống nhất giữa giáo dục và {{b2}}, tự hoàn thiện.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-44298cf0",
+              "text": "một thành viên của tập thể"
+            },
+            {
+              "id": "b1-b1674e04",
+              "text": "một cá nhân cần được hướng dẫn"
+            },
+            {
+              "id": "b1-3f240263",
+              "text": "một chủ thể năng động, sáng tạo"
+            },
+            {
+              "id": "b1-aeb0392a",
+              "text": "một đối tượng đang trưởng thành"
+            }
+          ],
+          "correct_option_id": "b1-3f240263"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-6213252c",
+              "text": "phối hợp giáo dục"
+            },
+            {
+              "id": "b2-1d24dbaf",
+              "text": "quản lí giáo dục"
+            },
+            {
+              "id": "b2-fb0ca474",
+              "text": "tự giáo dục"
+            },
+            {
+              "id": "b2-f531cc77",
+              "text": "đánh giá giáo dục"
+            }
+          ],
+          "correct_option_id": "b2-fb0ca474"
+        }
+      ],
+      "explanation": {
+        "correct": "Người học có ý thức và chủ động. Tác động từ bên ngoài có hiệu quả khi đi cùng hoạt động tự giáo dục của chính người học.",
+        "distractors": {
+          "b1-44298cf0": "Tư cách thành viên chưa nêu vai trò chủ thể.",
+          "b1-aeb0392a": "Đây là đặc điểm phát triển, thiếu tính chủ động.",
+          "b1-b1674e04": "Nhu cầu hướng dẫn chưa diễn tả sức hoạt động của người học.",
+          "b2-1d24dbaf": "Quản lí thuộc khâu tổ chức, điều hành.",
+          "b2-f531cc77": "Đánh giá thu thập thông tin về kết quả.",
+          "b2-6213252c": "Phối hợp nhấn vào quan hệ giữa các lực lượng."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q08",
+      "number": 8,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "1.1.3. Đặc điểm hoạt động sư phạm của giáo viên",
+          "start_line": 36,
+          "end_line": 36,
+          "quote": "Nhân cách của giáo viên là một loại công cụ của hoạt động sư phạm – loại công cụ quan trọng nhất, chủ yếu nhất."
+        }
+      ],
+      "learning_objective": "Phân biệt vị trí các công cụ sư phạm",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Phân biệt vị trí các công cụ sư phạm. Nhận diện một cụm từ trong ngữ cảnh của đoạn trích."
+      },
+      "stem": "{{b1}} là một loại công cụ của hoạt động sư phạm – loại công cụ quan trọng nhất, chủ yếu nhất.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-d6c2ac34",
+              "text": "Hệ thống tri thức"
+            },
+            {
+              "id": "b1-0ca252c7",
+              "text": "Nhân cách của giáo viên"
+            },
+            {
+              "id": "b1-7648a7ed",
+              "text": "Phương tiện dạy học"
+            },
+            {
+              "id": "b1-48a53d8f",
+              "text": "Hoạt động giao lưu"
+            }
+          ],
+          "correct_option_id": "b1-0ca252c7"
+        }
+      ],
+      "explanation": {
+        "correct": "Chính cách sống và ứng xử của thầy cô cũng tác động lên người học. Giáo trình dành vị trí chủ yếu cho nhân cách giáo viên.",
+        "distractors": {
+          "b1-d6c2ac34": "Tri thức là công cụ nhưng không giữ vị trí nêu trong câu.",
+          "b1-7648a7ed": "Phương tiện hỗ trợ hoạt động dạy học.",
+          "b1-48a53d8f": "Giao lưu là một dạng công cụ được liệt kê cùng hoạt động."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q09",
+      "number": 9,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "1.1.3. Đặc điểm hoạt động sư phạm của giáo viên",
+          "start_line": 38,
+          "end_line": 38,
+          "quote": "Sản phẩm của hoạt động sư phạm là nhân cách toàn diện của người học."
+        }
+      ],
+      "learning_objective": "Nhận diện sản phẩm của lao động sư phạm",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Nhận diện sản phẩm của lao động sư phạm. Nhận diện một cụm từ trong ngữ cảnh của đoạn trích."
+      },
+      "stem": "Sản phẩm của hoạt động sư phạm là {{b1}} của người học.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-fc265d6c",
+              "text": "nhân cách toàn diện"
+            },
+            {
+              "id": "b1-a68bcb66",
+              "text": "mức độ thành thạo"
+            },
+            {
+              "id": "b1-d71e24b7",
+              "text": "trình độ nhận thức"
+            },
+            {
+              "id": "b1-cd0122e2",
+              "text": "kết quả học tập"
+            }
+          ],
+          "correct_option_id": "b1-fc265d6c"
+        }
+      ],
+      "explanation": {
+        "correct": "Sách xét sự biến đổi ở toàn bộ con người, bao gồm phẩm chất, năng lực và thể chất.",
+        "distractors": {
+          "b1-cd0122e2": "Kết quả học tập chỉ cho thấy một phần chuyển biến.",
+          "b1-a68bcb66": "Mức thành thạo thường gắn với một kĩ năng.",
+          "b1-d71e24b7": "Nhận thức chưa bao quát toàn bộ nhân cách."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q10",
+      "number": 10,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "1.1.3. Đặc điểm hoạt động sư phạm của giáo viên",
+          "start_line": 40,
+          "end_line": 40,
+          "quote": "Môi trường sư phạm là một loại môi trường được chọn lựa, được xây dựng có mục đích sư phạm."
+        }
+      ],
+      "learning_objective": "Nhận ra dấu hiệu xác định môi trường sư phạm",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Nhận ra dấu hiệu xác định môi trường sư phạm. Nhận diện một cụm từ trong ngữ cảnh của đoạn trích."
+      },
+      "stem": "Môi trường sư phạm là một loại môi trường {{b1}}, được xây dựng có mục đích sư phạm.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-543a669f",
+              "text": "được khép kín"
+            },
+            {
+              "id": "b1-88830804",
+              "text": "được mô phỏng"
+            },
+            {
+              "id": "b1-e01525c7",
+              "text": "được chọn lựa"
+            },
+            {
+              "id": "b1-1cf86c81",
+              "text": "được thừa hưởng"
+            }
+          ],
+          "correct_option_id": "b1-e01525c7"
+        }
+      ],
+      "explanation": {
+        "correct": "Một hoàn cảnh trở thành môi trường sư phạm qua sự lựa chọn và tổ chức có chủ đích giáo dục.",
+        "distractors": {
+          "b1-1cf86c81": "Thừa hưởng nói về nguồn gốc có sẵn.",
+          "b1-88830804": "Môi trường thực ở gia đình, cộng đồng cũng có thể được dùng.",
+          "b1-543a669f": "Môi trường sư phạm vẫn gắn với đời sống."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q11",
+      "number": 11,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "1.2.1. Yêu cầu đối với nhân cách người giáo viên phổ thông",
+          "start_line": 48,
+          "end_line": 48,
+          "quote": "Tình cảm trong sáng và cao thượng gồm tình yêu con người nói chung, tình yêu nghề nghiệp và tình yêu thương học sinh nói riêng."
+        }
+      ],
+      "learning_objective": "Phân biệt đối tượng của tình cảm chung và tình cảm nghề nghiệp",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Phân biệt đối tượng của tình cảm chung và tình cảm nghề nghiệp. Nhận diện một cụm từ trong ngữ cảnh của đoạn trích."
+      },
+      "stem": "Tình cảm trong sáng và cao thượng gồm {{b1}} nói chung, tình yêu nghề nghiệp và tình yêu thương học sinh nói riêng.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-068b642d",
+              "text": "tình yêu con người"
+            },
+            {
+              "id": "b1-eba68136",
+              "text": "tình yêu thương học sinh"
+            },
+            {
+              "id": "b1-861f9d3b",
+              "text": "tình cảm đồng nghiệp"
+            },
+            {
+              "id": "b1-67cddeae",
+              "text": "tình yêu nghề nghiệp"
+            }
+          ],
+          "correct_option_id": "b1-068b642d"
+        }
+      ],
+      "explanation": {
+        "correct": "Sách đi từ tình yêu con người nói chung đến tình yêu nghề và tình thương học sinh.",
+        "distractors": {
+          "b1-67cddeae": "Tình yêu nghề nằm ở vế riêng.",
+          "b1-eba68136": "Tình yêu học sinh nằm ở vế riêng.",
+          "b1-861f9d3b": "Đồng nghiệp chỉ là một nhóm người cụ thể."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q12",
+      "number": 12,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "1.2.1. Yêu cầu đối với nhân cách người giáo viên phổ thông",
+          "start_line": 47,
+          "end_line": 47,
+          "quote": "Thế giới quan khoa học, lập trường, tư tưởng chính trị vững vàng; Hiểu biết đúng đắn về đường lối, quan điểm giáo dục của Đảng, Nhà nước; Thống nhất giữa lý tưởng cách mạng và lý tưởng nghề nghiệp."
+        }
+      ],
+      "learning_objective": "Nhận diện mối liên hệ về lí tưởng trong phẩm chất nghề nghiệp",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Nhận diện mối liên hệ về lí tưởng trong phẩm chất nghề nghiệp. Nhận diện một cụm từ trong ngữ cảnh của đoạn trích."
+      },
+      "stem": "Thế giới quan khoa học, lập trường, tư tưởng chính trị vững vàng; Hiểu biết đúng đắn về đường lối, quan điểm giáo dục của Đảng, Nhà nước; Thống nhất giữa lý tưởng cách mạng và {{b1}}.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-d1e6dd23",
+              "text": "kinh nghiệm nghề nghiệp"
+            },
+            {
+              "id": "b1-cfa0e063",
+              "text": "lý tưởng nghề nghiệp"
+            },
+            {
+              "id": "b1-757176c8",
+              "text": "năng lực nghề nghiệp"
+            },
+            {
+              "id": "b1-4d59d7ab",
+              "text": "chuẩn mực nghề nghiệp"
+            }
+          ],
+          "correct_option_id": "b1-cfa0e063"
+        }
+      ],
+      "explanation": {
+        "correct": "Giáo trình đặt sự thống nhất giữa lí tưởng cách mạng và lí tưởng nghề nghiệp trong nhóm phẩm chất về thế giới quan và lập trường tư tưởng.",
+        "distractors": {
+          "b1-d1e6dd23": "Kinh nghiệm được tích lũy qua thực hành.",
+          "b1-757176c8": "Năng lực biểu hiện ở khả năng thực hiện công việc.",
+          "b1-4d59d7ab": "Chuẩn mực là yêu cầu định hướng hành vi."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q13",
+      "number": 13,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "1.2.1. Yêu cầu đối với nhân cách người giáo viên phổ thông",
+          "start_line": 54,
+          "end_line": 54,
+          "quote": "Nhóm năng lực nghiên cứu khoa học sư phạm ứng dụng gồm: Phát hiện vấn đề nghiên cứu; Lập đề cương, kế hoạch nghiên cứu; Tổ chức nghiên cứu; Trình bày, công bố, đánh giá kết quả nghiên cứu."
+        }
+      ],
+      "learning_objective": "Xác định đầu vào và khâu chuẩn bị của nghiên cứu sư phạm",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Xác định đầu vào và khâu chuẩn bị của nghiên cứu sư phạm. Phải khôi phục đúng hai cụm từ và đúng thứ tự."
+      },
+      "stem": "Nhóm năng lực nghiên cứu khoa học sư phạm ứng dụng gồm: {{b1}}; {{b2}}; Tổ chức nghiên cứu; Trình bày, công bố, đánh giá kết quả nghiên cứu.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-80c13ba1",
+              "text": "Phát hiện vấn đề nghiên cứu"
+            },
+            {
+              "id": "b1-0b5466c4",
+              "text": "Đánh giá kết quả nghiên cứu"
+            },
+            {
+              "id": "b1-798fd10d",
+              "text": "Trình bày báo cáo nghiên cứu"
+            },
+            {
+              "id": "b1-7f644327",
+              "text": "Thu thập số liệu thực nghiệm"
+            }
+          ],
+          "correct_option_id": "b1-80c13ba1"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-61d7d95a",
+              "text": "Công bố kết quả nghiên cứu"
+            },
+            {
+              "id": "b2-f92bbbdf",
+              "text": "Phân tích số liệu nghiên cứu"
+            },
+            {
+              "id": "b2-82cb2b57",
+              "text": "Đối chiếu kết quả thực nghiệm"
+            },
+            {
+              "id": "b2-8e2879f5",
+              "text": "Lập đề cương, kế hoạch nghiên cứu"
+            }
+          ],
+          "correct_option_id": "b2-8e2879f5"
+        }
+      ],
+      "explanation": {
+        "correct": "Giáo viên nhận diện vấn đề rồi xây dựng đề cương, kế hoạch trước khi tổ chức nghiên cứu.",
+        "distractors": {
+          "b1-7f644327": "Thu thập số liệu thuộc khâu thực hiện.",
+          "b1-0b5466c4": "Đây là khâu sau khi có kết quả.",
+          "b1-798fd10d": "Báo cáo cần dữ liệu và kết quả.",
+          "b2-f92bbbdf": "Phân tích cần số liệu đã thu thập.",
+          "b2-61d7d95a": "Công bố thuộc giai đoạn sau.",
+          "b2-82cb2b57": "Đối chiếu cần có kết quả."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q14",
+      "number": 14,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "1.2.1. Yêu cầu đối với nhân cách người giáo viên phổ thông",
+          "start_line": 55,
+          "end_line": 55,
+          "quote": "Nhóm năng lực hoạt động xã hội gồm: Phối hợp các lực lượng giáo dục; Giao tiếp, tham vấn, tư vấn, hỗ trợ trong các mối quan hệ xã hội; Xử lí tình huống giáo dục."
+        }
+      ],
+      "learning_objective": "Xác định thành phần của năng lực hoạt động xã hội",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Xác định thành phần của năng lực hoạt động xã hội. Nhận diện một cụm từ trong ngữ cảnh của đoạn trích."
+      },
+      "stem": "Nhóm năng lực hoạt động xã hội gồm: {{b1}}; Giao tiếp, tham vấn, tư vấn, hỗ trợ trong các mối quan hệ xã hội; Xử lí tình huống giáo dục.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-049be276",
+              "text": "Đánh giá kết quả dạy học"
+            },
+            {
+              "id": "b1-20897749",
+              "text": "Lập kế hoạch tìm hiểu học sinh"
+            },
+            {
+              "id": "b1-7a7b7c8c",
+              "text": "Lập đề cương nghiên cứu"
+            },
+            {
+              "id": "b1-df031ccd",
+              "text": "Phối hợp các lực lượng giáo dục"
+            }
+          ],
+          "correct_option_id": "b1-df031ccd"
+        }
+      ],
+      "explanation": {
+        "correct": "Phối hợp lực lượng, giao tiếp và xử lí tình huống liên quan tới các mối quan hệ giáo dục.",
+        "distractors": {
+          "b1-049be276": "Thuộc nhóm tổ chức dạy học và giáo dục.",
+          "b1-7a7b7c8c": "Thuộc nhóm nghiên cứu sư phạm ứng dụng.",
+          "b1-20897749": "Thuộc nhóm tìm hiểu học sinh."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q15",
+      "number": 15,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "1.2.3. Phát triển nghề nghiệp giáo viên phổ thông",
+          "start_line": 71,
+          "end_line": 71,
+          "quote": "Phát triển nghề nghiệp giáo viên là sự phát triển phẩm chất, năng lực nghề nghiệp thông qua quá trình học tập, nghiên cứu, tích lũy kinh nghiệm nghề nghiệp nhằm đáp ứng các yêu cầu giáo dục ngày càng cao. Đây là quá trình tạo ra sự thay đổi trong lao động nghề nghiệp của mỗi giáo viên nhằm gia tăng mức độ thích ứng của bản thân với yêu cầu nghề nghiệp."
+        }
+      ],
+      "learning_objective": "Xác định ý nghĩa của thay đổi trong lao động nghề nghiệp",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Xác định ý nghĩa của thay đổi trong lao động nghề nghiệp. Nhận diện một cụm từ trong ngữ cảnh của đoạn trích."
+      },
+      "stem": "Phát triển nghề nghiệp giáo viên là sự phát triển phẩm chất, năng lực nghề nghiệp thông qua quá trình học tập, nghiên cứu, tích lũy kinh nghiệm nghề nghiệp nhằm đáp ứng các yêu cầu giáo dục ngày càng cao. Đây là quá trình tạo ra sự thay đổi trong lao động nghề nghiệp của mỗi giáo viên nhằm gia tăng {{b1}} của bản thân với yêu cầu nghề nghiệp.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-19d9e8e8",
+              "text": "mức độ chuyên môn hóa"
+            },
+            {
+              "id": "b1-bc20c5d1",
+              "text": "mức độ thích ứng"
+            },
+            {
+              "id": "b1-fdab79d8",
+              "text": "phạm vi phụ trách"
+            },
+            {
+              "id": "b1-82cbb699",
+              "text": "mức độ tự chủ"
+            }
+          ],
+          "correct_option_id": "b1-bc20c5d1"
+        }
+      ],
+      "explanation": {
+        "correct": "Việc học tập và tích lũy kinh nghiệm giúp giáo viên điều chỉnh cách làm trước các yêu cầu nghề nghiệp.",
+        "distractors": {
+          "b1-fdab79d8": "Mở rộng phạm vi phụ trách không đo khả năng đáp ứng thay đổi.",
+          "b1-19d9e8e8": "Chuyên môn hóa chỉ mô tả sự tập trung vào một lĩnh vực.",
+          "b1-82cbb699": "Tự chủ nói về quyền quyết định công việc."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q16",
+      "number": 16,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "1.2.3. Phát triển nghề nghiệp giáo viên phổ thông",
+          "start_line": 73,
+          "end_line": 73,
+          "quote": "Việc phát triển nghề nghiệp giáo viên có thể được thực hiện bằng nhiều cách thức khác nhau, bao gồm cả các hoạt động chính thức và không chính thức (Tổ chức Hợp tác và Phát triển Kinh tế (OECD), 2009)."
+        }
+      ],
+      "learning_objective": "Nhận diện phạm vi các hoạt động phát triển nghề nghiệp",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Nhận diện phạm vi các hoạt động phát triển nghề nghiệp. Nhận diện một cụm từ trong ngữ cảnh của đoạn trích."
+      },
+      "stem": "Việc phát triển nghề nghiệp giáo viên có thể được thực hiện bằng nhiều cách thức khác nhau, bao gồm cả các hoạt động {{b1}} (Tổ chức Hợp tác và Phát triển Kinh tế (OECD), 2009).",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-c5356d97",
+              "text": "nội bộ và cấp trường"
+            },
+            {
+              "id": "b1-372af2ea",
+              "text": "chính thức và không chính thức"
+            },
+            {
+              "id": "b1-b09fa388",
+              "text": "bắt buộc và có kiểm tra"
+            },
+            {
+              "id": "b1-966431f7",
+              "text": "trực tiếp và tập trung"
+            }
+          ],
+          "correct_option_id": "b1-372af2ea"
+        }
+      ],
+      "explanation": {
+        "correct": "Giáo viên có thể học qua chương trình có tổ chức cũng như qua trao đổi và thực hành hằng ngày.",
+        "distractors": {
+          "b1-b09fa388": "Cả hai chỉ mô tả quy định đối với một số hoạt động.",
+          "b1-966431f7": "Cách phân loại này bỏ qua hoạt động tại nơi làm việc hoặc qua mạng.",
+          "b1-c5356d97": "Cả hai đều giới hạn địa điểm hoặc cấp tổ chức."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q17",
+      "number": 17,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "1.2.3. Phát triển nghề nghiệp giáo viên phổ thông",
+          "start_line": 76,
+          "end_line": 76,
+          "quote": "Phát triển nghề nghiệp giáo viên là quá trình lâu dài, không chỉ diễn ra trong quá trình đào tạo ở trường sư phạm mà còn diễn ra trong suốt quá trình thực hiện nghề nghiệp. Định hướng này yêu cầu người giáo viên phải tự đánh giá phẩm chất, năng lực nghề nghiệp bản thân để đặt ra mục tiêu, xây dựng kế hoạch cá nhân và thực hiện tự đào tạo, tự học, tự bồi dưỡng những nội dung mà bản thân chưa biết hoặc còn hạn chế, qua đó phát triển nghề nghiệp bản thân."
+        }
+      ],
+      "learning_objective": "Xác định hai bước xây dựng kế hoạch tự bồi dưỡng",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Xác định hai bước xây dựng kế hoạch tự bồi dưỡng. Phải khôi phục đúng hai cụm từ và đúng thứ tự."
+      },
+      "stem": "Phát triển nghề nghiệp giáo viên là quá trình lâu dài, không chỉ diễn ra trong quá trình đào tạo ở trường sư phạm mà còn diễn ra trong suốt quá trình thực hiện nghề nghiệp. Định hướng này yêu cầu người giáo viên phải {{b1}} phẩm chất, năng lực nghề nghiệp bản thân để đặt ra mục tiêu, xây dựng {{b2}} và thực hiện tự đào tạo, tự học, tự bồi dưỡng những nội dung mà bản thân chưa biết hoặc còn hạn chế, qua đó phát triển nghề nghiệp bản thân.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-8e83471d",
+              "text": "tự đánh giá"
+            },
+            {
+              "id": "b1-6cd7313c",
+              "text": "xin xác nhận về"
+            },
+            {
+              "id": "b1-8d80533d",
+              "text": "xin nhận xét về"
+            },
+            {
+              "id": "b1-6b264410",
+              "text": "đăng kí xếp loại"
+            }
+          ],
+          "correct_option_id": "b1-8e83471d"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-259c016f",
+              "text": "kế hoạch cá nhân"
+            },
+            {
+              "id": "b2-336192f3",
+              "text": "kế hoạch của tổ"
+            },
+            {
+              "id": "b2-1283c665",
+              "text": "chương trình nhà trường"
+            },
+            {
+              "id": "b2-52088ff0",
+              "text": "lịch bồi dưỡng tập trung"
+            }
+          ],
+          "correct_option_id": "b2-259c016f"
+        }
+      ],
+      "explanation": {
+        "correct": "Tự đánh giá giúp nhận ra điểm cần cải thiện, từ đó đặt mục tiêu và chọn nội dung tự học.",
+        "distractors": {
+          "b1-6b264410": "Đăng kí xếp loại chưa xác định phần cần học.",
+          "b1-8d80533d": "Ý kiến người khác là một nguồn phản hồi, chưa thay cho bước tự đánh giá.",
+          "b1-6cd7313c": "Xác nhận từ bên ngoài không thay cho việc tự xem xét.",
+          "b2-336192f3": "Kế hoạch tổ phục vụ mục tiêu chung.",
+          "b2-1283c665": "Chương trình có phạm vi toàn trường.",
+          "b2-52088ff0": "Lịch tập trung do đơn vị tổ chức."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q18",
+      "number": 18,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "1.2.3. Phát triển nghề nghiệp giáo viên phổ thông",
+          "start_line": 79,
+          "end_line": 79,
+          "quote": "Các giáo viên nhiều kinh nghiệm và các giáo viên ít kinh nghiệm có thể cùng chia sẻ, hỗ trợ và củng cố, bổ sung cho nhau."
+        }
+      ],
+      "learning_objective": "Nhận ra tính hai chiều của học tập đồng nghiệp",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Nhận ra tính hai chiều của học tập đồng nghiệp. Nhận diện một cụm từ trong ngữ cảnh của đoạn trích."
+      },
+      "stem": "Các giáo viên nhiều kinh nghiệm và các giáo viên ít kinh nghiệm có thể {{b1}} cho nhau.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-d25ea0c7",
+              "text": "chấm điểm, nhận xét và xếp hạng"
+            },
+            {
+              "id": "b1-90404d59",
+              "text": "giao việc, giám sát và đánh giá"
+            },
+            {
+              "id": "b1-0660c177",
+              "text": "cùng chia sẻ, hỗ trợ và củng cố, bổ sung"
+            },
+            {
+              "id": "b1-281e94e0",
+              "text": "phân công, kiểm tra và xếp loại"
+            }
+          ],
+          "correct_option_id": "b1-0660c177"
+        }
+      ],
+      "explanation": {
+        "correct": "Giáo viên ở các mức kinh nghiệm đều có điều đóng góp và có thể học từ nhau.",
+        "distractors": {
+          "b1-281e94e0": "Đây là công việc quản lí.",
+          "b1-d25ea0c7": "Các thao tác này nhằm phân loại.",
+          "b1-90404d59": "Cụm này mô tả quan hệ điều hành."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q19",
+      "number": 19,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "1.2.3. Phát triển nghề nghiệp giáo viên phổ thông",
+          "start_line": 81,
+          "end_line": 81,
+          "quote": "Những đợt tập huấn là cơ hội để giáo viên trực tiếp tiếp xúc, trao đổi với các chuyên gia trong các lĩnh vực nhất định, đồng thời, đây là cơ hội giao lưu, học hỏi nghề nghiệp từ các đồng nghiệp ở nhiều đơn vị, địa phương khác nhau."
+        }
+      ],
+      "learning_objective": "Phân biệt hai nguồn học hỏi trong tập huấn",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân biệt hai nguồn học hỏi trong tập huấn. Phải khôi phục đúng hai cụm từ và đúng thứ tự."
+      },
+      "stem": "Những đợt tập huấn là cơ hội để giáo viên trực tiếp tiếp xúc, trao đổi với {{b1}} trong các lĩnh vực nhất định, đồng thời, đây là cơ hội giao lưu, học hỏi nghề nghiệp từ {{b2}} ở nhiều đơn vị, địa phương khác nhau.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-6a0f61f7",
+              "text": "các cán bộ quản lí"
+            },
+            {
+              "id": "b1-a10e7936",
+              "text": "các giám khảo"
+            },
+            {
+              "id": "b1-4800d00b",
+              "text": "các tổ trưởng"
+            },
+            {
+              "id": "b1-24c26cc4",
+              "text": "các chuyên gia"
+            }
+          ],
+          "correct_option_id": "b1-24c26cc4"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-2f28c8b3",
+              "text": "các báo cáo viên"
+            },
+            {
+              "id": "b2-a4817257",
+              "text": "các nhà nghiên cứu"
+            },
+            {
+              "id": "b2-1a98e076",
+              "text": "các cán bộ phụ trách"
+            },
+            {
+              "id": "b2-e95102a6",
+              "text": "các đồng nghiệp"
+            }
+          ],
+          "correct_option_id": "b2-e95102a6"
+        }
+      ],
+      "explanation": {
+        "correct": "Đợt tập huấn tạo dịp tiếp xúc người có chuyên môn sâu và trao đổi kinh nghiệm với giáo viên từ nhiều nơi.",
+        "distractors": {
+          "b1-4800d00b": "Tổ trưởng là chức trách trong trường.",
+          "b1-a10e7936": "Giám khảo có chức năng chấm, đánh giá.",
+          "b1-6a0f61f7": "Chức vụ quản lí không xác định chuyên môn sâu.",
+          "b2-2f28c8b3": "Báo cáo viên trình bày nội dung trong chương trình.",
+          "b2-1a98e076": "Đây là người điều hành chương trình.",
+          "b2-a4817257": "Nhà nghiên cứu không đồng nghĩa với người cùng làm nghề."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q20",
+      "number": 20,
+      "type": "cloze",
+      "sources": [
+        {
+          "section": "1.2.3. Phát triển nghề nghiệp giáo viên phổ thông",
+          "start_line": 85,
+          "end_line": 85,
+          "quote": "Học liệu số là các tài liệu, dữ liệu thông tin, tài nguyên được số hóa, lưu trữ phục vụ cho việc dạy học và giáo dục học sinh."
+        }
+      ],
+      "learning_objective": "Nhận diện điều làm cho tài nguyên trở thành học liệu số",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Nhận diện điều làm cho tài nguyên trở thành học liệu số. Nhận diện một cụm từ trong ngữ cảnh của đoạn trích."
+      },
+      "stem": "Học liệu số là các tài liệu, dữ liệu thông tin, tài nguyên {{b1}} phục vụ cho việc dạy học và giáo dục học sinh.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-0c6e28b9",
+              "text": "được số hóa, lưu trữ"
+            },
+            {
+              "id": "b1-12e9af12",
+              "text": "được trình chiếu, thảo luận"
+            },
+            {
+              "id": "b1-955d1c20",
+              "text": "được sưu tầm, phân loại"
+            },
+            {
+              "id": "b1-33d6999b",
+              "text": "được thẩm định, in ấn"
+            }
+          ],
+          "correct_option_id": "b1-0c6e28b9"
+        }
+      ],
+      "explanation": {
+        "correct": "Câu gốc gắn dạng lưu trữ số với mục đích sử dụng trong dạy học và giáo dục.",
+        "distractors": {
+          "b1-12e9af12": "Đây là cách sử dụng một số học liệu.",
+          "b1-33d6999b": "In ấn tạo ra bản giấy.",
+          "b1-955d1c20": "Tài liệu giấy cũng có thể được sưu tầm và phân loại."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q21",
+      "number": 21,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.1. Hoạt động sư phạm của giáo viên",
+          "start_line": 10,
+          "end_line": 10,
+          "quote": "Ngành sư phạm, trong đó có nghề giáo, là ngành, nghề cao quý và luôn được xem trọng trong xã hội. Theo phiên âm Hán Việt, “sư” có nghĩa là thầy, còn “phạm” là khuôn thước, mẫu mực. Như vậy, theo nghĩa thông thường, “sư phạm” là chỉ người thầy mẫu mực, khuôn phép, tấm gương sáng cho người học noi theo; theo nghĩa khoa học, “sư phạm” là khoa học giáo dục con người và hoạt động sư phạm là hoạt động được tổ chức có mục đích, có kế hoạch khoa học hướng vào việc hình thành và phát triển toàn diện nhân cách con người. Người giáo viên làm việc trong nghề giáo là thực hiện hoạt động sư phạm nhằm mục đích giáo dục – đào tạo nguồn nhân lực cho xã hội."
+        }
+      ],
+      "learning_objective": "Phân biệt hai nghĩa của thuật ngữ sư phạm",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Phân biệt hai nghĩa của thuật ngữ sư phạm. Có thể đối chiếu trực tiếp với khái niệm hoặc cách phân nhóm trong sách."
+      },
+      "stem": "Cách hiểu nào dùng từ “sư phạm” theo nghĩa khoa học mà giáo trình phân biệt với nghĩa thông thường?",
+      "options": [
+        {
+          "id": "o-e104ccd6",
+          "text": "Tấm gương ứng xử cho học sinh"
+        },
+        {
+          "id": "o-cc4e1104",
+          "text": "Khoa học giáo dục con người"
+        },
+        {
+          "id": "o-f6713d8c",
+          "text": "Khuôn phép của người làm thầy"
+        },
+        {
+          "id": "o-4c43d91f",
+          "text": "Phong cách mẫu mực của nhà giáo"
+        }
+      ],
+      "correct_option_ids": [
+        "o-cc4e1104"
+      ],
+      "explanation": {
+        "correct": "Theo nghĩa khoa học, sư phạm là khoa học giáo dục con người. Khuôn phép và sự mẫu mực thuộc cách hiểu thông thường.",
+        "distractors": {
+          "o-f6713d8c": "Đây là nghĩa thông thường.",
+          "o-4c43d91f": "Đây là biểu hiện của tính mẫu mực.",
+          "o-e104ccd6": "Đây là cách hiểu từ hình ảnh người thầy mẫu mực."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q22",
+      "number": 22,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.1.1. Vai trò, chức năng của giáo viên",
+          "start_line": 12,
+          "end_line": 12,
+          "quote": "J. A. Cômenxki đã gọi người giáo viên là người “chuyển giao ngọn đuốc của nền văn minh”, “sợi dây chuyền giữa các thế hệ” và coi chức vụ mà xã hội trao cho người giáo viên là chức vụ quang vinh mà dưới ánh mặt trời này không có chức vụ nào ưu việt cho bằng."
+        },
+        {
+          "section": "1.1.1. Vai trò, chức năng của giáo viên",
+          "start_line": 13,
+          "end_line": 13,
+          "quote": "Nền văn hóa của nhân loại và dân tộc chỉ được bảo tồn và phát triển thông qua sự lĩnh hội và sáng tạo của thế hệ trẻ."
+        }
+      ],
+      "learning_objective": "Giải nghĩa một hình ảnh về vai trò xã hội của nghề giáo",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Giải nghĩa một hình ảnh về vai trò xã hội của nghề giáo. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
+      },
+      "stem": "Hình ảnh “sợi dây chuyền giữa các thế hệ” mà Cômenxki dùng để nói về giáo viên được minh họa rõ nhất qua việc nào?",
+      "options": [
+        {
+          "id": "o-913e577d",
+          "text": "Sắp xếp lại thời khóa biểu cho các khối học luân phiên"
+        },
+        {
+          "id": "o-3c0fd546",
+          "text": "Hướng dẫn học sinh tìm hiểu làn điệu quê nhà và viết lời mới"
+        },
+        {
+          "id": "o-27d04b72",
+          "text": "Cùng gia đình duy trì nền nếp sinh hoạt của học sinh"
+        },
+        {
+          "id": "o-631ecae0",
+          "text": "Ghép học sinh đầu cấp với học sinh cuối cấp để trực nhật"
+        }
+      ],
+      "correct_option_ids": [
+        "o-3c0fd546"
+      ],
+      "explanation": {
+        "correct": "Học sinh vừa lĩnh hội di sản vừa góp phần làm giàu di sản. Quan hệ giữa các thế hệ ở đây là sự tiếp nối văn hóa.",
+        "distractors": {
+          "o-27d04b72": "Trọng tâm là phối hợp giáo dục.",
+          "o-631ecae0": "Có hai lứa tuổi nhưng nhiệm vụ chưa thể hiện sự tiếp nối văn hóa.",
+          "o-913e577d": "Đây là điều phối hoạt động."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q23",
+      "number": 23,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.1.1. Vai trò, chức năng của giáo viên",
+          "start_line": 17,
+          "end_line": 17,
+          "quote": "Trong nhà trường, giáo viên là người định hướng, tổ chức, hướng dẫn, kích thích, tham vấn, giúp đỡ, đánh giá, điều chỉnh hoạt động học tập, rèn luyện và quá trình hình thành nhân cách của người học."
+        },
+        {
+          "section": "1.1.1. Vai trò, chức năng của giáo viên",
+          "start_line": 17,
+          "end_line": 17,
+          "quote": "Xu hướng đổi mới giáo dục ngày nay “lấy người học làm trung tâm”, điều đó không có nghĩa là phủ nhận hay xem nhẹ vai trò chủ đạo của giáo viên mà giáo viên càng phải có một trình độ cao về chuyên môn, nghiệp vụ mới có thể đóng vai trò là người chủ đạo trong hoạt động giáo dục."
+        }
+      ],
+      "learning_objective": "Phối hợp vai trò chủ đạo và vai trò chủ thể",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phối hợp vai trò chủ đạo và vai trò chủ thể. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
+      },
+      "stem": "Trong giờ tìm hiểu một hiện tượng, học sinh đề xuất hai cách giải thích trái nhau. Cách tổ chức nào thể hiện đồng thời vai trò chủ đạo của thầy và vai trò chủ động của trò?",
+      "options": [
+        {
+          "id": "o-5fbcc098",
+          "text": "Gợi tiêu chí, để các nhóm tự kiểm tra giả thuyết bằng dữ kiện"
+        },
+        {
+          "id": "o-d0dd583f",
+          "text": "Trình bày phép kiểm tra và kết luận để các nhóm chép lại"
+        },
+        {
+          "id": "o-857d4a26",
+          "text": "Để các nhóm bỏ phiếu chọn lời giải được nhiều người tin nhất"
+        },
+        {
+          "id": "o-85dbfa08",
+          "text": "Chọn lời giải rồi cho các nhóm tìm ví dụ minh họa lời giải ấy"
+        }
+      ],
+      "correct_option_ids": [
+        "o-5fbcc098"
+      ],
+      "explanation": {
+        "correct": "Thầy định hướng cách kiểm tra. Học sinh trực tiếp dùng dữ kiện để giữ hoặc bác bỏ giả thuyết của mình.",
+        "distractors": {
+          "o-85dbfa08": "Học sinh chưa được kiểm tra các giả thuyết cạnh tranh.",
+          "o-857d4a26": "Số phiếu chưa phải căn cứ kiểm tra.",
+          "o-d0dd583f": "Phần suy luận do giáo viên thực hiện."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q24",
+      "number": 24,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.1.2. Nhiệm vụ, quyền hạn của giáo viên",
+          "start_line": 21,
+          "end_line": 21,
+          "quote": "Luật Giáo dục (2019) quy định nhiệm vụ chung của giáo viên gồm: a) Giáo dục, giảng dạy theo mục tiêu, nguyên lí giáo dục, thực hiện đầy đủ và có chất lượng chương trình giáo dục; b) Gương mẫu thực hiện nghĩa vụ công dân, các quy định của pháp luật và điều lệ nhà trường; c) Giữ gìn phẩm chất, uy tín, danh dự của nhà giáo, tôn trọng nhân cách của người học, đối xử công bằng với người học, bảo vệ các quyền, lợi ích chính đáng của người học; d) Không ngừng học tập, rèn luyện để nâng cao phẩm chất đạo đức, trình độ chính trị, chuyên môn, nghiệp vụ, đổi mới phương pháp giảng dạy, nêu gương tốt cho người học; e) Các nhiệm vụ khác theo quy định của pháp luật."
+        },
+        {
+          "section": "1.1.2. Nhiệm vụ, quyền hạn của giáo viên",
+          "start_line": 25,
+          "end_line": 25,
+          "quote": "Luật Giáo dục (2019) quy định nhà giáo có những quyền: a) Được giảng dạy theo chuyên ngành đào tạo; b) Được đào tạo nâng cao trình độ, bồi dưỡng chuyên môn, nghiệp vụ; c) Được hợp đồng thỉnh giảng và nghiên cứu khoa học tại các trường, cơ sở giáo dục khác và cơ sở nghiên cứu khoa học với điều kiện bảo đảm thực hiện đầy đủ nhiệm vụ nơi mình công tác; d) Được bảo vệ nhân phẩm, danh dự; e) Được nghỉ hè, nghỉ Tết âm lịch, nghỉ học kì theo quy định của Bộ trưởng Bộ Giáo dục và Đào tạo và các ngày nghỉ khác theo quy định của Bộ luật Lao động."
+        }
+      ],
+      "learning_objective": "Phân loại đồng thời nhiệm vụ và quyền",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân loại đồng thời nhiệm vụ và quyền. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
+      },
+      "stem": "Theo bản gốc Luật Giáo dục 2019 được giáo trình trích, cặp nào lần lượt là một nhiệm vụ và một quyền của nhà giáo?",
+      "options": [
+        {
+          "id": "o-326fa2f3",
+          "text": "Được bồi dưỡng chuyên môn / được giảng dạy theo chuyên ngành"
+        },
+        {
+          "id": "o-fabb6da2",
+          "text": "Được giảng dạy theo chuyên ngành / giữ gìn uy tín nhà giáo"
+        },
+        {
+          "id": "o-6c1546b2",
+          "text": "Đối xử công bằng với người học / được bảo vệ nhân phẩm"
+        },
+        {
+          "id": "o-643b300f",
+          "text": "Bảo vệ lợi ích chính đáng của người học / nêu gương tốt cho người học"
+        }
+      ],
+      "correct_option_ids": [
+        "o-6c1546b2"
+      ],
+      "explanation": {
+        "correct": "Hãy xác định ai là người được bảo vệ. Bảo vệ quyền lợi học sinh là nhiệm vụ của thầy cô. Bản thân thầy cô được bảo vệ nhân phẩm là một quyền. Điều 69 và 70 của Luật Giáo dục 2019 đã bị bãi bỏ từ 01/01/2026 theo Luật 123/2025/QH15.",
+        "distractors": {
+          "o-fabb6da2": "Cặp này theo thứ tự quyền rồi nhiệm vụ.",
+          "o-643b300f": "Cả hai là nhiệm vụ.",
+          "o-326fa2f3": "Cả hai là quyền."
+        }
+      },
+      "legal_context": {
+        "scope": "Văn bản được giáo trình viện dẫn",
+        "reference": "Luật 43/2019/QH14, Điều 69 và 70",
+        "status": "Điều 69 và 70 của Luật Giáo dục 2019 đã bị bãi bỏ từ 01/01/2026 theo Luật 123/2025/QH15.",
+        "official_urls": [
+          "https://vanban.chinhphu.vn/?docid=197310&pageid=27160",
+          "https://vanban.chinhphu.vn/?docid=216504&pageid=27160"
+        ]
+      }
+    },
+    {
+      "id": "gdh-c01-q25",
+      "number": 25,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.1.2. Nhiệm vụ, quyền hạn của giáo viên",
+          "start_line": 22,
+          "end_line": 22,
+          "quote": "Chủ động thực hiện và chịu trách nhiệm về kế hoạch giáo dục; tự chủ, tự chịu trách nhiệm về thực hiện nhiệm vụ chuyên môn (nội dung, phương pháp giáo dục, kiểm tra đánh giá học sinh) và chất lượng, hiệu quả giáo dục từng học sinh của lớp mình phụ trách, bảo đảm quy định của chương trình giáo dục, phù hợp với đối tượng học sinh và điều kiện cụ thể của nhà trường;"
+        },
+        {
+          "section": "1.1.2. Nhiệm vụ, quyền hạn của giáo viên",
+          "start_line": 26,
+          "end_line": 26,
+          "quote": "b) Được tự chủ thực hiện nhiệm vụ chuyên môn với sự hỗ trợ của tổ chuyên môn và nhà trường trong việc lựa chọn, điều chỉnh nội dung giáo dục; vận dụng các hình thức hoạt động và phương pháp giáo dục, đánh giá học sinh phù hợp với đối tượng học sinh và điều kiện cụ thể của nhà trường;"
+        }
+      ],
+      "learning_objective": "Đối chiếu quyền tự chủ với phạm vi trách nhiệm",
+      "difficulty": {
+        "level": "kho",
+        "rationale": "Đối chiếu quyền tự chủ với phạm vi trách nhiệm. Cần kết hợp các dữ kiện trong tình huống để loại những cách xử lí chỉ đáp ứng một phần yêu cầu."
+      },
+      "stem": "Theo Điều lệ trường tiểu học năm 2020 trong giáo trình, lớp học thiếu thiết bị dùng cho một hoạt động. Giáo viên muốn đổi phương pháp. Phương án nào thực hiện đúng quyền tự chủ và trách nhiệm đi kèm?",
+      "options": [
+        {
+          "id": "o-399b7f20",
+          "text": "Giữ phương pháp cũ, giảm yêu cầu chương trình xuống theo số thiết bị còn lại"
+        },
+        {
+          "id": "o-a6647200",
+          "text": "Chọn cách dạy phù hợp với sự hỗ trợ của tổ, bảo đảm chương trình và chịu trách nhiệm về kết quả"
+        },
+        {
+          "id": "o-ed7840f1",
+          "text": "Dùng kết quả trung bình của khối làm căn cứ thay cho đánh giá từng học sinh"
+        },
+        {
+          "id": "o-4847a28e",
+          "text": "Dùng phương pháp tổ đã gợi ý, chuyển trách nhiệm về kết quả cho tổ chuyên môn"
+        }
+      ],
+      "correct_option_ids": [
+        "o-a6647200"
+      ],
+      "explanation": {
+        "correct": "Điều kiện lớp học là căn cứ để điều chỉnh cách dạy. Việc điều chỉnh vẫn phải bảo đảm chương trình và trách nhiệm đối với học sinh mình phụ trách. Thông tư 15/2026/TT-BGDĐT thay thế hai điều lệ ban hành kèm Thông tư 28/2020 và 32/2020 từ 10/05/2026.",
+        "distractors": {
+          "o-4847a28e": "Sự hỗ trợ của tổ không thay trách nhiệm cá nhân.",
+          "o-399b7f20": "Tự chủ phương pháp vẫn phải bảo đảm yêu cầu chương trình.",
+          "o-ed7840f1": "Giáo viên chịu trách nhiệm về chất lượng, hiệu quả giáo dục từng học sinh."
+        }
+      },
+      "legal_context": {
+        "scope": "Văn bản được giáo trình viện dẫn",
+        "reference": "Điều lệ kèm Thông tư 28/2020, Điều 27 và 29",
+        "status": "Thông tư 15/2026/TT-BGDĐT thay thế hai điều lệ ban hành kèm Thông tư 28/2020 và 32/2020 từ 10/05/2026.",
+        "official_urls": [
+          "https://vanban.chinhphu.vn/?docid=201102&pageid=27160",
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/15-bgddt.pdf"
+        ]
+      }
+    },
+    {
+      "id": "gdh-c01-q26",
+      "number": 26,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.1.2. Nhiệm vụ, quyền hạn của giáo viên",
+          "start_line": 27,
+          "end_line": 27,
+          "quote": "d) Được hợp đồng thỉnh giảng, nghiên cứu khoa học tại các trường, cơ sở giáo dục khác hoặc cơ sở nghiên cứu khoa học với điều kiện bảo đảm hoàn thành nhiệm vụ nơi mình công tác và được sự đồng ý của hiệu trưởng bằng văn bản;"
+        }
+      ],
+      "learning_objective": "Nhận ra điều kiện còn thiếu của quyền thỉnh giảng",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nhận ra điều kiện còn thiếu của quyền thỉnh giảng. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
+      },
+      "stem": "Theo Điều lệ trường trung học năm 2020 được dẫn trong sách, một giáo viên đã thu xếp để hoàn thành nhiệm vụ ở trường và được trường khác mời thỉnh giảng. Người này còn cần điều kiện nào?",
+      "options": [
+        {
+          "id": "o-3ba4fb0c",
+          "text": "Trường mời dạy xác nhận lịch bằng văn bản"
+        },
+        {
+          "id": "o-76e110a0",
+          "text": "Hiệu trưởng nơi đang công tác đồng ý bằng văn bản"
+        },
+        {
+          "id": "o-f824b2e0",
+          "text": "Tổ trưởng chuyên môn đồng ý bằng văn bản"
+        },
+        {
+          "id": "o-335ea995",
+          "text": "Hiệu trưởng đồng ý trong cuộc trao đổi miệng"
+        }
+      ],
+      "correct_option_ids": [
+        "o-76e110a0"
+      ],
+      "explanation": {
+        "correct": "Điều lệ được trích đặt hai điều kiện. Hoàn thành nhiệm vụ nơi công tác mới đáp ứng một điều kiện. Thông tư 15/2026/TT-BGDĐT thay thế hai điều lệ ban hành kèm Thông tư 28/2020 và 32/2020 từ 10/05/2026.",
+        "distractors": {
+          "o-f824b2e0": "Sai chủ thể đồng ý.",
+          "o-335ea995": "Thiếu hình thức đồng ý được quy định.",
+          "o-3ba4fb0c": "Thư xác nhận của nơi mời không thể hiện ý kiến hiệu trưởng nơi công tác."
+        }
+      },
+      "legal_context": {
+        "scope": "Văn bản được giáo trình viện dẫn",
+        "reference": "Điều lệ kèm Thông tư 32/2020, điểm d khoản 1 Điều 29",
+        "status": "Thông tư 15/2026/TT-BGDĐT thay thế hai điều lệ ban hành kèm Thông tư 28/2020 và 32/2020 từ 10/05/2026.",
+        "official_urls": [
+          "https://vanban.chinhphu.vn/?docid=201098&pageid=27160",
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/15-bgddt.pdf"
+        ]
+      }
+    },
+    {
+      "id": "gdh-c01-q27",
+      "number": 27,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.1.2. Nhiệm vụ, quyền hạn của giáo viên",
+          "start_line": 22,
+          "end_line": 22,
+          "quote": "i) Tham gia thực hiện giáo dục bắt buộc, phổ cập giáo dục và xóa mù chữ ở địa phương; k) Phối hợp với Đội Thiếu niên Tiền phong Hồ Chí Minh, gia đình học sinh, cộng đồng và các tổ chức xã hội liên quan để thực hiện nhiệm vụ giáo dục; l) Quản lí, tổ chức thực hiện kế hoạch giáo dục tại điểm trường khi được hiệu trưởng phân công; m) Thực hiện các nhiệm vụ khác theo quy định của pháp luật và theo sự phân công của hiệu trưởng."
+        },
+        {
+          "section": "1.1.2. Nhiệm vụ, quyền hạn của giáo viên",
+          "start_line": 23,
+          "end_line": 23,
+          "quote": "e) Tham gia công tác phổ cập giáo dục trung học cơ sở ở địa phương;"
+        }
+      ],
+      "learning_objective": "Nhận diện nhiệm vụ có điều kiện ở một cấp học",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nhận diện nhiệm vụ có điều kiện ở một cấp học. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
+      },
+      "stem": "Theo hai điều lệ năm 2020 được trích ở mục 1.1.2, việc nào được liệt kê cho giáo viên tiểu học với điều kiện hiệu trưởng phân công?",
+      "options": [
+        {
+          "id": "o-021f27e6",
+          "text": "Tham gia thực hiện giáo dục bắt buộc ở địa phương"
+        },
+        {
+          "id": "o-23187fd4",
+          "text": "Tham gia công tác xóa mù chữ ở địa phương"
+        },
+        {
+          "id": "o-2c1a60f5",
+          "text": "Tham gia phổ cập giáo dục trung học cơ sở ở địa phương"
+        },
+        {
+          "id": "o-20978d99",
+          "text": "Quản lí, tổ chức thực hiện kế hoạch giáo dục tại điểm trường"
+        }
+      ],
+      "correct_option_ids": [
+        "o-20978d99"
+      ],
+      "explanation": {
+        "correct": "Điểm trường là đầu mối cần được giao phụ trách. Trong đoạn về tiểu học, cụm điều kiện phân công nằm ở chính nhiệm vụ quản lí, tổ chức kế hoạch tại đó. Thông tư 15/2026/TT-BGDĐT thay thế hai điều lệ ban hành kèm Thông tư 28/2020 và 32/2020 từ 10/05/2026.",
+        "distractors": {
+          "o-23187fd4": "Dòng 22 liệt kê nhiệm vụ này ở một ý khác.",
+          "o-021f27e6": "Nhiệm vụ này cùng nhóm với phổ cập, xóa mù chữ.",
+          "o-2c1a60f5": "Đây là nội dung được liệt kê cho giáo viên trung học."
+        }
+      },
+      "legal_context": {
+        "scope": "Văn bản được giáo trình viện dẫn",
+        "reference": "Hai điều lệ kèm Thông tư 28/2020 và 32/2020, Điều 27",
+        "status": "Thông tư 15/2026/TT-BGDĐT thay thế hai điều lệ ban hành kèm Thông tư 28/2020 và 32/2020 từ 10/05/2026.",
+        "official_urls": [
+          "https://vanban.chinhphu.vn/?docid=201102&pageid=27160",
+          "https://vanban.chinhphu.vn/?docid=201098&pageid=27160",
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/15-bgddt.pdf"
+        ]
+      }
+    },
+    {
+      "id": "gdh-c01-q28",
+      "number": 28,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.2.2. Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông",
+          "start_line": 59,
+          "end_line": 59,
+          "quote": "Điều lệ trường tiểu học (2020) quy định “Trình độ chuẩn được đào tạo của giáo viên tiểu học là có bằng cử nhân ngành đào tạo giáo viên tiểu học hoặc có bằng cử nhân chuyên ngành phù hợp và chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục tiểu học”."
+        },
+        {
+          "section": "1.2.2. Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông",
+          "start_line": 60,
+          "end_line": 60,
+          "quote": "Điều lệ trường trung học cơ sở, trung học phổ thông (2020) quy định “Trình độ chuẩn được đào tạo của giáo viên trung học là có bằng cử nhân ngành đào tạo giáo viên trung học hoặc có bằng cử nhân chuyên ngành phù hợp và chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục trung học”."
+        }
+      ],
+      "learning_objective": "Tách chuẩn đào tạo khỏi minh chứng phát triển nghề nghiệp",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Tách chuẩn đào tạo khỏi minh chứng phát triển nghề nghiệp. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
+      },
+      "stem": "Theo hai điều lệ năm 2020 mà mục 1.2.2 của sách dẫn lại, với con đường có bằng cử nhân chuyên ngành phù hợp, giấy tờ nào bổ sung cho bằng khi đối chiếu chuẩn đào tạo?",
+      "options": [
+        {
+          "id": "o-743d23cb",
+          "text": "Chứng chỉ bồi dưỡng nghiệp vụ sư phạm"
+        },
+        {
+          "id": "o-6d6a3fda",
+          "text": "Phiếu đánh giá đạt các tiêu chí của chuẩn nghề nghiệp"
+        },
+        {
+          "id": "o-b5127196",
+          "text": "Giấy xác nhận đã hoàn thành đợt bồi dưỡng thường xuyên"
+        },
+        {
+          "id": "o-99339115",
+          "text": "Xác nhận số năm giảng dạy môn học đúng chuyên ngành"
+        }
+      ],
+      "correct_option_ids": [
+        "o-743d23cb"
+      ],
+      "explanation": {
+        "correct": "Ở con đường đào tạo này, cả hai đoạn đều nêu chứng chỉ bồi dưỡng nghiệp vụ sư phạm bên cạnh bằng cử nhân chuyên ngành phù hợp. Thông tư 15/2026/TT-BGDĐT thay thế hai điều lệ ban hành kèm Thông tư 28/2020 và 32/2020 từ 10/05/2026.",
+        "distractors": {
+          "o-b5127196": "Bồi dưỡng thường xuyên có mục tiêu khác với điều kiện nghiệp vụ sư phạm.",
+          "o-6d6a3fda": "Phiếu đánh giá phản ánh việc thực hiện nghề.",
+          "o-99339115": "Thâm niên chưa xác nhận đã có chứng chỉ nghiệp vụ."
+        }
+      },
+      "legal_context": {
+        "scope": "Văn bản được giáo trình viện dẫn",
+        "reference": "Hai điều lệ kèm Thông tư 28/2020 và 32/2020, Điều 30",
+        "status": "Thông tư 15/2026/TT-BGDĐT thay thế hai điều lệ ban hành kèm Thông tư 28/2020 và 32/2020 từ 10/05/2026.",
+        "official_urls": [
+          "https://vanban.chinhphu.vn/?docid=201102&pageid=27160",
+          "https://vanban.chinhphu.vn/?docid=201098&pageid=27160",
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/15-bgddt.pdf"
+        ]
+      }
+    },
+    {
+      "id": "gdh-c01-q29",
+      "number": 29,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.1.3. Đặc điểm hoạt động sư phạm của giáo viên",
+          "start_line": 30,
+          "end_line": 30,
+          "quote": "Mục đích của hoạt động sư phạm là hình thành và phát triển toàn diện nhân cách cho người học, chuẩn bị cho họ các năng lực và phẩm chất cần thiết theo yêu cầu của xã hội, phù hợp với trình độ phát triển và tiến bộ xã hội. Như vậy, hoạt động sư phạm góp phần “sáng tạo ra con người”, tái sản xuất sức lao động xã hội, thúc đẩy xã hội phát triển. Cố Thủ tướng Phạm Văn Đồng đã khẳng định: “Nghề dạy học là một nghề sáng tạo bậc nhất trong các nghề sáng tạo... Nghề dạy học là nghề sáng tạo bậc nhất vì nó sáng tạo ra những con người sáng tạo”. Hoạt động sư phạm không đơn thuần chỉ là hoạt động trí óc mà đòi hỏi ở nhà sư phạm năng lực phẩm chất của nhà khoa học, nhà quản lý, người làm công tác xã hội... với hoạt động luôn căng thẳng, đòi hỏi sự thích ứng, sự thấu cảm, sự sáng tạo không ngừng."
+        },
+        {
+          "section": "1.1.3. Đặc điểm hoạt động sư phạm của giáo viên",
+          "start_line": 38,
+          "end_line": 38,
+          "quote": "Sản phẩm của hoạt động sư phạm là nhân cách toàn diện của người học. Dưới những tác động của giáo dục, người học – đối tượng của hoạt động sư phạm – đã có những chuyển biến sâu xa về chất trong nhân cách, đó là những biến đổi trong toàn bộ phẩm chất, năng lực, thể chất nói chung. Họ đã được chuẩn bị về mọi mặt để tiếp tục học lên hoặc đi vào cuộc sống lao động và thích ứng với cuộc sống đa dạng, nhiều biến động. Hoạt động sư phạm không tạo ra sản phẩm vật chất trực tiếp, không tạo ra lợi nhuận trực tiếp như các loại lao động xã hội khác. Hoạt động sư phạm là một dạng lao động sản xuất “phi vật chất”, nhưng thực tiễn đã chứng minh, hoạt động sư phạm đem lại hiệu quả kinh tế to lớn. Từ đó có thể thấy nhân cách của người học thuộc về sản phẩm tinh thần quý giá nhất so với mọi loại sản phẩm khác. Vì sản phẩm của hoạt động sư phạm có tính chất đặc thù như vậy nên việc đánh giá chất lượng và hiệu quả của hoạt động sư phạm rất khó khăn, lâu dài. Hoạt động sư phạm đòi hỏi nhiều thời gian, công sức... mới biết được sản phẩm như thế nào. Nhà sư phạm nổi tiếng V. A. Xu-khôm-lin-xki viết: “Lao động sư phạm của người thầy giáo không thể so sánh và đối chiếu với bất kỳ cái gì... Người thầy giáo phải lao động từ năm này sang năm khác để thấy được đối tượng sáng tạo của mình, từng mười năm trôi qua bạn mới hiểu được điều đó... Không có một thứ lao động nào mà những sai lầm và thất bại lại dẫn đến những hậu quả nặng nề như lao động của người giáo viên”."
+        }
+      ],
+      "learning_objective": "Phân biệt mục đích với biểu hiện của sản phẩm",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân biệt mục đích với biểu hiện của sản phẩm. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
+      },
+      "stem": "Trước một học kì, tổ giáo viên mô tả phẩm chất mong đợi ở học sinh. Cuối học kì, tổ ghi nhận những thay đổi thực sự trong cách các em giải quyết bất đồng. Hai thông tin ấy lần lượt phản ánh mặt nào của hoạt động sư phạm?",
+      "options": [
+        {
+          "id": "o-c823d853",
+          "text": "Đối tượng và phương tiện giáo dục"
+        },
+        {
+          "id": "o-2b8b372f",
+          "text": "Mục đích và biểu hiện của sản phẩm"
+        },
+        {
+          "id": "o-bb25a1d1",
+          "text": "Công cụ và đối tượng giáo dục"
+        },
+        {
+          "id": "o-cff0bbf7",
+          "text": "Sản phẩm và điều kiện giáo dục"
+        }
+      ],
+      "correct_option_ids": [
+        "o-2b8b372f"
+      ],
+      "explanation": {
+        "correct": "Mô tả đặt ra trước định hướng việc tổ chức giáo dục. Cách ứng xử thay đổi là một biểu hiện quan sát được của sự phát triển nhân cách.",
+        "distractors": {
+          "o-c823d853": "Cả hai thông tin đều nói về đích hoặc kết quả, không phải phương tiện.",
+          "o-cff0bbf7": "Mong đợi đặt trước chưa phải chuyển biến thực tế.",
+          "o-bb25a1d1": "Phẩm chất mong đợi không phải công cụ tác động."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q30",
+      "number": 30,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.1.3. Đặc điểm hoạt động sư phạm của giáo viên",
+          "start_line": 36,
+          "end_line": 36,
+          "quote": "Hoạt động sư phạm là một loại hoạt động đặc thù, tác động đến tư tưởng, tình cảm, thái độ của con người nên công cụ hoạt động rất đặc biệt, đó là hệ thống tri thức, kỹ năng, kỹ xảo; các dạng hoạt động và giao lưu; các loại phương tiện dạy học và giáo dục... Nhân cách của giáo viên là một loại công cụ của hoạt động sư phạm – loại công cụ quan trọng nhất, chủ yếu nhất. Trong dạy học – giáo dục, giáo viên dùng nhân cách của chính mình để tác động vào nhân cách người học, đó là phẩm chất chính trị, đạo đức, phong cách nhà giáo, tình yêu nghề nghiệp, yêu thương người học, trình độ chuyên môn, nghiệp vụ sư phạm và toàn bộ các phẩm chất, năng lực nghề nghiệp của người giáo viên..."
+        },
+        {
+          "section": "1.1.1. Vai trò, chức năng của giáo viên",
+          "start_line": 16,
+          "end_line": 16,
+          "quote": "Giáo viên phải giáo dục nhân cách người học bằng chính nhân cách mẫu mực của mình."
+        }
+      ],
+      "learning_objective": "Nhận diện công cụ sư phạm qua hành vi nêu gương",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nhận diện công cụ sư phạm qua hành vi nêu gương. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
+      },
+      "stem": "Một giáo viên yêu cầu lớp đính chính thông tin sai. Khi phát hiện mình ghi nhầm số liệu, cô công khai sửa và chỉ rõ mình đã kiểm tra lại thế nào. Chi tiết cô tự sửa sai thể hiện rõ nhất việc dùng công cụ nào?",
+      "options": [
+        {
+          "id": "o-44ce2314",
+          "text": "Nhân cách của giáo viên"
+        },
+        {
+          "id": "o-21810ad4",
+          "text": "Bài tập rèn kĩ xảo cho học sinh"
+        },
+        {
+          "id": "o-ced16fd4",
+          "text": "Hệ thống phương tiện trực quan"
+        },
+        {
+          "id": "o-8e251b36",
+          "text": "Nội dung tri thức của môn học"
+        }
+      ],
+      "correct_option_ids": [
+        "o-44ce2314"
+      ],
+      "explanation": {
+        "correct": "Thái độ trung thực và trách nhiệm của cô trở thành tấm gương qua hành động cụ thể.",
+        "distractors": {
+          "o-ced16fd4": "Tình huống không nhấn vào vật mang thông tin.",
+          "o-21810ad4": "Hành động được xét là của giáo viên.",
+          "o-8e251b36": "Số liệu là bối cảnh, điều học sinh chứng kiến là cách ứng xử."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q31",
+      "number": 31,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.1.3. Đặc điểm hoạt động sư phạm của giáo viên",
+          "start_line": 38,
+          "end_line": 38,
+          "quote": "Vì sản phẩm của hoạt động sư phạm có tính chất đặc thù như vậy nên việc đánh giá chất lượng và hiệu quả của hoạt động sư phạm rất khó khăn, lâu dài. Hoạt động sư phạm đòi hỏi nhiều thời gian, công sức... mới biết được sản phẩm như thế nào."
+        }
+      ],
+      "learning_objective": "Chọn bằng chứng cho kết quả giáo dục lâu dài",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Chọn bằng chứng cho kết quả giáo dục lâu dài. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
+      },
+      "stem": "Sau buổi sinh hoạt về giữ lời hứa, cả lớp nhắc lại được quy tắc. Muốn đánh giá chuyển biến về nhân cách sát hơn, giáo viên cần thêm bằng chứng nào?",
+      "options": [
+        {
+          "id": "o-f327bfbf",
+          "text": "Cách từng em thực hiện cam kết trong nhiều tình huống về sau"
+        },
+        {
+          "id": "o-0b26e91c",
+          "text": "Số ví dụ đúng ghi được khi nghe giáo viên phân tích"
+        },
+        {
+          "id": "o-a6246748",
+          "text": "Tổng số học sinh tham gia thảo luận ở từng tổ"
+        },
+        {
+          "id": "o-8e7f4807",
+          "text": "Tỉ lệ học sinh có thể phát biểu quy tắc ngay cuối buổi"
+        }
+      ],
+      "correct_option_ids": [
+        "o-f327bfbf"
+      ],
+      "explanation": {
+        "correct": "Sản phẩm sư phạm thể hiện trong nhân cách và cần thời gian mới bộc lộ. Hành vi lặp lại qua nhiều hoàn cảnh là bằng chứng phù hợp hơn cho mục tiêu này.",
+        "distractors": {
+          "o-8e7f4807": "Đây vẫn là bằng chứng nhớ quy tắc.",
+          "o-0b26e91c": "Ví dụ đúng cho thấy mức nhận biết.",
+          "o-a6246748": "Mức tham gia chưa cho biết chuyển biến lâu dài."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q32",
+      "number": 32,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.1.3. Đặc điểm hoạt động sư phạm của giáo viên",
+          "start_line": 34,
+          "end_line": 34,
+          "quote": "Người học – đối tượng của hoạt động sư phạm – là một chủ thể năng động, sáng tạo, là một thực thể xã hội có ý thức... cho nên mọi tác động sư phạm chỉ có hiệu quả khi phát huy được tính tích cực, chủ động, sáng tạo của người học, khi có sự thống nhất giữa giáo dục và tự giáo dục, tự hoàn thiện. Sự phát triển của người học – đối tượng giáo dục – cũng luôn tuân theo những quy luật của sự hình thành và phát triển nhân cách, quy luật của tâm lý, nhận thức... Vì vậy, những tác động sư phạm chỉ có hiệu quả khi những tác động đó phù hợp với các quy luật. Điều đó đòi hỏi nhà giáo dục phải nắm vững những quy luật, có trình độ, hiểu biết sư phạm, có nhân cách tốt đẹp."
+        },
+        {
+          "section": "1.1.3. Đặc điểm hoạt động sư phạm của giáo viên",
+          "start_line": 40,
+          "end_line": 40,
+          "quote": "Môi trường và những điều kiện sư phạm cần thiết hỗ trợ cho hoạt động của giáo viên và người học là không gian, hoàn cảnh, phương tiện, điều kiện vật chất và tinh thần đáp ứng những yêu cầu chuẩn mực sư phạm đồng thời không xa rời thực tế cuộc sống. Môi trường sư phạm là một loại môi trường được chọn lựa, được xây dựng có mục đích sư phạm. Môi trường sư phạm không chỉ được xây dựng ở trường học mà còn được thể hiện ở gia đình, ở cộng đồng với nhiều phương tiện, điều kiện, hoàn cảnh đa dạng, phong phú, được sử dụng tích cực phục vụ cho quá trình hình thành và phát triển nhân cách người học. Các hoàn cảnh, phương tiện, điều kiện của môi trường sư phạm được sử dụng hướng tới mục đích giáo dục, trong đó chứa đựng những ảnh hưởng tự giác với những hoạt động và giao tiếp được tổ chức có kế hoạch, với vai trò chủ đạo của giáo viên và vai trò chủ động, tích cực của người học. Môi trường sư phạm là môi trường thực nhưng có sự định hướng tới tương lai, những yêu cầu của cuộc đời tương lai phản ảnh trong điều kiện và hoàn cảnh hiện tại. Các yếu tố tự nhiên và xã hội được giáo viên, người học tiếp cận tích cực cho sự hình thành và phát triển nhân cách cá nhân. Sự tương tác giữa giáo viên – người học với môi trường là sự tương tác biện chứng của những yếu tố bên trong cơ thể, tâm hồn của người học với những yếu tố bên ngoài đang diễn ra sôi động xung quanh."
+        },
+        {
+          "section": "1.1.3. Đặc điểm hoạt động sư phạm của giáo viên",
+          "start_line": 41,
+          "end_line": 41,
+          "quote": "Tóm lại, hoạt động sư phạm là một dạng hoạt động đặc biệt về mục đích, đối tượng, công cụ, sản phẩm, môi trường và điều kiện hoạt động, đó là một dạng hoạt động vừa mang tính khoa học, vừa mang tính nghệ thuật cao. Do vậy, hoạt động sư phạm đòi hỏi người giáo viên phải có những phẩm chất và năng lực đặc thù."
+        }
+      ],
+      "learning_objective": "Lí giải tính khoa học và nghệ thuật trong cùng một quyết định",
+      "difficulty": {
+        "level": "kho",
+        "rationale": "Lí giải tính khoa học và nghệ thuật trong cùng một quyết định. Cần kết hợp các dữ kiện trong tình huống để loại những cách xử lí chỉ đáp ứng một phần yêu cầu."
+      },
+      "stem": "Hai lớp cùng học một nguyên tắc hợp tác. Giáo viên dựa vào đặc điểm lứa tuổi để chọn nhiệm vụ rồi thay cách gợi mở khi thấy một nhóm ngại nói. Cặp chi tiết nào lần lượt làm rõ tính khoa học và tính nghệ thuật của hoạt động sư phạm?",
+      "options": [
+        {
+          "id": "o-4d6a6f72",
+          "text": "Dùng cùng mục tiêu / giữ cùng lời gợi mở cho hai lớp"
+        },
+        {
+          "id": "o-83bcf36e",
+          "text": "Dựa vào quy luật phát triển / ứng biến phù hợp với nhóm cụ thể"
+        },
+        {
+          "id": "o-7961ec9d",
+          "text": "Thay cách gợi mở / đưa ra mục tiêu chung cho hai lớp"
+        },
+        {
+          "id": "o-98b0d4d9",
+          "text": "Chia học sinh thành nhóm / sử dụng cùng một tài liệu"
+        }
+      ],
+      "correct_option_ids": [
+        "o-83bcf36e"
+      ],
+      "explanation": {
+        "correct": "Tính khoa học thể hiện ở căn cứ tâm lí, phát triển. Tính nghệ thuật bộc lộ trong cách thầy cô chọn lời và thời điểm tác động phù hợp với nhóm học sinh cụ thể.",
+        "distractors": {
+          "o-4d6a6f72": "Lời gợi mở thực tế đã được thay đổi.",
+          "o-7961ec9d": "Thứ tự này chưa chỉ ra căn cứ khoa học và sự ứng biến tương ứng.",
+          "o-98b0d4d9": "Hai thao tác tổ chức chưa đủ để giải thích cả hai tính chất."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q33",
+      "number": 33,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.1.3. Đặc điểm hoạt động sư phạm của giáo viên",
+          "start_line": 33,
+          "end_line": 33,
+          "quote": "Hoạt động sư phạm có đối tượng là con người nên đòi hỏi người giáo viên phải có những yêu cầu nhất định trong quan hệ giữa con người và con người. Tuy nhiên, con người với tư cách là đối tượng của hoạt động sư phạm không hoàn toàn giống với con người nói chung trong các mối quan hệ xã hội khác. Đối tượng của hoạt động sư phạm là người học – thế hệ trẻ đang lớn lên và trong giai đoạn bắt đầu hình thành, phát triển nhân cách. Do đó sự phát triển nhân cách của người học phụ thuộc rất lớn vào các tác động giáo dục và ảnh hưởng đến toàn bộ nhân cách của người giáo viên. Người học – đối tượng của hoạt động sư phạm – không chỉ chịu tác động của người giáo viên, mà còn chịu tác động của nhiều nhân tố khác. Các nhân tố này tác động đến sự phát triển nhân cách của người học nhiều chiều, nhiều mức độ khác nhau... Do vậy, hoạt động sư phạm phải có nhiệm vụ điều chỉnh và thống nhất mọi tác động đó theo một mục đích, phương hướng đúng đắn."
+        },
+        {
+          "section": "1.1.3. Đặc điểm hoạt động sư phạm của giáo viên",
+          "start_line": 34,
+          "end_line": 34,
+          "quote": "Người học – đối tượng của hoạt động sư phạm – là một chủ thể năng động, sáng tạo, là một thực thể xã hội có ý thức... cho nên mọi tác động sư phạm chỉ có hiệu quả khi phát huy được tính tích cực, chủ động, sáng tạo của người học, khi có sự thống nhất giữa giáo dục và tự giáo dục, tự hoàn thiện. Sự phát triển của người học – đối tượng giáo dục – cũng luôn tuân theo những quy luật của sự hình thành và phát triển nhân cách, quy luật của tâm lý, nhận thức... Vì vậy, những tác động sư phạm chỉ có hiệu quả khi những tác động đó phù hợp với các quy luật. Điều đó đòi hỏi nhà giáo dục phải nắm vững những quy luật, có trình độ, hiểu biết sư phạm, có nhân cách tốt đẹp."
+        }
+      ],
+      "learning_objective": "Kết hợp thống nhất tác động với tự giáo dục",
+      "difficulty": {
+        "level": "kho",
+        "rationale": "Kết hợp thống nhất tác động với tự giáo dục. Cần kết hợp các dữ kiện trong tình huống để loại những cách xử lí chỉ đáp ứng một phần yêu cầu."
+      },
+      "stem": "Gia đình và câu lạc bộ đang khuyến khích một học sinh theo hai cách trái nhau. Giáo viên thống nhất mục tiêu với các bên. Việc nào còn cần làm để phát huy vai trò chủ thể của học sinh?",
+      "options": [
+        {
+          "id": "o-08cf3cc5",
+          "text": "Thống nhất một người thay mặt các bên nhận xét cuối tuần"
+        },
+        {
+          "id": "o-698981f1",
+          "text": "Đề nghị các bên thống nhất lịch nhắc nhở em hằng tuần"
+        },
+        {
+          "id": "o-7caa5101",
+          "text": "Gửi cùng một phiếu theo dõi cho gia đình và câu lạc bộ"
+        },
+        {
+          "id": "o-2dc5357d",
+          "text": "Để em chọn việc phù hợp mục tiêu và tự xem lại cách mình thực hiện"
+        }
+      ],
+      "correct_option_ids": [
+        "o-2dc5357d"
+      ],
+      "explanation": {
+        "correct": "Điều chỉnh các tác động bên ngoài giải quyết một phần vấn đề. Người học còn cần tự lựa chọn, hành động và tự điều chỉnh.",
+        "distractors": {
+          "o-698981f1": "Lịch nhắc vẫn là tác động từ bên ngoài.",
+          "o-7caa5101": "Phiếu chung giúp phối hợp các bên.",
+          "o-08cf3cc5": "Thống nhất người nhận xét chưa tạo cơ hội tự giáo dục."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q34",
+      "number": 34,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.1.3. Đặc điểm hoạt động sư phạm của giáo viên",
+          "start_line": 40,
+          "end_line": 40,
+          "quote": "Môi trường và những điều kiện sư phạm cần thiết hỗ trợ cho hoạt động của giáo viên và người học là không gian, hoàn cảnh, phương tiện, điều kiện vật chất và tinh thần đáp ứng những yêu cầu chuẩn mực sư phạm đồng thời không xa rời thực tế cuộc sống. Môi trường sư phạm là một loại môi trường được chọn lựa, được xây dựng có mục đích sư phạm. Môi trường sư phạm không chỉ được xây dựng ở trường học mà còn được thể hiện ở gia đình, ở cộng đồng với nhiều phương tiện, điều kiện, hoàn cảnh đa dạng, phong phú, được sử dụng tích cực phục vụ cho quá trình hình thành và phát triển nhân cách người học. Các hoàn cảnh, phương tiện, điều kiện của môi trường sư phạm được sử dụng hướng tới mục đích giáo dục, trong đó chứa đựng những ảnh hưởng tự giác với những hoạt động và giao tiếp được tổ chức có kế hoạch, với vai trò chủ đạo của giáo viên và vai trò chủ động, tích cực của người học. Môi trường sư phạm là môi trường thực nhưng có sự định hướng tới tương lai, những yêu cầu của cuộc đời tương lai phản ảnh trong điều kiện và hoàn cảnh hiện tại. Các yếu tố tự nhiên và xã hội được giáo viên, người học tiếp cận tích cực cho sự hình thành và phát triển nhân cách cá nhân. Sự tương tác giữa giáo viên – người học với môi trường là sự tương tác biện chứng của những yếu tố bên trong cơ thể, tâm hồn của người học với những yếu tố bên ngoài đang diễn ra sôi động xung quanh."
+        }
+      ],
+      "learning_objective": "Phân biệt hoàn cảnh sống và môi trường sư phạm",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân biệt hoàn cảnh sống và môi trường sư phạm. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
+      },
+      "stem": "Tổ chuyên môn muốn biến một buổi ở chợ địa phương thành môi trường sư phạm để học sinh tập giao tiếp. Chi tiết nào có ý nghĩa quyết định?",
+      "options": [
+        {
+          "id": "o-e2732b24",
+          "text": "Chọn phiên chợ đông để học sinh tiếp xúc với nhiều người"
+        },
+        {
+          "id": "o-b5cc08f9",
+          "text": "Chọn địa điểm gần để cả lớp cùng có thể tham dự"
+        },
+        {
+          "id": "o-df5699d6",
+          "text": "Chọn tình huống và giao nhiệm vụ giao tiếp theo mục tiêu giáo dục"
+        },
+        {
+          "id": "o-1e7dcb35",
+          "text": "Chọn buổi họp chợ đúng với lịch hoạt động của trường"
+        }
+      ],
+      "correct_option_ids": [
+        "o-df5699d6"
+      ],
+      "explanation": {
+        "correct": "Một hoàn cảnh đời sống trở thành môi trường sư phạm khi các điều kiện và hoạt động ở đó được lựa chọn, tổ chức có mục đích giáo dục.",
+        "distractors": {
+          "o-e2732b24": "Số người gặp chỉ là điều kiện tiếp xúc.",
+          "o-b5cc08f9": "Khoảng cách tạo thuận lợi về tổ chức.",
+          "o-1e7dcb35": "Lịch phù hợp chưa xác định tác động sư phạm."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q35",
+      "number": 35,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.2.1. Yêu cầu đối với nhân cách người giáo viên phổ thông",
+          "start_line": 46,
+          "end_line": 46,
+          "quote": "Phẩm chất nghề nghiệp của người giáo viên phổ thông là tư tưởng, đạo đức, lối sống của giáo viên trong thực hiện công việc, nhiệm vụ dạy học, giáo dục gồm:"
+        },
+        {
+          "section": "1.2.1. Yêu cầu đối với nhân cách người giáo viên phổ thông",
+          "start_line": 47,
+          "end_line": 47,
+          "quote": "Thế giới quan khoa học, lập trường, tư tưởng chính trị vững vàng; Hiểu biết đúng đắn về đường lối, quan điểm giáo dục của Đảng, Nhà nước; Thống nhất giữa lý tưởng cách mạng và lý tưởng nghề nghiệp."
+        },
+        {
+          "section": "1.2.1. Yêu cầu đối với nhân cách người giáo viên phổ thông",
+          "start_line": 48,
+          "end_line": 48,
+          "quote": "Tình cảm trong sáng và cao thượng gồm tình yêu con người nói chung, tình yêu nghề nghiệp và tình yêu thương học sinh nói riêng."
+        },
+        {
+          "section": "1.2.1. Yêu cầu đối với nhân cách người giáo viên phổ thông",
+          "start_line": 49,
+          "end_line": 49,
+          "quote": "Các phẩm chất nhân cách đặc thù khác của người giáo viên như gương mẫu, trách nhiệm, tận tâm, kỉ luật, khoa học..."
+        },
+        {
+          "section": "1.2.1. Yêu cầu đối với nhân cách người giáo viên phổ thông",
+          "start_line": 51,
+          "end_line": 51,
+          "quote": "Năng lực nghề nghiệp của người giáo viên phổ thông là khả năng thực hiện công việc, nhiệm vụ dạy học, giáo dục của giáo viên, được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kĩ năng sư phạm cần thiết của người giáo viên, gồm các nhóm năng lực sau:"
+        }
+      ],
+      "learning_objective": "Phân biệt phẩm chất và năng lực qua minh chứng",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân biệt phẩm chất và năng lực qua minh chứng. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
+      },
+      "stem": "Trong hồ sơ tập sự, minh chứng nào trực tiếp thể hiện phẩm chất nghề nghiệp của giáo viên?",
+      "options": [
+        {
+          "id": "o-e20c5d41",
+          "text": "Nhận trách nhiệm và sửa lại lời nhận xét thiếu công bằng về một học sinh"
+        },
+        {
+          "id": "o-88b7d3f5",
+          "text": "Lập được kế hoạch đánh giá cho một chủ đề khó"
+        },
+        {
+          "id": "o-e298fba6",
+          "text": "Xử lí được số liệu của một thử nghiệm trong lớp"
+        },
+        {
+          "id": "o-78ded993",
+          "text": "Chọn được cách quan sát để tìm hiểu một học sinh ít nói"
+        }
+      ],
+      "correct_option_ids": [
+        "o-e20c5d41"
+      ],
+      "explanation": {
+        "correct": "Việc nhận trách nhiệm và sửa nhận xét thể hiện đạo đức, cách ứng xử. Ba minh chứng còn lại cho thấy giáo viên làm được một công việc chuyên môn cụ thể.",
+        "distractors": {
+          "o-78ded993": "Đây là năng lực tìm hiểu học sinh.",
+          "o-88b7d3f5": "Đây là năng lực tổ chức dạy học và giáo dục.",
+          "o-e298fba6": "Đây là năng lực nghiên cứu."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q36",
+      "number": 36,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.2.1. Yêu cầu đối với nhân cách người giáo viên phổ thông",
+          "start_line": 52,
+          "end_line": 52,
+          "quote": "Nhóm năng lực tìm hiểu và nắm vững đặc điểm học sinh gồm: Xác định nội dung tìm hiểu học sinh và tập thể học sinh; Xác định các cách thức tìm hiểu, nắm vững học sinh; Lập kế hoạch cụ thể để tìm hiểu học sinh; Thu thập và xử lí thông tin về học sinh; Vận dụng các phương pháp tác động phù hợp đối với học sinh."
+        },
+        {
+          "section": "1.2.1. Yêu cầu đối với nhân cách người giáo viên phổ thông",
+          "start_line": 53,
+          "end_line": 53,
+          "quote": "Nhóm năng lực tổ chức dạy học và giáo dục gồm: Thiết kế kế hoạch dạy học và giáo dục học sinh; Tổ chức hoạt động dạy học và hoạt động giáo dục học sinh theo kế hoạch; Đánh giá kết quả dạy học và giáo dục học sinh."
+        }
+      ],
+      "learning_objective": "Xác định mục đích của việc thu thập dữ liệu",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Xác định mục đích của việc thu thập dữ liệu. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
+      },
+      "stem": "Một giáo viên thu thập thông tin về quan hệ bạn bè, xử lí kết quả rồi chọn cách tiếp cận phù hợp với một học sinh mới chuyển trường. Chuỗi việc này thuộc nhóm năng lực nào ở mục 1.2.1?",
+      "options": [
+        {
+          "id": "o-d4cd68e6",
+          "text": "Hoạt động xã hội"
+        },
+        {
+          "id": "o-a530f728",
+          "text": "Tổ chức dạy học và giáo dục"
+        },
+        {
+          "id": "o-fbfb4126",
+          "text": "Tìm hiểu và nắm vững đặc điểm học sinh"
+        },
+        {
+          "id": "o-c3489132",
+          "text": "Nghiên cứu khoa học sư phạm ứng dụng"
+        }
+      ],
+      "correct_option_ids": [
+        "o-fbfb4126"
+      ],
+      "explanation": {
+        "correct": "Dấu hiệu phân biệt là chuỗi thu thập, xử lí thông tin về học sinh rồi dùng kết quả để lựa chọn tác động phù hợp.",
+        "distractors": {
+          "o-a530f728": "Trọng tâm ở đây là hiểu một học sinh để chọn tác động.",
+          "o-c3489132": "Thu thập thông tin chưa đủ xác định đây là một nghiên cứu.",
+          "o-d4cd68e6": "Quan hệ bạn bè là đối tượng tìm hiểu, giáo viên chưa phối hợp các lực lượng."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q37",
+      "number": 37,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.2.1. Yêu cầu đối với nhân cách người giáo viên phổ thông",
+          "start_line": 53,
+          "end_line": 53,
+          "quote": "Nhóm năng lực tổ chức dạy học và giáo dục gồm: Thiết kế kế hoạch dạy học và giáo dục học sinh; Tổ chức hoạt động dạy học và hoạt động giáo dục học sinh theo kế hoạch; Đánh giá kết quả dạy học và giáo dục học sinh."
+        },
+        {
+          "section": "1.2.1. Yêu cầu đối với nhân cách người giáo viên phổ thông",
+          "start_line": 54,
+          "end_line": 54,
+          "quote": "Nhóm năng lực nghiên cứu khoa học sư phạm ứng dụng gồm: Phát hiện vấn đề nghiên cứu; Lập đề cương, kế hoạch nghiên cứu; Tổ chức nghiên cứu; Trình bày, công bố, đánh giá kết quả nghiên cứu."
+        }
+      ],
+      "learning_objective": "Phân biệt nghiên cứu với điều chỉnh dạy học",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân biệt nghiên cứu với điều chỉnh dạy học. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
+      },
+      "stem": "Một giáo viên đã điều chỉnh cách dạy sau khi chấm bài. Việc nào cho thấy giáo viên tiến thêm sang nghiên cứu khoa học sư phạm ứng dụng?",
+      "options": [
+        {
+          "id": "o-1e948fa0",
+          "text": "Đặt vấn đề cần kiểm chứng, lập đề cương và thu thập bằng chứng theo kế hoạch"
+        },
+        {
+          "id": "o-447fa277",
+          "text": "Điều chỉnh thời lượng của phần luyện tập cho buổi học kế tiếp"
+        },
+        {
+          "id": "o-c97eee27",
+          "text": "Đổi thứ tự hai hoạt động để kịp hoàn thành kế hoạch môn học"
+        },
+        {
+          "id": "o-b3ec6a04",
+          "text": "Ghi nhận mức đạt của từng em theo yêu cầu của chủ đề"
+        }
+      ],
+      "correct_option_ids": [
+        "o-1e948fa0"
+      ],
+      "explanation": {
+        "correct": "Phát hiện vấn đề và lập kế hoạch nghiên cứu để kiểm chứng là hai dấu hiệu phân biệt với việc điều chỉnh bài dạy sau đánh giá.",
+        "distractors": {
+          "o-447fa277": "Đây là điều chỉnh dạy học thường ngày.",
+          "o-c97eee27": "Đây là tổ chức thực hiện kế hoạch.",
+          "o-b3ec6a04": "Đây là đánh giá kết quả dạy học."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q38",
+      "number": 38,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.2.1. Yêu cầu đối với nhân cách người giáo viên phổ thông",
+          "start_line": 53,
+          "end_line": 53,
+          "quote": "Nhóm năng lực tổ chức dạy học và giáo dục gồm: Thiết kế kế hoạch dạy học và giáo dục học sinh; Tổ chức hoạt động dạy học và hoạt động giáo dục học sinh theo kế hoạch; Đánh giá kết quả dạy học và giáo dục học sinh."
+        },
+        {
+          "section": "1.2.1. Yêu cầu đối với nhân cách người giáo viên phổ thông",
+          "start_line": 55,
+          "end_line": 55,
+          "quote": "Nhóm năng lực hoạt động xã hội gồm: Phối hợp các lực lượng giáo dục; Giao tiếp, tham vấn, tư vấn, hỗ trợ trong các mối quan hệ xã hội; Xử lí tình huống giáo dục."
+        }
+      ],
+      "learning_objective": "Phân biệt phối hợp lực lượng với tổ chức hoạt động lớp",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân biệt phối hợp lực lượng với tổ chức hoạt động lớp. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
+      },
+      "stem": "Giáo viên đã thiết kế, tổ chức và đánh giá một dự án của lớp. Sau đó cô thương lượng với thư viện và cha mẹ học sinh để duy trì hoạt động đọc cuối tuần. Theo cách chia ở mục 1.2.1, nhóm năng lực nổi bật ở bước sau là gì?",
+      "options": [
+        {
+          "id": "o-a5e67de8",
+          "text": "Hoạt động xã hội"
+        },
+        {
+          "id": "o-8132e15f",
+          "text": "Tự học và tự bồi dưỡng"
+        },
+        {
+          "id": "o-941d3ca7",
+          "text": "Tìm hiểu và nắm vững học sinh"
+        },
+        {
+          "id": "o-71c7b4e9",
+          "text": "Tổ chức dạy học và giáo dục"
+        }
+      ],
+      "correct_option_ids": [
+        "o-a5e67de8"
+      ],
+      "explanation": {
+        "correct": "Cô đang kết nối các lực lượng cùng tham gia giáo dục. Đó là thành phần của nhóm năng lực hoạt động xã hội.",
+        "distractors": {
+          "o-71c7b4e9": "Đây là nhóm nổi bật ở bước đầu.",
+          "o-941d3ca7": "Bước sau không tập trung thu thập thông tin cá nhân.",
+          "o-8132e15f": "Đối tượng của bước sau là sự phối hợp giữa các bên."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q39",
+      "number": 39,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.2.2. Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông",
+          "start_line": 63,
+          "end_line": 63,
+          "quote": "Tiêu chuẩn 1. Phẩm chất nhà giáo: Tuân thủ các quy định và rèn luyện về đạo đức nhà giáo; chia sẻ kinh nghiệm, hỗ trợ đồng nghiệp trong rèn luyện đạo đức và tạo dựng phong cách nhà giáo. Tiêu chuẩn 1 gồm: Tiêu chí 1. Đạo đức nhà giáo; Tiêu chí 2. Phong cách nhà giáo."
+        },
+        {
+          "section": "1.2.2. Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông",
+          "start_line": 64,
+          "end_line": 64,
+          "quote": "Tiêu chuẩn 2. Phát triển chuyên môn, nghiệp vụ: Nắm vững chuyên môn và thành thạo nghiệp vụ; thường xuyên cập nhật, nâng cao năng lực chuyên môn và nghiệp vụ đáp ứng yêu cầu đổi mới giáo dục. Tiêu chuẩn 2 gồm: Tiêu chí 3. Phát triển chuyên môn bản thân; Tiêu chí 4. Xây dựng kế hoạch dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh; Tiêu chí 5. Sử dụng phương pháp dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh; Tiêu chí 6. Kiểm tra, đánh giá theo hướng phát triển phẩm chất, năng lực học sinh; Tiêu chí 7. Tư vấn và hỗ trợ học sinh."
+        }
+      ],
+      "learning_objective": "Phân biệt tiêu chuẩn phẩm chất với chuyên môn và môi trường",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Phân biệt tiêu chuẩn phẩm chất với chuyên môn và môi trường. Có thể đối chiếu trực tiếp với khái niệm hoặc cách phân nhóm trong sách."
+      },
+      "stem": "Theo khung chuẩn của Thông tư 20/2018/TT-BGDĐT được học trong chương, cặp nào cùng thuộc tiêu chuẩn Phẩm chất nhà giáo?",
+      "options": [
+        {
+          "id": "o-be4710b9",
+          "text": "Đạo đức nhà giáo và tư vấn, hỗ trợ học sinh"
+        },
+        {
+          "id": "o-c451b365",
+          "text": "Đạo đức nhà giáo và phong cách nhà giáo"
+        },
+        {
+          "id": "o-aa83bca3",
+          "text": "Phong cách nhà giáo và xây dựng văn hóa nhà trường"
+        },
+        {
+          "id": "o-cbdedba7",
+          "text": "Phong cách nhà giáo và phát triển chuyên môn bản thân"
+        }
+      ],
+      "correct_option_ids": [
+        "o-c451b365"
+      ],
+      "explanation": {
+        "correct": "Trong khung năm 2018, tiêu chuẩn 1 gồm hai tiêu chí về đạo đức và phong cách của chính nhà giáo. Đây là khung chuẩn năm 2018. Thông tư 30/2026/TT-BGDĐT có hiệu lực từ 14/04/2026, có quy định chuyển tiếp đến hết năm học 2025–2026.",
+        "distractors": {
+          "o-cbdedba7": "Phát triển chuyên môn bản thân thuộc tiêu chuẩn 2.",
+          "o-be4710b9": "Tư vấn, hỗ trợ học sinh thuộc tiêu chuẩn 2.",
+          "o-aa83bca3": "Xây dựng văn hóa nhà trường thuộc tiêu chuẩn 3."
+        }
+      },
+      "legal_context": {
+        "scope": "Văn bản được giáo trình viện dẫn",
+        "reference": "Quy định kèm Thông tư 20/2018, Điều 4",
+        "status": "Đây là khung chuẩn năm 2018. Thông tư 30/2026/TT-BGDĐT có hiệu lực từ 14/04/2026, có quy định chuyển tiếp đến hết năm học 2025–2026.",
+        "official_urls": [
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2018-tt-bgddt-27411.htm",
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/30-bgddt.pdf"
+        ]
+      }
+    },
+    {
+      "id": "gdh-c01-q40",
+      "number": 40,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.2.2. Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông",
+          "start_line": 64,
+          "end_line": 64,
+          "quote": "Tiêu chuẩn 2. Phát triển chuyên môn, nghiệp vụ: Nắm vững chuyên môn và thành thạo nghiệp vụ; thường xuyên cập nhật, nâng cao năng lực chuyên môn và nghiệp vụ đáp ứng yêu cầu đổi mới giáo dục. Tiêu chuẩn 2 gồm: Tiêu chí 3. Phát triển chuyên môn bản thân; Tiêu chí 4. Xây dựng kế hoạch dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh; Tiêu chí 5. Sử dụng phương pháp dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh; Tiêu chí 6. Kiểm tra, đánh giá theo hướng phát triển phẩm chất, năng lực học sinh; Tiêu chí 7. Tư vấn và hỗ trợ học sinh."
+        },
+        {
+          "section": "1.2.2. Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông",
+          "start_line": 65,
+          "end_line": 65,
+          "quote": "Tiêu chuẩn 3. Xây dựng môi trường giáo dục: Thực hiện xây dựng môi trường giáo dục an toàn, lành mạnh, dân chủ, phòng, chống bạo lực học đường. Tiêu chuẩn 3 gồm: Tiêu chí 8. Xây dựng văn hóa nhà trường; Tiêu chí 9. Thực hiện quyền dân chủ trong nhà trường; Tiêu chí 10. Thực hiện và xây dựng trường học an toàn, phòng chống bạo lực học đường."
+        },
+        {
+          "section": "1.2.2. Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông",
+          "start_line": 66,
+          "end_line": 66,
+          "quote": "Tiêu chuẩn 4. Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội: Tham gia tổ chức và thực hiện các hoạt động phát triển mối quan hệ giữa nhà trường, gia đình, xã hội trong dạy học, giáo dục đạo đức, lối sống cho học sinh. Tiêu chuẩn 4 gồm: Tiêu chí 11. Tạo dựng mối quan hệ hợp tác với cha mẹ hoặc người giám hộ của học sinh và các bên liên quan; Tiêu chí 12. Phối hợp giữa nhà trường, gia đình, xã hội để thực hiện hoạt động dạy học cho học sinh; Tiêu chí 13. Phối hợp giữa nhà trường, gia đình, xã hội để thực hiện giáo dục đạo đức, lối sống cho học sinh."
+        }
+      ],
+      "learning_objective": "Xếp minh chứng vào đúng tiêu chuẩn năm 2018",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Xếp minh chứng vào đúng tiêu chuẩn năm 2018. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
+      },
+      "stem": "Theo khung chuẩn của Thông tư 20/2018/TT-BGDĐT trong sách, minh chứng nào thuộc tiêu chuẩn Phát triển chuyên môn, nghiệp vụ?",
+      "options": [
+        {
+          "id": "o-712b923d",
+          "text": "Xây dựng quy trình phòng chống bạo lực học đường"
+        },
+        {
+          "id": "o-3c9dbae8",
+          "text": "Phối hợp với gia đình để tổ chức giáo dục lối sống"
+        },
+        {
+          "id": "o-d47ead8c",
+          "text": "Thiết lập kênh để học sinh góp ý về nội quy nhà trường"
+        },
+        {
+          "id": "o-f2a7d60a",
+          "text": "Điều chỉnh cách kiểm tra để đánh giá năng lực vận dụng của học sinh"
+        }
+      ],
+      "correct_option_ids": [
+        "o-f2a7d60a"
+      ],
+      "explanation": {
+        "correct": "Kiểm tra, đánh giá theo hướng phát triển phẩm chất, năng lực thuộc tiêu chuẩn 2. Cần xét công việc đang được minh chứng dù cả bốn việc đều hướng tới học sinh. Đây là khung chuẩn năm 2018. Thông tư 30/2026/TT-BGDĐT có hiệu lực từ 14/04/2026, có quy định chuyển tiếp đến hết năm học 2025–2026.",
+        "distractors": {
+          "o-d47ead8c": "Đây là thực hiện quyền dân chủ trong nhà trường.",
+          "o-3c9dbae8": "Đây là phát triển quan hệ nhà trường, gia đình và xã hội.",
+          "o-712b923d": "Đây là xây dựng môi trường giáo dục."
+        }
+      },
+      "legal_context": {
+        "scope": "Văn bản được giáo trình viện dẫn",
+        "reference": "Quy định kèm Thông tư 20/2018, Điều 5",
+        "status": "Đây là khung chuẩn năm 2018. Thông tư 30/2026/TT-BGDĐT có hiệu lực từ 14/04/2026, có quy định chuyển tiếp đến hết năm học 2025–2026.",
+        "official_urls": [
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2018-tt-bgddt-27411.htm",
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/30-bgddt.pdf"
+        ]
+      }
+    },
+    {
+      "id": "gdh-c01-q41",
+      "number": 41,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.2.2. Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông",
+          "start_line": 65,
+          "end_line": 65,
+          "quote": "Tiêu chuẩn 3. Xây dựng môi trường giáo dục: Thực hiện xây dựng môi trường giáo dục an toàn, lành mạnh, dân chủ, phòng, chống bạo lực học đường. Tiêu chuẩn 3 gồm: Tiêu chí 8. Xây dựng văn hóa nhà trường; Tiêu chí 9. Thực hiện quyền dân chủ trong nhà trường; Tiêu chí 10. Thực hiện và xây dựng trường học an toàn, phòng chống bạo lực học đường."
+        },
+        {
+          "section": "1.2.2. Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông",
+          "start_line": 66,
+          "end_line": 66,
+          "quote": "Tiêu chuẩn 4. Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội: Tham gia tổ chức và thực hiện các hoạt động phát triển mối quan hệ giữa nhà trường, gia đình, xã hội trong dạy học, giáo dục đạo đức, lối sống cho học sinh. Tiêu chuẩn 4 gồm: Tiêu chí 11. Tạo dựng mối quan hệ hợp tác với cha mẹ hoặc người giám hộ của học sinh và các bên liên quan; Tiêu chí 12. Phối hợp giữa nhà trường, gia đình, xã hội để thực hiện hoạt động dạy học cho học sinh; Tiêu chí 13. Phối hợp giữa nhà trường, gia đình, xã hội để thực hiện giáo dục đạo đức, lối sống cho học sinh."
+        }
+      ],
+      "learning_objective": "Phân loại hai minh chứng có cùng đích giáo dục",
+      "difficulty": {
+        "level": "kho",
+        "rationale": "Phân loại hai minh chứng có cùng đích giáo dục. Cần kết hợp các dữ kiện trong tình huống để loại những cách xử lí chỉ đáp ứng một phần yêu cầu."
+      },
+      "stem": "Hai minh chứng gồm (1) tổ chức để học sinh góp ý nội quy nhà trường và (2) phối hợp với người giám hộ để giáo dục lối sống cho học sinh. Theo Thông tư 20/2018/TT-BGDĐT được giáo trình trích, chúng lần lượt thuộc hai tiêu chuẩn nào?",
+      "options": [
+        {
+          "id": "o-ba2abcdf",
+          "text": "Phát triển chuyên môn, nghiệp vụ / Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội"
+        },
+        {
+          "id": "o-12c6616e",
+          "text": "Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội / Xây dựng môi trường giáo dục"
+        },
+        {
+          "id": "o-c8ffe5e4",
+          "text": "Phát triển chuyên môn, nghiệp vụ / Xây dựng môi trường giáo dục"
+        },
+        {
+          "id": "o-352c3e75",
+          "text": "Xây dựng môi trường giáo dục / Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội"
+        }
+      ],
+      "correct_option_ids": [
+        "o-352c3e75"
+      ],
+      "explanation": {
+        "correct": "Góp ý nội quy là một cách thực hiện dân chủ trong nhà trường. Việc thứ hai cần sự phối hợp với lực lượng giáo dục ngoài trường. Đây là khung chuẩn năm 2018. Thông tư 30/2026/TT-BGDĐT có hiệu lực từ 14/04/2026, có quy định chuyển tiếp đến hết năm học 2025–2026.",
+        "distractors": {
+          "o-c8ffe5e4": "Việc thứ nhất thể hiện quyền dân chủ, việc thứ hai nhấn vào phối hợp.",
+          "o-12c6616e": "Hai tiêu chuẩn bị đảo thứ tự.",
+          "o-ba2abcdf": "Vế sau đúng, vế trước xếp sai việc góp ý nội quy."
+        }
+      },
+      "legal_context": {
+        "scope": "Văn bản được giáo trình viện dẫn",
+        "reference": "Quy định kèm Thông tư 20/2018, Điều 6 và 7",
+        "status": "Đây là khung chuẩn năm 2018. Thông tư 30/2026/TT-BGDĐT có hiệu lực từ 14/04/2026, có quy định chuyển tiếp đến hết năm học 2025–2026.",
+        "official_urls": [
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2018-tt-bgddt-27411.htm",
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/30-bgddt.pdf"
+        ]
+      }
+    },
+    {
+      "id": "gdh-c01-q42",
+      "number": 42,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.2.2. Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông",
+          "start_line": 64,
+          "end_line": 64,
+          "quote": "Tiêu chuẩn 2. Phát triển chuyên môn, nghiệp vụ: Nắm vững chuyên môn và thành thạo nghiệp vụ; thường xuyên cập nhật, nâng cao năng lực chuyên môn và nghiệp vụ đáp ứng yêu cầu đổi mới giáo dục. Tiêu chuẩn 2 gồm: Tiêu chí 3. Phát triển chuyên môn bản thân; Tiêu chí 4. Xây dựng kế hoạch dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh; Tiêu chí 5. Sử dụng phương pháp dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh; Tiêu chí 6. Kiểm tra, đánh giá theo hướng phát triển phẩm chất, năng lực học sinh; Tiêu chí 7. Tư vấn và hỗ trợ học sinh."
+        },
+        {
+          "section": "1.2.2. Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông",
+          "start_line": 67,
+          "end_line": 67,
+          "quote": "Tiêu chuẩn 5. Sử dụng ngoại ngữ hoặc tiếng dân tộc, ứng dụng công nghệ thông tin, khai thác và sử dụng thiết bị công nghệ trong dạy học, giáo dục: Sử dụng được ngoại ngữ hoặc tiếng dân tộc, ứng dụng công nghệ thông tin, khai thác và sử dụng các thiết bị công nghệ trong dạy học, giáo dục. Tiêu chuẩn 5 gồm: Tiêu chí 14. Sử dụng ngoại ngữ hoặc tiếng dân tộc; Tiêu chí 15. Ứng dụng công nghệ thông tin, khai thác và sử dụng thiết bị công nghệ trong dạy học, giáo dục."
+        }
+      ],
+      "learning_objective": "Phân biệt hai tiêu chí trong tiêu chuẩn 5",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân biệt hai tiêu chí trong tiêu chuẩn 5. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
+      },
+      "stem": "Khi chấm minh chứng theo khung Thông tư 20/2018/TT-BGDĐT, tổ chuyên môn muốn đánh giá tiêu chí 15 của tiêu chuẩn 5. Cần xem trực tiếp phần việc nào của giáo viên?",
+      "options": [
+        {
+          "id": "o-1e1db084",
+          "text": "Dùng ngoại ngữ để đọc tài liệu chuyên ngành phục vụ bài dạy"
+        },
+        {
+          "id": "o-601e6131",
+          "text": "Thiết kế tiêu chí đánh giá năng lực hợp tác của học sinh"
+        },
+        {
+          "id": "o-ab5a0a04",
+          "text": "Khai thác thiết bị công nghệ và sử dụng học liệu số khi dạy"
+        },
+        {
+          "id": "o-cd15c3c6",
+          "text": "Lập kế hoạch dạy học theo yêu cầu phát triển năng lực"
+        }
+      ],
+      "correct_option_ids": [
+        "o-ab5a0a04"
+      ],
+      "explanation": {
+        "correct": "Khung 2018 đặt ngoại ngữ hoặc tiếng dân tộc ở tiêu chí 14, công nghệ thông tin và thiết bị công nghệ ở tiêu chí 15. Đây là khung chuẩn năm 2018. Thông tư 30/2026/TT-BGDĐT có hiệu lực từ 14/04/2026, có quy định chuyển tiếp đến hết năm học 2025–2026.",
+        "distractors": {
+          "o-1e1db084": "Ngoại ngữ thuộc tiêu chí 14 của cùng tiêu chuẩn.",
+          "o-cd15c3c6": "Lập kế hoạch thuộc tiêu chuẩn 2.",
+          "o-601e6131": "Kiểm tra, đánh giá thuộc tiêu chuẩn 2."
+        }
+      },
+      "legal_context": {
+        "scope": "Văn bản được giáo trình viện dẫn",
+        "reference": "Quy định kèm Thông tư 20/2018, Điều 8",
+        "status": "Đây là khung chuẩn năm 2018. Thông tư 30/2026/TT-BGDĐT có hiệu lực từ 14/04/2026, có quy định chuyển tiếp đến hết năm học 2025–2026.",
+        "official_urls": [
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2018-tt-bgddt-27411.htm",
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/30-bgddt.pdf"
+        ]
+      }
+    },
+    {
+      "id": "gdh-c01-q43",
+      "number": 43,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.2.1. Yêu cầu đối với nhân cách người giáo viên phổ thông",
+          "start_line": 56,
+          "end_line": 56,
+          "quote": "Nhóm năng lực tự học, tự bồi dưỡng, phát triển bản thân gồm: Phát triển năng lực thích ứng, thích nghi với sự thay đổi; Tự học, tự bồi dưỡng chuyên môn, nghiệp vụ nghề giáo; Phát triển kĩ năng sống; Ứng dụng công nghệ thông tin, sử dụng ngoại ngữ..."
+        },
+        {
+          "section": "1.2.3. Phát triển nghề nghiệp giáo viên phổ thông",
+          "start_line": 76,
+          "end_line": 76,
+          "quote": "Phát triển nghề nghiệp giáo viên là quá trình lâu dài, không chỉ diễn ra trong quá trình đào tạo ở trường sư phạm mà còn diễn ra trong suốt quá trình thực hiện nghề nghiệp. Định hướng này yêu cầu người giáo viên phải tự đánh giá phẩm chất, năng lực nghề nghiệp bản thân để đặt ra mục tiêu, xây dựng kế hoạch cá nhân và thực hiện tự đào tạo, tự học, tự bồi dưỡng những nội dung mà bản thân chưa biết hoặc còn hạn chế, qua đó phát triển nghề nghiệp bản thân."
+        },
+        {
+          "section": "HƯỚNG DẪN ÔN TẬP CHƯƠNG 1",
+          "start_line": 93,
+          "end_line": 93,
+          "quote": "5. Xây dựng kế hoạch học tập, rèn luyện của cá nhân trong quá trình đào tạo để trở thành người giáo viên phổ thông Việt Nam."
+        }
+      ],
+      "learning_objective": "Vận dụng tự đánh giá vào lập kế hoạch học tập",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Vận dụng tự đánh giá vào lập kế hoạch học tập. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
+      },
+      "stem": "Một sinh viên sư phạm đặt mục tiêu “học thêm công nghệ” nhưng chưa biết nên học công cụ nào. Việc nào giúp xây dựng kế hoạch tự rèn theo đúng tiến trình chương 1?",
+      "options": [
+        {
+          "id": "o-48b03842",
+          "text": "Liệt kê các ứng dụng có sẵn rồi dành thời gian bằng nhau cho mỗi ứng dụng"
+        },
+        {
+          "id": "o-70978d29",
+          "text": "Chọn công cụ nhiều người dùng nhất rồi lấy số buổi tham dự làm mục tiêu"
+        },
+        {
+          "id": "o-aaf92605",
+          "text": "Đăng kí lịch học của nhóm bạn rồi xếp các kĩ năng theo lịch đó"
+        },
+        {
+          "id": "o-8111878d",
+          "text": "Thử thiết kế một hoạt động bằng công nghệ, xác định chỗ còn yếu rồi đặt mục tiêu cụ thể"
+        }
+      ],
+      "correct_option_ids": [
+        "o-8111878d"
+      ],
+      "explanation": {
+        "correct": "Kế hoạch cá nhân bắt đầu từ tự đánh giá phẩm chất, năng lực. Một nhiệm vụ thử cho thấy người học đang thiếu gì để đặt mục tiêu và chọn hoạt động phù hợp.",
+        "distractors": {
+          "o-70978d29": "Mức phổ biến chưa cho biết nhu cầu của bản thân.",
+          "o-aaf92605": "Lịch của nhóm thay cho bước tự đánh giá.",
+          "o-48b03842": "Danh sách phần mềm chưa xác định điểm nào cần rèn."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q44",
+      "number": 44,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.2.3. Phát triển nghề nghiệp giáo viên phổ thông",
+          "start_line": 78,
+          "end_line": 78,
+          "quote": "Tổ, nhóm chuyên môn trong nhà trường phổ thông là bộ phận cấu thành quan trọng trong bộ máy tổ chức, quản lí của trường phổ thông, nơi thực thi các nhiệm vụ chuyên môn của nhà trường nhằm thực hiện chương trình giáo dục, hoạt động giáo dục và các hoạt động khác hướng tới mục tiêu giáo dục của nhà trường. Vai trò quan trọng của tổ, nhóm chuyên môn là giúp hiệu trưởng điều hành và triển khai thực hiện các hoạt động của nhà trường, trong đó trung tâm là hoạt động dạy học và giáo dục. Tổ chuyên môn chịu trách nhiệm về chất lượng dạy học, giáo dục học sinh, trực tiếp quản lí lao động và đoàn kết các giáo viên trong tổ theo nhiệm vụ quy định. Tổ chuyên môn là nơi trực tiếp thực hiện hoạt động bồi dưỡng giáo viên, phát hiện những điểm mạnh, điểm yếu, thuận lợi và khó khăn của từng giáo viên để rèn luyện và phát triển năng lực chuyên môn, nghiệp vụ của giáo viên."
+        },
+        {
+          "section": "1.2.3. Phát triển nghề nghiệp giáo viên phổ thông",
+          "start_line": 79,
+          "end_line": 79,
+          "quote": "Khi giáo viên bắt đầu cộng tác với đồng nghiệp trong các hoạt động thực hành lớp học hiệu quả, cộng đồng học tập chuyên môn được xem như một phương tiện để thực hiện việc ra quyết định mang tính hợp tác, tăng cường sự hài lòng của giáo viên và thúc đẩy thành tích của học sinh (Bautista & Ortega-Ruiz, 2015). Như vậy, việc xây dựng và khuyến khích các cộng đồng học tập chuyên môn trong nhà trường là việc làm cần thiết để tạo cơ hội cho việc kết nối, chia sẻ và hỗ trợ đồng nghiệp trong phát triển chuyên môn. Các giáo viên nhiều kinh nghiệm và các giáo viên ít kinh nghiệm có thể cùng chia sẻ, hỗ trợ và củng cố, bổ sung cho nhau. Thông qua quá trình tương tác, hợp tác thường xuyên giữa các giáo viên, các vấn đề khó khăn trong chuyên môn có thể được giải quyết một cách hiệu quả hơn so với việc giải quyết theo từng cá nhân. Những hoạt động sinh hoạt chuyên môn theo hướng nghiên cứu bài học, sinh hoạt chuyên đề, thực hiện nghiên cứu khoa học sư phạm ứng dụng, tham gia dự giờ, học hỏi kinh nghiệm của đồng nghiệp tại đơn vị hoặc cụm đơn vị."
+        }
+      ],
+      "learning_objective": "Phân biệt sinh hoạt chuyên môn hợp tác với công việc hành chính",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân biệt sinh hoạt chuyên môn hợp tác với công việc hành chính. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
+      },
+      "stem": "Một tổ muốn tìm nguyên nhân học sinh cùng mắc lỗi sau một bài dạy. Cách sinh hoạt nào thể hiện cộng đồng học tập chuyên môn mà chương mô tả?",
+      "options": [
+        {
+          "id": "o-faff82be",
+          "text": "Mỗi giáo viên tự sửa bài dạy rồi nộp bản cuối cho tổ trưởng"
+        },
+        {
+          "id": "o-c3f06f34",
+          "text": "Tổ trưởng tổng hợp điểm rồi thông báo thứ hạng từng lớp"
+        },
+        {
+          "id": "o-6c2941a3",
+          "text": "Cùng dự một tiết, đối chiếu quan sát và sửa bài dạy cho lượt sau"
+        },
+        {
+          "id": "o-ce5dbf1f",
+          "text": "Các thành viên luân phiên gửi giáo án để tổ lưu hồ sơ"
+        }
+      ],
+      "correct_option_ids": [
+        "o-6c2941a3"
+      ],
+      "explanation": {
+        "correct": "Các thành viên cùng quan sát thực hành lớp học, dùng bằng chứng để thảo luận và cải tiến. Đó là một cách sinh hoạt chuyên môn theo hướng nghiên cứu bài học.",
+        "distractors": {
+          "o-faff82be": "Thiếu bước học hỏi và ra quyết định cùng nhau.",
+          "o-c3f06f34": "Xếp hạng chưa giúp đồng nghiệp cùng phân tích việc học.",
+          "o-ce5dbf1f": "Lưu hồ sơ chưa tạo ra hoạt động phân tích chung."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q45",
+      "number": 45,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.2.3. Phát triển nghề nghiệp giáo viên phổ thông",
+          "start_line": 81,
+          "end_line": 81,
+          "quote": "Giáo viên tham gia các chương trình bồi dưỡng, tập huấn theo quy định của ngành giáo dục và nhu cầu của giáo viên, đơn vị, địa phương; các chương trình hội thảo, hội nghị, các chương trình tư vấn, hỗ trợ của các chuyên gia. Những đợt tập huấn là cơ hội để giáo viên trực tiếp tiếp xúc, trao đổi với các chuyên gia trong các lĩnh vực nhất định, đồng thời, đây là cơ hội giao lưu, học hỏi nghề nghiệp từ các đồng nghiệp ở nhiều đơn vị, địa phương khác nhau."
+        },
+        {
+          "section": "1.2.3. Phát triển nghề nghiệp giáo viên phổ thông",
+          "start_line": 83,
+          "end_line": 83,
+          "quote": "Việc kết nối, hợp tác, chia sẻ và hỗ trợ đồng nghiệp có ý nghĩa hết sức quan trọng trong việc phát triển chuyên môn bởi hiệu quả của các hoạt động này sẽ cao hơn khi có sự tham gia của các nhóm giáo viên cùng trường, cùng bộ phận, cùng cấp học, khối lớp. Hình thức chia sẻ và hỗ trợ đồng nghiệp là các hoạt động học tập với đồng nghiệp bao gồm nhiều loại hình đa dạng, trong đó, việc hình thành các cộng đồng học tập gồm các nhóm cố vấn, huấn luyện, các giáo viên có kinh nghiệm đóng vai trò là những người quan sát, huấn luyện cho những giáo viên mới là mô hình hiệu quả đang được phổ biến trong thời gian gần đây ở Việt Nam."
+        }
+      ],
+      "learning_objective": "Chọn hình thức học nghề theo loại phản hồi cần có",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Chọn hình thức học nghề theo loại phản hồi cần có. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
+      },
+      "stem": "Một giáo viên muốn được quan sát và góp ý ngay trong nhiều lần dạy ở lớp mình. Hình thức phát triển nghề nghiệp nào sát nhu cầu này?",
+      "options": [
+        {
+          "id": "o-4d356856",
+          "text": "Dự một hội nghị để trao đổi với chuyên gia về phương pháp"
+        },
+        {
+          "id": "o-f49c9197",
+          "text": "Tự lập danh mục học liệu và theo dõi tiến độ đọc hằng tuần"
+        },
+        {
+          "id": "o-38202279",
+          "text": "Ghép cặp với đồng nghiệp có kinh nghiệm để dự giờ và phản hồi định kì"
+        },
+        {
+          "id": "o-8616a80f",
+          "text": "Tham gia một buổi giới thiệu thiết bị ở cụm trường"
+        }
+      ],
+      "correct_option_ids": [
+        "o-38202279"
+      ],
+      "explanation": {
+        "correct": "Mô hình cố vấn, huấn luyện tạo điều kiện để đồng nghiệp quan sát thực hành rồi góp ý qua nhiều lượt.",
+        "distractors": {
+          "o-4d356856": "Hội nghị tạo dịp trao đổi nhưng chưa có quan sát lớp nhiều lần.",
+          "o-f49c9197": "Tự học thiếu góc nhìn của người quan sát.",
+          "o-8616a80f": "Buổi giới thiệu không tạo chu trình quan sát và phản hồi."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q46",
+      "number": 46,
+      "type": "single",
+      "sources": [
+        {
+          "section": "1.2.3. Phát triển nghề nghiệp giáo viên phổ thông",
+          "start_line": 85,
+          "end_line": 85,
+          "quote": "Hiện nay, các nguồn học liệu số hỗ trợ giáo viên trong hoạt động dạy học, giáo dục và bồi dưỡng chuyên môn, nghiệp vụ rất phong phú và đa dạng. Học liệu số là các tài liệu, dữ liệu thông tin, tài nguyên được số hóa, lưu trữ phục vụ cho việc dạy học và giáo dục học sinh. Học liệu số là tập hợp các phương tiện điện tử phục vụ dạy học bao gồm: giáo trình điện tử, sách giáo khoa điện tử, tài liệu tham khảo điện tử, bài kiểm tra đánh giá điện tử, bản trình chiếu, bảng dữ liệu, các tệp âm thanh, hình ảnh, video, bài giảng điện tử, phần mềm dạy học, thí nghiệm mô phỏng và các học liệu được số hóa khác."
+        },
+        {
+          "section": "1.2.3. Phát triển nghề nghiệp giáo viên phổ thông",
+          "start_line": 86,
+          "end_line": 86,
+          "quote": "Các ứng dụng của công nghệ thông tin như các ứng dụng cho phép chia sẻ dữ liệu chung (Google Drive, One Drive,...), các ứng dụng thảo luận, trao đổi trực tuyến (nhóm thảo luận trên Zalo, Skype, Microsoft Teams, Google Meet,...) cũng là các phương tiện hỗ trợ đắc lực cho việc trao đổi, chia sẻ thông tin, đồng thời hỗ trợ lẫn nhau giữa các giáo viên trong các nhóm chuyên môn."
+        },
+        {
+          "section": "1.2.3. Phát triển nghề nghiệp giáo viên phổ thông",
+          "start_line": 87,
+          "end_line": 87,
+          "quote": "Ứng dụng công nghệ thông tin trong bồi dưỡng, tập huấn qua mạng là việc sử dụng các thiết bị công nghệ thông tin, phần mềm, học liệu điện tử và mạng viễn thông (chủ yếu là mạng Internet) hỗ trợ các hoạt động học tập, tập huấn nhằm đổi mới nội dung, phương pháp và hình thức tổ chức tập huấn, nâng cao hiệu quả công tác bồi dưỡng giáo viên."
+        }
+      ],
+      "learning_objective": "Phân biệt kho học liệu với tổ chức tập huấn trực tuyến",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân biệt kho học liệu với tổ chức tập huấn trực tuyến. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
+      },
+      "stem": "Tổ chuyên môn đã lập kho tài liệu điện tử. Tổ muốn chuyển sang một đợt bồi dưỡng qua mạng về cách nhận xét bài làm. Việc nào thể hiện rõ bước chuyển ấy?",
+      "options": [
+        {
+          "id": "o-8b67073a",
+          "text": "Tăng dung lượng để lưu được các video có độ phân giải cao"
+        },
+        {
+          "id": "o-c36ba07e",
+          "text": "Cấp quyền truy cập theo tổ và đổi tên các tệp cho dễ tìm"
+        },
+        {
+          "id": "o-1147a1a8",
+          "text": "Đưa thêm bài mẫu lên kho rồi sắp thư mục theo khối lớp"
+        },
+        {
+          "id": "o-d6970bf5",
+          "text": "Giao bài thực hành trên mạng, cho giáo viên nhận xét bài mẫu và trao đổi phản hồi"
+        }
+      ],
+      "correct_option_ids": [
+        "o-d6970bf5"
+      ],
+      "explanation": {
+        "correct": "Kho tài liệu cung cấp nguồn học. Đợt bồi dưỡng còn cần hoạt động học tập được tổ chức và hỗ trợ qua mạng.",
+        "distractors": {
+          "o-1147a1a8": "Đây là tổ chức học liệu.",
+          "o-8b67073a": "Đây là cải thiện hạ tầng lưu trữ.",
+          "o-c36ba07e": "Đây là quản trị kho."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q47",
+      "number": 47,
+      "type": "true_false",
+      "sources": [
+        {
+          "section": "1.1.3. Đặc điểm hoạt động sư phạm của giáo viên",
+          "start_line": 38,
+          "end_line": 38,
+          "quote": "Sản phẩm của hoạt động sư phạm là nhân cách toàn diện của người học. Dưới những tác động của giáo dục, người học – đối tượng của hoạt động sư phạm – đã có những chuyển biến sâu xa về chất trong nhân cách, đó là những biến đổi trong toàn bộ phẩm chất, năng lực, thể chất nói chung. Họ đã được chuẩn bị về mọi mặt để tiếp tục học lên hoặc đi vào cuộc sống lao động và thích ứng với cuộc sống đa dạng, nhiều biến động. Hoạt động sư phạm không tạo ra sản phẩm vật chất trực tiếp, không tạo ra lợi nhuận trực tiếp như các loại lao động xã hội khác. Hoạt động sư phạm là một dạng lao động sản xuất “phi vật chất”, nhưng thực tiễn đã chứng minh, hoạt động sư phạm đem lại hiệu quả kinh tế to lớn. Từ đó có thể thấy nhân cách của người học thuộc về sản phẩm tinh thần quý giá nhất so với mọi loại sản phẩm khác. Vì sản phẩm của hoạt động sư phạm có tính chất đặc thù như vậy nên việc đánh giá chất lượng và hiệu quả của hoạt động sư phạm rất khó khăn, lâu dài. Hoạt động sư phạm đòi hỏi nhiều thời gian, công sức... mới biết được sản phẩm như thế nào. Nhà sư phạm nổi tiếng V. A. Xu-khôm-lin-xki viết: “Lao động sư phạm của người thầy giáo không thể so sánh và đối chiếu với bất kỳ cái gì... Người thầy giáo phải lao động từ năm này sang năm khác để thấy được đối tượng sáng tạo của mình, từng mười năm trôi qua bạn mới hiểu được điều đó... Không có một thứ lao động nào mà những sai lầm và thất bại lại dẫn đến những hậu quả nặng nề như lao động của người giáo viên”."
+        }
+      ],
+      "learning_objective": "Phân biệt sản phẩm trực tiếp với hiệu quả kinh tế",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân biệt sản phẩm trực tiếp với hiệu quả kinh tế. Các lựa chọn cùng chủ đề, cần phân biệt dấu hiệu của từng khái niệm hoặc phạm vi áp dụng."
+      },
+      "stem": "Sách xếp lao động sư phạm vào dạng sản xuất “phi vật chất” và thừa nhận hoạt động này đem lại hiệu quả kinh tế.",
+      "options": [
+        {
+          "id": "o-16dd0099",
+          "text": "Đúng"
+        },
+        {
+          "id": "o-c90ff329",
+          "text": "Sai"
+        }
+      ],
+      "correct_option_ids": [
+        "o-16dd0099"
+      ],
+      "explanation": {
+        "correct": "Người học phát triển nhân cách là sản phẩm trực tiếp. Hiệu quả kinh tế có thể xuất hiện mà thầy cô không trực tiếp tạo ra một sản phẩm vật chất để bán.",
+        "distractors": {
+          "o-c90ff329": "Dòng 38 phân biệt sản phẩm trực tiếp với hiệu quả kinh tế."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q48",
+      "number": 48,
+      "type": "true_false",
+      "sources": [
+        {
+          "section": "1.2.3. Phát triển nghề nghiệp giáo viên phổ thông",
+          "start_line": 70,
+          "end_line": 70,
+          "quote": "Những đặc điểm về hoạt động sư phạm của người giáo viên, yêu cầu về nhân cách người giáo viên và chuẩn nghề nghiệp người giáo viên phổ thông luôn đặt ra những yêu cầu về phát triển nghề nghiệp giáo viên theo từng giai đoạn. Trong bối cảnh của thế giới hiện đại, do bùng nổ của thông tin và kỹ thuật truyền thông, sự gia tăng về kiến thức khoa học và những điều kiện, khả năng tiếp nhận thông tin, quá trình dạy học, giáo dục có những biến đổi sâu sắc. Người học trong nhà trường hiện đại hoàn toàn có khả năng tiếp thu kiến thức thông qua các phương tiện thông tin hiện đại. Do vậy, để giữ được vai trò chủ đạo của mình trong quá trình dạy học, giáo dục, người giáo viên phải không ngừng học tập, nghiên cứu để nắm vững thông tin, tìm tòi, cải tiến phương pháp... nâng cao chất lượng giáo dục. Vì vậy, phát triển nghề nghiệp giáo viên là yêu cầu và nhiệm vụ bắt buộc mà mỗi người giáo viên phải thực hiện trong suốt quá trình hoạt động nghề nghiệp của mình."
+        },
+        {
+          "section": "1.2.3. Phát triển nghề nghiệp giáo viên phổ thông",
+          "start_line": 71,
+          "end_line": 71,
+          "quote": "Phát triển nghề nghiệp giáo viên là sự phát triển phẩm chất, năng lực nghề nghiệp thông qua quá trình học tập, nghiên cứu, tích lũy kinh nghiệm nghề nghiệp nhằm đáp ứng các yêu cầu giáo dục ngày càng cao. Đây là quá trình tạo ra sự thay đổi trong lao động nghề nghiệp của mỗi giáo viên nhằm gia tăng mức độ thích ứng của bản thân với yêu cầu nghề nghiệp. Như vậy, phát triển nghề nghiệp giáo viên là hệ thống biện pháp nhằm tạo ra sự thay đổi trong phẩm chất, năng lực nghề nghiệp của người giáo viên, gia tăng khả năng thích ứng của họ với những thay đổi trong lao động nghề nghiệp, góp phần thực hiện mục tiêu giáo dục của nhà trường."
+        },
+        {
+          "section": "1.2.3. Phát triển nghề nghiệp giáo viên phổ thông",
+          "start_line": 76,
+          "end_line": 76,
+          "quote": "Phát triển nghề nghiệp giáo viên là quá trình lâu dài, không chỉ diễn ra trong quá trình đào tạo ở trường sư phạm mà còn diễn ra trong suốt quá trình thực hiện nghề nghiệp. Định hướng này yêu cầu người giáo viên phải tự đánh giá phẩm chất, năng lực nghề nghiệp bản thân để đặt ra mục tiêu, xây dựng kế hoạch cá nhân và thực hiện tự đào tạo, tự học, tự bồi dưỡng những nội dung mà bản thân chưa biết hoặc còn hạn chế, qua đó phát triển nghề nghiệp bản thân."
+        }
+      ],
+      "learning_objective": "Nhận diện tính liên tục của phát triển nghề nghiệp",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Nhận diện tính liên tục của phát triển nghề nghiệp. Có thể đối chiếu trực tiếp với khái niệm hoặc cách phân nhóm trong sách."
+      },
+      "stem": "Theo chương 1, khi đã đạt chuẩn nghề nghiệp ở một thời điểm, giáo viên có thể xem quá trình phát triển nghề nghiệp của mình là hoàn tất.",
+      "options": [
+        {
+          "id": "o-6f95de2a",
+          "text": "Đúng"
+        },
+        {
+          "id": "o-8c34c6fa",
+          "text": "Sai"
+        }
+      ],
+      "correct_option_ids": [
+        "o-8c34c6fa"
+      ],
+      "explanation": {
+        "correct": "Đạt chuẩn là kết quả ở một thời điểm. Giáo trình mô tả phát triển nghề nghiệp là quá trình diễn ra suốt thời gian hành nghề.",
+        "distractors": {
+          "o-6f95de2a": "Yêu cầu nghề nghiệp và bối cảnh giáo dục còn biến đổi."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q49",
+      "number": 49,
+      "type": "multi",
+      "sources": [
+        {
+          "section": "1.2.1. Yêu cầu đối với nhân cách người giáo viên phổ thông",
+          "start_line": 52,
+          "end_line": 52,
+          "quote": "Nhóm năng lực tìm hiểu và nắm vững đặc điểm học sinh gồm: Xác định nội dung tìm hiểu học sinh và tập thể học sinh; Xác định các cách thức tìm hiểu, nắm vững học sinh; Lập kế hoạch cụ thể để tìm hiểu học sinh; Thu thập và xử lí thông tin về học sinh; Vận dụng các phương pháp tác động phù hợp đối với học sinh."
+        },
+        {
+          "section": "1.2.1. Yêu cầu đối với nhân cách người giáo viên phổ thông",
+          "start_line": 53,
+          "end_line": 53,
+          "quote": "Nhóm năng lực tổ chức dạy học và giáo dục gồm: Thiết kế kế hoạch dạy học và giáo dục học sinh; Tổ chức hoạt động dạy học và hoạt động giáo dục học sinh theo kế hoạch; Đánh giá kết quả dạy học và giáo dục học sinh."
+        }
+      ],
+      "learning_objective": "Phân loại nhiệm vụ theo đối tượng của kế hoạch",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân loại nhiệm vụ theo đối tượng của kế hoạch. Phải đối chiếu cả bốn phương án với điều kiện trong câu và chọn đủ tập đáp án."
+      },
+      "stem": "Chọn tất cả việc thuộc nhóm năng lực tổ chức dạy học và giáo dục ở mục 1.2.1.",
+      "options": [
+        {
+          "id": "o-2a67eded",
+          "text": "Thu thập và xử lí thông tin để nắm đặc điểm cá nhân học sinh"
+        },
+        {
+          "id": "o-29962da4",
+          "text": "Thiết kế kế hoạch hoạt động giáo dục của lớp"
+        },
+        {
+          "id": "o-1cfd6792",
+          "text": "Đánh giá kết quả dạy học và giáo dục của học sinh"
+        },
+        {
+          "id": "o-4ba1b5d9",
+          "text": "Lập kế hoạch tìm hiểu đặc điểm tập thể học sinh"
+        }
+      ],
+      "correct_option_ids": [
+        "o-29962da4",
+        "o-1cfd6792"
+      ],
+      "explanation": {
+        "correct": "Đối tượng của kế hoạch quyết định cách phân loại. Thiết kế hoạt động và đánh giá kết quả thuộc nhóm tổ chức dạy học, giáo dục. Lập kế hoạch khảo sát và xử lí thông tin về đặc điểm học sinh thuộc nhóm tìm hiểu.",
+        "distractors": {
+          "o-4ba1b5d9": "Đây là kế hoạch tìm hiểu đối tượng.",
+          "o-2a67eded": "Mục đích là hiểu học sinh, thuộc nhóm tìm hiểu học sinh."
+        }
+      }
+    },
+    {
+      "id": "gdh-c01-q50",
+      "number": 50,
+      "type": "multi",
+      "sources": [
+        {
+          "section": "1.2.3. Phát triển nghề nghiệp giáo viên phổ thông",
+          "start_line": 71,
+          "end_line": 71,
+          "quote": "Phát triển nghề nghiệp giáo viên là sự phát triển phẩm chất, năng lực nghề nghiệp thông qua quá trình học tập, nghiên cứu, tích lũy kinh nghiệm nghề nghiệp nhằm đáp ứng các yêu cầu giáo dục ngày càng cao. Đây là quá trình tạo ra sự thay đổi trong lao động nghề nghiệp của mỗi giáo viên nhằm gia tăng mức độ thích ứng của bản thân với yêu cầu nghề nghiệp. Như vậy, phát triển nghề nghiệp giáo viên là hệ thống biện pháp nhằm tạo ra sự thay đổi trong phẩm chất, năng lực nghề nghiệp của người giáo viên, gia tăng khả năng thích ứng của họ với những thay đổi trong lao động nghề nghiệp, góp phần thực hiện mục tiêu giáo dục của nhà trường."
+        },
+        {
+          "section": "1.2.3. Phát triển nghề nghiệp giáo viên phổ thông",
+          "start_line": 72,
+          "end_line": 72,
+          "quote": "Phát triển nghề nghiệp giáo viên phổ thông trong giai đoạn hiện nay cần đáp ứng các yêu cầu: a) Đảm bảo sự phát triển đầy đủ về phẩm chất, năng lực của giáo viên, đáp ứng toàn diện các yêu cầu đã xác định tương ứng với từng phẩm chất, năng lực trong nhân cách giáo viên; b) Đảm bảo phát triển cho giáo viên đầy đủ các tiêu chuẩn, tiêu chí về phẩm chất và năng lực được quy định trong Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông."
+        },
+        {
+          "section": "1.2.3. Phát triển nghề nghiệp giáo viên phổ thông",
+          "start_line": 76,
+          "end_line": 76,
+          "quote": "Phát triển nghề nghiệp giáo viên là quá trình lâu dài, không chỉ diễn ra trong quá trình đào tạo ở trường sư phạm mà còn diễn ra trong suốt quá trình thực hiện nghề nghiệp. Định hướng này yêu cầu người giáo viên phải tự đánh giá phẩm chất, năng lực nghề nghiệp bản thân để đặt ra mục tiêu, xây dựng kế hoạch cá nhân và thực hiện tự đào tạo, tự học, tự bồi dưỡng những nội dung mà bản thân chưa biết hoặc còn hạn chế, qua đó phát triển nghề nghiệp bản thân."
+        },
+        {
+          "section": "1.2.3. Phát triển nghề nghiệp giáo viên phổ thông",
+          "start_line": 79,
+          "end_line": 79,
+          "quote": "Khi giáo viên bắt đầu cộng tác với đồng nghiệp trong các hoạt động thực hành lớp học hiệu quả, cộng đồng học tập chuyên môn được xem như một phương tiện để thực hiện việc ra quyết định mang tính hợp tác, tăng cường sự hài lòng của giáo viên và thúc đẩy thành tích của học sinh (Bautista & Ortega-Ruiz, 2015). Như vậy, việc xây dựng và khuyến khích các cộng đồng học tập chuyên môn trong nhà trường là việc làm cần thiết để tạo cơ hội cho việc kết nối, chia sẻ và hỗ trợ đồng nghiệp trong phát triển chuyên môn. Các giáo viên nhiều kinh nghiệm và các giáo viên ít kinh nghiệm có thể cùng chia sẻ, hỗ trợ và củng cố, bổ sung cho nhau. Thông qua quá trình tương tác, hợp tác thường xuyên giữa các giáo viên, các vấn đề khó khăn trong chuyên môn có thể được giải quyết một cách hiệu quả hơn so với việc giải quyết theo từng cá nhân. Những hoạt động sinh hoạt chuyên môn theo hướng nghiên cứu bài học, sinh hoạt chuyên đề, thực hiện nghiên cứu khoa học sư phạm ứng dụng, tham gia dự giờ, học hỏi kinh nghiệm của đồng nghiệp tại đơn vị hoặc cụm đơn vị."
+        },
+        {
+          "section": "1.2.3. Phát triển nghề nghiệp giáo viên phổ thông",
+          "start_line": 83,
+          "end_line": 83,
+          "quote": "Việc kết nối, hợp tác, chia sẻ và hỗ trợ đồng nghiệp có ý nghĩa hết sức quan trọng trong việc phát triển chuyên môn bởi hiệu quả của các hoạt động này sẽ cao hơn khi có sự tham gia của các nhóm giáo viên cùng trường, cùng bộ phận, cùng cấp học, khối lớp. Hình thức chia sẻ và hỗ trợ đồng nghiệp là các hoạt động học tập với đồng nghiệp bao gồm nhiều loại hình đa dạng, trong đó, việc hình thành các cộng đồng học tập gồm các nhóm cố vấn, huấn luyện, các giáo viên có kinh nghiệm đóng vai trò là những người quan sát, huấn luyện cho những giáo viên mới là mô hình hiệu quả đang được phổ biến trong thời gian gần đây ở Việt Nam."
+        },
+        {
+          "section": "HƯỚNG DẪN ÔN TẬP CHƯƠNG 1",
+          "start_line": 93,
+          "end_line": 93,
+          "quote": "5. Xây dựng kế hoạch học tập, rèn luyện của cá nhân trong quá trình đào tạo để trở thành người giáo viên phổ thông Việt Nam."
+        }
+      ],
+      "learning_objective": "Kết hợp tự bồi dưỡng và hỗ trợ đồng nghiệp trong kế hoạch rèn luyện",
+      "difficulty": {
+        "level": "kho",
+        "rationale": "Kết hợp tự bồi dưỡng và hỗ trợ đồng nghiệp trong kế hoạch rèn luyện. Phải đối chiếu cả bốn phương án với điều kiện trong câu và chọn đủ tập đáp án."
+      },
+      "stem": "Một sinh viên muốn rèn năng lực tổ chức thảo luận trong đợt thực tập. Chọn tất cả việc tạo thành một chu trình tự đánh giá, thực hành và điều chỉnh theo mục tiêu này.",
+      "options": [
+        {
+          "id": "o-dbfbbb6b",
+          "text": "Xem lại tiết đã dạy, xác định lúc học sinh ít tham gia và đặt mục tiêu cho lần sau"
+        },
+        {
+          "id": "o-2c64b42b",
+          "text": "Dùng số chuyên đề đã tham dự để kết luận mức tiến bộ trong điều hành thảo luận"
+        },
+        {
+          "id": "o-f76993ac",
+          "text": "So sánh quan sát với mục tiêu, sửa cách điều hành cho tiết kế tiếp"
+        },
+        {
+          "id": "o-6be46f3c",
+          "text": "Dạy thử cách giao lượt nói, nhờ đồng nghiệp quan sát mức tham gia của học sinh"
+        }
+      ],
+      "correct_option_ids": [
+        "o-dbfbbb6b",
+        "o-6be46f3c",
+        "o-f76993ac"
+      ],
+      "explanation": {
+        "correct": "Ba việc nối tiếp nhau tạo được căn cứ ban đầu, một lần thực hành có quan sát và một quyết định điều chỉnh. Số chuyên đề đã dự không thay được bằng chứng ngay trong hoạt động thảo luận.",
+        "distractors": {
+          "o-2c64b42b": "Số lần tham dự đo mức tham gia bồi dưỡng, chưa đo được năng lực điều hành thảo luận."
+        }
+      }
+    }
+  ]
+}

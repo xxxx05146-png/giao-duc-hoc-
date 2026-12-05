@@ -32,6 +32,7 @@ function setupQuizReview(root) {
         root.querySelector(".review-title").textContent = title;
         const grade = score >= 9 ? "Xuất sắc" : score >= 8 ? "Giỏi" : score >= 6.5 ? "Khá" : score >= 5 ? "Đạt" : "Chưa đạt";
         root.querySelector(".review-detail").textContent = counts.correct + "/" + cards.length + " câu đúng · " + grade;
+        restart.hidden = !onRestart;
         restart.textContent = restartLabel;
         restart.onclick = onRestart;
 

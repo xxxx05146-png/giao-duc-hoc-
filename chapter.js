@@ -2,7 +2,8 @@
 const paper = document.querySelector("#paper"),
   actions = document.querySelector("#actions"),
   statusLine = document.querySelector("#status");
-let chapter,
+let viewingHistory = false,
+  chapter,
   progress,
   storageKey,
   pending,
@@ -44,14 +45,7 @@ function fresh() {
   save();
 }
 function matches(q) {
-  const a = progress.answers[q.id];
-  if (q.type === "cloze")
-    return q.blanks.every((b) => a?.[b.id] === b.correct_option_id);
-  return (
-    Array.isArray(a) &&
-    a.length === q.correct_option_ids.length &&
-    q.correct_option_ids.every((id) => a.includes(id))
-  );
+  return chapterHistory.matches(q, progress.answers[q.id]);
 }
 function mark(q, blank, id) {
   if (progress.submitted || (id && !blank.options.some((o) => o.id === id)))
@@ -586,13 +580,31 @@ function submit() {
   if (!confirm("Nộp bài và xem lời giải?")) return;
   pauseClock();
   progress.submitted = true;
+  progress.attemptId = crypto.randomUUID();
+  progress.submittedAt = new Date().toISOString();
   save();
   draw();
+  try {
+    chapterHistory.record(chapter, progress);
+    progress.historyRecorded = true;
+    save();
+  } catch {
+    statusLine.textContent = "Chưa lưu được vào lịch sử. Web sẽ thử lại khi mở lịch sử.";
+  }
   window.scrollTo(0, 0);
 }
 function restartChapter() {
   if (!confirm("Bắt đầu lại chương này?")) return;
+  const needsRecord = !progress.historyRecorded;
+  const previous = progress;
   fresh();
+  if (needsRecord) {
+    try {
+      chapterHistory.record(chapter, previous);
+    } catch {
+      statusLine.textContent = "Chưa lưu được lượt vừa làm vào lịch sử.";
+    }
+  }
   window.scrollTo(0, 0);
   paper.firstElementChild.focus({preventScroll: true});
 }
@@ -638,7 +650,8 @@ function draw() {
     }, "palette-item"));
   }
   if (progress.submitted) {
-    chapterReview.render(document.querySelector("#chapter-title").textContent, paper, "Làm lại chương", restartChapter);
+    chapterReview.render(document.querySelector("#chapter-title").textContent, paper, "Làm lại chương",
+      viewingHistory ? null : restartChapter);
     return;
   }
   actions.append(button("Nộp bài", submit, "btn-submit-sidebar"));
@@ -652,7 +665,25 @@ async function json(url) {
   return r.json();
 }
 async function openChapter() {
-  const id = Number(new URLSearchParams(location.search).get("id"));
+  const params = new URLSearchParams(location.search);
+  const id = Number(params.get("id"));
+  const attemptId = params.get("attempt");
+  if (attemptId) {
+    viewingHistory = true;
+    const back = document.querySelector(".quiz-back");
+    back.href = "index.html#history";
+    back.textContent = "← Lịch sử làm bài";
+    const attempt = chapterHistory.read().find(item => item?.chapterId === id && item.attemptId === attemptId);
+    if (!attempt) {
+      statusLine.textContent = "Không tìm thấy lượt làm bài này trong lịch sử.";
+      return;
+    }
+    chapter = await chapterHistory.loadRevision(id, attempt.revision);
+    progress = {submitted: true, answers: attempt.uAns};
+    document.querySelector("#chapter-title").textContent = attempt.exam;
+    draw();
+    return;
+  }
   const entry = (await json("chapters/index.json")).find(
     (c) => c.chapter_id === id,
   );
@@ -684,6 +715,7 @@ async function openChapter() {
     saved &&
     (saved.revision !== chapter.revision || saved.chapter_id !== id)
   ) {
+    if (saved.submitted && !saved.historyRecorded) await chapterHistory.recover();
     statusLine.textContent =
       "Bài đã lưu thuộc phiên bản " +
       saved.revision +

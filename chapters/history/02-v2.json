@@ -1,0 +1,3105 @@
+{
+  "schema_version": "gdh.chapter.v1",
+  "chapter_id": 2,
+  "chapter_title": "Những vấn đề chung của Giáo dục học",
+  "mode": "A",
+  "revision": 2,
+  "book_sha256": "5b810803012dc85acce320091e79d2089631d4c837ac801f253f0329ae449f5d",
+  "coverage": [
+    {
+      "section": "2.1.1. Bản chất của giáo dục",
+      "objective": "Bản chất, sự hình thành và cơ chế truyền thụ kinh nghiệm xã hội.",
+      "question_ids": [
+        "gdh-c02-q01",
+        "gdh-c02-q02",
+        "gdh-c02-q22"
+      ]
+    },
+    {
+      "section": "2.1.2. Tính chất cơ bản của giáo dục",
+      "objective": "Bốn tính chất cơ bản và dấu hiệu phân biệt từng tính chất.",
+      "question_ids": [
+        "gdh-c02-q03",
+        "gdh-c02-q04",
+        "gdh-c02-q21"
+      ]
+    },
+    {
+      "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+      "objective": "Ba chức năng xã hội. Vai trò chủ đạo của giáo dục đối với cá nhân, các yếu tố và điều kiện để phát huy vai trò đó.",
+      "question_ids": [
+        "gdh-c02-q05",
+        "gdh-c02-q06",
+        "gdh-c02-q07",
+        "gdh-c02-q08",
+        "gdh-c02-q23",
+        "gdh-c02-q24",
+        "gdh-c02-q25",
+        "gdh-c02-q26",
+        "gdh-c02-q27",
+        "gdh-c02-q46",
+        "gdh-c02-q47",
+        "gdh-c02-q49"
+      ]
+    },
+    {
+      "section": "2.2.1. Khái quát về sự hình thành và phát triển của Giáo dục học",
+      "objective": "Quá trình hình thành Giáo dục học và các tiêu chuẩn của một khoa học.",
+      "question_ids": [
+        "gdh-c02-q09",
+        "gdh-c02-q28",
+        "gdh-c02-q29"
+      ]
+    },
+    {
+      "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+      "objective": "Đối tượng, đặc trưng, thành tố của hoạt động giáo dục. Nhiệm vụ và ba nhóm phương pháp nghiên cứu.",
+      "question_ids": [
+        "gdh-c02-q10",
+        "gdh-c02-q11",
+        "gdh-c02-q12",
+        "gdh-c02-q13",
+        "gdh-c02-q30",
+        "gdh-c02-q31",
+        "gdh-c02-q32",
+        "gdh-c02-q33",
+        "gdh-c02-q34",
+        "gdh-c02-q35",
+        "gdh-c02-q36"
+      ]
+    },
+    {
+      "section": "2.3.1. Mục đích giáo dục",
+      "objective": "Mục đích, mục tiêu và ý nghĩa. Ba mục tiêu xã hội, mô hình nhân cách trên bình diện cá nhân, mục tiêu phổ thông và từng cấp.",
+      "question_ids": [
+        "gdh-c02-q14",
+        "gdh-c02-q15",
+        "gdh-c02-q16",
+        "gdh-c02-q17",
+        "gdh-c02-q18",
+        "gdh-c02-q37",
+        "gdh-c02-q38",
+        "gdh-c02-q39",
+        "gdh-c02-q40",
+        "gdh-c02-q41",
+        "gdh-c02-q42",
+        "gdh-c02-q43",
+        "gdh-c02-q44",
+        "gdh-c02-q48",
+        "gdh-c02-q50"
+      ]
+    },
+    {
+      "section": "2.3.2. Nguyên lí giáo dục",
+      "objective": "Khái niệm, ý nghĩa và ba nội dung của nguyên lí giáo dục.",
+      "question_ids": [
+        "gdh-c02-q19",
+        "gdh-c02-q20",
+        "gdh-c02-q45",
+        "gdh-c02-q46"
+      ]
+    }
+  ],
+  "review_objectives": [
+    {
+      "start_line": 262,
+      "objective": "Trình bày ý kiến cá nhân về quan điểm: “Giáo dục là hiện tượng đặc biệt của xã hội loài người”.",
+      "question_ids": [
+        "gdh-c02-q01",
+        "gdh-c02-q02",
+        "gdh-c02-q03",
+        "gdh-c02-q04",
+        "gdh-c02-q21",
+        "gdh-c02-q22"
+      ]
+    },
+    {
+      "start_line": 264,
+      "objective": "Giáo dục có vai trò như thế nào đối với sự phát triển xã hội và cá nhân?",
+      "question_ids": [
+        "gdh-c02-q05",
+        "gdh-c02-q06",
+        "gdh-c02-q07",
+        "gdh-c02-q08",
+        "gdh-c02-q23",
+        "gdh-c02-q24",
+        "gdh-c02-q25",
+        "gdh-c02-q26",
+        "gdh-c02-q27",
+        "gdh-c02-q46",
+        "gdh-c02-q47",
+        "gdh-c02-q49"
+      ]
+    },
+    {
+      "start_line": 266,
+      "objective": "Đối tượng nghiên cứu của Giáo dục học là gì?",
+      "question_ids": [
+        "gdh-c02-q10",
+        "gdh-c02-q11",
+        "gdh-c02-q12",
+        "gdh-c02-q30",
+        "gdh-c02-q31",
+        "gdh-c02-q32",
+        "gdh-c02-q33"
+      ]
+    },
+    {
+      "start_line": 268,
+      "objective": "Sơ đồ hóa và phân tích mô hình nhân cách con người Việt Nam trong giai đoạn hiện nay.",
+      "question_ids": [
+        "gdh-c02-q17",
+        "gdh-c02-q41",
+        "gdh-c02-q42",
+        "gdh-c02-q44",
+        "gdh-c02-q48"
+      ]
+    },
+    {
+      "start_line": 270,
+      "objective": "Sơ đồ hóa và phân tích những biểu hiện về yêu cầu phẩm chất, năng lực của “người công dân toàn cầu” hiện nay.",
+      "question_ids": [
+        "gdh-c02-q41",
+        "gdh-c02-q42",
+        "gdh-c02-q48",
+        "gdh-c02-q50"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "gdh-c02-q01",
+      "number": 1,
+      "type": "cloze",
+      "learning_objective": "Phân biệt bản chất và chức năng trọng yếu của giáo dục",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân biệt bản chất và chức năng trọng yếu của giáo dục. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.1.1. Bản chất của giáo dục",
+          "start_line": 107,
+          "end_line": 107,
+          "quote": "Bản chất của hiện tượng giáo dục là sự truyền thụ và lĩnh hội kinh nghiệm lịch sử – xã hội của các thế hệ loài người, chức năng trọng yếu của giáo dục đối với xã hội là hình thành và phát triển nhân cách con người."
+        }
+      ],
+      "explanation": {
+        "correct": "Vế đầu chỉ quá trình diễn ra giữa các thế hệ. Vế sau nêu sự biến đổi mà giáo dục hướng tới ở con người.",
+        "distractors": {
+          "b1-54b49ff6": "Lưu trữ chưa bao gồm việc thế hệ sau lĩnh hội kinh nghiệm.",
+          "b1-00f4d516": "Đây là thao tác xử lí kinh nghiệm.",
+          "b1-b7a806f5": "Đây là khâu xem xét kết quả.",
+          "b2-4cea482e": "Năng khiếu chỉ là một mặt.",
+          "b2-8245c082": "Đào tạo nhân lực gắn với chức năng kinh tế.",
+          "b2-8b6e4868": "Học vấn chưa bao quát toàn bộ nhân cách."
+        }
+      },
+      "stem": "Bản chất của hiện tượng giáo dục là {{b1}} kinh nghiệm lịch sử – xã hội của các thế hệ loài người, chức năng trọng yếu của giáo dục đối với xã hội là {{b2}} con người.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-b7a806f5",
+              "text": "sự kiểm tra và đánh giá"
+            },
+            {
+              "id": "b1-4defb241",
+              "text": "sự truyền thụ và lĩnh hội"
+            },
+            {
+              "id": "b1-54b49ff6",
+              "text": "sự tích lũy và lưu trữ"
+            },
+            {
+              "id": "b1-00f4d516",
+              "text": "sự lựa chọn và hệ thống hóa"
+            }
+          ],
+          "correct_option_id": "b1-4defb241"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-65246b22",
+              "text": "hình thành và phát triển nhân cách"
+            },
+            {
+              "id": "b2-8b6e4868",
+              "text": "hình thành và mở rộng học vấn của"
+            },
+            {
+              "id": "b2-8245c082",
+              "text": "đào tạo và sử dụng sức lao động của"
+            },
+            {
+              "id": "b2-4cea482e",
+              "text": "phát hiện và bồi dưỡng năng khiếu"
+            }
+          ],
+          "correct_option_id": "b2-65246b22"
+        }
+      ]
+    },
+    {
+      "id": "gdh-c02-q02",
+      "number": 2,
+      "type": "cloze",
+      "learning_objective": "Nhớ hình thức giáo dục ban đầu và bước chuyển trong lịch sử",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nhớ hình thức giáo dục ban đầu và bước chuyển trong lịch sử. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.1.1. Bản chất của giáo dục",
+          "start_line": 104,
+          "end_line": 104,
+          "quote": "Lúc đầu, giáo dục xuất hiện như một hiện tượng tự phát, diễn ra theo lối quan sát, bắt chước ngay trong quá trình lao động của con người (săn bắt, hái lượm, chăn nuôi, trồng trọt...). Về sau, giáo dục trở thành một hoạt động tự giác có tổ chức, có mục đích, nội dung và phương pháp của con người."
+        }
+      ],
+      "explanation": {
+        "correct": "Ban đầu người ta học ngay trong lao động. Về sau việc giáo dục được con người chủ động tổ chức.",
+        "distractors": {
+          "b1-609186a7": "Đây là những cách dạy có chủ ý.",
+          "b1-fd9c8b88": "Kiểm tra đòi hỏi mục đích đã xác định.",
+          "b1-8b9c43a9": "Đây là các thao tác tư duy.",
+          "b2-1317dbdf": "Đây vẫn là tính chất của giai đoạn đầu.",
+          "b2-0364b356": "Nhà trường không phải điều kiện của bước chuyển sang giáo dục tự giác.",
+          "b2-7cece858": "Sách không lấy việc tách khỏi lao động làm dấu hiệu ở vế này."
+        }
+      },
+      "stem": "Lúc đầu, giáo dục xuất hiện như một hiện tượng tự phát, diễn ra theo lối {{b1}} ngay trong quá trình lao động của con người (săn bắt, hái lượm, chăn nuôi, trồng trọt...). Về sau, giáo dục trở thành một hoạt động {{b2}}, có mục đích, nội dung và phương pháp của con người.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-8b9c43a9",
+              "text": "phân tích, tổng hợp"
+            },
+            {
+              "id": "b1-fd9c8b88",
+              "text": "luyện tập, kiểm tra"
+            },
+            {
+              "id": "b1-609186a7",
+              "text": "giảng giải, đàm thoại"
+            },
+            {
+              "id": "b1-b4243496",
+              "text": "quan sát, bắt chước"
+            }
+          ],
+          "correct_option_id": "b1-b4243496"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-e4fe8bd2",
+              "text": "tự giác có tổ chức"
+            },
+            {
+              "id": "b2-0364b356",
+              "text": "chuyên biệt trong nhà trường"
+            },
+            {
+              "id": "b2-1317dbdf",
+              "text": "tự phát trong tập thể"
+            },
+            {
+              "id": "b2-7cece858",
+              "text": "độc lập với lao động"
+            }
+          ],
+          "correct_option_id": "b2-e4fe8bd2"
+        }
+      ]
+    },
+    {
+      "id": "gdh-c02-q03",
+      "number": 3,
+      "type": "cloze",
+      "learning_objective": "Ghi nhớ hai mặt trong tính nhân văn của giáo dục",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Ghi nhớ hai mặt trong tính nhân văn của giáo dục. Cần nhận ra thuật ngữ đúng trong đoạn sách."
+      },
+      "sources": [
+        {
+          "section": "2.1.2. Tính chất cơ bản của giáo dục",
+          "start_line": 114,
+          "end_line": 114,
+          "quote": "Giáo dục luôn phản ánh những giá trị nhân văn, giá trị văn hóa, đạo đức, thẩm mỹ chung nhất của nhân loại và những nét bản sắc văn hóa truyền thống của từng dân tộc, từng quốc gia."
+        }
+      ],
+      "explanation": {
+        "correct": "Một mặt là những giá trị chung của nhân loại. Mặt kia là bản sắc mà mỗi dân tộc, quốc gia gìn giữ.",
+        "distractors": {
+          "b1-e8cddee9": "Đây là đặc điểm kinh tế.",
+          "b1-f1694396": "Đây là đặc điểm của tổ chức xã hội.",
+          "b1-d61bc938": "Tổ chức sản xuất không diễn đạt bản sắc văn hóa."
+        }
+      },
+      "stem": "Giáo dục luôn phản ánh những giá trị nhân văn, giá trị văn hóa, đạo đức, thẩm mỹ chung nhất của nhân loại và những nét {{b1}} của từng dân tộc, từng quốc gia.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-e463c744",
+              "text": "bản sắc văn hóa truyền thống"
+            },
+            {
+              "id": "b1-d61bc938",
+              "text": "riêng trong tổ chức sản xuất"
+            },
+            {
+              "id": "b1-e8cddee9",
+              "text": "đặc thù của cơ cấu kinh tế"
+            },
+            {
+              "id": "b1-f1694396",
+              "text": "khác biệt về cơ cấu giai cấp"
+            }
+          ],
+          "correct_option_id": "b1-e463c744"
+        }
+      ]
+    },
+    {
+      "id": "gdh-c02-q04",
+      "number": 4,
+      "type": "cloze",
+      "learning_objective": "Nhận ra căn cứ biểu hiện tính giai cấp",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Nhận ra căn cứ biểu hiện tính giai cấp. Cần nhận ra thuật ngữ đúng trong đoạn sách."
+      },
+      "sources": [
+        {
+          "section": "2.1.2. Tính chất cơ bản của giáo dục",
+          "start_line": 122,
+          "end_line": 122,
+          "quote": "Tính giai cấp của giáo dục là sự phản ánh lợi ích của giai cấp đó trong các hoạt động giáo dục, thể hiện ở chỗ giáo dục cho ai? Giáo dục nhằm mục đích gì? Giáo dục cái gì? Giáo dục ở đâu?"
+        }
+      ],
+      "explanation": {
+        "correct": "Bốn câu hỏi về người học, mục đích, nội dung và nơi giáo dục làm rõ giáo dục phản ánh lợi ích của giai cấp nào.",
+        "distractors": {
+          "b1-83b4e307": "Học vấn là một đặc điểm của người học.",
+          "b1-45b4a5b0": "Đây là một chỉ số số lượng.",
+          "b1-d87c884f": "Truyền thống học tập chỉ phản ánh một mặt văn hóa."
+        }
+      },
+      "stem": "Tính giai cấp của giáo dục là sự phản ánh {{b1}} trong các hoạt động giáo dục, thể hiện ở chỗ giáo dục cho ai? Giáo dục nhằm mục đích gì? Giáo dục cái gì? Giáo dục ở đâu?",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-45b4a5b0",
+              "text": "quy mô dân số của giai cấp đó"
+            },
+            {
+              "id": "b1-6125e930",
+              "text": "lợi ích của giai cấp đó"
+            },
+            {
+              "id": "b1-83b4e307",
+              "text": "trình độ học vấn của giai cấp đó"
+            },
+            {
+              "id": "b1-d87c884f",
+              "text": "truyền thống học tập của giai cấp đó"
+            }
+          ],
+          "correct_option_id": "b1-6125e930"
+        }
+      ]
+    },
+    {
+      "id": "gdh-c02-q05",
+      "number": 5,
+      "type": "cloze",
+      "learning_objective": "Nhận ra biểu hiện tập trung nhất của chức năng kinh tế – sản xuất",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Nhận ra biểu hiện tập trung nhất của chức năng kinh tế – sản xuất. Cần nhận ra thuật ngữ đúng trong đoạn sách."
+      },
+      "sources": [
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 131,
+          "end_line": 131,
+          "quote": "Chức năng kinh tế sản xuất của giáo dục thể hiện tập trung nhất thông qua việc giáo dục đào tạo nhân lực."
+        }
+      ],
+      "explanation": {
+        "correct": "Giáo dục chuẩn bị người lao động có chuyên môn, nghiệp vụ và phẩm chất. Đó là con đường tác động trực tiếp tới sức lao động xã hội.",
+        "distractors": {
+          "b1-e1d9e877": "Nâng cao dân trí nói về mặt bằng hiểu biết.",
+          "b1-1310461f": "Nhân tài là một bộ phận có tài năng nổi bật.",
+          "b1-2dee3ba8": "Bảo tồn văn hóa thuộc chức năng văn hóa – xã hội."
+        }
+      },
+      "stem": "Chức năng kinh tế sản xuất của giáo dục thể hiện tập trung nhất thông qua việc giáo dục {{b1}}.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-16e288c3",
+              "text": "đào tạo nhân lực"
+            },
+            {
+              "id": "b1-2dee3ba8",
+              "text": "bảo tồn văn hóa"
+            },
+            {
+              "id": "b1-e1d9e877",
+              "text": "nâng cao dân trí"
+            },
+            {
+              "id": "b1-1310461f",
+              "text": "bồi dưỡng nhân tài"
+            }
+          ],
+          "correct_option_id": "b1-16e288c3"
+        }
+      ]
+    },
+    {
+      "id": "gdh-c02-q06",
+      "number": 6,
+      "type": "cloze",
+      "learning_objective": "Nhớ con đường cơ bản để bảo tồn và phát triển văn hóa",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Nhớ con đường cơ bản để bảo tồn và phát triển văn hóa. Cần nhận ra thuật ngữ đúng trong đoạn sách."
+      },
+      "sources": [
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 141,
+          "end_line": 141,
+          "quote": "Giáo dục bảo tồn, phát triển nền văn hoá dân tộc và nhân loại thông qua các con đường giáo dục, trong đó dạy học là con đường cơ bản nhất."
+        }
+      ],
+      "explanation": {
+        "correct": "Trong nhiều con đường giáo dục, sách dành vị trí cơ bản cho dạy học khi bàn về việc truyền tiếp và phát triển văn hóa.",
+        "distractors": {
+          "b1-4a6e014f": "Giao tiếp là một cách trao đổi giữa người với người.",
+          "b1-35b9770c": "Lao động có thể góp phần chuyển giao kinh nghiệm.",
+          "b1-4db7bec6": "Tự học nhấn mạnh cách người học tự lĩnh hội."
+        }
+      },
+      "stem": "Giáo dục bảo tồn, phát triển nền văn hoá dân tộc và nhân loại thông qua các con đường giáo dục, trong đó {{b1}} là con đường cơ bản nhất.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-b7b36e7d",
+              "text": "dạy học"
+            },
+            {
+              "id": "b1-35b9770c",
+              "text": "lao động"
+            },
+            {
+              "id": "b1-4db7bec6",
+              "text": "tự học"
+            },
+            {
+              "id": "b1-4a6e014f",
+              "text": "giao tiếp"
+            }
+          ],
+          "correct_option_id": "b1-b7b36e7d"
+        }
+      ]
+    },
+    {
+      "id": "gdh-c02-q07",
+      "number": 7,
+      "type": "cloze",
+      "learning_objective": "Gọi đúng vai trò của giáo dục đối với sự phát triển cá nhân",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Gọi đúng vai trò của giáo dục đối với sự phát triển cá nhân. Cần nhận ra thuật ngữ đúng trong đoạn sách."
+      },
+      "sources": [
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 148,
+          "end_line": 148,
+          "quote": "Theo quan điểm duy vật biện chứng, giáo dục chỉ là một trong những yếu tố ảnh hưởng đến sự hình thành và phát triển cá nhân, giáo dục không có tính “vạn năng”, không có tính quyết định mà chỉ đóng vai trò chủ đạo đối với sự phát triển cá nhân."
+        }
+      ],
+      "explanation": {
+        "correct": "Theo quan điểm nêu trong câu, giáo dục định hướng và tổ chức quá trình phát triển. Từ chỉ vai trò trong sách là “chủ đạo”.",
+        "distractors": {
+          "b1-153b751d": "Giáo dục còn định hướng và tổ chức cả quá trình phát triển.",
+          "b1-dc72f8bf": "Từ này bỏ mất vai trò định hướng, tổ chức.",
+          "b1-21282074": "Giáo dục tác động qua các yếu tố khác chứ không thay thế chúng."
+        }
+      },
+      "stem": "Theo quan điểm duy vật biện chứng, giáo dục chỉ là một trong những yếu tố ảnh hưởng đến sự hình thành và phát triển cá nhân, giáo dục không có tính “vạn năng”, không có tính quyết định mà chỉ đóng vai trò {{b1}} đối với sự phát triển cá nhân.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-153b751d",
+              "text": "khởi đầu"
+            },
+            {
+              "id": "b1-dc72f8bf",
+              "text": "bổ trợ"
+            },
+            {
+              "id": "b1-7561bca2",
+              "text": "chủ đạo"
+            },
+            {
+              "id": "b1-21282074",
+              "text": "thay thế"
+            }
+          ],
+          "correct_option_id": "b1-7561bca2"
+        }
+      ]
+    },
+    {
+      "id": "gdh-c02-q08",
+      "number": 8,
+      "type": "cloze",
+      "learning_objective": "Nhớ căn cứ để giáo dục đón đầu sự phát triển",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Nhớ căn cứ để giáo dục đón đầu sự phát triển. Cần nhận ra thuật ngữ đúng trong đoạn sách."
+      },
+      "sources": [
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 150,
+          "end_line": 150,
+          "quote": "Muốn đi trước, đón đầu sự phát triển, giáo dục căn cứ trên những dự báo về gia tốc phát triển của xã hội, thiết kế nên mô hình nhân cách của con người thời đại với hệ thống định hướng giá trị tương ứng."
+        }
+      ],
+      "explanation": {
+        "correct": "Giáo trình nối dự báo về xã hội với việc thiết kế mô hình nhân cách và hệ thống định hướng giá trị tương ứng.",
+        "distractors": {
+          "b1-ee7c6f2f": "Đây là thông tin hồi cứu ở phạm vi một khóa học.",
+          "b1-0e3bdc49": "Sở thích hiện tại không cho biết xu hướng phát triển của xã hội.",
+          "b1-125debff": "Tiêu chuẩn của trường có phạm vi hẹp hơn căn cứ trong đoạn."
+        }
+      },
+      "stem": "Muốn đi trước, đón đầu sự phát triển, giáo dục căn cứ trên {{b1}}, thiết kế nên mô hình nhân cách của con người thời đại với hệ thống định hướng giá trị tương ứng.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-125debff",
+              "text": "những tiêu chuẩn đánh giá của từng trường học"
+            },
+            {
+              "id": "b1-0e3bdc49",
+              "text": "những khảo sát về sở thích tức thời của người học"
+            },
+            {
+              "id": "b1-ee7c6f2f",
+              "text": "những thống kê về kết quả của khóa học trước"
+            },
+            {
+              "id": "b1-df7c50ae",
+              "text": "những dự báo về gia tốc phát triển của xã hội"
+            }
+          ],
+          "correct_option_id": "b1-df7c50ae"
+        }
+      ]
+    },
+    {
+      "id": "gdh-c02-q09",
+      "number": 9,
+      "type": "cloze",
+      "learning_objective": "Ghi nhớ khoa học gốc và tác giả gắn với bước ra đời độc lập của Giáo dục học",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Ghi nhớ khoa học gốc và tác giả gắn với bước ra đời độc lập của Giáo dục học. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.2.1. Khái quát về sự hình thành và phát triển của Giáo dục học",
+          "start_line": 165,
+          "end_line": 165,
+          "quote": "Đầu thế kỉ XVII, Giáo dục học với tư cách là một khoa học được tách ra từ Triết học và trở thành một khoa học độc lập gắn liền với tên tuổi của J. A. Cômenxki (1592 – 1670) – nhà giáo dục người Cộng hòa Séc vĩ đại – với tác phẩm lớn nhất của ông: Phép giảng dạy vĩ đại."
+        },
+        {
+          "section": "2.2.1. Khái quát về sự hình thành và phát triển của Giáo dục học",
+          "start_line": 166,
+          "end_line": 166,
+          "quote": "Tiếp đó, nhiều nhà lịch sử tư tưởng giáo dục tiếp tục góp phần phát triển Giáo dục học như là một khoa học độc lập: J. Lốccơ (1632-1701) - nhà Triết học Anh; các nhà Giáo dục Pháp như: J. J. Rút xô (1712-1778), Đ. Điđơrô (1713 – 1784), nhà Giáo dục Thụy sĩ J. G. Pextalôgi (1746 – 1827), nhà Giáo dục Đức F. Đixtervec (1790 – 1866), nhà Giáo dục Nga K. D. Usinxki (1824 - 1870)..."
+        }
+      ],
+      "explanation": {
+        "correct": "Chương gắn bước tách khỏi Triết học ở đầu thế kỉ XVII với Cômenxki và tác phẩm Phép giảng dạy vĩ đại.",
+        "distractors": {
+          "b1-c6297c18": "Đây không phải ngành khoa học gốc được nêu ở mốc này.",
+          "b1-2a2a3874": "Đây là một ngành khác nghiên cứu xã hội.",
+          "b1-f17c45c6": "Sử học nghiên cứu lịch sử.",
+          "b2-f3f430cf": "Lốccơ là nhà triết học Anh được nhắc ở giai đoạn sau.",
+          "b2-bc6559b9": "Pextalôgi là nhà giáo dục Thụy Sĩ được nhắc ở giai đoạn sau.",
+          "b2-2c7be84f": "Usinxki là nhà giáo dục Nga được nhắc ở giai đoạn sau."
+        }
+      },
+      "stem": "Đầu thế kỉ XVII, Giáo dục học với tư cách là một khoa học được tách ra từ {{b1}} và trở thành một khoa học độc lập gắn liền với tên tuổi của {{b2}} (1592 – 1670) – nhà giáo dục người Cộng hòa Séc vĩ đại – với tác phẩm lớn nhất của ông: Phép giảng dạy vĩ đại.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-f17c45c6",
+              "text": "Sử học"
+            },
+            {
+              "id": "b1-c6297c18",
+              "text": "Tâm lí học"
+            },
+            {
+              "id": "b1-2a2a3874",
+              "text": "Xã hội học"
+            },
+            {
+              "id": "b1-4a1ba4c5",
+              "text": "Triết học"
+            }
+          ],
+          "correct_option_id": "b1-4a1ba4c5"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-f3f430cf",
+              "text": "J. Lốccơ"
+            },
+            {
+              "id": "b2-f7fd6417",
+              "text": "J. A. Cômenxki"
+            },
+            {
+              "id": "b2-bc6559b9",
+              "text": "J. G. Pextalôgi"
+            },
+            {
+              "id": "b2-2c7be84f",
+              "text": "K. D. Usinxki"
+            }
+          ],
+          "correct_option_id": "b2-f7fd6417"
+        }
+      ]
+    },
+    {
+      "id": "gdh-c02-q10",
+      "number": 10,
+      "type": "cloze",
+      "learning_objective": "Nhớ phạm vi cụ thể của đối tượng nghiên cứu",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Nhớ phạm vi cụ thể của đối tượng nghiên cứu. Cần nhận ra thuật ngữ đúng trong đoạn sách."
+      },
+      "sources": [
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 172,
+          "end_line": 172,
+          "quote": "Hoạt động giáo dục – đối tượng nghiên cứu của Giáo dục học – là hoạt động giáo dục tổng thể được tổ chức một cách có mục đích, có kế hoạch nhằm hình thành và phát triển toàn diện nhân cách con người."
+        }
+      ],
+      "explanation": {
+        "correct": "Đối tượng bao quát hoạt động giáo dục được tổ chức nhằm phát triển toàn diện nhân cách. Một hoạt động bộ phận chỉ là một phần của đối tượng đó.",
+        "distractors": {
+          "b1-dafa3bab": "Riêng lẻ thu hẹp phạm vi.",
+          "b1-df7a459e": "Dạy học là một hoạt động bộ phận.",
+          "b1-79ca6db7": "Tự học chỉ là một dạng hoạt động của người học."
+        }
+      },
+      "stem": "Hoạt động giáo dục – đối tượng nghiên cứu của Giáo dục học – là {{b1}} được tổ chức một cách có mục đích, có kế hoạch nhằm hình thành và phát triển toàn diện nhân cách con người.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-79ca6db7",
+              "text": "hoạt động tự học của cá nhân"
+            },
+            {
+              "id": "b1-df7a459e",
+              "text": "hoạt động dạy học trên lớp"
+            },
+            {
+              "id": "b1-9ef4dc30",
+              "text": "hoạt động giáo dục tổng thể"
+            },
+            {
+              "id": "b1-dafa3bab",
+              "text": "một hoạt động giáo dục riêng lẻ"
+            }
+          ],
+          "correct_option_id": "b1-9ef4dc30"
+        }
+      ]
+    },
+    {
+      "id": "gdh-c02-q11",
+      "number": 11,
+      "type": "cloze",
+      "learning_objective": "Nhớ chất liệu tạo nên nội dung giáo dục",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Nhớ chất liệu tạo nên nội dung giáo dục. Cần nhận ra thuật ngữ đúng trong đoạn sách."
+      },
+      "sources": [
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 184,
+          "end_line": 184,
+          "quote": "Nội dung giáo dục là hệ thống những kinh nghiệm xã hội được chọn lọc trong kho tàng kinh nghiệm của nhân loại, tạo nên nội dung hoạt động thống nhất cho nhà giáo dục và người được giáo dục nhằm đạt được mục đích giáo dục đã định."
+        }
+      ],
+      "explanation": {
+        "correct": "Kho tàng kinh nghiệm của nhân loại rộng hơn những gì được đưa vào giáo dục. Khâu chọn lọc tạo ra nội dung phù hợp với mục đích.",
+        "distractors": {
+          "b1-ea6f9237": "Đây là phương tiện.",
+          "b1-b0cf46ff": "Đây là mục đích.",
+          "b1-12b170a2": "Đây là thông tin sau hoạt động."
+        }
+      },
+      "stem": "Nội dung giáo dục là hệ thống {{b1}} trong kho tàng kinh nghiệm của nhân loại, tạo nên nội dung hoạt động thống nhất cho nhà giáo dục và người được giáo dục nhằm đạt được mục đích giáo dục đã định.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-b0cf46ff",
+              "text": "những mô hình nhân cách được dự kiến"
+            },
+            {
+              "id": "b1-893b300b",
+              "text": "những kinh nghiệm xã hội được chọn lọc"
+            },
+            {
+              "id": "b1-ea6f9237",
+              "text": "những công cụ hoạt động được lựa chọn"
+            },
+            {
+              "id": "b1-12b170a2",
+              "text": "những kết quả học tập được ghi nhận"
+            }
+          ],
+          "correct_option_id": "b1-893b300b"
+        }
+      ]
+    },
+    {
+      "id": "gdh-c02-q12",
+      "number": 12,
+      "type": "cloze",
+      "learning_objective": "Nhớ biểu hiện tập trung nhất của kết quả giáo dục",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Nhớ biểu hiện tập trung nhất của kết quả giáo dục. Cần nhận ra thuật ngữ đúng trong đoạn sách."
+      },
+      "sources": [
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 186,
+          "end_line": 186,
+          "quote": "Kết quả giáo dục là kết quả tổng hợp của toàn bộ hoạt động giáo dục nhưng thể hiện tập trung nhất ở mức độ phát triển nhân cách của người được giáo dục sau mỗi hoạt động giáo dục nhất định."
+        }
+      ],
+      "explanation": {
+        "correct": "Giáo trình xét mức phát triển ở người được giáo dục sau hoạt động. Số lượng công việc của giáo viên chưa cho biết mức phát triển ấy.",
+        "distractors": {
+          "b1-256e0019": "Đây là tiến độ chương trình.",
+          "b1-c821a44c": "Đây là số lượng công việc.",
+          "b1-a7ca2661": "Thời lượng chỉ là thời gian tham gia."
+        }
+      },
+      "stem": "Kết quả giáo dục là kết quả tổng hợp của toàn bộ hoạt động giáo dục nhưng thể hiện tập trung nhất ở {{b1}} của người được giáo dục sau mỗi hoạt động giáo dục nhất định.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-c821a44c",
+              "text": "số lượng nhiệm vụ học tập"
+            },
+            {
+              "id": "b1-256e0019",
+              "text": "mức độ hoàn thành chương trình"
+            },
+            {
+              "id": "b1-c8483711",
+              "text": "mức độ phát triển nhân cách"
+            },
+            {
+              "id": "b1-a7ca2661",
+              "text": "thời lượng tham gia học tập"
+            }
+          ],
+          "correct_option_id": "b1-c8483711"
+        }
+      ]
+    },
+    {
+      "id": "gdh-c02-q13",
+      "number": 13,
+      "type": "cloze",
+      "learning_objective": "Nhớ các thao tác xử lí tài liệu trong nghiên cứu lý luận",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Nhớ các thao tác xử lí tài liệu trong nghiên cứu lý luận. Cần nhận ra thuật ngữ đúng trong đoạn sách."
+      },
+      "sources": [
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 202,
+          "end_line": 202,
+          "quote": "Các tài liệu được phân tích, tổng hợp, phân loại, hệ thống hóa để tạo thành những tri thức, lí thuyết giáo dục mới làm cơ sở khoa học cho vấn đề nghiên cứu."
+        }
+      ],
+      "explanation": {
+        "correct": "Tài liệu lý thuyết được phân tích, tổng hợp, phân loại và hệ thống hóa để tạo tri thức mới.",
+        "distractors": {
+          "b1-c6ae5d34": "Phỏng vấn và điều tra hướng vào người cung cấp dữ liệu.",
+          "b1-7610c884": "Đây là các phương pháp thực tiễn.",
+          "b1-7109f9bb": "Đây là xử lí bằng đo lường và số liệu."
+        }
+      },
+      "stem": "Các tài liệu được phân tích, tổng hợp, {{b1}} để tạo thành những tri thức, lí thuyết giáo dục mới làm cơ sở khoa học cho vấn đề nghiên cứu.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-7109f9bb",
+              "text": "đo đạc, tính tần suất"
+            },
+            {
+              "id": "b1-7610c884",
+              "text": "quan sát, thực nghiệm"
+            },
+            {
+              "id": "b1-c6ae5d34",
+              "text": "phỏng vấn, điều tra"
+            },
+            {
+              "id": "b1-37a47b16",
+              "text": "phân loại, hệ thống hóa"
+            }
+          ],
+          "correct_option_id": "b1-37a47b16"
+        }
+      ]
+    },
+    {
+      "id": "gdh-c02-q14",
+      "number": 14,
+      "type": "cloze",
+      "learning_objective": "Ghi nhớ định nghĩa mục đích giáo dục",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Ghi nhớ định nghĩa mục đích giáo dục. Cần nhận ra thuật ngữ đúng trong đoạn sách."
+      },
+      "sources": [
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 211,
+          "end_line": 211,
+          "quote": "Mục đích giáo dục là sự dự kiến trước kết quả của hoạt động giáo dục, đó chính là nhân cách của người được giáo dục."
+        }
+      ],
+      "explanation": {
+        "correct": "Mục đích được xác định trước hoạt động. Kết quả được dự kiến ở đây chính là nhân cách người được giáo dục.",
+        "distractors": {
+          "b1-0f49741e": "Đây là công việc sau hoạt động.",
+          "b1-0c7f8681": "Phương tiện phục vụ mục đích đã xác định.",
+          "b1-1d75a687": "Đây là việc làm dựa vào mục đích."
+        }
+      },
+      "stem": "Mục đích giáo dục là sự {{b1}} của hoạt động giáo dục, đó chính là nhân cách của người được giáo dục.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-0f49741e",
+              "text": "tổng kết kết quả"
+            },
+            {
+              "id": "b1-0c7f8681",
+              "text": "lựa chọn phương tiện"
+            },
+            {
+              "id": "b1-8f9995f5",
+              "text": "dự kiến trước kết quả"
+            },
+            {
+              "id": "b1-1d75a687",
+              "text": "điều chỉnh nội dung"
+            }
+          ],
+          "correct_option_id": "b1-8f9995f5"
+        }
+      ]
+    },
+    {
+      "id": "gdh-c02-q15",
+      "number": 15,
+      "type": "cloze",
+      "learning_objective": "Nhớ chỉ báo mặt bằng dân trí mà giáo trình dùng",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Nhớ chỉ báo mặt bằng dân trí mà giáo trình dùng. Cần nhận ra thuật ngữ đúng trong đoạn sách."
+      },
+      "sources": [
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 223,
+          "end_line": 223,
+          "quote": "Mặt bằng dân trí được thể hiện bằng số năm học trung bình của người dân một nước ở một thời điểm nhất định."
+        }
+      ],
+      "explanation": {
+        "correct": "Sách dùng số năm học trung bình ở một thời điểm để biểu thị mặt bằng dân trí. Khái niệm dân trí còn bao gồm trình độ hiểu biết và trình độ văn hóa.",
+        "distractors": {
+          "b1-7dc4e399": "Đây là thời lượng theo quy định.",
+          "b1-c35d392d": "Đây là thâm niên làm việc.",
+          "b1-f1d73d67": "Chỉ báo này chỉ xét đào tạo nghề."
+        }
+      },
+      "stem": "Mặt bằng dân trí được thể hiện bằng {{b1}} của người dân một nước ở một thời điểm nhất định.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-c35d392d",
+              "text": "số năm công tác trung bình"
+            },
+            {
+              "id": "b1-b1c6737e",
+              "text": "số năm học trung bình"
+            },
+            {
+              "id": "b1-f1d73d67",
+              "text": "số năm đào tạo nghề"
+            },
+            {
+              "id": "b1-7dc4e399",
+              "text": "số năm học bắt buộc"
+            }
+          ],
+          "correct_option_id": "b1-b1c6737e"
+        }
+      ]
+    },
+    {
+      "id": "gdh-c02-q16",
+      "number": 16,
+      "type": "cloze",
+      "learning_objective": "Nhớ đúng vị trí bốn tầng trong cấu trúc của tài",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nhớ đúng vị trí bốn tầng trong cấu trúc của tài. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 228,
+          "end_line": 228,
+          "quote": "Tài có cấu trúc gồm 4 tầng: khiếu (còn gọi là năng khiếu) – năng lực – tài năng – thiên tài."
+        }
+      ],
+      "explanation": {
+        "correct": "Đi từ dưới lên, thứ tự trong sách là khiếu, năng lực, tài năng, thiên tài.",
+        "distractors": {
+          "b1-d6ea29df": "Năng khiếu đã có ở tầng thứ nhất.",
+          "b1-51fd1749": "Năng suất mô tả hiệu quả lao động.",
+          "b1-ef64ee58": "Trí lực không phải tên tầng thứ hai.",
+          "b2-56e4be1f": "Đây không phải thuật ngữ chỉ tầng thứ ba trong sơ đồ.",
+          "b2-6a10c4c7": "Tiềm năng nói đến khả năng còn có thể phát triển.",
+          "b2-93e67f8f": "Tư chất không phải tên tầng đứng trước thiên tài."
+        }
+      },
+      "stem": "Tài có cấu trúc gồm 4 tầng: khiếu (còn gọi là năng khiếu) – {{b1}} – {{b2}} – thiên tài.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-ef64ee58",
+              "text": "trí lực"
+            },
+            {
+              "id": "b1-d6ea29df",
+              "text": "năng khiếu"
+            },
+            {
+              "id": "b1-aee34c7e",
+              "text": "năng lực"
+            },
+            {
+              "id": "b1-51fd1749",
+              "text": "năng suất"
+            }
+          ],
+          "correct_option_id": "b1-aee34c7e"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-0b933f5f",
+              "text": "tài năng"
+            },
+            {
+              "id": "b2-6a10c4c7",
+              "text": "tiềm năng"
+            },
+            {
+              "id": "b2-93e67f8f",
+              "text": "tư chất"
+            },
+            {
+              "id": "b2-56e4be1f",
+              "text": "tài nghệ"
+            }
+          ],
+          "correct_option_id": "b2-0b933f5f"
+        }
+      ]
+    },
+    {
+      "id": "gdh-c02-q17",
+      "number": 17,
+      "type": "cloze",
+      "learning_objective": "Nhớ ba thành phần trong cấu trúc nhân cách",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Nhớ ba thành phần trong cấu trúc nhân cách. Cần nhận ra thuật ngữ đúng trong đoạn sách."
+      },
+      "sources": [
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 237,
+          "end_line": 237,
+          "quote": "Hệ thống phẩm chất và năng lực là điểm hội tụ ba thành phần thái độ – tri thức – kĩ năng trong cấu trúc nhân cách con người Việt Nam có mối quan hệ nhân quả."
+        }
+      ],
+      "explanation": {
+        "correct": "Thái độ định hướng việc học và vận dụng. Tri thức và kĩ năng giúp cá nhân thực hiện lí tưởng, củng cố niềm tin.",
+        "distractors": {
+          "b1-b93cc513": "Hứng thú, niềm tin chưa bao gồm tri thức và kĩ năng.",
+          "b1-e044847e": "Đây không phải ba thành phần được nêu.",
+          "b1-c379acba": "Bộ ba này thiếu thái độ."
+        }
+      },
+      "stem": "Hệ thống phẩm chất và năng lực là điểm hội tụ ba thành phần {{b1}} trong cấu trúc nhân cách con người Việt Nam có mối quan hệ nhân quả.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-b93cc513",
+              "text": "thái độ – hứng thú – niềm tin"
+            },
+            {
+              "id": "b1-c379acba",
+              "text": "tri thức – kĩ năng – kĩ xảo"
+            },
+            {
+              "id": "b1-e044847e",
+              "text": "trí tuệ – thể lực – tài năng"
+            },
+            {
+              "id": "b1-b3ee1c4b",
+              "text": "thái độ – tri thức – kĩ năng"
+            }
+          ],
+          "correct_option_id": "b1-b3ee1c4b"
+        }
+      ]
+    },
+    {
+      "id": "gdh-c02-q18",
+      "number": 18,
+      "type": "cloze",
+      "learning_objective": "Ghép tên hai giai đoạn giáo dục phổ thông với đúng cấp học",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Ghép tên hai giai đoạn giáo dục phổ thông với đúng cấp học. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 240,
+          "end_line": 240,
+          "quote": "Giáo dục phổ thông Việt Nam hiện nay được chia thành hai giai đoạn: giai đoạn giáo dục cơ bản gồm giáo dục tiểu học và giáo dục trung học cơ sở; giai đoạn giáo dục định hướng nghề nghiệp là giáo dục trung học phổ thông."
+        }
+      ],
+      "explanation": {
+        "correct": "Tiểu học và trung học cơ sở hợp thành giai đoạn giáo dục cơ bản. Trung học phổ thông thuộc giai đoạn giáo dục định hướng nghề nghiệp.",
+        "distractors": {
+          "b1-5cf13251": "Đây không phải tên giai đoạn trong sách.",
+          "b1-515dc25a": "Phổ cập không phải tên của giai đoạn.",
+          "b1-92ba82f3": "Đại cương không phải tên của giai đoạn.",
+          "b2-7041ef62": "Đây không phải tên giai đoạn trung học phổ thông.",
+          "b2-9bc84c05": "Cụm này không mang nghĩa định hướng nghề nghiệp của sách.",
+          "b2-577d42c5": "Trung học phổ thông vẫn thuộc giáo dục phổ thông."
+        }
+      },
+      "stem": "Giáo dục phổ thông Việt Nam hiện nay được chia thành hai giai đoạn: giai đoạn {{b1}} gồm giáo dục tiểu học và giáo dục trung học cơ sở; giai đoạn {{b2}} là giáo dục trung học phổ thông.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-5cf13251",
+              "text": "giáo dục ban đầu"
+            },
+            {
+              "id": "b1-515dc25a",
+              "text": "giáo dục phổ cập"
+            },
+            {
+              "id": "b1-92ba82f3",
+              "text": "giáo dục đại cương"
+            },
+            {
+              "id": "b1-e038948b",
+              "text": "giáo dục cơ bản"
+            }
+          ],
+          "correct_option_id": "b1-e038948b"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-55c97c91",
+              "text": "giáo dục định hướng nghề nghiệp"
+            },
+            {
+              "id": "b2-9bc84c05",
+              "text": "giáo dục chuyên môn"
+            },
+            {
+              "id": "b2-577d42c5",
+              "text": "giáo dục sau phổ thông"
+            },
+            {
+              "id": "b2-7041ef62",
+              "text": "giáo dục nghề nghiệp"
+            }
+          ],
+          "correct_option_id": "b2-55c97c91"
+        }
+      ]
+    },
+    {
+      "id": "gdh-c02-q19",
+      "number": 19,
+      "type": "cloze",
+      "learning_objective": "Ghi nhớ đặc trưng của nguyên lí",
+      "difficulty": {
+        "level": "de",
+        "rationale": "Ghi nhớ đặc trưng của nguyên lí. Cần nhận ra thuật ngữ đúng trong đoạn sách."
+      },
+      "sources": [
+        {
+          "section": "2.3.2. Nguyên lí giáo dục",
+          "start_line": 249,
+          "end_line": 249,
+          "quote": "Nguyên lí là những luận điểm chung nhất, có tính quy luật của một lí thuyết khoa học, có vai trò chỉ đạo hoạt động thực tiễn trong lĩnh vực đó."
+        }
+      ],
+      "explanation": {
+        "correct": "Nguyên lí có tính khái quát, có tính quy luật và chỉ đạo hoạt động thực tiễn của một lĩnh vực.",
+        "distractors": {
+          "b1-e1d67e9d": "Mục tiêu nêu kết quả cần đạt.",
+          "b1-8547d08c": "Kinh nghiệm riêng lẻ chưa phải luận điểm chung.",
+          "b1-1e1c47e1": "Quy trình quy định trình tự các bước."
+        }
+      },
+      "stem": "Nguyên lí là những {{b1}}, có tính quy luật của một lí thuyết khoa học, có vai trò chỉ đạo hoạt động thực tiễn trong lĩnh vực đó.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-e1d67e9d",
+              "text": "mục tiêu cụ thể"
+            },
+            {
+              "id": "b1-1e1c47e1",
+              "text": "quy trình thực hiện"
+            },
+            {
+              "id": "b1-f4fecf8f",
+              "text": "luận điểm chung nhất"
+            },
+            {
+              "id": "b1-8547d08c",
+              "text": "kinh nghiệm riêng lẻ"
+            }
+          ],
+          "correct_option_id": "b1-f4fecf8f"
+        }
+      ]
+    },
+    {
+      "id": "gdh-c02-q20",
+      "number": 20,
+      "type": "cloze",
+      "learning_objective": "Nhớ đúng chiều tác động giữa lí luận và thực tiễn",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nhớ đúng chiều tác động giữa lí luận và thực tiễn. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.3.2. Nguyên lí giáo dục",
+          "start_line": 257,
+          "end_line": 257,
+          "quote": "Lí luận là cơ sở khoa học định hướng cho thực tiễn, thực tiễn có vai trò quyết định đối với lí luận, đồng thời nó cũng là cơ sở, động lực của lí luận."
+        }
+      ],
+      "explanation": {
+        "correct": "Lí luận định hướng thực tiễn. Theo giáo trình, thực tiễn giữ vai trò quyết định, đồng thời là cơ sở và động lực của lí luận.",
+        "distractors": {
+          "b1-af91d626": "Lí luận không thay thế hoạt động thực tiễn.",
+          "b1-2a91b284": "Ghi nhận kết quả chưa nêu vai trò chỉ đạo.",
+          "b1-273cd0e2": "Hai phạm trù có quan hệ biện chứng.",
+          "b2-7a272550": "Minh họa là một cách sử dụng thực tiễn trong dạy học.",
+          "b2-d586f645": "Cụm này đảo chiều vai trò được hỏi.",
+          "b2-84fab525": "Ví dụ chưa nói hết vai trò của thực tiễn."
+        }
+      },
+      "stem": "Lí luận là cơ sở khoa học {{b1}}, thực tiễn có vai trò {{b2}}, đồng thời nó cũng là cơ sở, động lực của lí luận.",
+      "blanks": [
+        {
+          "id": "b1",
+          "options": [
+            {
+              "id": "b1-273cd0e2",
+              "text": "tách biệt với thực tiễn"
+            },
+            {
+              "id": "b1-9973bc41",
+              "text": "định hướng cho thực tiễn"
+            },
+            {
+              "id": "b1-af91d626",
+              "text": "thay thế cho thực tiễn"
+            },
+            {
+              "id": "b1-2a91b284",
+              "text": "ghi nhận kết quả thực tiễn"
+            }
+          ],
+          "correct_option_id": "b1-9973bc41"
+        },
+        {
+          "id": "b2",
+          "options": [
+            {
+              "id": "b2-7a272550",
+              "text": "minh họa cho lí luận"
+            },
+            {
+              "id": "b2-808a6dcf",
+              "text": "quyết định đối với lí luận"
+            },
+            {
+              "id": "b2-d586f645",
+              "text": "phụ thuộc vào lí luận"
+            },
+            {
+              "id": "b2-84fab525",
+              "text": "bổ sung ví dụ cho lí luận"
+            }
+          ],
+          "correct_option_id": "b2-808a6dcf"
+        }
+      ]
+    },
+    {
+      "id": "gdh-c02-q21",
+      "number": 21,
+      "type": "single",
+      "learning_objective": "Phân biệt sự tồn tại của giáo dục với sự biến đổi của từng nền giáo dục",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân biệt sự tồn tại của giáo dục với sự biến đổi của từng nền giáo dục. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.1.2. Tính chất cơ bản của giáo dục",
+          "start_line": 110,
+          "end_line": 110,
+          "quote": "Tính phổ biến và vĩnh hằng"
+        },
+        {
+          "section": "2.1.2. Tính chất cơ bản của giáo dục",
+          "start_line": 111,
+          "end_line": 111,
+          "quote": "Giáo dục hiện diện trong tất cả các chế độ, các giai đoạn lịch sử của nhân loại, không hoàn toàn lệ thuộc vào tính chất, cơ cấu xã hội như thế nào."
+        },
+        {
+          "section": "2.1.2. Tính chất cơ bản của giáo dục",
+          "start_line": 116,
+          "end_line": 116,
+          "quote": "Tính xã hội – lịch sử"
+        },
+        {
+          "section": "2.1.2. Tính chất cơ bản của giáo dục",
+          "start_line": 118,
+          "end_line": 118,
+          "quote": "Ngay trong một xã hội nhất định, ở mỗi thời kì lịch sử, giáo dục mang những tính chất và hình thái cụ thể khác nhau."
+        }
+      ],
+      "explanation": {
+        "correct": "“Chế độ xã hội nào cũng có” nói về sự tồn tại của giáo dục. “Mỗi thời kì có thể khác nhau” nói về hình thái cụ thể mà giáo dục mang trong lịch sử.",
+        "distractors": {
+          "o-089458bd": "Hai tính chất bị đảo vị trí.",
+          "o-d7984866": "Vế hai nhấn vào thời kì lịch sử, chưa nêu lợi ích giai cấp.",
+          "o-95fe79a7": "Vế đầu nói về sự hiện diện của giáo dục chứ chưa nêu giá trị vì con người."
+        }
+      },
+      "stem": "Hai nhận định sau lần lượt nói đến tính chất nào? (1) Ở chế độ xã hội nào cũng có giáo dục. (2) Ngay trong một xã hội, giáo dục ở mỗi thời kì có thể mang hình thái khác nhau.",
+      "options": [
+        {
+          "id": "o-95fe79a7",
+          "text": "Tính nhân văn; tính xã hội – lịch sử"
+        },
+        {
+          "id": "o-089458bd",
+          "text": "Tính xã hội – lịch sử; tính phổ biến và vĩnh hằng"
+        },
+        {
+          "id": "o-d7984866",
+          "text": "Tính phổ biến và vĩnh hằng; tính giai cấp"
+        },
+        {
+          "id": "o-85843935",
+          "text": "Tính phổ biến và vĩnh hằng; tính xã hội – lịch sử"
+        }
+      ],
+      "correct_option_ids": [
+        "o-85843935"
+      ]
+    },
+    {
+      "id": "gdh-c02-q22",
+      "number": 22,
+      "type": "single",
+      "learning_objective": "Giải nghĩa cơ chế di sản xã hội",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Giải nghĩa cơ chế di sản xã hội. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.1.1. Bản chất của giáo dục",
+          "start_line": 106,
+          "end_line": 106,
+          "quote": "Vì thế, có thể coi giáo dục như một kiểu di truyền xã hội – giáo dục thực hiện cơ chế di sản xã hội: là cơ chế truyền đạt và lĩnh hội kinh nghiệm đã được tích lũy trong quá trình phát triển của xã hội loài người."
+        },
+        {
+          "section": "2.1.1. Bản chất của giáo dục",
+          "start_line": 105,
+          "end_line": 105,
+          "quote": "Thế hệ sau không chỉ lĩnh hội, kế thừa các kinh nghiệm xã hội (tri thức, kĩ năng, kĩ xảo, giá trị xã hội...) mà còn phải tìm tòi, sáng tạo và làm phong phú hơn những kinh nghiệm đó."
+        }
+      ],
+      "explanation": {
+        "correct": "Thứ được truyền lại ở đây là kinh nghiệm lịch sử – xã hội. Thế hệ sau tiếp nhận, kế thừa và còn có thể sáng tạo thêm.",
+        "distractors": {
+          "o-1b545323": "Đây là yếu tố di truyền sinh học.",
+          "o-ea9d183a": "Nhận định bỏ mất việc lĩnh hội kinh nghiệm đã tích lũy.",
+          "o-2b7bf368": "Cùng môi trường chưa phải cơ chế truyền đạt và lĩnh hội."
+        }
+      },
+      "stem": "Vì sao có thể ví giáo dục với một hình thức “di truyền xã hội”?",
+      "options": [
+        {
+          "id": "o-ea9d183a",
+          "text": "Kinh nghiệm của mỗi cá nhân được hình thành lại từ đầu qua lao động và giao tiếp."
+        },
+        {
+          "id": "o-e86a17af",
+          "text": "Kinh nghiệm tích lũy được truyền đạt, lĩnh hội và tiếp tục được làm phong phú qua các thế hệ."
+        },
+        {
+          "id": "o-2b7bf368",
+          "text": "Các thế hệ sống trong cùng một môi trường nên tự hình thành những kinh nghiệm giống nhau."
+        },
+        {
+          "id": "o-1b545323",
+          "text": "Các tố chất bẩm sinh được truyền cho đời sau và bộc lộ dần qua rèn luyện."
+        }
+      ],
+      "correct_option_ids": [
+        "o-e86a17af"
+      ]
+    },
+    {
+      "id": "gdh-c02-q23",
+      "number": 23,
+      "type": "single",
+      "learning_objective": "Nhận diện ba chức năng xã hội",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nhận diện ba chức năng xã hội. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 129,
+          "end_line": 129,
+          "quote": "a) Chức năng kinh tế – sản xuất"
+        },
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 136,
+          "end_line": 136,
+          "quote": "b) Chức năng chính trị tư tưởng"
+        },
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 137,
+          "end_line": 137,
+          "quote": "Giáo dục không đứng ngoài chính trị mà nó là phương thức tuyên truyền, phổ biến chủ trương, đường lối, chính sách của một chế độ chính trị, giai cấp hay chính đảng cầm quyền."
+        },
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 139,
+          "end_line": 139,
+          "quote": "c) Chức năng văn hóa – xã hội"
+        },
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 141,
+          "end_line": 141,
+          "quote": "Giáo dục không chỉ thực hiện sứ mệnh lịch sử là chuyển tải nền văn hóa của thế hệ này cho thế hệ kia mà còn là phương thức đặc trưng cơ bản để bảo tồn và phát triển nền văn hóa của dân tộc và nhân loại."
+        }
+      ],
+      "explanation": {
+        "correct": "Ba đối tượng giúp nhớ đúng thứ tự là sức lao động, hệ tư tưởng và di sản văn hóa.",
+        "distractors": {
+          "o-d5a454ab": "Hai chức năng cuối bị đảo.",
+          "o-6ee7c1ad": "Đào tạo lao động và truyền bá hệ tư tưởng bị ghép nhầm.",
+          "o-30aa687f": "Bảo tồn văn hóa bị ghép vào kinh tế – sản xuất."
+        }
+      },
+      "stem": "Theo thứ tự, ba việc đào tạo người lao động, truyền bá hệ tư tưởng chính trị và bảo tồn văn hóa dân tộc thuộc ba chức năng nào?",
+      "options": [
+        {
+          "id": "o-6ee7c1ad",
+          "text": "Chính trị tư tưởng; kinh tế – sản xuất; văn hóa – xã hội"
+        },
+        {
+          "id": "o-d5a454ab",
+          "text": "Kinh tế – sản xuất; văn hóa – xã hội; chính trị tư tưởng"
+        },
+        {
+          "id": "o-30aa687f",
+          "text": "Văn hóa – xã hội; chính trị tư tưởng; kinh tế – sản xuất"
+        },
+        {
+          "id": "o-429f1133",
+          "text": "Kinh tế – sản xuất; chính trị tư tưởng; văn hóa – xã hội"
+        }
+      ],
+      "correct_option_ids": [
+        "o-429f1133"
+      ]
+    },
+    {
+      "id": "gdh-c02-q24",
+      "number": 24,
+      "type": "single",
+      "learning_objective": "Giải thích vị trí của vốn nhân lực so với các nguồn vốn khác",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Giải thích vị trí của vốn nhân lực so với các nguồn vốn khác. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 133,
+          "end_line": 133,
+          "quote": "Trong nền kinh tế thị trường, nguồn nhân lực còn được gọi là nguồn vốn nhân lực (cùng với nguồn vốn tài nguyên, nguồn vốn sản xuất và nguồn vốn khoa học – công nghệ) với tư cách là một nhân tố tăng trưởng kinh tế. Trong các nguồn vốn thì vốn nhân lực được coi là quan trọng nhất bởi lẽ nó không đơn thuần là một nguồn vốn mà nó còn giữ vai trò chủ thể đối với các nguồn vốn khác, quyết định khả năng khai thác và sử dụng hiệu quả các nguồn vốn đó."
+        },
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 132,
+          "end_line": 132,
+          "quote": "Người lao động – từ kết quả đào tạo của nhà trường – sẽ được phát triển hài hòa các năng lực chung và riêng, do đó, xã hội sẽ được tăng thêm sức lao động mới thay thế sức lao động cũ bị mất đi."
+        },
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 134,
+          "end_line": 134,
+          "quote": "Theo lí thuyết tăng trưởng kinh tế hiện đại, tỉ lệ tăng GDP (Gross Domestic Product - tổng sản phẩm quốc nội) phụ thuộc vào tốc độ tăng của các yếu tố đầu vào: nhân lực, vốn sản xuất, tài nguyên, khoa học công nghệ và hiệu quả sử dụng chúng."
+        },
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 134,
+          "end_line": 134,
+          "quote": "còn phần rất quan trọng của “sản phẩm thặng dư” gắn liền với chất lượng nguồn nhân lực (trình độ được giáo dục về thể lực, trí lực, tâm lực)."
+        }
+      ],
+      "explanation": {
+        "correct": "Ngoài tư cách một nguồn vốn, nhân lực còn là chủ thể khai thác tài nguyên, sử dụng vốn sản xuất và khoa học – công nghệ.",
+        "distractors": {
+          "o-3b628641": "Các nguồn vốn khác cũng là yếu tố đầu vào. Đặc điểm chung này chưa giải thích thứ bậc.",
+          "o-5156d4d2": "Đây là các mặt chất lượng của nhân lực. Chúng chưa nêu quan hệ với các nguồn vốn khác.",
+          "o-a0e198e6": "Đây là kết quả đào tạo từng người. Đoạn xếp hạng các nguồn vốn dựa vào vai trò khai thác và sử dụng vốn."
+        }
+      },
+      "stem": "Hai nền kinh tế có nguồn tài nguyên và mức đầu tư tương đương nhưng thu được kết quả sản xuất khác nhau. Nhận định nào giải thích rõ nhất vì sao vốn nhân lực có thể tạo ra sự khác biệt đó?",
+      "options": [
+        {
+          "id": "o-a0e198e6",
+          "text": "Người lao động có thể phát triển hài hòa các năng lực chung và riêng qua đào tạo."
+        },
+        {
+          "id": "o-d07d0975",
+          "text": "Con người quyết định khả năng khai thác và sử dụng hiệu quả các nguồn vốn khác."
+        },
+        {
+          "id": "o-5156d4d2",
+          "text": "Chất lượng nguồn nhân lực biểu hiện ở thể lực, trí lực và tâm lực của người lao động."
+        },
+        {
+          "id": "o-3b628641",
+          "text": "Nhân lực là một trong các yếu tố đầu vào tạo nên tăng trưởng kinh tế."
+        }
+      ],
+      "correct_option_ids": [
+        "o-d07d0975"
+      ]
+    },
+    {
+      "id": "gdh-c02-q25",
+      "number": 25,
+      "type": "single",
+      "learning_objective": "Phân biệt thuyết tiền định và thuyết duy cảm",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân biệt thuyết tiền định và thuyết duy cảm. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 148,
+          "end_line": 148,
+          "quote": "Theo thuyết tiền định, sự phát triển cá nhân do yếu tố di truyền quyết định, môi trường và giáo dục không có vai trò gì trong sự phát triển cá nhân. Sai lầm cơ bản của thuyết này là tuyệt đối hóa ảnh hưởng của yếu tố di truyền. Theo thuyết duy cảm, môi trường là yếu tố quyết định sự phát triển cá nhân, giáo dục là “vạn năng”. Thuyết này cho rằng trẻ em như “tờ giấy trắng”, môi trường và giáo dục tác động như thế nào thì trẻ sẽ phát triển như thế ấy. Sai lầm cơ bản của thuyết này là tuyệt đối hóa ảnh hưởng của yếu tố môi trường và giáo dục."
+        }
+      ],
+      "explanation": {
+        "correct": "Thuyết tiền định quy sự phát triển cho di truyền. Hình ảnh trẻ em như “tờ giấy trắng” ở thuyết duy cảm thể hiện việc tuyệt đối hóa môi trường và giáo dục.",
+        "distractors": {
+          "o-acdfaa29": "Hai học thuyết bị đảo.",
+          "o-257e95b0": "Tự giáo dục không phải yếu tố mà thuyết duy cảm tuyệt đối hóa.",
+          "o-b3d38b96": "Vế đầu sai với thuyết tiền định."
+        }
+      },
+      "stem": "Thuyết tiền định và thuyết duy cảm giải thích sự phát triển nhân cách khác nhau ở điểm nào? Chọn cặp yếu tố mà hai thuyết lần lượt xem là quyết định.",
+      "options": [
+        {
+          "id": "o-0dc364f7",
+          "text": "Di truyền; môi trường và giáo dục"
+        },
+        {
+          "id": "o-257e95b0",
+          "text": "Di truyền; hoạt động và tự giáo dục của cá nhân"
+        },
+        {
+          "id": "o-b3d38b96",
+          "text": "Hoạt động của cá nhân; ảnh hưởng của môi trường"
+        },
+        {
+          "id": "o-acdfaa29",
+          "text": "Môi trường và giáo dục; di truyền"
+        }
+      ],
+      "correct_option_ids": [
+        "o-0dc364f7"
+      ]
+    },
+    {
+      "id": "gdh-c02-q26",
+      "number": 26,
+      "type": "single",
+      "learning_objective": "Phân loại tác động của giáo dục vào các yếu tố phát triển cá nhân",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân loại tác động của giáo dục vào các yếu tố phát triển cá nhân. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 151,
+          "end_line": 151,
+          "quote": "Các yếu tố bẩm sinh – di truyền, môi trường và hoạt động cá nhân đều có ảnh hưởng đến sự hình thành và phát triển cá nhân ở các mức độ khác nhau. Tuy nhiên, yếu tố giáo dục có thể tác động đến các yếu tố này để tạo điều kiện thuận lợi hơn cho sự phát triển cá nhân."
+        },
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 152,
+          "end_line": 152,
+          "quote": "Giáo dục phát hiện những tư chất cá nhân và tạo điều kiện để phát huy năng khiếu thành năng lực cụ thể."
+        },
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 153,
+          "end_line": 153,
+          "quote": "Giáo dục còn làm thay đổi tính chất của môi trường xã hội thu nhỏ như gia đình, nhà trường và các nhóm bạn bè, khu phố, để các môi trường nhỏ tạo nên những tác động lành mạnh, tích cực đến sự phát triển nhân cách con người."
+        },
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 154,
+          "end_line": 154,
+          "quote": "Đối với hoạt động cá nhân: Giáo dục tổ chức nhiều loại hình hoạt động, giao tiếp bổ ích, lành mạnh nhằm phát huy những phẩm chất và năng lực cá nhân (sân chơi ở các nhà văn hóa cho mọi lứa tuổi, các câu lạc bộ xây dựng gia đình hạnh phúc tại địa phương); xây dựng những động cơ đúng đắn của cá nhân khi tham gia hoạt động, giao tiếp đồng thời hướng dẫn cá nhân lựa chọn các hoạt động và giao tiếp phù hợp với khả năng của bản thân."
+        }
+      ],
+      "explanation": {
+        "correct": "Tư chất, nhóm bạn và việc cá nhân lựa chọn hoạt động là ba dấu hiệu để ghép với ba yếu tố tương ứng.",
+        "distractors": {
+          "o-449ce980": "Nhóm bạn được xét như môi trường xã hội thu nhỏ.",
+          "o-eab55a64": "Tư chất sẵn có được xét ở phần di truyền.",
+          "o-69dce04f": "Chọn hoạt động vừa sức thuộc hướng dẫn hoạt động cá nhân."
+        }
+      },
+      "stem": "Để giúp một học sinh tiến bộ, giáo viên lần lượt nhận ra tư chất sẵn có của em và chọn cách bồi dưỡng, giúp em xây dựng quan hệ bạn bè lành mạnh rồi hướng dẫn em chọn việc vừa sức. Ba việc đó lần lượt gắn với những yếu tố nào trong sự phát triển của học sinh?",
+      "options": [
+        {
+          "id": "o-449ce980",
+          "text": "Bẩm sinh – di truyền; hoạt động cá nhân; môi trường"
+        },
+        {
+          "id": "o-0f2edc53",
+          "text": "Bẩm sinh – di truyền; môi trường; hoạt động cá nhân"
+        },
+        {
+          "id": "o-eab55a64",
+          "text": "Môi trường; bẩm sinh – di truyền; hoạt động cá nhân"
+        },
+        {
+          "id": "o-69dce04f",
+          "text": "Hoạt động cá nhân; môi trường; bẩm sinh – di truyền"
+        }
+      ],
+      "correct_option_ids": [
+        "o-0f2edc53"
+      ]
+    },
+    {
+      "id": "gdh-c02-q27",
+      "number": 27,
+      "type": "single",
+      "learning_objective": "Nhớ biểu hiện của tự giáo dục",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nhớ biểu hiện của tự giáo dục. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 154,
+          "end_line": 154,
+          "quote": "Giáo dục tạo tiền đề cho tự giáo dục của cá nhân. Tự giáo dục thể hiện tính chủ thể của cá nhân khi con người đáp ứng hoặc tự vận động nhằm chuyển hóa các yêu cầu của giáo dục thành phẩm chất và năng lực của bản thân."
+        }
+      ],
+      "explanation": {
+        "correct": "Tự giáo dục thể hiện tính chủ thể. Điểm cần nhớ là cá nhân chuyển yêu cầu giáo dục thành phẩm chất và năng lực của chính mình.",
+        "distractors": {
+          "o-e8a738e3": "Đây là công việc phối hợp lực lượng.",
+          "o-c954a87b": "Đây là việc xác lập chuẩn đánh giá.",
+          "o-9672cf31": "Đây là công việc xây dựng chương trình."
+        }
+      },
+      "stem": "Trong quá trình tự giáo dục, học sinh làm gì với những yêu cầu mà thầy cô và tập thể đặt ra?",
+      "options": [
+        {
+          "id": "o-c954a87b",
+          "text": "Đề ra chuẩn chung để đo mức phát triển của những người cùng lứa tuổi."
+        },
+        {
+          "id": "o-9672cf31",
+          "text": "Sắp xếp các yêu cầu thành chương trình cho từng bậc học, cấp học."
+        },
+        {
+          "id": "o-7bcc7388",
+          "text": "Tự chuyển hóa các yêu cầu ấy thành phẩm chất và năng lực của bản thân."
+        },
+        {
+          "id": "o-e8a738e3",
+          "text": "Tổ chức các lực lượng giáo dục để thống nhất yêu cầu đối với tập thể."
+        }
+      ],
+      "correct_option_ids": [
+        "o-7bcc7388"
+      ]
+    },
+    {
+      "id": "gdh-c02-q28",
+      "number": 28,
+      "type": "single",
+      "learning_objective": "Ghi nhớ trình tự hình thành Giáo dục học",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Ghi nhớ trình tự hình thành Giáo dục học. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.2.1. Khái quát về sự hình thành và phát triển của Giáo dục học",
+          "start_line": 162,
+          "end_line": 162,
+          "quote": "Giáo dục với tư cách là một hiện tượng xã hội xuất hiện cùng với sự xuất hiện của xã hội loài người. Giáo dục học với tư cách là một khoa học về giáo dục con người được hình thành muộn hơn."
+        },
+        {
+          "section": "2.2.1. Khái quát về sự hình thành và phát triển của Giáo dục học",
+          "start_line": 163,
+          "end_line": 163,
+          "quote": "Thực tiễn tổ chức và tiến hành hoạt động giáo dục đã làm nảy sinh những kinh nghiệm giáo dục. Những kinh nghiệm giáo dục (đặc biệt trong lĩnh vực giáo dục đạo đức, lao động, thẩm mỹ và giáo dục gia đình) đã được ghi lại trong kho tàng văn hóa dân gian: ca dao, tục ngữ, truyền thuyết, truyện kể."
+        },
+        {
+          "section": "2.2.1. Khái quát về sự hình thành và phát triển của Giáo dục học",
+          "start_line": 164,
+          "end_line": 164,
+          "quote": "Từ thời kỳ cổ đại, những kinh nghiệm giáo dục đã bắt đầu được tổng kết, song dưới dạng những tư tưởng giáo dục."
+        },
+        {
+          "section": "2.2.1. Khái quát về sự hình thành và phát triển của Giáo dục học",
+          "start_line": 165,
+          "end_line": 165,
+          "quote": "Đầu thế kỉ XVII, Giáo dục học với tư cách là một khoa học được tách ra từ Triết học và trở thành một khoa học độc lập gắn liền với tên tuổi của J. A. Cômenxki (1592 – 1670) – nhà giáo dục người Cộng hòa Séc vĩ đại – với tác phẩm lớn nhất của ông: Phép giảng dạy vĩ đại."
+        }
+      ],
+      "explanation": {
+        "correct": "Kinh nghiệm từng được lưu trong ca dao, tục ngữ, truyện kể. Đến cổ đại, tư tưởng giáo dục xuất hiện trong các hệ thống triết học. Bước tách thành khoa học độc lập diễn ra về sau.",
+        "distractors": {
+          "o-cd4f087f": "Kinh nghiệm có trước bước tổng kết thành tư tưởng.",
+          "o-786c6c9e": "Giai đoạn tư tưởng trong triết học có trước khi ngành tách ra.",
+          "o-8c2aa79a": "Khoa học độc lập hình thành muộn hơn thực tiễn."
+        }
+      },
+      "stem": "Quá trình hình thành Giáo dục học với tư cách một khoa học độc lập đã diễn ra theo trình tự nào?",
+      "options": [
+        {
+          "id": "o-8c2aa79a",
+          "text": "Giáo dục học độc lập → tư tưởng trong hệ thống triết học → kinh nghiệm trong thực tiễn giáo dục."
+        },
+        {
+          "id": "o-cd4f087f",
+          "text": "Tư tưởng trong hệ thống triết học → kinh nghiệm trong thực tiễn giáo dục → Giáo dục học độc lập."
+        },
+        {
+          "id": "o-786c6c9e",
+          "text": "Kinh nghiệm trong thực tiễn giáo dục → Giáo dục học độc lập → tư tưởng trong hệ thống triết học."
+        },
+        {
+          "id": "o-f7c6a95d",
+          "text": "Kinh nghiệm trong thực tiễn giáo dục → tư tưởng giáo dục trong hệ thống triết học → Giáo dục học độc lập."
+        }
+      ],
+      "correct_option_ids": [
+        "o-f7c6a95d"
+      ]
+    },
+    {
+      "id": "gdh-c02-q29",
+      "number": 29,
+      "type": "single",
+      "learning_objective": "Phân biệt căn cứ để công nhận một khoa học với điều kiện tổ chức giảng dạy một môn học.",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nhớ đủ năm tiêu chuẩn của Giáo dục học với tư cách khoa học. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.2.1. Khái quát về sự hình thành và phát triển của Giáo dục học",
+          "start_line": 167,
+          "end_line": 167,
+          "quote": "Giáo dục học là một khoa học với đầy đủ 5 tiêu chuẩn như: Đối tượng nghiên cứu; Nhiệm vụ nghiên cứu; Phương pháp nghiên cứu; Hệ thống khái niệm, phạm trù, lý thuyết khoa học; Ứng dụng vào thực tiễn."
+        }
+      ],
+      "explanation": {
+        "correct": "Ba tiêu chuẩn đầu trả lời nghiên cứu cái gì, làm nhiệm vụ gì và bằng cách nào. Hai tiêu chuẩn còn lại là hệ thống lý thuyết của ngành và khả năng ứng dụng vào thực tiễn.",
+        "distractors": {
+          "o-846c4e84": "Đây là điều kiện tổ chức giáo dục.",
+          "o-7edcc1d0": "Đây là những thành phần tổ chức đào tạo.",
+          "o-5cdfb5c2": "Đây là những yếu tố của thực hành giáo dục."
+        }
+      },
+      "stem": "Một sinh viên giải thích rằng Giáo dục học là một khoa học vì có đối tượng, nhiệm vụ và phương pháp nghiên cứu riêng. Hai đặc điểm nào còn cần bổ sung để lập luận đầy đủ?",
+      "options": [
+        {
+          "id": "o-952a1307",
+          "text": "Hệ thống khái niệm, phạm trù, lý thuyết khoa học và ứng dụng vào thực tiễn."
+        },
+        {
+          "id": "o-7edcc1d0",
+          "text": "Hệ thống mục tiêu, nội dung dạy học và chương trình đào tạo thống nhất."
+        },
+        {
+          "id": "o-5cdfb5c2",
+          "text": "Hệ thống phương tiện, học liệu và phương thức đánh giá kết quả học tập."
+        },
+        {
+          "id": "o-846c4e84",
+          "text": "Hệ thống trường học, cơ sở đào tạo và đội ngũ giáo viên chuyên trách."
+        }
+      ],
+      "correct_option_ids": [
+        "o-952a1307"
+      ]
+    },
+    {
+      "id": "gdh-c02-q30",
+      "number": 30,
+      "type": "single",
+      "learning_objective": "Phân biệt đối tượng tổng quát và đối tượng nghiên cứu cụ thể",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân biệt đối tượng tổng quát và đối tượng nghiên cứu cụ thể. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 171,
+          "end_line": 171,
+          "quote": "Vì vậy, đối tượng tổng quát của Giáo dục học chính là hiện tượng giáo dục – một hiện tượng hiện thực của xã hội."
+        },
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 172,
+          "end_line": 172,
+          "quote": "Từ đó có thể tiếp cận đến đối tượng nghiên cứu của Giáo dục học một cách cụ thể – đó chính là hoạt động giáo dục. Hoạt động giáo dục – đối tượng nghiên cứu của Giáo dục học – là hoạt động giáo dục tổng thể được tổ chức một cách có mục đích, có kế hoạch nhằm hình thành và phát triển toàn diện nhân cách con người."
+        }
+      ],
+      "explanation": {
+        "correct": "Ở bình diện tổng quát, sách gọi tên hiện tượng xã hội được nghiên cứu. Khi xác định cụ thể, sách chỉ hoạt động giáo dục tổng thể được tổ chức có mục đích và kế hoạch.",
+        "distractors": {
+          "o-38dda3dc": "Hai cấp độ bị đảo.",
+          "o-e6f44b6b": "Dạy học trên lớp thu hẹp đối tượng cụ thể.",
+          "o-c9b590c9": "Sách xác định đối tượng tổng quát là hiện tượng giáo dục."
+        }
+      },
+      "stem": "Một nhà nghiên cứu xem xét việc truyền kinh nghiệm qua các thế hệ, người khác đi sâu vào cách nhà trường tổ chức giáo dục học sinh. Đối tượng nghiên cứu của Giáo dục học ở bình diện tổng quát và bình diện cụ thể lần lượt là gì?",
+      "options": [
+        {
+          "id": "o-38dda3dc",
+          "text": "Hoạt động giáo dục tổng thể; hiện tượng giáo dục"
+        },
+        {
+          "id": "o-e6f44b6b",
+          "text": "Hiện tượng giáo dục; hoạt động dạy học trên lớp"
+        },
+        {
+          "id": "o-1c34278d",
+          "text": "Hiện tượng giáo dục; hoạt động giáo dục tổng thể"
+        },
+        {
+          "id": "o-c9b590c9",
+          "text": "Quá trình phát triển sinh học; hoạt động giáo dục tổng thể"
+        }
+      ],
+      "correct_option_ids": [
+        "o-1c34278d"
+      ]
+    },
+    {
+      "id": "gdh-c02-q31",
+      "number": 31,
+      "type": "single",
+      "learning_objective": "Nhận ra hai bộ phận của hoạt động giáo dục tổng thể qua công việc của nhà trường.",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nhớ cấu trúc của hoạt động giáo dục tổng thể. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 178,
+          "end_line": 178,
+          "quote": "Hoạt động giáo dục hay hoạt động sư phạm bao gồm hoạt động dạy học và các hoạt động giáo dục cụ thể. Các hoạt động này phản ánh những quy luật chung của hoạt động giáo dục tổng thể, nhưng chúng cũng phản ánh các quy luật đặc thù riêng của từng hoạt động giáo dục cụ thể."
+        },
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 180,
+          "end_line": 180,
+          "quote": "Hoạt động giáo dục tổng thể là một hệ thống lớn (vĩ mô) bao gồm những hệ thống nhỏ (vi mô) là những hoạt động giáo dục bộ phận: hoạt động dạy học và các hoạt động giáo dục khác. Những hoạt động bộ phận này có đặc thù riêng và có tính độc lập tương đối của nó trong mục tiêu, nội dung, phương thức tổ chức... nhưng thống nhất với nhau, có mối quan hệ mật thiết, hỗ trợ nhau và có thể thâm nhập vào nhau."
+        }
+      ],
+      "explanation": {
+        "correct": "Dạy học và các hoạt động giáo dục khác có đặc thù riêng, độc lập tương đối, đồng thời có thể hỗ trợ và thâm nhập vào nhau.",
+        "distractors": {
+          "o-7ac8650d": "Đây là cách phân biệt hoạt động theo người tham gia.",
+          "o-4eb3424e": "Đây là cách phân theo bối cảnh.",
+          "o-454a90a1": "Đây là cách phân theo hình thức tổ chức."
+        }
+      },
+      "stem": "Một trường tổ chức cả giờ Toán lẫn những buổi sinh hoạt để học sinh rèn cách ứng xử. Xét theo chức năng giáo dục, hai ví dụ này đại diện cho hai bộ phận nào của hoạt động giáo dục tổng thể?",
+      "options": [
+        {
+          "id": "o-ce6d2221",
+          "text": "Hoạt động dạy học và các hoạt động giáo dục khác."
+        },
+        {
+          "id": "o-454a90a1",
+          "text": "Hoạt động tập thể và hoạt động cá nhân."
+        },
+        {
+          "id": "o-7ac8650d",
+          "text": "Hoạt động của giáo viên và hoạt động của người học."
+        },
+        {
+          "id": "o-4eb3424e",
+          "text": "Hoạt động trong trường và hoạt động ngoài trường."
+        }
+      ],
+      "correct_option_ids": [
+        "o-ce6d2221"
+      ]
+    },
+    {
+      "id": "gdh-c02-q32",
+      "number": 32,
+      "type": "single",
+      "learning_objective": "Nhớ hai tư cách của người được giáo dục",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nhớ hai tư cách của người được giáo dục. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 176,
+          "end_line": 176,
+          "quote": "Hoạt động giáo dục luôn có sự tương tác và phối hợp chặt chẽ, thống nhất giữa hoạt động của nhà giáo dục (giáo viên) và hoạt động của người được giáo dục (người học), trong đó nhà giáo dục giữ vai trò chủ đạo và người được giáo dục là chủ thể hoạt động tích cực, độc lập, sáng tạo."
+        },
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 181,
+          "end_line": 181,
+          "quote": "Chủ thể giáo dục: Nhà giáo dục là chủ thể đóng vai trò chủ đạo trong hoạt động giáo dục. Chủ thể giáo dục cũng chính là người được giáo dục."
+        },
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 182,
+          "end_line": 182,
+          "quote": "Đối tượng giáo dục: Người được giáo dục vừa là đối tượng giáo dục vừa là chủ thể tự giáo dục."
+        }
+      ],
+      "explanation": {
+        "correct": "Người học tiếp nhận tác động giáo dục và chủ động tham gia vào sự phát triển của chính mình. Nhà giáo dục giữ vai trò chủ đạo.",
+        "distractors": {
+          "o-784360fa": "Vai trò chủ đạo trong quan hệ giáo dục thuộc nhà giáo dục.",
+          "o-29e43830": "Cặp này nêu vai trò của người quản lí.",
+          "o-b3cc9c52": "Thiết kế chương trình không phải tư cách thứ hai trong đoạn."
+        }
+      },
+      "stem": "Sau khi nhận góp ý của cô, một học sinh tự đặt mục tiêu và theo dõi cách mình sửa lỗi. Hai vai trò nào của người học cùng thể hiện trong tình huống này?",
+      "options": [
+        {
+          "id": "o-784360fa",
+          "text": "Chủ thể chỉ đạo giáo dục và đối tượng tự giáo dục."
+        },
+        {
+          "id": "o-b3cc9c52",
+          "text": "Chủ thể thiết kế chương trình và đối tượng đánh giá chương trình."
+        },
+        {
+          "id": "o-29e43830",
+          "text": "Chủ thể quản lí giáo dục và chủ thể lựa chọn mục tiêu quốc gia."
+        },
+        {
+          "id": "o-27357d98",
+          "text": "Đối tượng giáo dục và chủ thể tự giáo dục."
+        }
+      ],
+      "correct_option_ids": [
+        "o-27357d98"
+      ]
+    },
+    {
+      "id": "gdh-c02-q33",
+      "number": 33,
+      "type": "single",
+      "learning_objective": "Phân biệt mục đích với phương tiện và điều kiện giáo dục",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân biệt mục đích với phương tiện và điều kiện giáo dục. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 183,
+          "end_line": 183,
+          "quote": "Mục đích giáo dục: Mục đích giáo dục là mô hình nhân cách con người mà giáo dục cần đào tạo đáp ứng yêu cầu của xã hội trong từng giai đoạn phát triển của xã hội. Đây là thành tố hàng đầu định hướng cho sự vận động và phát triển của toàn bộ hoạt động giáo dục."
+        },
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 185,
+          "end_line": 185,
+          "quote": "Hình thức, phương pháp, phương tiện giáo dục: Hình thức, phương pháp, phương tiện giáo dục là cách thức, phương tiện, công cụ hoạt động của nhà giáo dục và người được giáo dục nhằm thực hiện những nội dung giáo dục và đạt tới mục đích giáo dục đã định."
+        },
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 187,
+          "end_line": 187,
+          "quote": "Hoạt động giáo dục diễn ra trong môi trường, điều kiện giáo dục bên ngoài (môi trường xã hội), môi trường, điều kiện giáo dục bên trong (môi trường nhà trường, gia đình)."
+        },
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 188,
+          "end_line": 188,
+          "quote": "Những thành tố của hoạt động giáo dục có mối quan hệ thống nhất, tác động biện chứng với nhau, đồng thời, những thành tố này còn có mối quan hệ biện chứng với môi trường bên ngoài và môi trường bên trong. Khi một thành tố thay đổi sẽ kéo theo sự thay đổi của các thành tố khác."
+        }
+      ],
+      "explanation": {
+        "correct": "Mục đích xác định nhân cách cần hình thành. Phương tiện là công cụ phục vụ việc thực hiện nội dung. Các thành tố có quan hệ với nhau và với môi trường bên trong, bên ngoài.",
+        "distractors": {
+          "o-3e6b586f": "Nội dung là kinh nghiệm đã chọn lọc, kết quả thể hiện sau hoạt động.",
+          "o-c0cdb716": "Mô hình cần đạt là dự kiến, còn công cụ khác với môi trường.",
+          "o-94271568": "Môi trường là điều kiện bên trong hoặc bên ngoài của hoạt động."
+        }
+      },
+      "stem": "Giáo viên xác định những phẩm chất muốn hình thành ở học sinh rồi chọn học liệu để triển khai bài dạy. Đích muốn đạt và học liệu được chọn lần lượt là hai thành tố nào của hoạt động giáo dục?",
+      "options": [
+        {
+          "id": "o-925d8c73",
+          "text": "Mục đích giáo dục và phương tiện giáo dục."
+        },
+        {
+          "id": "o-3e6b586f",
+          "text": "Nội dung giáo dục và kết quả giáo dục."
+        },
+        {
+          "id": "o-94271568",
+          "text": "Môi trường giáo dục và hình thức tổ chức giáo dục."
+        },
+        {
+          "id": "o-c0cdb716",
+          "text": "Kết quả giáo dục và môi trường giáo dục."
+        }
+      ],
+      "correct_option_ids": [
+        "o-925d8c73"
+      ]
+    },
+    {
+      "id": "gdh-c02-q34",
+      "number": 34,
+      "type": "single",
+      "learning_objective": "Nhớ nhiệm vụ nghiên cứu trong đổi mới giáo dục",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nhớ nhiệm vụ nghiên cứu trong đổi mới giáo dục. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 191,
+          "end_line": 191,
+          "quote": "Nghiên cứu bản chất của giáo dục và mối quan hệ giữa giáo dục với các bộ phận khác của xã hội."
+        },
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 192,
+          "end_line": 192,
+          "quote": "Nghiên cứu các quy luật của giáo dục."
+        },
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 193,
+          "end_line": 193,
+          "quote": "Nghiên cứu các thành tố của hoạt động giáo dục (mục đích, nội dung, hình thức, phương pháp, phương tiện, đánh giá giáo dục), từ đó tìm tòi con đường nâng cao chất lượng và hiệu quả giáo dục."
+        },
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 196,
+          "end_line": 196,
+          "quote": "Nghiên cứu góp phần giải quyết mâu thuẫn giữa yêu cầu vừa phải phát triển nhanh quy mô giáo dục, vừa phải nâng cao chất lượng trong khi khả năng và điều kiện đáp ứng yêu cầu còn nhiều hạn chế."
+        },
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 198,
+          "end_line": 198,
+          "quote": "Nghiên cứu các vấn đề đổi mới hệ thống giáo dục quốc dân và quản lý giáo dục và đào tạo."
+        }
+      ],
+      "explanation": {
+        "correct": "Cặp yêu cầu là mở rộng quy mô và nâng cao chất lượng. Điều kiện và khả năng đáp ứng còn hạn chế làm nảy sinh mâu thuẫn mà nghiên cứu cần góp phần giải quyết.",
+        "distractors": {
+          "o-6aec6a43": "Đây là các thao tác có thể phối hợp trong nghiên cứu lý luận.",
+          "o-db34778d": "Đây là hai bộ phận của hoạt động giáo dục tổng thể.",
+          "o-28746288": "Đây là các công việc khi thiết kế nghiên cứu."
+        }
+      },
+      "stem": "Số học sinh trong độ tuổi đến trường tăng nhanh, trong khi số giáo viên và phòng học tăng chậm. Nghiên cứu giáo dục cần giúp giải quyết hai yêu cầu song song nào?",
+      "options": [
+        {
+          "id": "o-93fccdd5",
+          "text": "Vừa phải phát triển nhanh quy mô giáo dục, vừa phải nâng cao chất lượng."
+        },
+        {
+          "id": "o-db34778d",
+          "text": "Vừa phải tổ chức dạy học, vừa phải tổ chức các hoạt động giáo dục khác."
+        },
+        {
+          "id": "o-28746288",
+          "text": "Vừa phải xác định đối tượng nghiên cứu, vừa phải chọn phương pháp nghiên cứu."
+        },
+        {
+          "id": "o-6aec6a43",
+          "text": "Vừa phải phân loại tài liệu, vừa phải hệ thống hóa các kết quả nghiên cứu."
+        }
+      ],
+      "correct_option_ids": [
+        "o-93fccdd5"
+      ]
+    },
+    {
+      "id": "gdh-c02-q35",
+      "number": 35,
+      "type": "single",
+      "learning_objective": "Gọi tên ba nhóm phương pháp nghiên cứu theo thứ tự công việc",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Gọi tên ba nhóm phương pháp nghiên cứu theo thứ tự công việc. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 201,
+          "end_line": 201,
+          "quote": "a) Nhóm phương pháp nghiên cứu lý luận"
+        },
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 202,
+          "end_line": 202,
+          "quote": "Đây là nhóm phương pháp nhận thức khoa học giáo dục bằng con đường suy luận dựa trên các tài liệu lí thuyết đã được thu thập từ các nguồn khác nhau như sách báo, tạp chí, tài liệu tham khảo, văn bản, nghị quyết, công trình nghiên cứu của người khác..."
+        },
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 203,
+          "end_line": 203,
+          "quote": "b) Nhóm phương pháp nghiên cứu thực tiễn"
+        },
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 204,
+          "end_line": 204,
+          "quote": "Đây là nhóm phương pháp xem xét, phân tích đối tượng khoa học một cách trực tiếp trong thực tiễn gồm các phương pháp cơ bản như:"
+        },
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 205,
+          "end_line": 205,
+          "quote": "c) Nhóm phương pháp thống kê toán học"
+        },
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 206,
+          "end_line": 206,
+          "quote": "Đây cũng là nhóm phương pháp sử dụng thống kê toán học để xử lý các dữ liệu thu thập từ các phương pháp nghiên cứu khác nhau."
+        }
+      ],
+      "explanation": {
+        "correct": "Nhìn vào việc người nghiên cứu làm với nguồn nào: suy luận từ tài liệu, thu thông tin trực tiếp rồi xử lí dữ liệu bằng thống kê.",
+        "distractors": {
+          "o-7db9cc8f": "Phỏng vấn trực tiếp thuộc nghiên cứu thực tiễn.",
+          "o-3830a65a": "Phỏng vấn là thu thập dữ liệu. Bước cuối mới xử lí bằng thống kê.",
+          "o-d167196c": "Hệ thống hóa tài liệu là nghiên cứu lý luận, không phải thống kê."
+        }
+      },
+      "stem": "Một nhóm tổng hợp các công trình đã công bố, phỏng vấn giáo viên rồi tính mức chênh lệch giữa các nhóm từ dữ liệu thu được. Ba công việc đó lần lượt sử dụng những nhóm phương pháp nghiên cứu nào?",
+      "options": [
+        {
+          "id": "o-d167196c",
+          "text": "Thống kê toán học; nghiên cứu thực tiễn; nghiên cứu lý luận."
+        },
+        {
+          "id": "o-15d1781b",
+          "text": "Nghiên cứu lý luận; nghiên cứu thực tiễn; thống kê toán học."
+        },
+        {
+          "id": "o-7db9cc8f",
+          "text": "Nghiên cứu thực tiễn; nghiên cứu lý luận; thống kê toán học."
+        },
+        {
+          "id": "o-3830a65a",
+          "text": "Nghiên cứu lý luận; thống kê toán học; nghiên cứu thực tiễn."
+        }
+      ],
+      "correct_option_ids": [
+        "o-15d1781b"
+      ]
+    },
+    {
+      "id": "gdh-c02-q36",
+      "number": 36,
+      "type": "single",
+      "learning_objective": "Nhớ hai hình thức điều tra giáo dục",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nhớ hai hình thức điều tra giáo dục. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 203,
+          "end_line": 203,
+          "quote": "b) Nhóm phương pháp nghiên cứu thực tiễn"
+        },
+        {
+          "section": "2.2.2. Đối tượng, nhiệm vụ, phương pháp nghiên cứu của Giáo dục học",
+          "start_line": 204,
+          "end_line": 204,
+          "quote": "Đây là nhóm phương pháp xem xét, phân tích đối tượng khoa học một cách trực tiếp trong thực tiễn gồm các phương pháp cơ bản như: Phương pháp quan sát sư phạm; Phương pháp điều tra giáo dục (Điều tra bằng trò chuyện (phỏng vấn) và điều tra bằng phiếu hỏi (ankét)); Phương pháp nghiên cứu sản phẩm hoạt động; Phương pháp tổng kết kinh nghiệm; Phương pháp lấy ý kiến chuyên gia; Phương pháp thực nghiệm sư phạm..."
+        }
+      ],
+      "explanation": {
+        "correct": "Phỏng vấn thu câu trả lời qua trò chuyện. Phiếu hỏi thu câu trả lời bằng văn bản. Quan sát, nghiên cứu sản phẩm và thực nghiệm cũng dùng để nghiên cứu thực tiễn, nhưng thu thập minh chứng bằng những cách khác.",
+        "distractors": {
+          "o-fdd673b6": "Đây là hai phương pháp thực tiễn khác.",
+          "o-ec06fc57": "Hai phương pháp này được liệt kê riêng với điều tra.",
+          "o-49730a07": "Hai phương pháp này cũng được liệt kê riêng."
+        }
+      },
+      "stem": "Muốn điều tra những khó khăn mà học sinh gặp khi tự học, nhóm nghiên cứu có thể trực tiếp thu câu trả lời của các em bằng hai cách nào?",
+      "options": [
+        {
+          "id": "o-fdd673b6",
+          "text": "Quan sát sư phạm và nghiên cứu sản phẩm hoạt động."
+        },
+        {
+          "id": "o-db55c0c1",
+          "text": "Trò chuyện (phỏng vấn) và điều tra bằng phiếu hỏi (ankét)."
+        },
+        {
+          "id": "o-ec06fc57",
+          "text": "Tổng kết kinh nghiệm và lấy ý kiến chuyên gia."
+        },
+        {
+          "id": "o-49730a07",
+          "text": "Lấy ý kiến chuyên gia và thực nghiệm sư phạm."
+        }
+      ],
+      "correct_option_ids": [
+        "o-db55c0c1"
+      ]
+    },
+    {
+      "id": "gdh-c02-q37",
+      "number": 37,
+      "type": "single",
+      "learning_objective": "Nhớ quan hệ vĩ mô – vi mô, toàn thể – bộ phận",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nhớ quan hệ vĩ mô – vi mô, toàn thể – bộ phận. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 212,
+          "end_line": 212,
+          "quote": "Mục đích giáo dục có thể được hình dung ở các cấp độ vĩ mô và vi mô. Cấp độ vĩ mô (hay còn gọi là mục đích giáo dục tổng quát) là nhấn mạnh mục đích chung của hệ thống giáo dục quốc dân hướng vào sự phát triển xã hội hay phát triển cá nhân, phản ánh các yêu cầu của xã hội đối với một nền giáo dục."
+        },
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 212,
+          "end_line": 212,
+          "quote": "Cấp độ vi mô (hay còn gọi là mục tiêu giáo dục) thể hiện ở từng bậc học, cấp học, ngành học,... ở các giai đoạn nhất định như là mục tiêu giáo dục mầm non, phổ thông (mục tiêu giáo dục tiểu học, trung học cơ sở, trung học phổ thông)..."
+        },
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 213,
+          "end_line": 213,
+          "quote": "Mục đích, mục tiêu giáo dục có mối quan hệ mật thiết với nhau. Đó là mối quan hệ gắn bó, hữu cơ giữa cái toàn thể và cái bộ phận, giữa cái chung và cái riêng. Mục tiêu giáo dục là thành phần, bộ phận cấu thành của mục đích giáo dục. Việc xác định và thực hiện tốt các mục tiêu giáo dục là góp phần thực hiện mục đích giáo dục tổng thể."
+        }
+      ],
+      "explanation": {
+        "correct": "Giáo trình mô tả quan hệ này bằng cặp toàn thể – bộ phận, chung – riêng. Thực hiện tốt mục tiêu từng cấp góp phần thực hiện mục đích tổng thể.",
+        "distractors": {
+          "o-7bd8d146": "Hai cấp độ bị đảo.",
+          "o-441619f6": "Việc cùng được dự kiến trước chưa xác định phạm vi của mục tiêu.",
+          "o-184cf260": "Mục đích chung phản ánh yêu cầu của xã hội đối với cả nền giáo dục."
+        }
+      },
+      "stem": "Mục tiêu của từng cấp học có quan hệ như thế nào với mục đích chung của hệ thống giáo dục quốc dân?",
+      "options": [
+        {
+          "id": "o-7bd8d146",
+          "text": "Mục đích chung thuộc cấp độ vi mô. Mục tiêu cấp học thuộc cấp độ vĩ mô và chi phối mục đích chung."
+        },
+        {
+          "id": "o-441619f6",
+          "text": "Cả hai đều thuộc cấp độ vĩ mô vì đều được xác định trước khi tổ chức giáo dục."
+        },
+        {
+          "id": "o-809a77d8",
+          "text": "Mục đích chung thuộc cấp độ vĩ mô. Mục tiêu cấp học thuộc cấp độ vi mô và góp phần thực hiện mục đích chung."
+        },
+        {
+          "id": "o-184cf260",
+          "text": "Cả hai đều thuộc cấp độ vi mô vì kết quả sau cùng đều thể hiện ở từng người học."
+        }
+      ],
+      "correct_option_ids": [
+        "o-809a77d8"
+      ]
+    },
+    {
+      "id": "gdh-c02-q38",
+      "number": 38,
+      "type": "single",
+      "learning_objective": "Nhớ ba ý nghĩa của mục đích và mục tiêu giáo dục",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nhớ ba ý nghĩa của mục đích và mục tiêu giáo dục. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 215,
+          "end_line": 215,
+          "quote": "Mục đích, mục tiêu giáo dục có giá trị định hướng cho toàn bộ hoạt động giáo dục."
+        },
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 216,
+          "end_line": 216,
+          "quote": "Mục đích, mục tiêu giáo dục còn là tiêu chuẩn, thước đo đánh giá chất lượng giáo dục."
+        },
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 217,
+          "end_line": 217,
+          "quote": "Việc xác định đúng đắn mục đích, mục tiêu giáo dục có tác dụng kích thích tính tích cực trong hoạt động của con người, tạo động lực cho hoạt động giáo dục."
+        }
+      ],
+      "explanation": {
+        "correct": "Trước khi hoạt động, mục tiêu cho biết phải hướng về đâu. Trong và sau hoạt động, mục tiêu là căn cứ đánh giá. Mục tiêu có ý nghĩa với người học và người dạy còn tạo động lực.",
+        "distractors": {
+          "o-5cdcf856": "Hai việc sau nói về xây dựng và thực hiện nội dung.",
+          "o-72c9895b": "Xếp loại và phân công chưa nêu vai trò tạo động lực.",
+          "o-5d345130": "Thời lượng và thống kê không phải hai ý nghĩa còn lại."
+        }
+      },
+      "stem": "Một tổ giáo viên dùng mục tiêu đã thống nhất để chọn hoạt động, xem lớp đã tiến bộ đến đâu và giúp học sinh có lí do phấn đấu. Ba cách sử dụng này thể hiện những vai trò nào của mục tiêu giáo dục?",
+      "options": [
+        {
+          "id": "o-72c9895b",
+          "text": "Đánh giá chất lượng, xếp loại học sinh, phân công giảng dạy."
+        },
+        {
+          "id": "o-5d345130",
+          "text": "Tạo động lực học tập, xác định thời lượng, thống kê kết quả."
+        },
+        {
+          "id": "o-4307bb31",
+          "text": "Định hướng hoạt động, làm thước đo chất lượng, tạo động lực hoạt động."
+        },
+        {
+          "id": "o-5cdcf856",
+          "text": "Định hướng hoạt động, chọn lọc kinh nghiệm, truyền đạt nội dung."
+        }
+      ],
+      "correct_option_ids": [
+        "o-4307bb31"
+      ]
+    },
+    {
+      "id": "gdh-c02-q39",
+      "number": 39,
+      "type": "single",
+      "learning_objective": "Ghép ba mục tiêu xã hội với đúng đối tượng",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Ghép ba mục tiêu xã hội với đúng đối tượng. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 222,
+          "end_line": 222,
+          "quote": "Mục tiêu nâng cao dân trí"
+        },
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 223,
+          "end_line": 223,
+          "quote": "Dân trí được hiểu là trình độ hiểu biết, trình độ văn hóa của người dân trong từng thời kỳ lịch sử nhất định."
+        },
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 224,
+          "end_line": 224,
+          "quote": "Mục tiêu đào tạo nhân lực"
+        },
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 225,
+          "end_line": 225,
+          "quote": "Nhân lực là lực lượng lao động. Nói đến nguồn nhân lực là nói đến sức mạnh trí tuệ, tay nghề, năng lực, phẩm chất, sức khỏe của nhân lực."
+        },
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 227,
+          "end_line": 227,
+          "quote": "Mục tiêu bồi dưỡng nhân tài"
+        },
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 228,
+          "end_line": 228,
+          "quote": "Nhân tài là những người có tài năng, nghĩa là người có trí tuệ phát triển, có năng lực làm việc giỏi, có một số phẩm chất nổi bật, giàu tính sáng tạo."
+        },
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 230,
+          "end_line": 230,
+          "quote": "Ba mục tiêu của hệ thống giáo dục nói trên có một mối quan hệ thống nhất biện chứng, tác động qua lại với nhau. Vì vậy, để thực hiện thành công sự nghiệp xây dựng và phát triển đất nước, phải tiến hành thực hiện đồng thời 3 mục tiêu giáo dục “nâng cao dân trí, đào tạo nhân lực, bồi dưỡng nhân tài” đáp ứng yêu cầu xã hội ở những giai đoạn khác nhau."
+        }
+      ],
+      "explanation": {
+        "correct": "Dân trí nói về trình độ hiểu biết, nhân lực nói về lực lượng lao động, nhân tài nói về người có tài năng. Sách yêu cầu thực hiện đồng thời cả ba mục tiêu.",
+        "distractors": {
+          "o-86bd494d": "Hai mục tiêu đầu bị đảo.",
+          "o-96dc84f3": "Lực lượng lao động và người tài năng nổi bật bị ghép nhầm.",
+          "o-35ddadcd": "Mặt bằng hiểu biết nói về dân trí, không phải nhân tài."
+        }
+      },
+      "stem": "Theo thứ tự, nâng mặt bằng hiểu biết của người dân, chuẩn bị lực lượng lao động và bồi dưỡng người có tài năng nổi bật tương ứng với những mục tiêu nào?",
+      "options": [
+        {
+          "id": "o-35ddadcd",
+          "text": "Bồi dưỡng nhân tài; đào tạo nhân lực; nâng cao dân trí."
+        },
+        {
+          "id": "o-86bd494d",
+          "text": "Đào tạo nhân lực; nâng cao dân trí; bồi dưỡng nhân tài."
+        },
+        {
+          "id": "o-96dc84f3",
+          "text": "Nâng cao dân trí; bồi dưỡng nhân tài; đào tạo nhân lực."
+        },
+        {
+          "id": "o-7a0b812f",
+          "text": "Nâng cao dân trí; đào tạo nhân lực; bồi dưỡng nhân tài."
+        }
+      ],
+      "correct_option_ids": [
+        "o-7a0b812f"
+      ]
+    },
+    {
+      "id": "gdh-c02-q40",
+      "number": 40,
+      "type": "single",
+      "learning_objective": "Nhớ hai yêu cầu đi kèm việc bồi dưỡng nhân tài",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nhớ hai yêu cầu đi kèm việc bồi dưỡng nhân tài. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 229,
+          "end_line": 229,
+          "quote": "Bồi dưỡng nhân tài phải đi đôi với thu hút và sử dụng nhân tài hợp lý, tạo điều kiện để đội ngũ trí thức, các nhà khoa học có điều kiện tiếp cận và phát huy tiềm năng của họ. Việc phát hiện và bồi dưỡng nhân tài là trách nhiệm của cả ba môi trường giáo dục (gia đình, nhà trường và xã hội) trong đó, gia đình và nhà trường giữ vai trò quan trọng trong giai đoạn phát hiện, đào tạo nhân tài."
+        }
+      ],
+      "explanation": {
+        "correct": "Sách phân biệt việc đào tạo với khâu thu hút, sử dụng để người tài có điều kiện phát huy tiềm năng. Gia đình và nhà trường giữ vai trò quan trọng ở giai đoạn phát hiện, đào tạo.",
+        "distractors": {
+          "o-2156e58b": "Đây là các hình thức đào tạo được nêu trước đó.",
+          "o-f78d7bce": "Đây là việc tạo cơ sở đào tạo.",
+          "o-2cf86a30": "Đây là điều kiện thực hiện việc bồi dưỡng."
+        }
+      },
+      "stem": "Địa phương đã phát hiện và đào tạo được một số người có tài. Muốn họ có điều kiện phát huy năng lực sau đào tạo, địa phương cần chú trọng việc gì?",
+      "options": [
+        {
+          "id": "o-f78d7bce",
+          "text": "Xây trường trọng điểm và hình thành trung tâm chất lượng cao."
+        },
+        {
+          "id": "o-10292629",
+          "text": "Thu hút và sử dụng nhân tài hợp lý."
+        },
+        {
+          "id": "o-2cf86a30",
+          "text": "Đầu tư cơ sở vật chất và bổ sung kinh phí đào tạo."
+        },
+        {
+          "id": "o-2156e58b",
+          "text": "Mở lớp chuyên và mở rộng bồi dưỡng sau đại học."
+        }
+      ],
+      "correct_option_ids": [
+        "o-10292629"
+      ]
+    },
+    {
+      "id": "gdh-c02-q41",
+      "number": 41,
+      "type": "single",
+      "learning_objective": "Nhận diện năm phẩm chất chủ yếu qua cách học sinh ứng xử trong một dự án.",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nhớ đủ năm phẩm chất chủ yếu. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 234,
+          "end_line": 234,
+          "quote": "Trong Chương trình giáo dục phổ thông (Bộ Giáo dục và Đào tạo, 2018), mục tiêu phát triển các phẩm chất chung chủ yếu cho học sinh gồm yêu nước, nhân ái, chăm chỉ, trung thực và trách nhiệm."
+        },
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 236,
+          "end_line": 236,
+          "quote": "Trong Chương trình giáo dục phổ thông (Bộ Giáo dục và Đào tạo, 2018), mục tiêu phát triển các năng lực chung cốt lõi cho học sinh gồm năng lực tự chủ và tự học, năng lực giao tiếp và hợp tác, năng lực giải quyết vấn đề và sáng tạo."
+        }
+      ],
+      "explanation": {
+        "correct": "Giữ gìn di sản quê hương thể hiện lòng yêu nước. Giúp bạn thể hiện lòng nhân ái. Kiên trì khảo sát là chăm chỉ, ghi đúng kết quả là trung thực, còn nhận sửa phần việc là trách nhiệm.",
+        "distractors": {
+          "o-7d301732": "Tự chủ thay nhầm cho chăm chỉ.",
+          "o-b4fdb0f3": "Hợp tác thay nhầm cho nhân ái.",
+          "o-7fe39693": "Sáng tạo thay nhầm cho trung thực."
+        }
+      },
+      "stem": "Khi làm dự án về di tích quê hương, một học sinh đề xuất bảo vệ di tích, giúp bạn gặp khó, kiên trì khảo sát, ghi đúng cả kết quả trái dự đoán và nhận sửa phần việc còn thiếu. Năm hành vi ấy thể hiện nhóm phẩm chất nào trong Chương trình giáo dục phổ thông 2018?",
+      "options": [
+        {
+          "id": "o-b4fdb0f3",
+          "text": "Yêu nước, hợp tác, chăm chỉ, trung thực, trách nhiệm."
+        },
+        {
+          "id": "o-7fe39693",
+          "text": "Yêu nước, nhân ái, chăm chỉ, sáng tạo, trách nhiệm."
+        },
+        {
+          "id": "o-47cf124d",
+          "text": "Yêu nước, nhân ái, chăm chỉ, trung thực, trách nhiệm."
+        },
+        {
+          "id": "o-7d301732",
+          "text": "Yêu nước, nhân ái, tự chủ, trung thực, trách nhiệm."
+        }
+      ],
+      "correct_option_ids": [
+        "o-47cf124d"
+      ]
+    },
+    {
+      "id": "gdh-c02-q42",
+      "number": 42,
+      "type": "single",
+      "learning_objective": "Nhận diện ba năng lực chung qua việc tự quản lí học tập, hợp tác và giải quyết vấn đề.",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Cả bốn phương án đều dùng đúng tên ba năng lực. Cần nhận ra dấu hiệu trong từng việc và ghép đúng thứ tự."
+      },
+      "sources": [
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 236,
+          "end_line": 236,
+          "quote": "Năng lực là thuộc tính cá nhân được hình thành, phát triển nhờ tố chất sẵn có và quá trình học tập, rèn luyện, cho phép con người huy động tổng hợp các kiến thức, kĩ năng và các thuộc tính cá nhân khác như hứng thú, niềm tin, ý chí,... thực hiện thành công một loại hoạt động nhất định, đạt kết quả mong muốn trong những điều kiện cụ thể."
+        },
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 236,
+          "end_line": 236,
+          "quote": "Trong Chương trình giáo dục phổ thông (Bộ Giáo dục và Đào tạo, 2018), mục tiêu phát triển các năng lực chung cốt lõi cho học sinh gồm năng lực tự chủ và tự học, năng lực giao tiếp và hợp tác, năng lực giải quyết vấn đề và sáng tạo."
+        }
+      ],
+      "explanation": {
+        "correct": "Tự lập kế hoạch và theo dõi tiến độ thể hiện tự chủ và tự học. Bàn bạc, phân công thể hiện giao tiếp và hợp tác. Tìm và thử phương án mới thể hiện giải quyết vấn đề và sáng tạo.",
+        "distractors": {
+          "o-7b058b84": "Hai việc cuối bị đảo: phân công cần hợp tác, còn thử phương án mới là giải quyết vấn đề.",
+          "o-ee235a28": "Tự theo dõi tiến độ cá nhân và bàn bạc trong nhóm đã bị đổi chỗ.",
+          "o-69682187": "Tự lập kế hoạch học là tự chủ và tự học. Dấu hiệu giải quyết vấn đề nằm ở việc tìm phương án mới."
+        }
+      },
+      "stem": "Khi thực hiện một dự án, học sinh lần lượt (1) tự lập kế hoạch học và kiểm tra tiến độ của mình, (2) bàn bạc để phân công việc trong nhóm, (3) đề xuất và thử một cách xử lí mới khi phương án cũ thất bại. Ba việc này lần lượt thể hiện rõ nhất những năng lực chung nào?",
+      "options": [
+        {
+          "id": "o-3e6e58cd",
+          "text": "Tự chủ và tự học → Giao tiếp và hợp tác → Giải quyết vấn đề và sáng tạo."
+        },
+        {
+          "id": "o-7b058b84",
+          "text": "Tự chủ và tự học → Giải quyết vấn đề và sáng tạo → Giao tiếp và hợp tác."
+        },
+        {
+          "id": "o-ee235a28",
+          "text": "Giao tiếp và hợp tác → Tự chủ và tự học → Giải quyết vấn đề và sáng tạo."
+        },
+        {
+          "id": "o-69682187",
+          "text": "Giải quyết vấn đề và sáng tạo → Giao tiếp và hợp tác → Tự chủ và tự học."
+        }
+      ],
+      "correct_option_ids": [
+        "o-3e6e58cd"
+      ]
+    },
+    {
+      "id": "gdh-c02-q43",
+      "number": 43,
+      "type": "single",
+      "learning_objective": "Phân biệt mục tiêu tiểu học, trung học cơ sở và trung học phổ thông",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân biệt mục tiêu tiểu học, trung học cơ sở và trung học phổ thông. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 245,
+          "end_line": 245,
+          "quote": "Luật Giáo dục (2019) quy định mục tiêu giáo dục tiểu học nhằm “hình thành cơ sở ban đầu cho sự phát triển về đạo đức, trí tuệ, thể chất, thẩm mỹ, năng lực của học sinh; chuẩn bị cho học sinh tiếp tục học trung học cơ sở”. Mục tiêu giáo dục trung học cơ sở “nhằm củng cố và phát triển kết quả của giáo dục tiểu học; bảo đảm cho học sinh có học vấn phổ thông nền tảng, hiểu biết cần thiết tối thiểu về kĩ thuật và hướng nghiệp để tiếp tục học trung học phổ thông hoặc chương trình giáo dục nghề nghiệp”. Mục tiêu giáo dục trung học phổ thông “nhằm trang bị kiến thức công dân; bảo đảm cho học sinh củng cố, phát triển kết quả của giáo dục trung học cơ sở, hoàn thiện học vấn phổ thông và có hiểu biết thông thường về kĩ thuật, hướng nghiệp; có điều kiện phát huy năng lực cá nhân để lựa chọn hướng phát triển, tiếp tục học chương trình giáo dục đại học, giáo dục nghề nghiệp hoặc tham gia lao động, xây dựng và bảo vệ Tổ quốc”."
+        }
+      ],
+      "explanation": {
+        "correct": "Tiểu học hình thành cơ sở ban đầu. Trung học cơ sở bảo đảm học vấn phổ thông nền tảng. Trung học phổ thông hoàn thiện học vấn phổ thông để học sinh lựa chọn hướng phát triển.",
+        "distractors": {
+          "o-ceba1d4a": "Tiểu học hình thành cơ sở ban đầu cho sự phát triển của học sinh.",
+          "o-96410cae": "Hai dấu hiệu bị đảo.",
+          "o-eb287516": "Vế đầu thuộc trung học cơ sở."
+        }
+      },
+      "stem": "Luật Giáo dục 2019 phân biệt mục tiêu bảo đảm cho học sinh có “học vấn phổ thông nền tảng” với mục tiêu “hoàn thiện học vấn phổ thông”. Hai mục tiêu này lần lượt gắn với cấp học nào?",
+      "options": [
+        {
+          "id": "o-96410cae",
+          "text": "Trung học phổ thông; trung học cơ sở."
+        },
+        {
+          "id": "o-30736908",
+          "text": "Trung học cơ sở; trung học phổ thông."
+        },
+        {
+          "id": "o-ceba1d4a",
+          "text": "Tiểu học; trung học cơ sở."
+        },
+        {
+          "id": "o-eb287516",
+          "text": "Tiểu học; trung học phổ thông."
+        }
+      ],
+      "correct_option_ids": [
+        "o-30736908"
+      ],
+      "legal_context": {
+        "scope": "Mục tiêu ở ba cấp học theo văn bản được giáo trình trích",
+        "reference": "Khoản 2, 3, 4 Điều 29 Luật Giáo dục 43/2019/QH14",
+        "official_urls": [
+          "https://vanban.chinhphu.vn/?docid=197310&pageid=27160",
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/72-vbhn-vpqh.pdf#page=12"
+        ]
+      }
+    },
+    {
+      "id": "gdh-c02-q44",
+      "number": 44,
+      "type": "single",
+      "learning_objective": "Phân biệt kĩ năng thực hành giỏi và kĩ năng sống",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Phân biệt kĩ năng thực hành giỏi và kĩ năng sống. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 236,
+          "end_line": 236,
+          "quote": "Kĩ năng thực hành giỏi là khả năng vận dụng đúng, thành thạo, sáng tạo những tri thức khoa học và công nghệ đã lĩnh hội vào thực tiễn nghề nghiệp nhằm tạo ra các sản phẩm có chất lượng, có sức cạnh tranh trên thị trường. Kĩ năng sống là những năng lực, hành vi thích ứng và tích cực của cá nhân nhằm ứng xử và giải quyết hiệu quả các vấn đề, tình huống trước các nhu cầu và thách thức của cuộc sống."
+        }
+      ],
+      "explanation": {
+        "correct": "Kĩ năng thực hành giỏi gắn với vận dụng tri thức vào thực tiễn nghề nghiệp. Kĩ năng sống gắn với hành vi thích ứng, tích cực trước nhu cầu và thách thức của cuộc sống.",
+        "distractors": {
+          "o-3a170679": "Hai phạm vi bị đảo.",
+          "o-68fd916d": "Hai việc đều nghiêng về nhận thức tri thức khoa học.",
+          "o-3689047f": "Hai việc đều nghiêng về thái độ và niềm tin."
+        }
+      },
+      "stem": "Biểu hiện nào lần lượt cho thấy một người có kĩ năng thực hành nghề nghiệp tốt và có kĩ năng sống?",
+      "options": [
+        {
+          "id": "o-3a170679",
+          "text": "Thích ứng với thách thức trong cuộc sống; vận dụng tri thức để làm ra sản phẩm nghề nghiệp."
+        },
+        {
+          "id": "o-68fd916d",
+          "text": "Lĩnh hội khái niệm khoa học; trình bày quy luật chi phối sự kiện và hiện tượng."
+        },
+        {
+          "id": "o-a6353945",
+          "text": "Vận dụng thành thạo tri thức vào nghề để làm ra sản phẩm; thích ứng và giải quyết hiệu quả tình huống cuộc sống."
+        },
+        {
+          "id": "o-3689047f",
+          "text": "Nhận biết giá trị đạo đức; hình thành niềm tin đối với lí tưởng nghề nghiệp."
+        }
+      ],
+      "correct_option_ids": [
+        "o-a6353945"
+      ]
+    },
+    {
+      "id": "gdh-c02-q45",
+      "number": 45,
+      "type": "single",
+      "learning_objective": "Nhớ kết quả mà học đi đôi với hành hướng tới",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nhớ kết quả mà học đi đôi với hành hướng tới. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.3.2. Nguyên lí giáo dục",
+          "start_line": 254,
+          "end_line": 254,
+          "quote": "a) Học đi đôi với hành"
+        },
+        {
+          "section": "2.3.2. Nguyên lí giáo dục",
+          "start_line": 255,
+          "end_line": 255,
+          "quote": "Những lí luận khoa học được học trong nhà trường phải được thực hành và áp dụng để hình thành những kĩ năng, hành vi và thói quen hành vi đáp ứng nhu cầu cuộc sống."
+        }
+      ],
+      "explanation": {
+        "correct": "Sách yêu cầu luyện tập, thực hành, vận dụng. Người học qua đó hình thành kĩ năng, hành vi và thói quen hành vi.",
+        "distractors": {
+          "o-5e8652ac": "Đây là sản phẩm của nghiên cứu lý luận.",
+          "o-c4b58930": "Đây là thành phần của công tác tổ chức giáo dục.",
+          "o-f62cb58e": "Đây là căn cứ và cách thức đánh giá."
+        }
+      },
+      "stem": "Sau khi học một quy tắc, học sinh luyện tập rồi vận dụng quy tắc đó trong nhiều tình huống hằng ngày. Theo nguyên lí học đi đôi với hành, việc luyện tập này trực tiếp giúp các em hình thành điều gì?",
+      "options": [
+        {
+          "id": "o-f62cb58e",
+          "text": "Tiêu chuẩn, thước đo và cách đánh giá chất lượng giáo dục."
+        },
+        {
+          "id": "o-5e8652ac",
+          "text": "Khái niệm, phạm trù và hệ thống lý thuyết của một khoa học."
+        },
+        {
+          "id": "o-c4b58930",
+          "text": "Mục tiêu, nội dung và kế hoạch dạy học của nhà trường."
+        },
+        {
+          "id": "o-b2407d18",
+          "text": "Kĩ năng, hành vi và thói quen hành vi đáp ứng nhu cầu cuộc sống."
+        }
+      ],
+      "correct_option_ids": [
+        "o-b2407d18"
+      ]
+    },
+    {
+      "id": "gdh-c02-q46",
+      "number": 46,
+      "type": "single",
+      "learning_objective": "Nhớ vai trò từng lực lượng trong nguyên lí phối hợp giáo dục",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nhớ vai trò từng lực lượng trong nguyên lí phối hợp giáo dục. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 158,
+          "end_line": 158,
+          "quote": "Phải có sự kết hợp chặt chẽ ba lực lượng giáo dục: gia đình, nhà trường và xã hội, trong đó nhà trường đóng vai trò chủ đạo, gia đình và xã hội đóng vai trò chủ động, tích cực phối hợp đồng bộ."
+        },
+        {
+          "section": "2.3.2. Nguyên lí giáo dục",
+          "start_line": 259,
+          "end_line": 259,
+          "quote": "Nhà trường – gia đình – xã hội là ba môi trường giáo dục học sinh, mỗi môi trường giáo dục đều có những ưu thế riêng. Phối hợp ba môi trường trong giáo dục tạo nên sự thống nhất trong tác động của các lực lượng giáo dục vào đối tượng giáo dục là học sinh để tăng sức mạnh giáo dục. Nguyên lí này yêu cầu nhà trường phải đóng vai trò chủ đạo trong kết hợp với gia đình và xã hội để cùng thực hiện mục tiêu, nhiệm vụ giáo dục."
+        }
+      ],
+      "explanation": {
+        "correct": "Mỗi môi trường có ưu thế riêng. Phối hợp giúp các lực lượng giáo dục tác động thống nhất tới học sinh.",
+        "distractors": {
+          "o-7a292659": "Gia đình có ưu thế riêng nhưng sách giao vai trò chủ đạo cho nhà trường.",
+          "o-f9a864ab": "Xã hội là một lực lượng phối hợp.",
+          "o-ecfdd519": "Sách xác định vai trò chủ đạo của nhà trường."
+        }
+      },
+      "stem": "Nhà trường, gia đình và địa phương cùng xây dựng kế hoạch giúp học sinh duy trì thói quen đọc sách. Ba bên nên phối hợp theo cách nào?",
+      "options": [
+        {
+          "id": "o-f2acfdaf",
+          "text": "Nhà trường giữ vai trò chủ đạo, gia đình và xã hội chủ động phối hợp."
+        },
+        {
+          "id": "o-f9a864ab",
+          "text": "Xã hội giữ vai trò chủ đạo, nhà trường và gia đình chủ động phối hợp."
+        },
+        {
+          "id": "o-7a292659",
+          "text": "Gia đình giữ vai trò chủ đạo, nhà trường và xã hội chủ động phối hợp."
+        },
+        {
+          "id": "o-ecfdd519",
+          "text": "Ba bên luân phiên giữ vai trò chủ đạo theo nơi diễn ra từng hoạt động."
+        }
+      ],
+      "correct_option_ids": [
+        "o-f2acfdaf"
+      ]
+    },
+    {
+      "id": "gdh-c02-q47",
+      "number": 47,
+      "type": "true_false",
+      "learning_objective": "Nhớ chiều tác động qua lại giữa giáo dục và xã hội",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nhớ chiều tác động qua lại giữa giáo dục và xã hội. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 128,
+          "end_line": 128,
+          "quote": "Trong quá trình tồn tại và phát triển, giáo dục và xã hội có quan hệ biện chứng, tất yếu, mang tính quy luật. Chính sự phát triển của mối quan hệ đó làm cho xã hội và giáo dục đều phát triển."
+        },
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 145,
+          "end_line": 145,
+          "quote": "Tóm lại, thông qua các chức năng xã hội cơ bản, giáo dục đã góp phần vào sự phát triển của xã hội, đáp ứng những yêu cầu ngày càng cao về sự phát triển của lực lượng sản xuất, quan hệ xã hội, ý thức xã hội."
+        }
+      ],
+      "explanation": {
+        "correct": "Giáo dục chịu sự quy định của xã hội và cũng tác động trở lại đến lực lượng sản xuất, quan hệ xã hội và ý thức xã hội. Từ “chỉ” làm nhận định sai.",
+        "distractors": {
+          "o-768a1a11": "Nhận định bỏ mất tác động trở lại của giáo dục."
+        }
+      },
+      "stem": "Khi xã hội thay đổi, giáo dục chịu ảnh hưởng của những thay đổi đó nhưng chỉ có thể phản ánh những gì xã hội đã đạt được.",
+      "options": [
+        {
+          "id": "o-768a1a11",
+          "text": "Đúng"
+        },
+        {
+          "id": "o-08268f4d",
+          "text": "Sai"
+        }
+      ],
+      "correct_option_ids": [
+        "o-08268f4d"
+      ]
+    },
+    {
+      "id": "gdh-c02-q48",
+      "number": 48,
+      "type": "true_false",
+      "learning_objective": "Nhớ quan hệ giữa thái độ, tri thức và kĩ năng",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nhớ quan hệ giữa thái độ, tri thức và kĩ năng. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 237,
+          "end_line": 237,
+          "quote": "Thái độ (thế giới quan, lí tưởng, niềm tin, đạo đức) định hướng, hình thành động cơ cho cá nhân trong hoạt động chiếm lĩnh các tri thức khoa học, công nghệ và vận dụng chúng vào hoạt động nghề nghiệp. Mặt khác, tri thức, kĩ năng là điều kiện, phương tiện cho cá nhân thực hiện lí tưởng, bồi dưỡng tình cảm, củng cố niềm tin và các giá trị đạo đức ở cá nhân."
+        }
+      ],
+      "explanation": {
+        "correct": "Thái độ định hướng việc chiếm lĩnh tri thức. Ở chiều trở lại, tri thức và kĩ năng giúp cá nhân thực hiện lí tưởng và củng cố các giá trị đạo đức.",
+        "distractors": {
+          "o-8ebf32fe": "Dòng 237 nêu rõ chiều tác động này từ tri thức, kĩ năng đến thái độ."
+        }
+      },
+      "stem": "Tri thức và kĩ năng mà một người tích lũy được còn giúp người đó thực hiện lí tưởng, bồi dưỡng tình cảm và củng cố niềm tin.",
+      "options": [
+        {
+          "id": "o-e0553cd1",
+          "text": "Đúng"
+        },
+        {
+          "id": "o-8ebf32fe",
+          "text": "Sai"
+        }
+      ],
+      "correct_option_ids": [
+        "o-e0553cd1"
+      ]
+    },
+    {
+      "id": "gdh-c02-q49",
+      "number": 49,
+      "type": "multi",
+      "learning_objective": "Nhớ điều kiện để giáo dục phát huy vai trò chủ đạo",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Nhớ điều kiện để giáo dục phát huy vai trò chủ đạo. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 155,
+          "end_line": 155,
+          "quote": "Như vậy, thông qua các tác động đón đầu sự phát triển, giáo dục không chỉ thúc đẩy sự phát triển cá nhân mà còn thúc đẩy sự phát triển của xã hội. Tuy nhiên, giáo dục không phải là “vạn năng”, không thể quyết định toàn bộ tiến trình phát triển cá nhân. Giáo dục chỉ là một trong những yếu tố ảnh hưởng quan trọng đến sự phát triển cá nhân thông qua những tác động có tính chủ đạo. Vì vậy, để giáo dục thực sự đóng vai trò chủ đạo đối với sự hình thành và phát triển cá nhân cần có các điều kiện sau:"
+        },
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 156,
+          "end_line": 156,
+          "quote": "Công tác dự báo về xu hướng phát triển của xã hội phải đưa ra những định hướng đúng đắn để giáo dục thực hiện tốt chức năng đón đầu sự phát triển."
+        },
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 157,
+          "end_line": 157,
+          "quote": "Các yếu tố trong hoạt động giáo dục phải thống nhất với nhau, nhà giáo dục giữ vai trò chủ đạo, người được giáo dục thể hiện vai trò chủ động."
+        },
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 158,
+          "end_line": 158,
+          "quote": "Phải có sự kết hợp chặt chẽ ba lực lượng giáo dục: gia đình, nhà trường và xã hội, trong đó nhà trường đóng vai trò chủ đạo, gia đình và xã hội đóng vai trò chủ động, tích cực phối hợp đồng bộ."
+        },
+        {
+          "section": "2.1.3. Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+          "start_line": 159,
+          "end_line": 159,
+          "quote": "Nhà giáo dục phải nắm vững đặc điểm tâm sinh lí của người được giáo dục. Nhà giáo dục phải có phẩm chất và năng lực để làm tốt công tác giáo dục."
+        }
+      ],
+      "explanation": {
+        "correct": "Dòng 156, 157 và 159 nêu ba điều kiện đúng. Dòng 158 còn đòi hỏi phối hợp gia đình, nhà trường và xã hội, với nhà trường giữ vai trò chủ đạo.",
+        "distractors": {
+          "o-68ef9230": "Trong mối phối hợp ba lực lượng, sách phân vai chủ đạo cho nhà trường."
+        }
+      },
+      "stem": "Để giáo dục giữ được vai trò chủ đạo trong sự phát triển của mỗi học sinh, cần đáp ứng những điều kiện nào?",
+      "options": [
+        {
+          "id": "o-0c0e2d2d",
+          "text": "Nhà giáo dục nắm đặc điểm tâm sinh lí người học và có phẩm chất, năng lực giáo dục."
+        },
+        {
+          "id": "o-3677dad8",
+          "text": "Thống nhất các yếu tố giáo dục, phát huy vai trò chủ động của người được giáo dục."
+        },
+        {
+          "id": "o-68ef9230",
+          "text": "Để gia đình giữ vai trò chủ đạo khi phối hợp các lực lượng vì gia đình gần gũi với cá nhân."
+        },
+        {
+          "id": "o-5da35deb",
+          "text": "Dự báo xu hướng phát triển xã hội để giáo dục có định hướng đón đầu."
+        }
+      ],
+      "correct_option_ids": [
+        "o-5da35deb",
+        "o-0c0e2d2d",
+        "o-3677dad8"
+      ]
+    },
+    {
+      "id": "gdh-c02-q50",
+      "number": 50,
+      "type": "multi",
+      "learning_objective": "Liên hệ bài ôn về công dân toàn cầu với những biểu hiện đã học ngay trong chương",
+      "difficulty": {
+        "level": "vua",
+        "rationale": "Liên hệ bài ôn về công dân toàn cầu với những biểu hiện đã học ngay trong chương. Cần phân biệt nội dung giữa những cụm từ cùng chủ đề."
+      },
+      "sources": [
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 234,
+          "end_line": 234,
+          "quote": "Hệ thống phẩm chất cá nhân biểu hiện ở thái độ, hành vi đúng đắn đối với Tổ quốc, dân tộc, với lao động, đời sống xã hội, với bản thân như: thiết tha với lí tưởng độc lập dân tộc và chủ nghĩa xã hội, kiên cường xây dựng và bảo vệ Tổ quốc, thực hiện công nghiệp hoá, hiện đại hoá đất nước; kế thừa các giá trị văn hoá nhân loại đồng thời giữ gìn và phát huy giá trị văn hoá dân tộc;"
+        },
+        {
+          "section": "2.3.1. Mục đích giáo dục",
+          "start_line": 236,
+          "end_line": 236,
+          "quote": "Trong Chương trình giáo dục phổ thông (Bộ Giáo dục và Đào tạo, 2018), mục tiêu phát triển các năng lực chung cốt lõi cho học sinh gồm năng lực tự chủ và tự học, năng lực giao tiếp và hợp tác, năng lực giải quyết vấn đề và sáng tạo."
+        },
+        {
+          "section": "HƯỚNG DẪN ÔN TẬP CHƯƠNG 2",
+          "start_line": 270,
+          "end_line": 270,
+          "quote": "Sơ đồ hóa và phân tích những biểu hiện về yêu cầu phẩm chất, năng lực của “người công dân toàn cầu” hiện nay."
+        }
+      ],
+      "explanation": {
+        "correct": "Dòng 234 nêu hai mặt của việc tiếp nhận văn hóa, dòng 236 nêu năng lực giao tiếp và hợp tác. Đây là hai căn cứ cho bài liên hệ ở dòng 270. Chương không đưa ra một bảng tiêu chí riêng cho công dân toàn cầu.",
+        "distractors": {
+          "o-542d8ac4": "Làm việc cá nhân chưa thể hiện được mặt hợp tác với người khác.",
+          "o-4d3427df": "Sách gắn tiếp thu văn hóa nhân loại với giữ gìn, phát huy giá trị dân tộc."
+        }
+      },
+      "stem": "Một lớp ở Việt Nam thực hiện dự án chung với các bạn ở nước ngoài. Những cách ứng xử nào thể hiện tinh thần hội nhập văn hóa hoặc năng lực hợp tác của học sinh?",
+      "options": [
+        {
+          "id": "o-4d3427df",
+          "text": "Lấy mức độ tiếp nhận văn hóa quốc tế làm căn cứ thay cho việc giữ gìn văn hóa dân tộc."
+        },
+        {
+          "id": "o-77d0a08a",
+          "text": "Tiếp thu giá trị văn hóa nhân loại đồng thời giữ gìn, phát huy giá trị văn hóa dân tộc."
+        },
+        {
+          "id": "o-7bb91243",
+          "text": "Giao tiếp và hợp tác để cùng giải quyết công việc với người khác."
+        },
+        {
+          "id": "o-542d8ac4",
+          "text": "Xem khả năng làm việc cá nhân là biểu hiện đầy đủ của năng lực giao tiếp và hợp tác."
+        }
+      ],
+      "correct_option_ids": [
+        "o-77d0a08a",
+        "o-7bb91243"
+      ]
+    }
+  ]
+}
