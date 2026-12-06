@@ -6,64 +6,79 @@
 <title>Ôn tập Giáo dục học</title>
 <style>
 :root {
-    --bg: #F5F5F7;
-    --surface: #FFFFFF;
-    --surface-2: #FAFAFC;
-    --text-primary: #1D1D1F;
-    --text-secondary: #6E6E73;
-    --accent: #3A5FCD;
-    --accent-hover: #2E4FB0;
-    --accent-soft: #EEF1FB;
-    --divider: rgba(0, 0, 0, 0.09);
-    --success: #1E7A45;
-    --success-soft: #EAF7EF;
-    --danger: #C23B3B;
-    --danger-soft: #FDECEC;
-    --warning: #C77A1F;
-    --warning-soft: #FFF6E9;
+    --bg: #E8EFF7;
+    --surface: #FCFBF9;
+    --surface-2: #F0F5FB;
+    --text-primary: #1B2430;
+    --text-secondary: #5B6778;
+    --accent: #274C87;
+    --accent-hover: #1D3B6B;
+    --accent-soft: #E9F0FA;
+    --divider: rgba(24, 48, 82, 0.11);
+    --success: #1D6B44;
+    --success-soft: #E5F4EC;
+    --danger: #BA3232;
+    --danger-soft: #FCEBEB;
+    --warning: #B56918;
+    --warning-soft: #FDF3E2;
+    --snow-main: #FFFFFF;
+    --snow-shadow: #CFE0F2;
+    --snow-drop: rgba(24, 58, 102, 0.15);
+    --wire: #3C4A44;
+    --body-grad: linear-gradient(180deg, #E2EBF6 0%, #EEF3F8 42%, #EDF1F6 100%);
     --radius-lg: 20px;
     --radius-md: 14px;
     --radius-sm: 10px;
     --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
-    --shadow: 0 20px 60px rgba(0, 0, 0, 0.06);
+    --shadow: 0 20px 60px rgba(24, 48, 82, 0.08);
 }
 
 @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-        --bg: #0E0E11;
-        --surface: #1A1A1E;
-        --surface-2: #212126;
-        --text-primary: #F2F2F5;
-        --text-secondary: #9A9AA3;
-        --accent: #7E9CFF;
-        --accent-hover: #6C8CF5;
-        --accent-soft: #1E2438;
-        --divider: rgba(255, 255, 255, 0.12);
-        --success: #5BD08A;
-        --success-soft: #16301F;
-        --danger: #FF8080;
-        --danger-soft: #35191A;
-        --warning: #E7B25C;
-        --warning-soft: #33280F;
+        --bg: #0C141F;
+        --surface: #141E2B;
+        --surface-2: #1B2738;
+        --text-primary: #F1F5FA;
+        --text-secondary: #98A6B8;
+        --accent: #84B2FF;
+        --accent-hover: #6E9FF5;
+        --accent-soft: #1E2B42;
+        --divider: rgba(210, 228, 255, 0.12);
+        --success: #5ED094;
+        --success-soft: #152E23;
+        --danger: #FF8585;
+        --danger-soft: #361A1E;
+        --warning: #F0BA63;
+        --warning-soft: #332712;
+        --snow-main: #F1F6FD;
+        --snow-shadow: #6D88AA;
+        --snow-drop: rgba(0, 0, 0, 0.42);
+        --wire: #556A60;
+        --body-grad: linear-gradient(180deg, #0A111B 0%, #0F1927 55%, #0D1521 100%);
         --shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
     }
 }
 :root[data-theme="dark"] {
-    --bg: #0E0E11;
-    --surface: #1A1A1E;
-    --surface-2: #212126;
-    --text-primary: #F2F2F5;
-    --text-secondary: #9A9AA3;
-    --accent: #7E9CFF;
-    --accent-hover: #6C8CF5;
-    --accent-soft: #1E2438;
-    --divider: rgba(255, 255, 255, 0.12);
-    --success: #5BD08A;
-    --success-soft: #16301F;
-    --danger: #FF8080;
-    --danger-soft: #35191A;
-    --warning: #E7B25C;
-    --warning-soft: #33280F;
+    --bg: #0C141F;
+    --surface: #141E2B;
+    --surface-2: #1B2738;
+    --text-primary: #F1F5FA;
+    --text-secondary: #98A6B8;
+    --accent: #84B2FF;
+    --accent-hover: #6E9FF5;
+    --accent-soft: #1E2B42;
+    --divider: rgba(210, 228, 255, 0.12);
+    --success: #5ED094;
+    --success-soft: #152E23;
+    --danger: #FF8585;
+    --danger-soft: #361A1E;
+    --warning: #F0BA63;
+    --warning-soft: #332712;
+    --snow-main: #F1F6FD;
+    --snow-shadow: #6D88AA;
+    --snow-drop: rgba(0, 0, 0, 0.42);
+    --wire: #556A60;
+    --body-grad: linear-gradient(180deg, #0A111B 0%, #0F1927 55%, #0D1521 100%);
     --shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
 }
 
@@ -73,7 +88,8 @@ html { scroll-behavior: smooth; }
 
 body {
     font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Segoe UI", "Helvetica Neue", sans-serif;
-    background: var(--bg);
+    background-color: var(--bg);
+    background-image: var(--body-grad);
     color: var(--text-primary);
     margin: 0;
     min-height: 100vh;
@@ -89,7 +105,8 @@ body {
 .container {
     width: 100%; max-width: 1180px;
     background: var(--surface);
-    padding: 40px 44px;
+    --cpx: 44px; --cpy: 40px;
+    padding: var(--cpy) var(--cpx);
     border-radius: var(--radius-lg);
     border: 1px solid var(--divider);
     box-shadow: var(--shadow);
@@ -100,13 +117,6 @@ h1 { margin: 0; font-size: 30px; font-weight: 700; letter-spacing: -0.02em; }
 .subtitle { color: var(--text-secondary); margin-top: 6px; font-size: 14px; line-height: 1.5; }
 .hidden { display: none !important; }
 
-.theme-toggle {
-    position: absolute; top: 0; right: 0;
-    background: var(--surface-2); border: 1px solid var(--divider); color: var(--text-secondary);
-    width: 38px; height: 38px; border-radius: 50%; cursor: pointer; font-size: 16px;
-    transition: background 0.2s var(--ease), color 0.2s var(--ease);
-}
-.theme-toggle:hover { background: var(--accent-soft); color: var(--accent); }
 
 /* Bảng thống kê */
 .stat-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 26px; }
@@ -133,10 +143,11 @@ h1 { margin: 0; font-size: 30px; font-weight: 700; letter-spacing: -0.02em; }
 .section-title.chapter-title { color: var(--success); }
 
 /* Menu đề thi */
-.grid-container { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px; margin-bottom: 24px; }
+.grid-container { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 22px 14px; margin-bottom: 26px; }
 .exam-card {
-    background: var(--surface); color: var(--text-primary);
-    padding: 20px 16px; border-radius: var(--radius-md); border: 1px solid var(--divider);
+    position: relative;
+    background: var(--surface-2); color: var(--text-primary);
+    padding: 28px 16px 18px; border-radius: var(--radius-md); border: 1px solid var(--divider);
     text-align: center; cursor: pointer; font-family: inherit;
     transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease), border-color 0.25s var(--ease);
     display: flex; flex-direction: column; align-items: center; gap: 4px;
@@ -151,7 +162,8 @@ h1 { margin: 0; font-size: 30px; font-weight: 700; letter-spacing: -0.02em; }
 .exam-card.drill span { color: var(--warning); }
 .exam-card.chapter-card { border-color: var(--success); background: var(--success-soft); }
 .exam-card.chapter-card span { color: var(--success); }
-.exam-card.done { border-left: 4px solid var(--success); }
+.exam-card.done { box-shadow: inset 4px 0 0 var(--success); }
+.exam-card.done:hover { box-shadow: inset 4px 0 0 var(--success), 0 10px 28px rgba(0,0,0,0.08); }
 
 .footer-actions { text-align: center; margin-top: 8px; border-top: 1px solid var(--divider); padding-top: 24px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
 .btn-history {
@@ -529,23 +541,166 @@ blockquote { margin: 10px 0; border-left: 3px solid var(--divider); padding-left
     padding: 0.17rem 0.45rem;
 }
 
+/* ===== Không khí Noel: nhẹ nhàng, tự tắt khi đang làm bài ===== */
+#snow-canvas {
+    position: fixed; inset: 0; width: 100%; height: 100%;
+    pointer-events: none; z-index: 4; opacity: 0;
+    transition: opacity 0.4s var(--ease);
+}
+
+/* Dây đèn */
+.garland-wrap {
+    position: relative; height: 44px;
+    margin: calc(-1 * var(--cpy)) calc(-1 * var(--cpx)) 6px;
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    overflow: hidden; pointer-events: none;
+    transition: opacity 0.4s var(--ease);
+}
+.xmas-wire { position: absolute; left: 0; top: 0; width: 100%; height: 34px; }
+.xmas-wire path { fill: none; stroke: var(--wire); stroke-width: 1.6; vector-effect: non-scaling-stroke; }
+.xmas-lights { list-style: none; margin: 0; padding: 0; position: absolute; inset: 0; }
+.xmas-lights li {
+    position: absolute; width: 12px; height: 20px; margin-left: -6px;
+    transform-origin: 50% 0; transform: rotate(var(--tilt, 0deg));
+    animation: xl-twinkle var(--dur, 3.2s) ease-in-out var(--delay, 0s) infinite;
+}
+.xl-socket { position: absolute; left: 3px; top: 0; width: 6px; height: 6px; background: #2B3631; border-radius: 1px 1px 2px 2px; }
+.xl-glass {
+    position: absolute; left: 0; top: 4px; width: 12px; height: 16px;
+    border-radius: 50% 50% 48% 48% / 36% 36% 64% 64%;
+    background: radial-gradient(circle at 36% 30%, var(--h) 0 11%, var(--c) 46%, var(--d) 100%);
+    box-shadow: 0 0 9px 2px var(--g);
+}
+.xl-green  { --c: #27AE60; --h: #9AF5BF; --d: #17703F; --g: rgba(39, 174, 96, 0.45); }
+.xl-red    { --c: #D9383A; --h: #FFA3A3; --d: #9C2022; --g: rgba(217, 56, 58, 0.45); }
+.xl-purple { --c: #8E44AD; --h: #D9A6F2; --d: #5C2A74; --g: rgba(142, 68, 173, 0.48); }
+.xl-gold   { --c: #E5A910; --h: #FFF0A6; --d: #A87806; --g: rgba(241, 196, 15, 0.55); }
+@keyframes xl-twinkle { 0%, 100% { opacity: 0.52; } 50% { opacity: 1; } }
+
+body.focus-mode .garland-wrap { opacity: 0.28; }
+body.focus-mode .xmas-lights li,
+html[data-festive="off"] .xmas-lights li { animation-play-state: paused; }
+/* Đồng hồ nổi nằm góc trên trái nên ẩn bóng đèn đầu dây khi đang làm bài */
+body.focus-mode .xmas-lights li:first-child { visibility: hidden; }
+@media (max-width: 680px) {
+    body.focus-mode .xmas-lights li:nth-child(2) { visibility: hidden; }
+}
+
+/* Thanh nút nhỏ trên đầu trang */
+.header-bar { display: flex; justify-content: flex-end; gap: 8px; margin-bottom: 4px; }
+.icon-btn {
+    display: grid; place-items: center; width: 36px; height: 36px; padding: 0;
+    background: var(--surface-2); border: 1px solid var(--divider); color: var(--text-secondary);
+    border-radius: 50%; cursor: pointer; font-size: 16px; line-height: 1;
+    transition: background 0.2s var(--ease), color 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+.icon-btn:hover { background: var(--accent-soft); color: var(--accent); }
+.icon-btn[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
+.icon-btn svg { width: 17px; height: 17px; }
+
+/* Cây thông bên phải */
+.xmas-tree { display: block; height: auto; pointer-events: none; }
+.xmas-tree-header { position: absolute; right: 6px; bottom: -6px; width: 74px; }
+.xmas-tree-side { display: none; position: fixed; bottom: 0; z-index: 2; --tw: clamp(140px, 10vw, 180px); width: var(--tw); right: calc((100vw - 1180px) / 4 - var(--tw) / 2); }
+body:not([data-screen="menu-screen"]) .xmas-tree-header { display: none; }
+body.focus-mode .xmas-tree-header,
+body.focus-mode .xmas-tree-side { display: none; }
+@media (min-width: 641px) and (max-width: 1559px) {
+    header h1, header .subtitle { padding-inline: 84px; }
+}
+@media (min-width: 1560px) {
+    .xmas-tree-header { display: none; }
+    .xmas-tree-side { display: block; }
+}
+@media (max-width: 640px) {
+    header { text-align: left; }
+    header h1, header .subtitle { padding-right: 78px; }
+    .xmas-tree-header { width: 68px; right: 2px; }
+}
+
+/* Tiêu đề phần + tuyết phủ khung đề + hộp quà */
+.sec-ico { width: 16px; height: 16px; flex: none; }
+.snow-cap {
+    position: absolute; top: -6px; left: -2px; width: calc(100% + 4px); height: 26px;
+    pointer-events: none; z-index: 2; overflow: visible;
+    filter: drop-shadow(0 2px 2px var(--snow-drop));
+}
+.snow-cap .sc-shade { fill: var(--snow-shadow); }
+.snow-cap .sc-main, .snow-cap .sc-dust { fill: var(--snow-main); }
+.chapter-gift { display: block; line-height: 0; margin-bottom: 2px; transition: transform 0.25s var(--ease); }
+.chapter-gift svg { width: 32px; height: 32px; display: block; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.18)); }
+.exam-card:hover .chapter-gift { transform: translateY(-2px) rotate(-5deg); }
+
+
+/* ===== Tắt hiệu ứng Noel: trở về giao diện gốc, không còn gì của Noel ===== */
+:root[data-festive="off"] {
+    --bg: #F5F5F7; --surface: #FFFFFF; --surface-2: #FAFAFC;
+    --text-primary: #1D1D1F; --text-secondary: #6E6E73;
+    --accent: #3A5FCD; --accent-hover: #2E4FB0; --accent-soft: #EEF1FB;
+    --divider: rgba(0, 0, 0, 0.09);
+    --success: #1E7A45; --success-soft: #EAF7EF;
+    --danger: #C23B3B; --danger-soft: #FDECEC;
+    --warning: #C77A1F; --warning-soft: #FFF6E9;
+    --body-grad: none;
+    --shadow: 0 20px 60px rgba(0, 0, 0, 0.06);
+}
+@media (prefers-color-scheme: dark) {
+    :root[data-festive="off"]:not([data-theme="light"]) {
+        --bg: #0E0E11; --surface: #1A1A1E; --surface-2: #212126;
+        --text-primary: #F2F2F5; --text-secondary: #9A9AA3;
+        --accent: #7E9CFF; --accent-hover: #6C8CF5; --accent-soft: #1E2438;
+        --divider: rgba(255, 255, 255, 0.12);
+        --success: #5BD08A; --success-soft: #16301F;
+        --danger: #FF8080; --danger-soft: #35191A;
+        --warning: #E7B25C; --warning-soft: #33280F;
+        --body-grad: none;
+        --shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    }
+}
+:root[data-festive="off"][data-theme="dark"] {
+    --bg: #0E0E11; --surface: #1A1A1E; --surface-2: #212126;
+    --text-primary: #F2F2F5; --text-secondary: #9A9AA3;
+    --accent: #7E9CFF; --accent-hover: #6C8CF5; --accent-soft: #1E2438;
+    --divider: rgba(255, 255, 255, 0.12);
+    --success: #5BD08A; --success-soft: #16301F;
+    --danger: #FF8080; --danger-soft: #35191A;
+    --warning: #E7B25C; --warning-soft: #33280F;
+    --body-grad: none;
+    --shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+html[data-festive="off"] #snow-canvas,
+html[data-festive="off"] .garland-wrap,
+html[data-festive="off"] .xmas-tree-header,
+html[data-festive="off"] .xmas-tree-side,
+html[data-festive="off"] .snow-cap,
+html[data-festive="off"] .chapter-gift,
+html[data-festive="off"] .sec-ico { display: none !important; }
+html[data-festive="off"] header { text-align: center; }
+html[data-festive="off"] header h1,
+html[data-festive="off"] header .subtitle { padding-inline: 0; }
+html[data-festive="off"] .grid-container { gap: 14px; margin-bottom: 24px; }
+html[data-festive="off"] .exam-card { padding: 20px 16px; }
+html[data-festive="off"] .exam-card:not(.random):not(.drill):not(.chapter-card) { background: var(--surface); }
+html[data-festive="off"] .exam-card.done { box-shadow: none; border-left: 4px solid var(--success); }
+html[data-festive="off"] .exam-card.done:hover { box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08); }
+
+
 @media (max-width: 860px) {
     .main-wrapper:has(.has-timer:not(.hidden)),
     .has-timer .main-wrapper { padding-top: calc(60px + env(safe-area-inset-top)); }
-    .container { padding: 20px 14px; }
+    .container { --cpx: 14px; --cpy: 20px; }
     .stat-row { grid-template-columns: repeat(2, 1fr); }
-    .grid-container { grid-template-columns: repeat(2, 1fr); }
+    .grid-container { grid-template-columns: repeat(2, 1fr); gap: 20px 10px; }
     .quiz-main { padding: 16px 14px; }
     .question-block { padding: 14px 12px; margin-bottom: 12px; }
     .option { padding: 11px 12px; }
     .palette-grid { grid-template-columns: repeat(10, 1fr); }
-    .theme-toggle { position: static; margin-bottom: 12px; }
     table { display: block; overflow-x: auto; white-space: nowrap; }
     h1 { font-size: 24px; }
 }
 
 @media (max-width: 480px) {
-    .container { padding: 16px 10px; }
+    .container { --cpx: 10px; --cpy: 16px; }
     .quiz-main { padding: 14px 10px; }
     .question-block { padding: 12px 10px; }
     .question-text { font-size: 15px; line-height: 1.6; }
@@ -564,7 +719,45 @@ blockquote { margin: 10px 0; border-left: 3px solid var(--divider); padding-left
 }
 </style>
 </head>
-<body>
+<body data-screen="menu-screen">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="xmas-tree" viewBox="0 0 100 132">
+        <rect x="44.5" y="112" width="11" height="16" rx="1.5" fill="#6B4A32"/>
+        <ellipse cx="50" cy="128.5" rx="31" ry="3.6" fill="#FFFFFF" opacity="0.92"/>
+        <path d="M50 74 L94 116 Q83 122 72 117 Q61 123.5 50 118 Q39 123.5 28 117 Q17 122 6 116 Z" fill="#19553A"/>
+        <path d="M50 52 L86 92 Q77 98 68 93 Q59 99 50 94 Q41 99 32 93 Q23 98 14 92 Z" fill="#1F6542"/>
+        <path d="M50 30 L78 68 Q70 73 63 69 Q56.5 74.5 50 70 Q43.5 74.5 37 69 Q30 73 22 68 Z" fill="#26774E"/>
+        <path d="M50 13 L71 47 Q65.5 51 60 48 Q55 53 50 49 Q45 53 40 48 Q34.5 51 29 47 Z" fill="#2E8A5C"/>
+        <g fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.95">
+            <path d="M6 116 Q17 122 28 117 Q39 123.5 50 118 Q61 123.5 72 117 Q83 122 94 116"/>
+            <path d="M14 92 Q23 98 32 93 Q41 99 50 94 Q59 99 68 93 Q77 98 86 92"/>
+            <path d="M22 68 Q30 73 37 69 Q43.5 74.5 50 70 Q56.5 74.5 63 69 Q70 73 78 68"/>
+            <path d="M29 47 Q34.5 51 40 48 Q45 53 50 49 Q55 53 60 48 Q65.5 51 71 47"/>
+        </g>
+        <circle cx="44" cy="38" r="2.3" fill="#D9383A"/>
+        <circle cx="57" cy="42" r="2" fill="#E5A910"/>
+        <circle cx="38" cy="60" r="2.3" fill="#8E44AD"/>
+        <circle cx="60" cy="55" r="2.2" fill="#D9383A"/>
+        <circle cx="32" cy="84" r="2.4" fill="#E5A910"/>
+        <circle cx="52" cy="78" r="2.2" fill="#D9383A"/>
+        <circle cx="66" cy="86" r="2.4" fill="#8E44AD"/>
+        <circle cx="44" cy="89" r="2" fill="#7FD6A0"/>
+        <circle cx="24" cy="108" r="2.5" fill="#D9383A"/>
+        <circle cx="40" cy="104" r="2.3" fill="#E5A910"/>
+        <circle cx="60" cy="110" r="2.5" fill="#8E44AD"/>
+        <circle cx="76" cy="106" r="2.3" fill="#7FD6A0"/>
+        <polygon points="50,1 51.94,6.33 57.61,6.53 53.14,10.02 54.7,15.47 50,12.3 45.3,15.47 46.86,10.02 42.39,6.53 48.06,6.33" fill="#F6C945" stroke="#E0A800" stroke-width="0.6" stroke-linejoin="round"/>
+        <rect x="12" y="116" width="15" height="11.5" rx="1" fill="#C83A3A"/>
+        <rect x="18.4" y="116" width="2.2" height="11.5" fill="#F2C94C"/>
+        <rect x="12" y="120.5" width="15" height="2" fill="#F2C94C"/>
+        <path d="M19.5 116 q-3 -4 -4.5 -1.5 q-1 2 4.5 1.5 M19.5 116 q3 -4 4.5 -1.5 q1 2 -4.5 1.5" fill="none" stroke="#F2C94C" stroke-width="1.3"/>
+        <rect x="73" y="119" width="13" height="8.5" rx="1" fill="#7A499C"/>
+        <rect x="78.4" y="119" width="2.2" height="8.5" fill="#F4D373"/>
+    </symbol>
+</svg>
+<canvas id="snow-canvas" aria-hidden="true"></canvas>
+<svg class="xmas-tree xmas-tree-side" viewBox="0 0 100 132" aria-hidden="true" focusable="false"><use href="#xmas-tree"/></svg>
 
 <div id="toast-host"></div>
 
@@ -584,11 +777,22 @@ blockquote { margin: 10px 0; border-left: 3px solid var(--divider); padding-left
 <div class="main-wrapper">
 <div class="container">
 
+    <div class="garland-wrap" aria-hidden="true">
+        <svg class="xmas-wire" viewBox="0 0 1000 34" preserveAspectRatio="none" focusable="false"><path d="M0 3 Q250 30 500 5 Q750 30 1000 3"/></svg>
+        <ul class="xmas-lights" id="xmas-lights"></ul>
+    </div>
+
     <header>
-        <button type="button" class="theme-toggle" id="theme-toggle" title="Đổi giao diện sáng/tối" aria-label="Đổi giao diện sáng/tối" onclick="toggleTheme()">◐</button>
+        <div class="header-bar">
+            <button type="button" class="icon-btn festive-toggle" id="festive-toggle" aria-pressed="true" title="Bật/tắt hiệu ứng Noel" aria-label="Bật/tắt hiệu ứng Noel" onclick="Festive.toggle()">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.5 4.6L12 7l2.5-2.4M9.5 19.4L12 17l2.5 2.4"/></svg>
+            </button>
+            <button type="button" class="icon-btn theme-toggle" id="theme-toggle" title="Đổi giao diện sáng/tối" aria-label="Đổi giao diện sáng/tối" onclick="toggleTheme()">◐</button>
+        </div>
         <h1>Ôn tập Giáo dục học</h1>
         <p class="subtitle">Đề thi tổng hợp · 50 câu · thang điểm 10 · 60 phút</p>
         <p class="subtitle">Bài làm được lưu ngay trong trình duyệt của bạn, an toàn và bảo mật.</p>
+        <svg class="xmas-tree xmas-tree-header" viewBox="0 0 100 132" aria-hidden="true" focusable="false"><use href="#xmas-tree"/></svg>
     </header>
 
     <!-- MÀN HÌNH CHÍNH -->
@@ -598,11 +802,11 @@ blockquote { margin: 10px 0; border-left: 3px solid var(--divider); padding-left
         <div class="stat-row" id="stat-row"></div>
 
         <!-- PHẦN I: ĐỀ THI TỔNG HỢP -->
-        <div class="section-title">📚 Phần I: Đề thi tổng hợp (Đề 1 - Đề 10)</div>
+        <div class="section-title"><svg class="sec-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.5 4.6L12 7l2.5-2.4M9.5 19.4L12 17l2.5 2.4"/></svg>Phần I: Đề thi tổng hợp (Đề 1 - Đề 10)</div>
         <div id="exam-list" class="grid-container"></div>
 
         <!-- PHẦN II: ÔN TẬP THEO TỪNG CHƯƠNG -->
-        <div class="section-title chapter-title" style="margin-top: 32px;">📖 Phần II: Ôn tập theo từng chương</div>
+        <div class="section-title chapter-title" style="margin-top: 32px;"><svg class="sec-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l4.5 6h-2.8l4.3 5.5h-3.3l3.3 4.5H6l3.3-4.5H6l4.3-5.5H7.5z"/><path d="M12 19v2.5"/></svg>Phần II: Ôn tập theo từng chương</div>
         <div id="chapter-list" class="grid-container"></div>
 
         <div class="footer-actions">
@@ -1304,7 +1508,13 @@ function shuffle(arr) {
     return a;
 }
 
+function hasOrderDependentOptions(question) {
+    const reference = /(?:^|\s)(?:cả\s+[a-f]\s*(?:,|và\s)|(?:nói|nêu)\s+trên(?=[\s.,!?]|$)|trên[.!?]*$)/iu;
+    return question.options.some(option => reference.test(option.trim()));
+}
+
 function shuffleQuestionOptions(q) {
+    if (hasOrderDependentOptions(q)) return q;
     const mapped = q.options.map(function (opt, i) { return { text: opt, ok: i === q.answer }; });
     const mixed = shuffle(mapped);
     let answer = -1;
@@ -1916,6 +2126,7 @@ const ChapterApp = (() => {
         titleEl.hidden = progress.submitted;
         timer.hidden = progress.submitted;
         screen.classList.toggle("has-timer", !progress.submitted);
+        syncFocusMode();
         const total = chapter.questions.length;
         descEl.hidden = progress.submitted;
         descEl.textContent = "Ôn tập theo chương · " + total + " câu";
@@ -2003,6 +2214,7 @@ const ChapterApp = (() => {
                 studyEl.hidden = true;
                 timer.hidden = true;
                 screen.classList.remove("has-timer");
+                syncFocusMode();
                 titleEl.hidden = false;
                 descEl.hidden = false;
                 descEl.textContent = "Ôn tập theo chương · " + chapter.questions.length + " câu";
@@ -2081,9 +2293,34 @@ function showResult(entry, backToSaved = false) {
     const isChapter = /^Chương\s/i.test(entry.exam);
     const label = isChapter ? "Làm lại chương" : "Làm lại đề";
     examReview.render(entry.exam, document.getElementById("review-container"), label, () => {
-        if (confirm(label + " này?")) beginExam(entry.exam, entry.qData);
+        if (!isLoadingData && confirm(label + " này?")) retakeExam(entry);
     });
     window.scrollTo({ top: 0, behavior: "instant" });
+}
+
+async function retakeExam(entry) {
+    let questions = entry.qData;
+    if (questions.some(hasOrderDependentOptions)) {
+        isLoadingData = true;
+        try {
+            const pool = await DataLoader.loadAllExamPool();
+            const originals = new Map(pool.map(question => [question.id, question]));
+            questions = questions.map(question => {
+                if (!hasOrderDependentOptions(question)) return question;
+                const original = originals.get(question.id);
+                const sameQuestion = original?.question === question.question &&
+                    original.options.length === question.options.length &&
+                    original.options[original.answer] === question.options[question.answer] &&
+                    original.options.every(option => question.options.includes(option));
+                return sameQuestion ? original : question;
+            });
+        } catch {
+            // Bài cũ vẫn có thể làm lại từ dữ liệu đã lưu khi không tải được ngân hàng.
+        } finally {
+            isLoadingData = false;
+        }
+    }
+    beginExam(entry.exam, questions);
 }
 
 let showSavedAttempts = false;
@@ -2143,10 +2380,306 @@ async function showHistory(saved = false) {
 }
 
 /* ============================================================
+   9b. KHÔNG KHÍ NOEL: ĐÈN DÂY, TUYẾT RƠI, TUYẾT PHỦ, HỘP QUÀ
+   ============================================================ */
+const Garland = (() => {
+    const COLORS = ["xl-green", "xl-red", "xl-purple", "xl-gold"];
+    const narrow = matchMedia("(max-width: 680px)");
+
+    // Cao độ của dây tại vị trí t (0..1), khớp với đường cong SVG "Q250 30 500 5 Q750 30 1000 3".
+    function wireY(t) {
+        const second = t >= 0.5;
+        const s = (second ? t - 0.5 : t) * 2;
+        const a = second ? 5 : 3, c = second ? 3 : 5, b = 30;
+        return (1 - s) * (1 - s) * a + 2 * s * (1 - s) * b + s * s * c;
+    }
+
+    function build() {
+        const host = document.getElementById("xmas-lights");
+        if (!host) return;
+        const n = narrow.matches ? 8 : 16;
+        if (host.childElementCount === n) return;
+        host.replaceChildren();
+        for (let i = 0; i < n; i++) {
+            const t = (i + 0.5) / n;
+            const li = document.createElement("li");
+            li.className = COLORS[i % 4];
+            li.style.left = (t * 100).toFixed(2) + "%";
+            li.style.top = (wireY(t) - 1).toFixed(1) + "px";
+            li.style.setProperty("--tilt", (((i * 37) % 9) - 4) + "deg");
+            li.style.setProperty("--dur", (2.6 + ((i * 53) % 17) / 10).toFixed(1) + "s");
+            li.style.setProperty("--delay", "-" + (((i * 29) % 30) / 10).toFixed(1) + "s");
+            li.innerHTML = '<span class="xl-socket"></span><span class="xl-glass"></span>';
+            host.appendChild(li);
+        }
+    }
+    narrow.addEventListener("change", build);
+    return { build };
+})();
+
+const Festive = (() => {
+    const KEY = "gdh.v2.festive";
+    const root = document.documentElement;
+    const canvas = document.getElementById("snow-canvas");
+    const ctx = canvas.getContext("2d");
+    const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+    let flakes = [], raf = 0, last = 0, w = 0, h = 0, dpr = 1, dark = false, clearTimer = 0;
+    let sprites = [], spritesDark = null;
+    const SPRITE_PX = 96;
+
+    // Vẽ sẵn 3 kiểu bông tuyết 6 cánh để mỗi khung hình chỉ cần drawImage.
+    function makeSprite(variant, isDark) {
+        const c = document.createElement("canvas");
+        c.width = c.height = SPRITE_PX;
+        const g = c.getContext("2d");
+        g.translate(SPRITE_PX / 2, SPRITE_PX / 2);
+        g.lineCap = "round";
+        g.lineJoin = "round";
+        const R = SPRITE_PX / 2 - 6;
+        const K = Math.SQRT1_2;
+
+        function branch(y, len) {
+            g.moveTo(0, -y * R);
+            g.lineTo(-len * R * K, -(y + len * K) * R);
+            g.moveTo(0, -y * R);
+            g.lineTo(len * R * K, -(y + len * K) * R);
+        }
+        function crystal(width, color) {
+            g.strokeStyle = color;
+            g.lineWidth = width;
+            for (let k = 0; k < 6; k++) {
+                g.save();
+                g.rotate(k * Math.PI / 3);
+                g.beginPath();
+                g.moveTo(0, 0);
+                g.lineTo(0, -R);
+                if (variant === 0) {
+                    branch(0.38, 0.3);
+                    branch(0.66, 0.2);
+                } else if (variant === 1) {
+                    branch(0.28, 0.2);
+                    branch(0.55, 0.38);
+                    branch(0.88, 0.14);
+                } else {
+                    branch(0.5, 0.28);
+                    branch(0.82, 0.14);
+                }
+                g.stroke();
+                g.restore();
+            }
+            if (variant === 2) {
+                g.beginPath();
+                for (let k = 0; k < 6; k++) {
+                    const a = k * Math.PI / 3;
+                    const x = Math.sin(a) * R * 0.3, y = -Math.cos(a) * R * 0.3;
+                    if (k === 0) g.moveTo(x, y); else g.lineTo(x, y);
+                }
+                g.closePath();
+                g.stroke();
+            }
+        }
+        crystal(11, isDark ? "rgba(150, 200, 255, 0.45)" : "rgba(100, 148, 206, 0.72)");
+        crystal(6, isDark ? "#F5FAFF" : "#FFFFFF");
+        return c;
+    }
+
+    function buildSprites() {
+        if (spritesDark === dark && sprites.length) return;
+        sprites = [0, 1, 2].map(v => makeSprite(v, dark));
+        spritesDark = dark;
+    }
+
+    function isOn() { return root.getAttribute("data-festive") !== "off"; }
+
+    function checkDark() {
+        const t = root.getAttribute("data-theme");
+        dark = t ? t === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+    }
+
+    function spawn(anywhere) {
+        return {
+            x: Math.random() * w,
+            y: anywhere ? Math.random() * h : -10,
+            size: 13 + Math.random() * 13,
+            variant: Math.floor(Math.random() * 3),
+            rot: Math.random() * 6.2832,
+            spin: (Math.random() - 0.5) * 1.3,
+            v: 18 + Math.random() * 24,
+            drift: 10 + Math.random() * 10,
+            ph: Math.random() * 6.28,
+            a: 0.68 + Math.random() * 0.27
+        };
+    }
+
+    function resize() {
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        w = window.innerWidth;
+        h = window.innerHeight;
+        canvas.width = Math.round(w * dpr);
+        canvas.height = Math.round(h * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        const count = w <= 680 ? 14 : 26;
+        if (flakes.length !== count) flakes = Array.from({ length: count }, () => spawn(true));
+    }
+
+    function frame(now) {
+        const dt = Math.min(0.05, (now - last) / 1000);
+        last = now;
+        ctx.clearRect(0, 0, w, h);
+        for (const f of flakes) {
+            f.ph += dt * 0.9;
+            f.rot += f.spin * dt;
+            f.y += f.v * dt;
+            f.x += Math.sin(f.ph) * f.drift * dt;
+            if (f.y > h + 20) Object.assign(f, spawn(false), { y: -20 });
+            if (f.x < -20) f.x = w + 20; else if (f.x > w + 20) f.x = -20;
+            ctx.save();
+            ctx.globalAlpha = f.a;
+            ctx.translate(f.x, f.y);
+            ctx.rotate(f.rot);
+            ctx.drawImage(sprites[f.variant], -f.size / 2, -f.size / 2, f.size, f.size);
+            ctx.restore();
+        }
+        raf = requestAnimationFrame(frame);
+    }
+
+    function shouldRun() {
+        return isOn() && !document.body.classList.contains("focus-mode") && !document.hidden && !reduce.matches;
+    }
+
+    function sync() {
+        const btn = document.getElementById("festive-toggle");
+        if (btn) btn.setAttribute("aria-pressed", String(isOn()));
+        if (!ctx) return;
+        checkDark();
+        buildSprites();
+        clearTimeout(clearTimer);
+        if (shouldRun()) {
+            canvas.style.opacity = "1";
+            if (!raf) { last = performance.now(); raf = requestAnimationFrame(frame); }
+        } else {
+            canvas.style.opacity = "0";
+            if (raf) {
+                cancelAnimationFrame(raf);
+                raf = 0;
+                clearTimer = setTimeout(() => ctx.clearRect(0, 0, w, h), 450);
+            }
+        }
+    }
+
+    function init() {
+        let saved = null;
+        try { saved = localStorage.getItem(KEY); } catch (e) {}
+        if (saved === "off") root.setAttribute("data-festive", "off");
+        if (!ctx) {
+            sync();
+            return;
+        }
+        resize();
+        sync();
+        window.addEventListener("resize", resize);
+        document.addEventListener("visibilitychange", sync);
+        reduce.addEventListener("change", sync);
+    }
+
+    function toggle() {
+        const turnOff = isOn();
+        if (turnOff) root.setAttribute("data-festive", "off");
+        else root.removeAttribute("data-festive");
+        try { localStorage.setItem(KEY, turnOff ? "off" : "on"); } catch (e) {}
+        sync();
+        toast(turnOff ? "Đã tắt hiệu ứng Noel." : "Đã bật hiệu ứng Noel.");
+    }
+
+    return { init, sync, toggle };
+})();
+
+// Đang làm bài (đề tổng hợp hoặc chương chưa nộp) thì tắt tuyết và làm mờ đèn để không phân tâm.
+function syncFocusMode() {
+    const quiz = document.getElementById("quiz-screen");
+    const chapter = document.getElementById("chapter-screen");
+    const focusing = !quiz.classList.contains("hidden") ||
+        (!chapter.classList.contains("hidden") && chapter.classList.contains("has-timer"));
+    document.body.classList.toggle("focus-mode", focusing);
+    Festive.sync();
+}
+
+function mulberry32(a) {
+    return function () {
+        a |= 0; a = a + 0x6D2B79F5 | 0;
+        let t = Math.imul(a ^ a >>> 15, 1 | a);
+        t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+        return ((t ^ t >>> 14) >>> 0) / 4294967296;
+    };
+}
+
+// Mỗi khung đề một đụn tuyết có hình dáng riêng.
+function snowCapPath(seed) {
+    const rnd = mulberry32(seed * 7919 + 17);
+    const W = 220, f = n => n.toFixed(1);
+    let d = "M0 15 C0 9 5 6 12 6.5";
+    let x = 12;
+    while (x < W - 24) {
+        const nx = Math.min(W - 12, x + 22 + rnd() * 22);
+        const peak = 1.8 + rnd() * 3.2;
+        d += " C" + f(x + (nx - x) * 0.3) + " " + f(peak - 1.2) + " " + f(x + (nx - x) * 0.7) + " " + f(peak - 1.2) +
+            " " + f(nx) + " " + f(3.5 + rnd() * 3);
+        x = nx;
+    }
+    d += " C" + (W - 5) + " 6 " + W + " 9 " + W + " 15";
+    x = W;
+    while (x > 10) {
+        const nx = Math.max(0, x - (13 + rnd() * 18));
+        const depth = 18 + rnd() * 7;
+        d += " C" + f(x) + " " + f(depth) + " " + f(nx) + " " + f(depth) + " " + f(nx) + " " + f(14.5 + rnd() * 2);
+        x = nx;
+    }
+    return d + " Z";
+}
+
+let snowCapSeq = 0;
+function snowCapSvg(seed) {
+    const d = snowCapPath(seed);
+    const rnd = mulberry32(seed * 131 + 7);
+    let dust = "";
+    for (let i = 0; i < 2; i++) {
+        dust += '<circle class="sc-dust" cx="' + (14 + rnd() * 190).toFixed(1) + '" cy="' + (21 + rnd() * 4).toFixed(1) +
+            '" r="' + (0.9 + rnd() * 0.7).toFixed(1) + '"/>';
+    }
+    return '<svg class="snow-cap" viewBox="0 0 220 28" preserveAspectRatio="none" aria-hidden="true" focusable="false">' +
+        '<path class="sc-shade" transform="translate(0 2.4)" d="' + d + '"/>' +
+        '<path class="sc-main" d="' + d + '"/>' + dust + "</svg>";
+}
+
+const GIFT_COLORS = {
+    1: { box: "#C83A3A", lid: "#DF5252", rib: "#F2C94C" },
+    2: { box: "#1E734B", lid: "#2B8F60", rib: "#F4D373" },
+    3: { box: "#7A499C", lid: "#935EB8", rib: "#F2C94C" },
+    4: { box: "#2B5B9C", lid: "#3C72BA", rib: "#E55454" },
+    5: { box: "#C27024", lid: "#DB8636", rib: "#2E8B57" }
+};
+
+function giftIconSvg(id) {
+    const p = GIFT_COLORS[id] || GIFT_COLORS[1];
+    return '<svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">' +
+        '<rect x="5" y="14" width="22" height="14" rx="1.6" fill="' + p.box + '"/>' +
+        '<rect x="3" y="10" width="26" height="6" rx="1.8" fill="' + p.lid + '"/>' +
+        '<rect x="3" y="14.4" width="26" height="1.6" fill="rgba(0,0,0,0.14)"/>' +
+        '<rect x="14.2" y="10" width="3.6" height="18" fill="' + p.rib + '"/>' +
+        '<path d="M16 10 C16 5 10.5 2.5 9 5.5 C7.6 8.4 12 10 16 10 Z" fill="' + p.rib + '"/>' +
+        '<path d="M16 10 C16 5 21.5 2.5 23 5.5 C24.4 8.4 20 10 16 10 Z" fill="' + p.rib + '"/>' +
+        '<path d="M16 10 C16 5 10.5 2.5 9 5.5" fill="none" stroke="rgba(0,0,0,0.18)" stroke-width="0.8"/>' +
+        '<circle cx="16" cy="9.8" r="2" fill="' + p.rib + '" stroke="rgba(0,0,0,0.2)" stroke-width="0.7"/>' +
+        "</svg>";
+}
+
+/* ============================================================
    10. KHỞI ĐỘNG & MÀN HÌNH CHÍNH
    ============================================================ */
 window.addEventListener("DOMContentLoaded", function () {
     applyStoredTheme();
+    Festive.init();
+    Garland.build();
     Store.migrateLegacy();
     if (!Store.available) {
         toast("Trình duyệt đang chặn bộ nhớ cục bộ — bài làm sẽ không được lưu.", "warn");
@@ -2175,6 +2708,7 @@ window.addEventListener("DOMContentLoaded", function () {
 });
 
 function buildMenu() {
+    snowCapSeq = 0;
     const per = CONFIG.questionsPerExam;
     const list = document.getElementById("exam-list");
     const done = doneExamTitles();
@@ -2224,15 +2758,24 @@ function renderChapterSection() {
             "Chương " + chapter.chapter_id + " · " + chapter.chapter_title,
             subText,
             "exam-card chapter-card",
-            () => ChapterApp.openChapter(chapter.chapter_id)
+            () => ChapterApp.openChapter(chapter.chapter_id),
+            giftIconSvg(chapter.chapter_id)
         );
     }));
 }
 
-function examCard(titleText, subText, className, onClick) {
+function examCard(titleText, subText, className, onClick, iconHtml) {
     const btn = document.createElement("button");
     btn.className = className;
     btn.type = "button";
+    btn.insertAdjacentHTML("afterbegin", snowCapSvg(snowCapSeq++));
+    if (iconHtml) {
+        const gift = document.createElement("span");
+        gift.className = "chapter-gift";
+        gift.setAttribute("aria-hidden", "true");
+        gift.innerHTML = iconHtml;
+        btn.appendChild(gift);
+    }
     const s = document.createElement("strong");
     s.textContent = titleText;
     const p = document.createElement("span");
@@ -2681,6 +3224,8 @@ function toggleScreen(id) {
         if (screen) screen.classList.add("hidden");
     });
     document.getElementById(id).classList.remove("hidden");
+    document.body.dataset.screen = id;
+    syncFocusMode();
 }
 
 function goHome() {
@@ -2707,6 +3252,7 @@ function toggleTheme() {
     const next = isDark ? "light" : "dark";
     document.documentElement.setAttribute("data-theme", next);
     Store.setTheme(next);
+    Festive.sync();
 }
 
 window.addEventListener("hashchange", () => {
