@@ -802,7 +802,7 @@ html[data-festive="off"] .exam-card.done:hover { box-shadow: 0 10px 28px rgba(0,
         <div class="stat-row" id="stat-row"></div>
 
         <!-- PHẦN I: ĐỀ THI TỔNG HỢP -->
-        <div class="section-title"><svg class="sec-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.5 4.6L12 7l2.5-2.4M9.5 19.4L12 17l2.5 2.4"/></svg>Phần I: Đề thi tổng hợp (Đề 1 - Đề 10)</div>
+        <div class="section-title"><svg class="sec-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.5 4.6L12 7l2.5-2.4M9.5 19.4L12 17l2.5 2.4"/></svg>Phần I: Đề thi tổng hợp (Đề 1 - Đề 12)</div>
         <div id="exam-list" class="grid-container"></div>
 
         <!-- PHẦN II: ÔN TẬP THEO TỪNG CHƯƠNG -->
@@ -905,7 +905,7 @@ html[data-festive="off"] .exam-card.done:hover { box-shadow: 0 10px 28px rgba(0,
 "use strict";
 
 /* ============================================================
-   1. DANH MỤC 16 TỆP DỮ LIỆU & CẤU HÌNH HỆ THỐNG
+   1. DANH MỤC TỆP DỮ LIỆU & CẤU HÌNH HỆ THỐNG
    ============================================================ */
 const EXAM_CATALOG = [
     { id: 1, title: "Đề số 1", subtitle: "Câu 1 – 50 (50 câu)", file: "data/de-01.json" },
@@ -917,7 +917,9 @@ const EXAM_CATALOG = [
     { id: 7, title: "Đề số 7", subtitle: "Câu 301 – 350 (50 câu)", file: "data/de-07.json" },
     { id: 8, title: "Đề số 8", subtitle: "Câu 351 – 400 (50 câu)", file: "data/de-08.json" },
     { id: 9, title: "Đề số 9", subtitle: "Câu 401 – 450 (50 câu)", file: "data/de-09.json" },
-    { id: 10, title: "Đề số 10", subtitle: "Câu 451 – 500 (50 câu)", file: "data/de-10.json" }
+    { id: 10, title: "Đề số 10", subtitle: "Câu 451 – 500 (50 câu)", file: "data/de-10.json" },
+    { id: 11, title: "Đề số 11", subtitle: "Câu 601 – 650 (50 câu)", file: "data/de-11.json" },
+    { id: 12, title: "Đề số 12", subtitle: "Câu 651 – 700 (50 câu)", file: "data/de-12.json" }
 ];
 
 const EXTRA_POOL_FILE = "data/bo-sung.json";
@@ -1522,7 +1524,7 @@ function shuffleQuestionOptions(q) {
         if (item.ok) answer = i;
         return item.text;
     });
-    return { id: q.id, question: q.question, options: options, answer: answer };
+    return { ...q, options: options, answer: answer };
 }
 
 /* ============================================================
@@ -2286,7 +2288,9 @@ function showResult(entry, backToSaved = false) {
         return '<article class="question-block review-item" data-status="' + status + '">' +
                '<strong class="review-verdict">' + verdict + '</strong>' +
                '<h3 class="question-text">Câu ' + (i + 1) + ". " + escapeHtml(q.question) + "</h3>" +
-               opts + '<button type="button" class="fb-trigger" data-qid="' + escapeHtml(q.id) + '" data-qtext="' + escapeHtml(q.question) + '" onclick="openFeedback(this.dataset.qid, this.dataset.qtext)">🚩 Báo lỗi / góp ý câu này</button>' +
+               opts + (q.explanation ? "<p>" + escapeHtml(q.explanation) + "</p>" : "") +
+               (q.source ? "<small>" + escapeHtml(q.source) + "</small> " : "") +
+               '<button type="button" class="fb-trigger" data-qid="' + escapeHtml(q.id) + '" data-qtext="' + escapeHtml(q.question) + '" onclick="openFeedback(this.dataset.qid, this.dataset.qtext)">🚩 Báo lỗi / góp ý câu này</button>' +
                "</article>";
     }).join("");
 
