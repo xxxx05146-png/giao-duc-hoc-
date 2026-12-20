@@ -1,0 +1,756 @@
+{
+  "id": 5,
+  "title": "Đề số 5",
+  "questions": [
+    {
+      "id": 115,
+      "question": "Để hình thành nhân cách học sinh, hoạt động giáo dục cần làm cho những yêu cầu khách quan của xã hội chuyển hóa thành điều gì?",
+      "options": [
+        "Quy ước chung của tập thể lớp",
+        "Chỉ tiêu phấn đấu của nhà trường",
+        "Nhu cầu chủ quan của học sinh",
+        "Chuẩn đánh giá của nhà giáo dục"
+      ],
+      "answer": 2,
+      "explanation": "Khi yêu cầu xã hội trở thành nhu cầu của chính mình, học sinh có mong muốn và khả năng thể hiện chuẩn mực trong cuộc sống.",
+      "source": "Giáo trình Giáo dục học · Chương 3, dòng 372",
+      "category": "ly_thuyet",
+      "origin": "115"
+    },
+    {
+      "id": 565,
+      "question": "Một huyện mở lớp dạy đọc, viết cho người lớn. Cuối năm, nhiều người đã tự đọc được báo và viết được đơn từ. Kết quả trực tiếp này góp phần thực hiện mục tiêu xã hội nào của giáo dục?",
+      "options": [
+        "Bồi dưỡng nhân tài",
+        "Đào tạo nhân lực",
+        "Phân luồng học sinh",
+        "Nâng cao dân trí"
+      ],
+      "answer": 3,
+      "explanation": "Đọc được báo và viết được đơn cho thấy trình độ hiểu biết cơ bản của người dân được cải thiện. Lớp học chưa hướng đến một nghề cụ thể.",
+      "source": "Giáo trình Giáo dục học · Chương 2, dòng 140, 223",
+      "category": "van_dung",
+      "origin": "565"
+    },
+    {
+      "id": 1173,
+      "question": "Nhóm nào gồm đủ ba năng lực đặc thù của Hoạt động trải nghiệm?",
+      "options": [
+        "Tự chủ và tự học, thiết kế và tổ chức hoạt động, định hướng nghề nghiệp.",
+        "Giao tiếp và hợp tác, thiết kế và tổ chức hoạt động, tự chủ, tự học.",
+        "Thích ứng với cuộc sống, thiết kế và tổ chức hoạt động, định hướng nghề nghiệp.",
+        "Thích ứng với cuộc sống, thiết kế và tổ chức hoạt động, giao tiếp, hợp tác."
+      ],
+      "answer": 2,
+      "explanation": "Tự chủ và tự học, giao tiếp và hợp tác, giải quyết vấn đề và sáng tạo đều là năng lực chung. Đưa một trong số đó vào nhóm đặc thù sẽ làm thiếu một năng lực riêng.",
+      "source": "Giáo trình Giáo dục học · Chương 5, dòng 1073",
+      "category": "ly_thuyet",
+      "origin": "O5.23"
+    },
+    {
+      "id": 701,
+      "question": "Vì sao đội ngũ giáo viên có trách nhiệm to lớn nhất trong việc hình thành và phát triển nhân cách thế hệ trẻ?",
+      "options": [
+        "Vì họ là người khởi xướng mọi hoạt động giáo dục.",
+        "Vì họ là những người quyết định chính sách giáo dục.",
+        "Vì họ là người giám sát mọi tác động giáo dục.",
+        "Vì họ là những người chuyên trách công việc giáo dục."
+      ],
+      "answer": 3,
+      "explanation": "Cả gia đình, nhà trường và xã hội cùng có trách nhiệm với trẻ. Giáo viên được đào tạo và giao nhiệm vụ trực tiếp tổ chức quá trình giáo dục.",
+      "source": "Giáo trình Giáo dục học · Chương 1, dòng 13",
+      "category": "trong_tam",
+      "origin": "C1.1"
+    },
+    {
+      "id": 186,
+      "question": "Sau khi nhà trường ấn định lịch thu học phí, cô chủ nhiệm giải thích cho lớp cách áp dụng lịch ấy. Hôm sau, cô mới tổng hợp các vướng mắc gửi ban giám hiệu. Nếu chỉ xét việc làm ngày đầu, cô đang thực hiện phần việc nào?",
+      "options": [
+        "Phản ánh nguyện vọng của lớp lên nhà trường",
+        "Tham gia quyết định thời hạn thu học phí",
+        "Phối hợp với gia đình điều chỉnh kế hoạch",
+        "Chuyển yêu cầu của nhà trường tới học sinh"
+      ],
+      "answer": 3,
+      "explanation": "Ngày đầu, thông tin đi từ nhà trường xuống lớp. Việc chuyển những khó khăn của học sinh theo chiều ngược lại diễn ra hôm sau.",
+      "source": "Giáo trình Giáo dục học · Chương 4, dòng 827, 829",
+      "category": "van_dung",
+      "origin": "186"
+    },
+    {
+      "id": 252,
+      "question": "Lúc đầu, hiện tượng giáo dục nảy sinh trực tiếp trong quá trình nào của con người?",
+      "options": [
+        "Nghiên cứu khoa học",
+        "Tổ chức trường học",
+        "Lao động sản xuất",
+        "Biên soạn chương trình"
+      ],
+      "answer": 2,
+      "explanation": "Ban đầu, trẻ quan sát và bắt chước người lớn ngay khi cùng săn bắt, hái lượm hoặc trồng trọt. Việc tổ chức dạy học theo chương trình có sau.",
+      "source": "Giáo trình Giáo dục học · Chương 2, dòng 104",
+      "category": "ly_thuyet",
+      "origin": "252"
+    },
+    {
+      "id": 848,
+      "question": "Khi kết hợp nhiều nguồn nhận xét trong đánh giá thường xuyên ở trường phổ thông, đánh giá của ai giữ vai trò quan trọng nhất?",
+      "options": [
+        "Các bạn học cùng lớp em",
+        "Chính học sinh được đánh giá",
+        "Cha mẹ của học sinh đó",
+        "Giáo viên phụ trách môn học"
+      ],
+      "answer": 3,
+      "explanation": "Giáo viên môn học tổ chức đánh giá thường xuyên và giữ vai trò chính khi tổng hợp thông tin. Gia đình, bạn học và bản thân học sinh cùng góp ý.",
+      "source": "Giáo trình Giáo dục học · Chương 3, dòng 744",
+      "category": "trong_tam",
+      "origin": "C3.48"
+    },
+    {
+      "id": 592,
+      "question": "Phẩm chất của cá nhân biểu hiện trực tiếp ở hai mặt nào trong quan hệ với Tổ quốc, lao động, xã hội và bản thân?",
+      "options": [
+        "Kĩ năng và tốc độ thao tác",
+        "Tri thức và phương pháp học tập",
+        "Hứng thú và khả năng ghi nhớ",
+        "Thái độ và hành vi ứng xử"
+      ],
+      "answer": 3,
+      "explanation": "Phẩm chất là những tính tốt thể hiện ở thái độ và hành vi ứng xử. Cùng với năng lực, phẩm chất tạo nên nhân cách.",
+      "source": "Giáo trình Giáo dục học · Chương 2, dòng 234",
+      "category": "ly_thuyet",
+      "origin": "592"
+    },
+    {
+      "id": 742,
+      "question": "Một giáo viên nộp bốn minh chứng dưới dạng tệp điện tử. Minh chứng nào cho thấy cô đã trực tiếp dùng công nghệ để tổ chức cho học sinh học trên lớp?",
+      "options": [
+        "Bản dịch một tài liệu nước ngoài mà cô đã đọc để chuẩn bị bài.",
+        "Giáo án nêu dự kiến cho học sinh dùng mô phỏng ở tiết học sau.",
+        "Đoạn ghi cảnh cô hướng dẫn học sinh thay đổi tham số trên mô phỏng.",
+        "Bản quét phiếu tiêu chí cô đã dùng để nhận xét hoạt động của nhóm."
+      ],
+      "answer": 2,
+      "explanation": "Đoạn ghi cho thấy học sinh thực sự thao tác với mô phỏng dưới sự hướng dẫn của giáo viên. Một tệp điện tử hay kế hoạch dự kiến chưa chứng minh được điều này.",
+      "source": "Giáo trình Giáo dục học · Chương 1, dòng 67, 85",
+      "category": "van_dung",
+      "origin": "C1.42"
+    },
+    {
+      "id": 356,
+      "question": "Khi làm việc với học sinh và các lực lượng giáo dục, năng lực nào giúp giáo viên chủ nhiệm xử lí khéo léo các mối quan hệ?",
+      "options": [
+        "Năng lực đánh giá học sinh",
+        "Năng lực dự báo kết quả",
+        "Năng lực giao tiếp sư phạm",
+        "Năng lực lập kế hoạch lớp"
+      ],
+      "answer": 2,
+      "explanation": "Muốn ứng xử phù hợp với học sinh, đồng nghiệp và gia đình, giáo viên cần biết lắng nghe, diễn đạt và lựa chọn cách trao đổi theo từng đối tượng.",
+      "source": "Giáo trình Giáo dục học · Chương 4, dòng 819",
+      "category": "ly_thuyet",
+      "origin": "356"
+    },
+    {
+      "id": 636,
+      "question": "Tháng đầu, học sinh tập góp ý theo mẫu. Tháng sau, các em tự góp ý trong nhóm. Sang học kì mới, giáo viên dựa trên kết quả ấy để giao nhiệm vụ điều hành buổi phản hồi. Nguyên tắc nào đòi hỏi nhiệm vụ ở giai đoạn sau phải kế thừa kết quả rèn luyện của giai đoạn trước?",
+      "options": [
+        "Bảo đảm tính thống nhất giữa gia đình và nhà trường.",
+        "Bảo đảm tính hệ thống và liên tục trong giáo dục.",
+        "Bảo đảm giáo dục trong tập thể và bằng tập thể.",
+        "Bảo đảm giáo dục phù hợp với nét riêng từng em."
+      ],
+      "answer": 1,
+      "explanation": "Mỗi yêu cầu mới dựa trên kết quả đã đạt ở giai đoạn trước. Học sinh tiến dần từ góp ý theo mẫu đến tự điều hành buổi phản hồi.",
+      "source": "Giáo trình Giáo dục học · Chương 3, dòng 422–423",
+      "category": "van_dung",
+      "origin": "636"
+    },
+    {
+      "id": 569,
+      "question": "Vì sao có thể coi đầu tư cho giáo dục là đầu tư cho sự phát triển bền vững xét từ chức năng kinh tế – sản xuất?",
+      "options": [
+        "Giáo dục tái tạo sức lao động với chất lượng cao hơn.",
+        "Giáo dục chuyển vốn sản xuất thành các nguồn tài nguyên mới.",
+        "Giáo dục phân phối sức lao động giữa các ngành sản xuất.",
+        "Giáo dục quyết định mức đầu tư cho các ngành sản xuất."
+      ],
+      "answer": 0,
+      "explanation": "Đào tạo giúp thế hệ lao động mới có chuyên môn và tay nghề tốt hơn. Nhờ đó, năng suất có thể tiếp tục tăng khi thế hệ trước rời lực lượng lao động.",
+      "source": "Giáo trình Giáo dục học · Chương 2, dòng 131–132, 145",
+      "category": "ly_thuyet",
+      "origin": "569"
+    },
+    {
+      "id": 843,
+      "question": "Một học sinh đã nhận lỗi vì làm hỏng bìa sách của lớp. Sau khi xử lí, giáo viên nên làm gì để giúp em sửa sai?",
+      "options": [
+        "Chuyển việc quản sách sang tổ khác suốt học kì",
+        "Hướng dẫn em bọc sách và theo dõi tiến bộ",
+        "Đề nghị lớp kiểm điểm lại sự việc hằng tuần",
+        "Nhắc lại lỗi cũ mỗi khi cho em mượn sách"
+      ],
+      "answer": 1,
+      "explanation": "Tự bọc lại cuốn sách bị hỏng giúp em rèn trách nhiệm. Giáo viên có thể quan sát sự thay đổi mà không phải nhắc lại lỗi cũ.",
+      "source": "Giáo trình Giáo dục học · Chương 3, dòng 728",
+      "category": "van_dung",
+      "origin": "C3.43"
+    },
+    {
+      "id": 911,
+      "question": "Khi tập luyện sân khấu tương tác, diễn viên cần phối hợp và dự phòng tình huống như thế nào?",
+      "options": [
+        "Tập riêng lẻ, tính đến tình huống ngoài kịch bản",
+        "Tập cùng nhau, tính đến tình huống ngoài kịch bản",
+        "Tập riêng lẻ, chỉ xét tình huống trong kịch bản",
+        "Tập cùng nhau, chỉ xét tình huống trong kịch bản"
+      ],
+      "answer": 1,
+      "explanation": "Khán giả có thể đưa ra gợi ý bất ngờ. Các diễn viên cần tập phối hợp nhiều lần để ứng phó cả khi diễn biến khác dự kiến.",
+      "source": "Giáo trình Giáo dục học · Chương 5, dòng 1228",
+      "category": "ly_thuyet",
+      "origin": "C5.11"
+    },
+    {
+      "id": 339,
+      "question": "Trong hoạt động giáo dục tổng thể, chức năng trội của hoạt động trải nghiệm, hướng nghiệp thể hiện ở việc hướng dẫn học sinh lĩnh hội nội dung nào?",
+      "options": [
+        "Hệ thống giá trị và chuẩn mực xã hội",
+        "Hệ thống tri thức và quy luật tự nhiên",
+        "Hệ thống khái niệm và công thức toán học",
+        "Hệ thống thuật ngữ và quy tắc ngữ pháp"
+      ],
+      "answer": 0,
+      "explanation": "Trải nghiệm và hướng nghiệp chú trọng cách ứng xử, kĩ năng sống và năng lực tâm lí xã hội. Lĩnh hội kiến thức khoa học theo môn là chức năng trội của dạy học.",
+      "source": "Giáo trình Giáo dục học · Chương 3, dòng 389",
+      "category": "trong_tam",
+      "origin": "339"
+    },
+    {
+      "id": 938,
+      "question": "Học sinh đã báo cáo đề tài trước lớp, giải thích sản phẩm, trao đổi và được giáo viên tổng kết. Có thể nhận định gì nếu sản phẩm chưa được áp dụng ngoài lớp?",
+      "options": [
+        "Đã nghiệm thu, ứng dụng còn tùy điều kiện",
+        "Chưa báo cáo vì chưa chuyển giao sản phẩm",
+        "Chưa nghiệm thu vì chưa triển khai sản phẩm",
+        "Đã ứng dụng vì đã công bố kết quả"
+      ],
+      "answer": 0,
+      "explanation": "Báo cáo, giải thích và thảo luận trước lớp đã đáp ứng bước nghiệm thu. Việc đưa sản phẩm vào thực tế có thể diễn ra sau đó nếu có điều kiện.",
+      "source": "Giáo trình Giáo dục học · Chương 5, dòng 1353–1354",
+      "category": "van_dung",
+      "origin": "C5.38"
+    },
+    {
+      "id": 539,
+      "question": "Việc giáo viên tham gia các cộng đồng học tập chuyên môn (PLC) trong nhà trường mang lại lợi ích chính nào?",
+      "options": [
+        "Chia sẻ hồ sơ và cùng xếp hạng thành tích giáo viên.",
+        "Phân chia tiết dạy và cùng quản lí hồ sơ của trường.",
+        "Chia sẻ kinh nghiệm và cùng giải quyết khó khăn chuyên môn.",
+        "Phân công việc và cùng đánh giá thi đua giữa các tổ."
+      ],
+      "answer": 2,
+      "explanation": "Khi thường xuyên hợp tác, giáo viên có thể bổ sung kinh nghiệm cho nhau và tìm cách xử lí những vướng mắc khó giải quyết riêng lẻ.",
+      "source": "Giáo trình Giáo dục học · Chương 1, dòng 79",
+      "category": "ly_thuyet",
+      "origin": "539"
+    },
+    {
+      "id": 628,
+      "question": "Trong ngày hội đọc sách, mỗi nhóm nộp một bản đồ tìm sách. Cô thử đi theo từng chỉ dẫn rồi dùng bảng tiêu chí chấm độ chính xác và dễ dùng của bản đồ. Cô đang đánh giá bằng cách nào?",
+      "options": [
+        "Đánh giá sản phẩm do học sinh hoàn thành.",
+        "Khảo sát phản hồi của nhóm làm bản đồ.",
+        "Đánh giá hồ sơ tiến bộ của học sinh.",
+        "Quan sát sự hợp tác khi nhóm làm việc."
+      ],
+      "answer": 0,
+      "explanation": "Cô kiểm tra khả năng sử dụng bản đồ sau khi nhóm đã nộp bài. Đối tượng được chấm là kết quả nhóm tạo ra.",
+      "source": "Giáo trình Giáo dục học · Chương 5, dòng 1418–1420",
+      "category": "van_dung",
+      "origin": "628"
+    },
+    {
+      "id": 506,
+      "question": "Câu nói \"Người giáo viên bình thường mang chân lý đến cho trò, người giáo viên giỏi biết dạy cho trò đi tìm chân lý\" là của nhà giáo dục nào?",
+      "options": [
+        "K.D. Usinxki",
+        "J.A. Cômenxki",
+        "A.F. Đixtecvec",
+        "A.S. Macarencô"
+      ],
+      "answer": 2,
+      "explanation": "Đixtecvec phân biệt việc cung cấp sẵn kết luận với việc dạy học sinh cách tìm ra kết luận.",
+      "source": "Giáo trình Giáo dục học · Chương 1, dòng 17",
+      "category": "ly_thuyet",
+      "origin": "506"
+    },
+    {
+      "id": 597,
+      "question": "Khi dạy về môi trường, cô giáo lấy tình trạng rác thải quanh trường để lí giải kiến thức, rồi cùng học sinh cải tạo khu vực này thành vườn học tập. Việc dùng thực tế để minh họa kiến thức và xây dựng môi trường giáo dục thể hiện yêu cầu nào?",
+      "options": [
+        "Gia đình kết hợp với nhà trường",
+        "Giáo dục phục vụ một giai cấp",
+        "Lí luận gắn liền với thực tiễn",
+        "Giáo dục đi trước sự phát triển"
+      ],
+      "answer": 2,
+      "explanation": "Cô dùng một vấn đề thực tế để giải thích kiến thức, rồi biến chính địa điểm đó thành nơi học tập. Cả hai việc đều thể hiện mối liên hệ giữa kiến thức và thực tiễn.",
+      "source": "Giáo trình Giáo dục học · Chương 2, dòng 257",
+      "category": "van_dung",
+      "origin": "597"
+    },
+    {
+      "id": 640,
+      "question": "Khi tìm hiểu một học sinh thường xuyên bỏ dở bài, bước nào đặc biệt quan trọng để giáo viên chủ nhiệm chọn đúng biện pháp giúp em?",
+      "options": [
+        "Sắp xếp nhận xét theo môn rồi ưu tiên môn ít bài nhất.",
+        "Kiểm tra độ chính xác của thông tin và phân tích nguyên nhân.",
+        "Chọn biểu hiện thường gặp rồi áp dụng cách hỗ trợ của lớp.",
+        "Đối chiếu số lần bỏ bài với số lần chung của cả lớp."
+      ],
+      "answer": 1,
+      "explanation": "Cùng một biểu hiện bỏ dở bài có thể bắt nguồn từ nhiều khó khăn khác nhau. Giáo viên cần xác minh điều đã quan sát trước khi chọn cách can thiệp.",
+      "source": "Giáo trình Giáo dục học · Chương 4, dòng 858",
+      "category": "trong_tam",
+      "origin": "640"
+    },
+    {
+      "id": 211,
+      "question": "Trong bản ban đầu của Luật Giáo dục 2019, ngoài những nhiệm vụ chung đã liệt kê cụ thể, các nhiệm vụ khác của nhà giáo được xác định theo căn cứ nào?",
+      "options": [
+        "Quy định của pháp luật.",
+        "Kiến nghị của học sinh.",
+        "Đề nghị của gia đình.",
+        "Thỏa thuận của khối lớp."
+      ],
+      "answer": 0,
+      "explanation": "Danh mục nhiệm vụ chung để mở khả năng bổ sung nhiệm vụ khác khi có quy định pháp luật làm căn cứ.",
+      "source": "Giáo trình Giáo dục học · Chương 1, dòng 21",
+      "category": "ly_thuyet",
+      "origin": "211"
+    },
+    {
+      "id": 782,
+      "question": "Sau khi nhận góp ý của cô, một học sinh tự đặt mục tiêu và theo dõi cách mình sửa lỗi. Hai vai trò nào của người học cùng thể hiện trong tình huống này?",
+      "options": [
+        "Chủ thể giáo dục và đối tượng tự giáo dục.",
+        "Chủ thể quản lí và chủ thể tổ chức lớp.",
+        "Đối tượng giáo dục và chủ thể tự giáo dục.",
+        "Đối tượng giáo dục và người chỉ đạo giáo dục."
+      ],
+      "answer": 2,
+      "explanation": "Khi nhận góp ý, học sinh chịu tác động của giáo viên. Khi tự đặt mục tiêu và theo dõi sửa lỗi, em trực tiếp điều khiển việc rèn luyện của mình.",
+      "source": "Giáo trình Giáo dục học · Chương 2, dòng 181–182",
+      "category": "van_dung",
+      "origin": "C2.32"
+    },
+    {
+      "id": 398,
+      "question": "Trong Chương trình Hoạt động trải nghiệm, giáo viên chủ nhiệm phụ trách chính tiết nào?",
+      "options": [
+        "Tiết học tự chọn",
+        "Tiết chào cờ chung",
+        "Tiết hướng dẫn học",
+        "Tiết Sinh hoạt lớp"
+      ],
+      "answer": 3,
+      "explanation": "Giáo viên chủ nhiệm tham gia thiết kế nhiều loại hình trải nghiệm. Trách nhiệm chính gắn với thời gian sinh hoạt của tập thể lớp mình phụ trách.",
+      "source": "Giáo trình Giáo dục học · Chương 4, dòng 968",
+      "category": "ly_thuyet",
+      "origin": "398"
+    },
+    {
+      "id": 731,
+      "question": "Sau buổi sinh hoạt về giữ lời hứa, cả lớp nhắc lại được quy tắc. Muốn đánh giá chuyển biến về nhân cách sát hơn, giáo viên cần thêm bằng chứng nào?",
+      "options": [
+        "Số học sinh tham gia thảo luận ở từng tổ trong buổi học.",
+        "Cách từng em thực hiện cam kết trong nhiều tình huống về sau.",
+        "Số ví dụ ghi được khi nghe giáo viên phân tích từng việc.",
+        "Tỉ lệ học sinh có thể phát biểu quy tắc ngay cuối buổi."
+      ],
+      "answer": 1,
+      "explanation": "Học thuộc quy tắc chưa cho biết học sinh có giữ lời hay không. Hành vi lặp lại qua nhiều tình huống giúp nhận ra chuyển biến bền vững.",
+      "source": "Giáo trình Giáo dục học · Chương 1, dòng 38",
+      "category": "van_dung",
+      "origin": "C1.31"
+    },
+    {
+      "id": 176,
+      "question": "Nhận định nào diễn tả đúng quan hệ bao hàm giữa mục đích giáo dục và mục tiêu giáo dục?",
+      "options": [
+        "Mục tiêu là bộ phận cấu thành mục đích.",
+        "Mục tiêu và mục đích tồn tại độc lập.",
+        "Mục tiêu và mục đích đồng nhất với nhau.",
+        "Mục đích là bộ phận cấu thành mục tiêu."
+      ],
+      "answer": 0,
+      "explanation": "Đây là quan hệ giữa cái chung và cái riêng. Khi thực hiện được mục tiêu của từng cấp học, hệ thống tiến gần hơn đến mục đích chung.",
+      "source": "Giáo trình Giáo dục học · Chương 2, dòng 213",
+      "category": "ly_thuyet",
+      "origin": "176"
+    },
+    {
+      "id": 860,
+      "question": "Ở học sinh phổ thông, hai nhu cầu tâm lí nổi bật nào chịu sự chi phối mạnh mẽ từ tập thể mà các em tham gia?",
+      "options": [
+        "Tự đánh giá và giao lưu",
+        "Tự khẳng định và giao lưu",
+        "Tự đánh giá và nghỉ ngơi",
+        "Tự khẳng định và nghỉ ngơi"
+      ],
+      "answer": 1,
+      "explanation": "Trong tập thể, học sinh vừa muốn thể hiện giá trị bản thân vừa muốn kết nối với bạn bè. Phản hồi của các bạn ảnh hưởng mạnh đến cả hai nhu cầu.",
+      "source": "Giáo trình Giáo dục học · Chương 4, dòng 891",
+      "category": "ly_thuyet",
+      "origin": "C4.10"
+    },
+    {
+      "id": 130,
+      "question": "Giáo viên lần lượt giải thích chuẩn mực, tổ chức cho lớp thực hành ứng xử, rồi khen những tiến bộ quan sát được. Ba việc này lần lượt thuộc những nhóm phương pháp giáo dục nào?",
+      "options": [
+        "Sử dụng ngôn ngữ → kích thích và điều chỉnh hoạt động → khám phá, thực hành, trải nghiệm",
+        "Kích thích và điều chỉnh hoạt động → khám phá, thực hành, trải nghiệm → sử dụng ngôn ngữ",
+        "Khám phá, thực hành, trải nghiệm → sử dụng ngôn ngữ → kích thích và điều chỉnh hoạt động",
+        "Sử dụng ngôn ngữ → khám phá, thực hành, trải nghiệm → kích thích và điều chỉnh hoạt động"
+      ],
+      "answer": 3,
+      "explanation": "Giải thích tác động bằng lời nói. Tập ứng xử cho học sinh cơ hội làm thử, còn lời khen khuyến khích các em duy trì hành vi đúng.",
+      "source": "Giáo trình Giáo dục học · Chương 3, dòng 605–606, 626, 703",
+      "category": "van_dung",
+      "origin": "130"
+    },
+    {
+      "id": 1161,
+      "question": "Trong hoạt động nghiên cứu khoa học của học sinh phổ thông, mức độ mới của sản phẩm và quy mô nghiên cứu được xác định như thế nào?",
+      "options": [
+        "Sản phẩm chủ yếu là cái mới đối với chính học sinh, thời gian thực hiện dài và quy mô trong giới hạn học tập.",
+        "Sản phẩm chủ yếu là cái mới đối với chính học sinh, thời gian thực hiện ngắn và quy mô vượt giới hạn học tập.",
+        "Sản phẩm chủ yếu là cái mới đối với chính học sinh, thời gian thực hiện ngắn và quy mô trong giới hạn học tập.",
+        "Sản phẩm chủ yếu là cái mới đối với chính giáo viên, thời gian thực hiện ngắn và quy mô trong giới hạn học tập."
+      ],
+      "answer": 2,
+      "explanation": "Học sinh có thể khám phá điều người khác đã biết. Đề tài cần vừa với thời gian và quy mô học tập ở trường phổ thông.",
+      "source": "Giáo trình Giáo dục học · Chương 5, dòng 1323",
+      "category": "khai_niem_dai",
+      "origin": "O5.11"
+    },
+    {
+      "id": 441,
+      "question": "Trong phương pháp tổ chức dự án, đặc điểm nào trực tiếp thể hiện định hướng thực tiễn khi lựa chọn chủ đề?",
+      "options": [
+        "Chủ đề bắt nguồn từ tình huống đời sống hoặc nghề nghiệp",
+        "Chủ đề được báo cáo bằng sản phẩm của nhóm học sinh",
+        "Chủ đề được giao cho các nhóm có số người tương đương",
+        "Chủ đề được lựa chọn theo hứng thú của từng học sinh"
+      ],
+      "answer": 0,
+      "explanation": "Nguồn gốc của vấn đề quyết định tính thực tiễn của chủ đề. Hứng thú cá nhân thể hiện định hướng học sinh, còn cách công bố kết quả gắn với định hướng sản phẩm.",
+      "source": "Giáo trình Giáo dục học · Chương 3, dòng 673, 676, 678",
+      "category": "ly_thuyet",
+      "origin": "441"
+    },
+    {
+      "id": 110,
+      "question": "Hai học sinh có độ nhạy thính giác khác nhau từ lúc mới sinh. Giáo viên dùng khác biệt ban đầu ấy để chọn bài tập, thay vì dự đoán thành tích cuối cùng. Giáo viên đã khai thác yếu tố nào?",
+      "options": [
+        "Hoạt động cá nhân",
+        "Tư chất bẩm sinh",
+        "Môi trường gia đình",
+        "Phương pháp giáo dục"
+      ],
+      "answer": 1,
+      "explanation": "Khác biệt đã có từ lúc sinh là dữ kiện về tư chất bẩm sinh. Dữ kiện ấy chưa đủ để kết luận về cơ chế di truyền hay thành tích về sau.",
+      "source": "Giáo trình Giáo dục học · Chương 2, dòng 151–152",
+      "category": "van_dung",
+      "origin": "110"
+    },
+    {
+      "id": 833,
+      "question": "Trong bảng kế hoạch THCS của chương trình 2018, tổng số tiết lớp 8 tăng 17 tiết so với lớp 7, chưa kể môn tự chọn. Cặp số tiết môn Công nghệ nào giải thích đúng phần tăng đó, theo thứ tự lớp 7 rồi lớp 8?",
+      "options": [
+        "52 và 69",
+        "35 và 52",
+        "53 và 70",
+        "70 và 87"
+      ],
+      "answer": 1,
+      "explanation": "Ở lớp 8, môn Công nghệ có 52 tiết, nhiều hơn 17 tiết so với 35 tiết của lớp 7. Mức tăng này bằng chênh lệch giữa 1.032 và 1.015 tiết cả năm.",
+      "source": "Giáo trình Giáo dục học · Chương 3, dòng 515, 535",
+      "category": "ly_thuyet",
+      "origin": "C3.33"
+    },
+    {
+      "id": 408,
+      "question": "Sự phối hợp giáo dục học sinh giữa nhà trường, gia đình và xã hội dựa trên sự thống nhất về hai phương diện cơ bản nào?",
+      "options": [
+        "Mục đích và nội dung giáo dục",
+        "Nội dung và thời lượng giáo dục",
+        "Mục đích và thời lượng giáo dục",
+        "Thời lượng và hình thức giáo dục"
+      ],
+      "answer": 0,
+      "explanation": "Các lực lượng cùng hướng tới việc hình thành phẩm chất, năng lực của học sinh và thống nhất những điều cần giáo dục. Cách thức, thời gian thực hiện có thể khác nhau.",
+      "source": "Giáo trình Giáo dục học · Chương 4, dòng 982",
+      "category": "ly_thuyet",
+      "origin": "408"
+    },
+    {
+      "id": 238,
+      "question": "Nhóm năng lực tổ chức dạy học và giáo dục học sinh bao gồm những thành phần nào?",
+      "options": [
+        "Phát hiện vấn đề, tổ chức thực hiện và đánh giá kết quả.",
+        "Thiết kế kế hoạch, tổ chức thực hiện và đánh giá kết quả.",
+        "Thiết kế kế hoạch, tổ chức thực hiện và công bố nghiên cứu.",
+        "Phát hiện vấn đề, tổ chức thực hiện và công bố nghiên cứu."
+      ],
+      "answer": 1,
+      "explanation": "Nhóm này bao quát toàn bộ quá trình từ chuẩn bị, triển khai đến xem xét kết quả. Phát hiện vấn đề hay công bố kết quả nghiên cứu thuộc nhóm nghiên cứu khoa học.",
+      "source": "Giáo trình Giáo dục học · Chương 1, dòng 53",
+      "category": "ly_thuyet",
+      "origin": "238"
+    },
+    {
+      "id": 146,
+      "question": "Vừa nhận một lớp mới, cô Mai cần có căn cứ để chọn mục tiêu và biện pháp giáo dục phù hợp. Việc nào nên làm trước?",
+      "options": [
+        "Tìm hiểu tình hình lớp và từng học sinh",
+        "Phân công phụ huynh hỗ trợ buổi ngoại khóa",
+        "Soạn nội quy thi đua chung của các tổ",
+        "Lập danh sách ứng viên cho ban cán sự"
+      ],
+      "answer": 0,
+      "explanation": "Đặc điểm, thuận lợi và khó khăn của lớp là căn cứ để lựa chọn mục tiêu khả thi. Các quyết định phân công và tổ chức cần dựa vào những dữ kiện đó.",
+      "source": "Giáo trình Giáo dục học · Chương 4, dòng 851–855, 871",
+      "category": "van_dung",
+      "origin": "146"
+    },
+    {
+      "id": 580,
+      "question": "Để giáo dục thực hiện tốt vai trò chủ đạo, điều kiện quan trọng nào cần được đáp ứng về phía người học?",
+      "options": [
+        "Tiếp nhận yêu cầu và chờ hướng dẫn tiếp.",
+        "Giữ vai trò chủ đạo thay cho giáo viên.",
+        "Tự tổ chức học tập tách khỏi giáo viên.",
+        "Chủ động tham gia và tự giác rèn luyện."
+      ],
+      "answer": 3,
+      "explanation": "Người học phải tự hoạt động để lĩnh hội và rèn luyện. Sự chủ động ấy đi cùng với vai trò hướng dẫn, tổ chức của nhà giáo dục.",
+      "source": "Giáo trình Giáo dục học · Chương 2, dòng 155, 157, 176",
+      "category": "trong_tam",
+      "origin": "580"
+    },
+    {
+      "id": 199,
+      "question": "Theo Điều lệ trường tiểu học và trung học năm 2020, ai chịu trách nhiệm trước hiệu trưởng về nhiệm vụ được phân công và cùng hiệu trưởng chịu trách nhiệm trước cấp trên về phần việc được giao?",
+      "options": [
+        "Chủ tịch công đoàn trường",
+        "Chủ tịch hội đồng trường",
+        "Tổ trưởng tổ chuyên môn",
+        "Phó hiệu trưởng nhà trường"
+      ],
+      "answer": 3,
+      "explanation": "Vị trí cấp phó gắn với hai quan hệ trách nhiệm, gồm báo cáo với người giao nhiệm vụ và cùng người đó chịu trách nhiệm trước cấp trên về phần được giao.",
+      "source": "Giáo trình Giáo dục học · Chương 3, dòng 332, 336",
+      "category": "ly_thuyet",
+      "origin": "199"
+    },
+    {
+      "id": 880,
+      "question": "Hiện 24 trong 32 em nộp bài đúng hạn. Lớp thống nhất có thể nâng con số này lên 28 vào cuối tháng 10. Cách viết nào giữ đủ hành vi, mức cần đạt và thời hạn?",
+      "options": [
+        "Đến cuối tháng 10, có 28 em tiến bộ rõ rệt",
+        "Đến cuối tháng 10, có 28 em nộp bài đúng hạn",
+        "Đến cuối tháng 10, nhiều em hơn nộp bài đúng hạn",
+        "Trong thời gian tới, có 28 em nộp bài đúng hạn"
+      ],
+      "answer": 1,
+      "explanation": "Mục tiêu đo được cần cho biết cuối tháng phải đếm bao nhiêu em và hành vi nào được tính. Cụm “tiến bộ rõ rệt” chưa xác định việc cần quan sát.",
+      "source": "Giáo trình Giáo dục học · Chương 4, dòng 872",
+      "category": "van_dung",
+      "origin": "C4.30"
+    },
+    {
+      "id": 219,
+      "question": "Theo Điều lệ trường trung học năm 2020, quyền hưởng lương và chế độ phụ cấp của giáo viên được nêu cùng chính sách nào, nếu có?",
+      "options": [
+        "Chính sách tuyển sinh.",
+        "Chính sách ưu đãi.",
+        "Chính sách tín dụng.",
+        "Chính sách học bổng."
+      ],
+      "answer": 1,
+      "explanation": "Điều lệ dùng cụm “nếu có” với phần ưu đãi bổ sung trong nhóm quyền lợi về tiền lương, phụ cấp.",
+      "source": "Giáo trình Giáo dục học · Chương 1, dòng 27",
+      "category": "ly_thuyet",
+      "origin": "219"
+    },
+    {
+      "id": 1113,
+      "question": "Ngoài mức độ nắm vững tri thức, kĩ năng, kĩ xảo, kết quả hoạt động học tập còn thể hiện ở sự phát triển phương diện nào của học sinh?",
+      "options": [
+        "phẩm chất và năng lực",
+        "nề nếp và sĩ số",
+        "thời lượng và tiến độ",
+        "điểm số và thứ hạng"
+      ],
+      "answer": 0,
+      "explanation": "Thành quả học tập còn thể hiện ở cách học sinh vận dụng điều đã học và những chuyển biến về thái độ, trách nhiệm, khả năng hành động.",
+      "source": "Giáo trình Giáo dục học · Chương 4, dòng 953",
+      "category": "ly_thuyet",
+      "origin": "O4.13"
+    },
+    {
+      "id": 525,
+      "question": "Theo Điều lệ trường trung học năm 2020, phương án nào nêu đúng cả hai con đường đạt trình độ chuẩn được đào tạo của giáo viên trung học?",
+      "options": [
+        "Có bằng cử nhân ngành đào tạo giáo viên trung học hoặc bằng cử nhân chuyên ngành phù hợp và chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục trung học.",
+        "Có bằng cử nhân ngành đào tạo giáo viên trung học hoặc bằng cao đẳng chuyên ngành phù hợp và chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục trung học.",
+        "Có bằng cao đẳng ngành đào tạo giáo viên trung học hoặc bằng cử nhân chuyên ngành phù hợp và chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục trung học.",
+        "Có bằng cử nhân ngành đào tạo giáo viên trung học hoặc bằng cử nhân chuyên ngành phù hợp và chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục tiểu học."
+      ],
+      "answer": 0,
+      "explanation": "Cả hai hướng đều yêu cầu trình độ cử nhân. Người tốt nghiệp chuyên ngành phù hợp ngoài ngành đào tạo giáo viên cần thêm chứng chỉ nghiệp vụ đúng cấp trung học.",
+      "source": "Giáo trình Giáo dục học · Chương 1, dòng 60",
+      "category": "khai_niem_dai",
+      "origin": "525"
+    },
+    {
+      "id": 170,
+      "question": "Nghị quyết số 88/2014/QH13 xác định mục tiêu chuyển từ nền giáo dục nặng về điều gì sang nền giáo dục phát triển toàn diện cả về phẩm chất và năng lực?",
+      "options": [
+        "Xây dựng bài học",
+        "Thực hành tích hợp",
+        "Lý thuyết giáo điều",
+        "Truyền thụ kiến thức"
+      ],
+      "answer": 3,
+      "explanation": "Nghị quyết 88/2014/QH13 yêu cầu kết hợp dạy chữ, dạy người và hướng nghiệp để khắc phục tình trạng quá chú trọng việc truyền đạt kiến thức.",
+      "source": "Giáo trình Giáo dục học · Chương 3, dòng 323",
+      "category": "ly_thuyet",
+      "origin": "170"
+    },
+    {
+      "id": 732,
+      "question": "Hai lớp cùng học một nguyên tắc hợp tác. Giáo viên dựa vào đặc điểm lứa tuổi để chọn nhiệm vụ rồi thay cách gợi mở khi thấy một nhóm ngại nói. Cặp chi tiết nào lần lượt làm rõ tính khoa học và tính nghệ thuật của hoạt động sư phạm?",
+      "options": [
+        "Ứng biến theo phản ứng của nhóm rồi dựa vào quy luật phát triển.",
+        "Chia học sinh thành nhóm rồi sử dụng cùng tài liệu cho hai lớp.",
+        "Dựa vào mục tiêu chung rồi giữ nguyên cách gợi mở cho hai lớp.",
+        "Dựa vào quy luật phát triển rồi ứng biến theo phản ứng của nhóm."
+      ],
+      "answer": 3,
+      "explanation": "Căn cứ vào đặc điểm lứa tuổi cho thấy cơ sở khoa học. Thay lời gợi mở theo phản ứng của nhóm cho thấy sự khéo léo khi vận dụng.",
+      "source": "Giáo trình Giáo dục học · Chương 1, dòng 30, 34, 41",
+      "category": "van_dung",
+      "origin": "C1.32"
+    },
+    {
+      "id": 192,
+      "question": "Từ các mạch nội dung hoạt động trải nghiệm, nhà trường triển khai nội dung cụ thể của từng lớp như thế nào?",
+      "options": [
+        "Xây dựng chủ đề lớn gồm nhiều nội dung nhỏ",
+        "Xây dựng chương trình riêng cho từng nhóm năng khiếu",
+        "Xây dựng môn học riêng cho từng mạch nội dung",
+        "Xây dựng chủ đề riêng cho từng môn học chính"
+      ],
+      "answer": 0,
+      "explanation": "Mỗi chủ đề tích hợp kiến thức, kĩ năng từ nhiều lĩnh vực. Các nội dung thành phần phải đáp ứng yêu cầu cần đạt của lớp.",
+      "source": "Giáo trình Giáo dục học · Chương 5, dòng 1093",
+      "category": "ly_thuyet",
+      "origin": "192"
+    },
+    {
+      "id": 676,
+      "question": "Linh chưa đứng đầu nhóm nhưng lần đầu chủ động báo cho nhóm biết mình đã ghi sai số liệu và tự sửa báo cáo. Cô ghi nhận cụ thể việc đó ngay cuối tiết. Xét cả thời điểm lẫn đối tượng được ghi nhận, cô đang làm gì?",
+      "options": [
+        "Phát động thi đua để học sinh đăng kí một chỉ tiêu.",
+        "Tổ chức luyện tập để học sinh hình thành một thao tác.",
+        "Tiến hành đàm thoại để học sinh tự tìm ra chuẩn mực.",
+        "Khen thưởng tiến bộ thể hiện qua một hành vi cụ thể."
+      ],
+      "answer": 3,
+      "explanation": "Cô ghi nhận ngay hành động tự báo và sửa lỗi của Linh. Sự tiến bộ thực tế đủ để được biểu dương dù em chưa đứng đầu nhóm.",
+      "source": "Giáo trình Giáo dục học · Chương 3, dòng 707, 709, 711",
+      "category": "van_dung",
+      "origin": "676"
+    },
+    {
+      "id": 658,
+      "question": "Khi thiết kế chủ đề trải nghiệm, quan hệ nào giữa yêu cầu cần đạt, nội dung và hình thức là hợp lí?",
+      "options": [
+        "Từ phương tiện sẵn có, chọn hình thức rồi lấy số buổi làm yêu cầu.",
+        "Từ nội dung dự kiến, chọn hình thức rồi điều chỉnh mục tiêu theo đó.",
+        "Từ yêu cầu cần đạt, xác định nội dung rồi chọn hình thức phù hợp.",
+        "Từ hình thức đã chọn, xác định nội dung rồi thay yêu cầu cần đạt."
+      ],
+      "answer": 2,
+      "explanation": "Điều học sinh cần đạt quyết định việc các em cần làm. Từ đó giáo viên mới chọn cách tổ chức thích hợp.",
+      "source": "Giáo trình Giáo dục học · Chương 5, dòng 1444, 1447, 1450",
+      "category": "ly_thuyet",
+      "origin": "658"
+    },
+    {
+      "id": 142,
+      "question": "Qua nhận xét của cả lớp về cách ứng xử công bằng, một học sinh tự điều chỉnh dù nội quy không thay đổi. Yếu tố nào tác động trực tiếp trong tình huống này?",
+      "options": [
+        "Kỉ luật của tập thể",
+        "Dư luận của tập thể",
+        "Mục đích của tập thể",
+        "Hoạt động của tập thể"
+      ],
+      "answer": 1,
+      "explanation": "Điều khiến học sinh thay đổi là thái độ đánh giá của các bạn về cách ứng xử. Các quy định kỉ luật của lớp vẫn giữ nguyên.",
+      "source": "Giáo trình Giáo dục học · Chương 4, dòng 935",
+      "category": "van_dung",
+      "origin": "142"
+    },
+    {
+      "id": 652,
+      "question": "Để phân biệt tính nhân văn với tính giai cấp của giáo dục, cần đối chiếu hai căn cứ nào theo đúng thứ tự?",
+      "options": [
+        "Giá trị vì con người và trình độ kĩ thuật từng thời kì.",
+        "Lợi ích giai cấp được phản ánh và giá trị vì con người.",
+        "Giá trị vì con người và lợi ích giai cấp được phản ánh.",
+        "Lợi ích giai cấp được phản ánh và tồn tại qua thời gian."
+      ],
+      "answer": 2,
+      "explanation": "Tính nhân văn được nhận ra qua những giá trị chung bảo đảm sự sống và phát triển của con người. Tính giai cấp đặt ra câu hỏi hoạt động giáo dục phục vụ quyền lợi của ai.",
+      "source": "Giáo trình Giáo dục học · Chương 2, dòng 114, 122",
+      "category": "ly_thuyet",
+      "origin": "652"
+    },
+    {
+      "id": 612,
+      "question": "Lớp 8 đã có bốn tiết theo chủ đề vào các tuần liên tiếp. Cuối tháng, nhà trường tổ chức một ngày chung cho cả khối để các nhóm vận dụng những kĩ năng đã tập. Ngày chung này thuộc loại hoạt động nào?",
+      "options": [
+        "Hoạt động sinh hoạt lớp theo lịch hằng tuần.",
+        "Hoạt động câu lạc bộ theo nhóm sở thích.",
+        "Hoạt động giáo dục theo chủ đề định kì.",
+        "Hoạt động giáo dục theo chủ đề thường xuyên."
+      ],
+      "answer": 2,
+      "explanation": "Bốn tiết hằng tuần chuẩn bị kĩ năng cho học sinh. Ngày chung của khối là dịp tập trung để thể hiện và củng cố những kĩ năng ấy.",
+      "source": "Giáo trình Giáo dục học · Chương 5, dòng 1395–1398",
+      "category": "van_dung",
+      "origin": "612"
+    },
+    {
+      "id": 778,
+      "question": "Quá trình hình thành Giáo dục học với tư cách một khoa học độc lập đã diễn ra theo trình tự nào?",
+      "options": [
+        "Kinh nghiệm giáo dục → Giáo dục học độc lập → Tư tưởng giáo dục trong triết học",
+        "Tư tưởng giáo dục trong triết học → Kinh nghiệm giáo dục → Giáo dục học độc lập",
+        "Giáo dục học độc lập → Tư tưởng giáo dục trong triết học → Kinh nghiệm giáo dục",
+        "Kinh nghiệm giáo dục → Tư tưởng giáo dục trong triết học → Giáo dục học độc lập"
+      ],
+      "answer": 3,
+      "explanation": "Kinh nghiệm nảy sinh trong thực tế trước khi được khái quát thành tư tưởng trong các hệ thống triết học. Về sau, Giáo dục học mới tách thành khoa học riêng.",
+      "source": "Giáo trình Giáo dục học · Chương 2, dòng 163–165",
+      "category": "ly_thuyet",
+      "origin": "C2.28"
+    }
+  ]
+}

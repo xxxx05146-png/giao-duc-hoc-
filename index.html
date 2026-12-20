@@ -141,6 +141,12 @@ h1 { margin: 0; font-size: 30px; font-weight: 700; letter-spacing: -0.02em; }
 }
 .section-title::after { content: ""; flex: 1; height: 1px; background: var(--divider); }
 .section-title.chapter-title { color: var(--success); }
+.section-title.mock-title { margin: 32px 0 6px; color: var(--accent); }
+#mock-list .exam-card:not(.drill) { background: var(--accent-soft); border-color: var(--accent); }
+#mock-list .exam-card strong { color: var(--accent); }
+#mock-list .exam-card.drill strong { color: var(--text-primary); }
+#thi-thu { scroll-margin-top: 24px; }
+#resume-host .resume-banner + .resume-banner { margin-top: -10px; }
 
 /* Menu đề thi */
 .grid-container { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 22px 14px; margin-bottom: 26px; }
@@ -809,6 +815,10 @@ html[data-festive="off"] .exam-card.done:hover { box-shadow: 0 10px 28px rgba(0,
         <div class="section-title chapter-title" style="margin-top: 32px;"><svg class="sec-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l4.5 6h-2.8l4.3 5.5h-3.3l3.3 4.5H6l3.3-4.5H6l4.3-5.5H7.5z"/><path d="M12 19v2.5"/></svg>Phần II: Ôn tập theo từng chương</div>
         <div id="chapter-list" class="grid-container"></div>
 
+        <div class="section-title mock-title" id="thi-thu"><svg class="sec-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3 6.5 7 1-5 5 1.2 7-6.2-3.4-6.2 3.4 1.2-7-5-5 7-1z"/></svg>Phần III: Đề thi thử có tính phân hóa</div>
+        <p class="subtitle">Mỗi đề gồm 50 câu từ 5 chương, trong đó có 17–18 câu vận dụng. Thời gian làm bài là 60 phút.</p>
+        <div id="mock-list" class="grid-container" aria-labelledby="thi-thu"></div>
+
         <div class="footer-actions">
             <button type="button" class="btn-history" onclick="showHistory()">Lịch sử &amp; đáp án chi tiết</button>
             <button type="button" class="btn-history" onclick="showHistory(true)">Bài lưu để ôn</button>
@@ -882,10 +892,11 @@ html[data-festive="off"] .exam-card.done:hover { box-shadow: 0 10px 28px rgba(0,
     <div id="history-screen" class="hidden">
         <h2 style="text-align:center; font-size:22px; font-weight:700;">Lịch sử làm bài</h2>
         <div class="review-filters history-tabs" role="group" aria-label="Loại danh sách">
-            <button id="recent-attempts" type="button" onclick="showHistory()">Gần đây</button>
+            <button id="recent-attempts" type="button" onclick="showHistory()">Phần I &amp; II</button>
+            <button id="mock-attempts" type="button" onclick="showHistory(false, true)">Thi thử</button>
             <button id="saved-attempts" type="button" onclick="showHistory(true)">Bài lưu để ôn</button>
         </div>
-        <p id="recent-limit" class="subtitle" style="text-align:center;">Giữ lại <span id="history-cap"></span> lần làm gần nhất.</p>
+        <p id="recent-limit" class="subtitle" style="text-align:center;">Lịch sử được lưu trên trình duyệt này. Bạn có thể xuất dữ liệu để sao lưu.</p>
         <div class="history-scroll"><table>
             <thead>
                 <tr><th>Thời gian</th><th>Đề</th><th>Đúng</th><th>Điểm</th><th>Xem lại</th></tr>
@@ -922,6 +933,12 @@ const EXAM_CATALOG = [
     { id: 12, title: "Đề số 12", subtitle: "Câu 651 – 700 (50 câu)", file: "data/de-12.json" }
 ];
 
+// Dùng riêng danh mục và vùng lưu vì mã câu thi thử trùng một phần với Phần I.
+const MOCK_CATALOG = [18, 17, 18, 17, 18, 17, 18, 17, 18, 17].map((applicationCount, index) => {
+    const id = index + 1;
+    return { id, applicationCount, title: "Đề thi thử số " + id, file: "data/thi-thu/de-" + String(id).padStart(2, "0") + ".json" };
+});
+
 const EXTRA_POOL_FILE = "data/bo-sung.json";
 
 const CHAPTER_CATALOG = [
@@ -937,7 +954,6 @@ const CONFIG = {
     fixedExamCount: EXAM_CATALOG.length,
     durationMinutes: 60,
     maxPoints: 10,
-    historyLimit: 40,
     subject: "Giáo dục học"
 };
 
@@ -971,6 +987,17 @@ const DataLoader = (() => {
         return extractQuestions(data);
     }
 
+    async function loadMockExam(item) {
+        const questions = extractQuestions(await fetchJson(item.file));
+        if (questions.length !== CONFIG.questionsPerExam ||
+            new Set(questions.map(q => q.id)).size !== questions.length ||
+            questions.some(q => !q.question || !Array.isArray(q.options) || !Number.isInteger(q.answer) ||
+                q.answer < 0 || q.answer >= q.options.length)) {
+            throw new Error("Dữ liệu " + item.title + " không hợp lệ.");
+        }
+        return questions;
+    }
+
     async function loadAllExamPool() {
         if (poolCache) return poolCache;
         const files = EXAM_CATALOG.map(item => item.file).concat(EXTRA_POOL_FILE);
@@ -989,7 +1016,7 @@ const DataLoader = (() => {
         return data;
     }
 
-    return { loadExam, loadAllExamPool, loadChapter };
+    return { loadExam, loadMockExam, loadAllExamPool, loadChapter };
 })();
 
 /* ============================================================
@@ -1112,7 +1139,6 @@ function setupQuizReview(root) {
    ============================================================ */
 const chapterHistory = (() => {
     const key = "gdh.v2.history";
-    const limit = CONFIG.historyLimit;
     const progressPrefix = "gdh.chapter.v1.progress.";
 
     function readProgress(chapterId) {
@@ -1166,7 +1192,7 @@ const chapterHistory = (() => {
         if (entries.some(item => item?.attemptId === entry.attemptId)) return;
         if (progress.submittedAt) entries.unshift(entry);
         else entries.push(entry);
-        localStorage.setItem(key, JSON.stringify(entries.slice(0, limit)));
+        localStorage.setItem(key, JSON.stringify(entries));
     }
 
     async function recover() {
@@ -1193,31 +1219,35 @@ const chapterHistory = (() => {
         }
     }
 
-    return { key, limit, matches, buildEntry, record, read, readProgress, recover, markCleared };
+    return { key, matches, buildEntry, record, read, readProgress, recover, markCleared };
 })();
 
 const studyEntries = (() => {
-    const key = "gdh.v2.savedHistory";
+    const savedKey = mock => mock ? "gdh.v2.mock.savedHistory" : "gdh.v2.savedHistory";
 
     function identity(entry) {
         return entry.attemptId || JSON.stringify([entry.exam, entry.time, entry.points,
             entry.qData?.map(question => question.id), entry.uAns]);
     }
 
-    function list() {
+    function list(mock = false, strict = false) {
+        const key = savedKey(mock);
         try {
             const saved = JSON.parse(localStorage.getItem(key) || "[]");
-            return Array.isArray(saved) ? saved.filter(Boolean) : [];
-        } catch {
+            if (!Array.isArray(saved)) throw Error("Dữ liệu bài lưu không hợp lệ.");
+            return saved.filter(Boolean);
+        } catch (err) {
+            if (strict) throw err;
             return [];
         }
     }
 
-    function merge(entries) {
-        const combined = new Map(list().map(entry => [identity(entry), entry]));
+    function merge(entries, mock = false) {
+        const key = savedKey(mock);
+        const combined = new Map(list(mock, true).map(entry => [identity(entry), entry]));
         for (const entry of entries) {
             if (entry?.exam && (entry.attemptId || entry.qData?.length)) {
-                combined.set(identity(entry), entry);
+                if (!combined.has(identity(entry))) combined.set(identity(entry), entry);
             }
         }
         localStorage.setItem(key, JSON.stringify(Array.from(combined.values())));
@@ -1232,12 +1262,14 @@ const studyEntries = (() => {
         history.type = "button";
         history.className = "quiz-back";
         history.textContent = backToSaved ? "Bài lưu để ôn" : "Lịch sử làm bài";
-        history.onclick = () => showHistory(backToSaved);
+        history.onclick = () => showHistory(backToSaved, !!entry.mock);
         const message = document.createElement("span");
         message.setAttribute("role", "status");
+        const mock = !!entry.mock;
+        const key = savedKey(mock);
         const id = identity(entry);
         function refresh() {
-            const saved = list().some(item => identity(item) === id);
+            const saved = list(mock).some(item => identity(item) === id);
             save.textContent = saved ? "Bỏ lưu bài này" : "Lưu để ôn lại";
             save.setAttribute("aria-pressed", String(saved));
             return saved;
@@ -1246,11 +1278,11 @@ const studyEntries = (() => {
         save.onclick = () => {
             try {
                 if (refresh()) {
-                    const keep = list().filter(item => identity(item) !== id);
+                    const keep = list(mock, true).filter(item => identity(item) !== id);
                     localStorage.setItem(key, JSON.stringify(keep));
                     message.textContent = "Đã bỏ lưu bài này.";
                 } else {
-                    merge([entry]);
+                    merge([entry], mock);
                     message.textContent = "Đã thêm vào Bài lưu để ôn.";
                 }
                 refresh();
@@ -1275,13 +1307,19 @@ const Store = (function () {
         wrongBank: PREFIX + "wrongBank",
         theme: PREFIX + "theme"
     };
+    const mockKeys = {
+        history: PREFIX + "mock.history",
+        session: PREFIX + "mock.session",
+        wrongBank: PREFIX + "mock.wrongBank"
+    };
+    const keysFor = mock => mock ? mockKeys : K;
     const LEGACY_KEY = "psyEduQuizHistory";
 
+    const unreadable = new Set();
     let available = true;
     try {
-        const probe = PREFIX + "probe";
-        localStorage.setItem(probe, "1");
-        localStorage.removeItem(probe);
+        // Dù bộ nhớ đầy, người dùng vẫn cần đọc được bài cũ.
+        localStorage.getItem(K.history);
     } catch (e) {
         available = false;
     }
@@ -1292,36 +1330,32 @@ const Store = (function () {
             const raw = localStorage.getItem(key);
             if (raw === null) return fallback;
             const val = JSON.parse(raw);
+            unreadable.delete(key);
             return val === null || val === undefined ? fallback : val;
         } catch (e) {
-            try { localStorage.removeItem(key); } catch (_) {}
+            unreadable.add(key);
             return fallback;
         }
     }
 
     function write(key, value) {
         if (!available) return false;
+        if (unreadable.has(key)) {
+            toast("Không đọc được dữ liệu đã lưu. Web đã giữ nguyên bản cũ.", "bad");
+            return false;
+        }
         try {
             localStorage.setItem(key, JSON.stringify(value));
             return true;
         } catch (e) {
-            const hist = read(K.history, []);
-            if (hist.length > 5) {
-                try {
-                    localStorage.setItem(K.history, JSON.stringify(hist.slice(0, Math.floor(hist.length / 2))));
-                    localStorage.setItem(key, JSON.stringify(value));
-                    toast("Bộ nhớ trình duyệt đầy, đã tối ưu lại các bài cũ nhất.", "warn");
-                    return true;
-                } catch (_) {}
-            }
-            toast("Không lưu được vào trình duyệt (hết dung lượng).", "bad");
+            toast("Không đủ chỗ lưu. Dữ liệu cũ vẫn còn. Hãy xuất dữ liệu để sao lưu.", "bad");
             return false;
         }
     }
 
     function drop(key) {
         if (!available) return;
-        try { localStorage.removeItem(key); } catch (e) {}
+        try { localStorage.removeItem(key); unreadable.delete(key); } catch (e) {}
     }
 
     function migrateLegacy() {
@@ -1334,6 +1368,7 @@ const Store = (function () {
             if (Array.isArray(old) && old.length) {
                 const converted = old.map(function (it) {
                     return {
+                        ...it,
                         time: it.time || "",
                         exam: it.exam || "Đề cũ",
                         correct: parseInt(String(it.score).split("/")[0], 10) || 0,
@@ -1343,12 +1378,13 @@ const Store = (function () {
                         uAns: it.uAns || {}
                     };
                 });
-                const merged = read(K.history, []).concat(converted).slice(0, CONFIG.historyLimit);
-                write(K.history, merged);
+                const merged = JSON.parse(localStorage.getItem(K.history) || "[]");
+                if (Array.isArray(merged) && write(K.history, merged.concat(converted))) {
+                    localStorage.removeItem(LEGACY_KEY);
+                }
             }
-            localStorage.removeItem(LEGACY_KEY);
         } catch (e) {
-            try { localStorage.removeItem(LEGACY_KEY); } catch (_) {}
+            // Giữ nguyên bản cũ nếu chưa chuyển được.
         }
     }
 
@@ -1370,21 +1406,27 @@ const Store = (function () {
         migrateLegacy: migrateLegacy,
         usedBytes: usedBytes,
 
-        getHistory: function () { const h = read(K.history, []); return Array.isArray(h) ? h : []; },
-        addHistory: function (entry) {
-            const h = this.getHistory();
-            h.unshift(entry);
-            return write(K.history, h.slice(0, CONFIG.historyLimit));
+        getHistory: function (mock = false) {
+            const h = read(keysFor(mock).history, []);
+            return Array.isArray(h) ? h : [];
         },
-        clearHistory: function () { drop(K.history); },
+        addHistory: function (entry) {
+            const h = this.getHistory(entry.mock);
+            h.unshift(entry);
+            return write(keysFor(entry.mock).history, h);
+        },
+        clearHistory: function (mock) { drop(keysFor(mock).history); },
 
-        getSession: function () { return read(K.session, null); },
-        setSession: function (s) { return write(K.session, s); },
-        clearSession: function () { drop(K.session); },
+        getSession: function (mock) { return read(keysFor(mock).session, null); },
+        setSession: function (s, mock) { return write(keysFor(mock).session, s); },
+        clearSession: function (mock) { drop(keysFor(mock).session); },
 
-        getWrongBank: function () { const b = read(K.wrongBank, {}); return (b && typeof b === "object") ? b : {}; },
-        setWrongBank: function (b) { write(K.wrongBank, b); },
-        clearWrongBank: function () { drop(K.wrongBank); },
+        getWrongBank: function (mock) {
+            const b = read(keysFor(mock).wrongBank, {});
+            return (b && typeof b === "object") ? b : {};
+        },
+        setWrongBank: function (b, mock) { return write(keysFor(mock).wrongBank, b); },
+        clearWrongBank: function (mock) { drop(keysFor(mock).wrongBank); },
 
         getTheme: function () { return read(K.theme, null); },
         setTheme: function (t) { write(K.theme, t); },
@@ -1396,33 +1438,45 @@ const Store = (function () {
                 exportedAt: new Date().toISOString(),
                 history: this.getHistory(),
                 savedHistory: studyEntries.list(),
-                wrongBank: this.getWrongBank()
+                wrongBank: this.getWrongBank(),
+                mock: {
+                    history: this.getHistory(true),
+                    savedHistory: studyEntries.list(true),
+                    wrongBank: this.getWrongBank(true)
+                }
             };
         },
         importAll: function (data) {
             if (!data || typeof data !== "object") throw new Error("Tệp không đúng định dạng.");
-            const incoming = Array.isArray(data.history) ? data.history.filter(item => item?.exam) : [];
-            if (Array.isArray(data.savedHistory) && data.savedHistory.length) studyEntries.merge(data.savedHistory);
-            const merged = this.getHistory().concat(incoming);
-            const seen = {};
-            const unique = merged.filter(function (it) {
-                const key = it.attemptId || (it.time || "") + "|" + (it.exam || "") + "|" + (it.points || "");
-                if (seen[key]) return false;
-                seen[key] = true;
-                return true;
-            });
-            if (!write(K.history, unique.slice(0, CONFIG.historyLimit))) {
-                throw Error("Không ghi được lịch sử vào trình duyệt.");
-            }
-
-            if (data.wrongBank && typeof data.wrongBank === "object") {
-                const bank = this.getWrongBank();
-                Object.keys(data.wrongBank).forEach(function (id) {
-                    bank[id] = (bank[id] || 0) + (Number(data.wrongBank[id]) || 0);
-                });
-                this.setWrongBank(bank);
-            }
-            return incoming.length;
+            const mergeSection = (section, mock) => {
+                const incoming = Array.isArray(section.history) ? section.history.filter(item => item?.exam) : [];
+                if (Array.isArray(section.savedHistory) && section.savedHistory.length) {
+                    studyEntries.merge(section.savedHistory, mock);
+                }
+                if (incoming.length) {
+                    const merged = this.getHistory(mock);
+                    const identity = it => it.attemptId || JSON.stringify([it.time, it.exam, it.points, it.uAns]);
+                    const seen = new Set(merged.map(identity));
+                    for (const entry of incoming) {
+                        const id = identity(entry);
+                        if (seen.has(id)) continue;
+                        seen.add(id);
+                        if (mock) entry.mock = true;
+                        merged.push(entry);
+                    }
+                    if (!write(keysFor(mock).history, merged)) throw Error("Không ghi được lịch sử vào trình duyệt.");
+                }
+                if (section.wrongBank && typeof section.wrongBank === "object") {
+                    const bank = this.getWrongBank(mock);
+                    for (const [id, count] of Object.entries(section.wrongBank)) {
+                        bank[id] = Math.max(bank[id] || 0, Number(count) || 0);
+                    }
+                    if (!this.setWrongBank(bank, mock)) throw Error("Không ghi được sổ câu sai.");
+                }
+                return incoming.length;
+            };
+            const count = mergeSection(data, false);
+            return count + (data.mock ? mergeSection(data.mock, true) : 0);
         }
     };
 })();
@@ -1534,6 +1588,7 @@ const quizTools = setupQuizTools(document.getElementById("quiz-screen"));
 const examReview = setupQuizReview(document.getElementById("exam-review"));
 
 const state = {
+    mock: false,
     title: "",
     questions: [],
     answers: {},
@@ -2299,12 +2354,21 @@ function showResult(entry, backToSaved = false) {
     examReview.render(entry.exam, document.getElementById("review-container"), label, () => {
         if (!isLoadingData && confirm(label + " này?")) retakeExam(entry);
     });
+    if (entry.mock) {
+        const groups = { ly_thuyet: "Lý thuyết", van_dung: "Vận dụng", trong_tam: "Trọng tâm", khai_niem_dai: "Khái niệm dài" };
+        const breakdown = [];
+        for (const [category, label] of Object.entries(groups)) {
+            const group = entry.qData.filter(q => q.category === category);
+            if (group.length) breakdown.push(label + " " + group.filter(q => entry.uAns[q.id] === q.answer).length + "/" + group.length);
+        }
+        document.querySelector("#exam-review .review-detail").append(document.createElement("br"), breakdown.join(" · "));
+    }
     window.scrollTo({ top: 0, behavior: "instant" });
 }
 
 async function retakeExam(entry) {
     let questions = entry.qData;
-    if (questions.some(hasOrderDependentOptions)) {
+    if (!entry.mock && questions.some(hasOrderDependentOptions)) {
         isLoadingData = true;
         try {
             const pool = await DataLoader.loadAllExamPool();
@@ -2324,18 +2388,20 @@ async function retakeExam(entry) {
             isLoadingData = false;
         }
     }
-    beginExam(entry.exam, questions);
+    beginExam(entry.exam, questions, !!entry.mock);
 }
 
 let showSavedAttempts = false;
+let showMockAttempts = false;
 
 function renderAttemptList() {
     const saved = showSavedAttempts;
-    document.getElementById("recent-attempts").setAttribute("aria-pressed", String(!saved));
+    document.getElementById("recent-attempts").setAttribute("aria-pressed", String(!saved && !showMockAttempts));
+    document.getElementById("mock-attempts").setAttribute("aria-pressed", String(!saved && showMockAttempts));
     document.getElementById("saved-attempts").setAttribute("aria-pressed", String(saved));
     document.getElementById("recent-limit").hidden = saved;
     document.getElementById("delete-attempts").hidden = saved;
-    const entries = saved ? studyEntries.list().reverse() : Store.getHistory();
+    const entries = saved ? studyEntries.list().concat(studyEntries.list(true)).reverse() : Store.getHistory(showMockAttempts);
     const body = document.getElementById("history-body");
     body.replaceChildren();
     if (!entries.length) {
@@ -2372,12 +2438,12 @@ function renderAttemptList() {
     }
 }
 
-async function showHistory(saved = false) {
+async function showHistory(saved = false, mock = false) {
+    showMockAttempts = mock;
     showSavedAttempts = saved;
     toggleScreen("history-screen");
-    document.getElementById("history-cap").textContent = CONFIG.historyLimit;
     renderAttemptList();
-    if (!saved) {
+    if (!saved && !mock) {
         await chapterHistory.recover();
         if (!document.getElementById("history-screen").classList.contains("hidden")) renderAttemptList();
     }
@@ -2723,7 +2789,7 @@ function buildMenu() {
             item.title,
             item.subtitle,
             done[item.title] ? "exam-card done" : "exam-card",
-            startFixedExam.bind(null, item.id)
+            () => startFixedExam(item)
         ));
     });
 
@@ -2740,13 +2806,24 @@ function buildMenu() {
             "Luyện câu sai",
             bankSize + " câu bạn từng trả lời sai",
             "exam-card drill",
-            startDrillExam
+            () => startDrillExam(false)
         ));
     }
 
     list.innerHTML = "";
     list.appendChild(frag);
     renderChapterSection();
+
+    const mockList = document.getElementById("mock-list");
+    const mockDone = new Set(Store.getHistory(true).map(entry => entry.exam));
+    mockList.replaceChildren(...MOCK_CATALOG.map(item => examCard(
+        item.title, item.applicationCount + " câu vận dụng",
+        mockDone.has(item.title) ? "exam-card done" : "exam-card",
+        () => startFixedExam(item, true)
+    )));
+    const mockWrong = Object.keys(Store.getWrongBank(true)).length;
+    if (mockWrong) mockList.append(examCard("Luyện câu sai thi thử", mockWrong + " câu cần ôn",
+        "exam-card drill", () => startDrillExam(true)));
 }
 
 function renderChapterSection() {
@@ -2797,7 +2874,7 @@ function doneExamTitles() {
 }
 
 function renderStats() {
-    const h = Store.getHistory();
+    const h = Store.getHistory().concat(Store.getHistory(true));
     const host = document.getElementById("stat-row");
     if (!h.length) {
         host.innerHTML = '<div class="empty-state" style="grid-column:1/-1; padding:20px;">Chưa có bài làm nào. Chọn một đề hoặc chương bên dưới để bắt đầu.</div>';
@@ -2806,7 +2883,7 @@ function renderStats() {
     const pts = h.map(function (x) { return Number(x.points) || 0; });
     const avg = pts.reduce(function (a, b) { return a + b; }, 0) / pts.length;
     const best = Math.max.apply(null, pts);
-    const wrongCount = Object.keys(Store.getWrongBank()).length;
+    const wrongCount = Object.keys(Store.getWrongBank()).length + Object.keys(Store.getWrongBank(true)).length;
 
     host.innerHTML =
         statBox(h.length, "lần làm bài") +
@@ -2821,8 +2898,13 @@ function statBox(value, label) {
 
 function renderResumeBanner() {
     const host = document.getElementById("resume-host");
-    const s = Store.getSession();
-    host.innerHTML = "";
+    host.replaceChildren();
+    appendResumeBanner(host, false);
+    appendResumeBanner(host, true);
+}
+
+function appendResumeBanner(host, mock) {
+    const s = Store.getSession(mock);
     if (!s || !Array.isArray(s.questions) || !s.questions.length) return;
 
     const left = Math.ceil(sessionTimeLeft(s) / 1000);
@@ -2839,14 +2921,14 @@ function renderResumeBanner() {
     go.type = "button";
     go.className = "btn-primary";
     go.textContent = left > 0 ? "Làm tiếp" : "Xem kết quả";
-    go.onclick = resumeSession;
+    go.onclick = () => resumeSession(mock);
     const drop = document.createElement("button");
     drop.type = "button";
     drop.className = "btn-secondary";
     drop.textContent = "Bỏ bài này";
     drop.style.marginLeft = "8px";
     drop.onclick = function () {
-        if (confirm("Bỏ bài làm dở này?")) { Store.clearSession(); renderResumeBanner(); }
+        if (confirm("Bỏ bài làm dở này?")) { Store.clearSession(mock); renderResumeBanner(); }
     };
     wrap.appendChild(go);
     wrap.appendChild(drop);
@@ -2868,12 +2950,12 @@ function renderStorageNote() {
 /* ============================================================
    11. KHỞI TẠO BÀI THI TỔNG HỢP
    ============================================================ */
-async function startFixedExam(examIndex) {
+async function startFixedExam(item, mock = false) {
     if (isLoadingData) return;
     isLoadingData = true;
     try {
-        const picked = await DataLoader.loadExam(examIndex);
-        beginExam("Đề số " + examIndex, picked);
+        const picked = mock ? await DataLoader.loadMockExam(item) : await DataLoader.loadExam(item.id);
+        beginExam(item.title, picked, mock);
     } catch (err) {
         toast(err?.message || "Không tải được dữ liệu đề thi.", "bad");
     } finally {
@@ -2894,20 +2976,21 @@ async function startRandomExam() {
     }
 }
 
-async function startDrillExam() {
+async function startDrillExam(mock = false) {
     if (isLoadingData) return;
     isLoadingData = true;
     try {
-        const bank = Store.getWrongBank();
+        const bank = Store.getWrongBank(mock);
         const ids = Object.keys(bank).sort(function (a, b) { return bank[b] - bank[a]; });
-        const pool = await DataLoader.loadAllExamPool();
+        const pool = mock ? (await Promise.all(MOCK_CATALOG.map(DataLoader.loadMockExam))).flat()
+                          : await DataLoader.loadAllExamPool();
         const byId = {};
         pool.forEach(function (q) { byId[q.id] = q; });
         const picked = ids.map(function (id) { return byId[id]; })
                           .filter(Boolean)
                           .slice(0, CONFIG.questionsPerExam);
         if (!picked.length) { toast("Không còn câu sai nào để luyện."); return; }
-        beginExam("Luyện câu sai", picked);
+        beginExam(mock ? "Luyện câu sai thi thử" : "Luyện câu sai", picked, mock);
     } catch (err) {
         toast(err?.message || "Không tải được danh sách câu sai.", "bad");
     } finally {
@@ -2915,16 +2998,17 @@ async function startDrillExam() {
     }
 }
 
-function beginExam(title, rawQuestions) {
+function beginExam(title, rawQuestions, mock = false) {
     if (!rawQuestions.length) { toast("Nội dung ôn tập chưa có câu hỏi."); return; }
 
-    const existing = Store.getSession();
+    const existing = Store.getSession(mock);
     if (existing &&
         !confirm("Bạn đang có một bài làm dở. Bắt đầu đề mới sẽ bỏ bài đó. Tiếp tục?")) {
         return;
     }
 
     const minutes = Math.max(5, Math.round(CONFIG.durationMinutes * rawQuestions.length / CONFIG.questionsPerExam));
+    state.mock = mock;
     state.title = title;
     state.questions = rawQuestions.map(shuffleQuestionOptions);
     state.answers = {};
@@ -2939,9 +3023,10 @@ function sessionTimeLeft(session) {
     return Math.max(0, session.remainingMs ?? (session.endAt - Date.now()));
 }
 
-function resumeSession() {
-    const s = Store.getSession();
+function resumeSession(mock = false) {
+    const s = Store.getSession(mock);
     if (!s) { renderResumeBanner(); return; }
+    state.mock = mock;
     state.title = s.title;
     state.questions = s.questions;
     state.answers = s.answers || {};
@@ -2959,7 +3044,7 @@ function persistSession(pause = false) {
         endAt: state.endAt,
         remainingMs: pause ? Math.max(0, state.endAt - Date.now()) : undefined,
         savedAt: Date.now()
-    });
+    }, state.mock);
 }
 
 /* ============================================================
@@ -3123,7 +3208,7 @@ function submitQuiz(auto) {
     clearInterval(state.timer);
 
     let correct = 0;
-    const bank = Store.getWrongBank();
+    const bank = Store.getWrongBank(state.mock);
     state.questions.forEach(function (q) {
         const picked = state.answers[q.id];
         if (picked === q.answer) {
@@ -3141,6 +3226,7 @@ function submitQuiz(auto) {
         attemptId: crypto.randomUUID(),
         time: new Date().toLocaleString("vi-VN"),
         exam: state.title,
+        ...(state.mock ? { mock: true } : {}),
         correct: correct,
         total: state.questions.length,
         points: Number(points.toFixed(2)),
@@ -3148,8 +3234,8 @@ function submitQuiz(auto) {
         uAns: state.answers
     };
     if (Store.addHistory(entry)) {
-        Store.setWrongBank(bank);
-        Store.clearSession();
+        Store.clearSession(state.mock);
+        Store.setWrongBank(bank, state.mock);
     } else {
         toast("Chưa lưu được vào lịch sử. Bài làm dở vẫn còn nếu trình duyệt đã lưu trước đó.", "warn");
     }
@@ -3172,15 +3258,17 @@ function exitQuiz() {
    14. XÓA LỊCH SỬ & SAO LƯU DỮ LIỆU
    ============================================================ */
 function clearHistory() {
-    if (!confirm("Xóa lượt làm gần đây và danh sách câu sai? Bài bạn đã lưu để ôn vẫn được giữ.")) return;
+    const mock = showMockAttempts;
+    const section = mock ? "Phần III" : "Phần I và II";
+    if (!confirm("Xóa lịch sử và danh sách câu sai của " + section + "? Bài lưu để ôn vẫn được giữ.")) return;
     try {
-        chapterHistory.markCleared();
+        if (!mock) chapterHistory.markCleared();
     } catch {
         toast("Chưa xóa được lịch sử trong trình duyệt.", "bad");
         return;
     }
-    Store.clearHistory();
-    Store.clearWrongBank();
+    Store.clearHistory(mock);
+    Store.clearWrongBank(mock);
     toast("Đã xóa lịch sử gần đây.");
     goHome();
 }
